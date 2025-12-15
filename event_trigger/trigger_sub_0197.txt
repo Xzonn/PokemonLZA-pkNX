@@ -1,0 +1,50 @@
+File: trigger_sub_0197.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub197_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_197", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_197_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_197", "1"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub197_001", "sk/sub_197", "msg_Ev_sub_197_01_talk_14", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_197", "10"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub197_001", "sk/sub_197", "msg_Ev_sub_197_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_197", "255"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest197_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_197_010", "0"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_197", "10"
+			- Condition: time_default_condition_by_sec - 8 - "57744", "59233"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_197_010", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_197", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_197_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 53 - "btl_Ev_sub_197_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_197", "10"

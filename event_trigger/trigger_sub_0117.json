@@ -139,11 +139,33 @@
                 "Param": [
                   {
                     "Condition": "work_condition",
-                    "Op": 8,
+                    "Op": 5,
                     "Param": [
                       "SYS_WORK_M10_RewardBattle_Count",
-                      "0",
                       "20"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 5,
+                    "Param": [
+                      "SYS_WORK_DLC_PHASE",
+                      "70000"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 5,
+                    "Param": [
+                      "103000"
                     ]
                   }
                 ]
@@ -155,7 +177,7 @@
                   {
                     "Command": 23,
                     "Param": [
-                      "btl_npc_sub117_0001"
+                      "btl_npc_sub117_0003_strongest"
                     ]
                   }
                 ]
@@ -179,7 +201,7 @@
                     "Op": 5,
                     "Param": [
                       "SYS_WORK_M10_RewardBattle_Count",
-                      "21"
+                      "20"
                     ]
                   }
                 ]
@@ -192,6 +214,43 @@
                     "Command": 23,
                     "Param": [
                       "btl_npc_sub117_0002"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 8,
+                    "Param": [
+                      "SYS_WORK_M10_RewardBattle_Count",
+                      "0",
+                      "19"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 23,
+                    "Param": [
+                      "btl_npc_sub117_0001"
                     ]
                   }
                 ]

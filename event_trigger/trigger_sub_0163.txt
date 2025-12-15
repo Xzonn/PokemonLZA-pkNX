@@ -1,0 +1,129 @@
+File: trigger_sub_0163.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_co_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_163", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_163_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_163", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_co_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_163", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_163_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_163", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_163_001
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_Ev_sub_163_010_kusa"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_163", "1"
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "0"
+		(Triggers: 1)
+			- Command: 23 - "btl_Ev_sub_163_010_hono"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_163", "1"
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "1"
+		(Triggers: 1)
+			- Command: 23 - "btl_Ev_sub_163_010_mizu"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_163", "1"
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "2"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_co_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_163_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_163", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_co_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_163_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_163", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_163_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_Ev_sub_163_010_kusa"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_163", "10"
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "0"
+		(Triggers: 1)
+			- Command: 23 - "btl_Ev_sub_163_010_hono"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_163", "10"
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "1"
+		(Triggers: 1)
+			- Command: 23 - "btl_Ev_sub_163_010_mizu"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_163", "10"
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "2"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_co_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "d_npc_main_co_boss", "sk/sub_163", "msg_Ev_sub_163_11_wait_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_163", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_co_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "d_npc_main_co_leader", "sk/sub_163", "msg_Ev_sub_163_11_wait_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_163", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			sub163_npc_main_rival_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "sub163_npc_main_rival_m", "sk/sub_163", "msg_Ev_sub_163_10_talk_07", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_163", "10"
+		(Triggers: 1)
+			- Command: 3 - "sub163_npc_main_rival_m", "sk/sub_163", "msg_Ev_sub_163_11_wait_03", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_163", "255"

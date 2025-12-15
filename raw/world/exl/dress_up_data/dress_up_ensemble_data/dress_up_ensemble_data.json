@@ -128068,6 +128068,214 @@
           ]
         }
       ]
+    },
+    {
+      "MagicValue": 1260101,
+      "Ensemble": [
+        {
+          "MagicValue": 1260102,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "have_dress_up_item_condition",
+                      "Op": 1,
+                      "Param": [
+                        "0",
+                        "1260202"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "MagicValue": 1260202,
+      "Ensemble": [
+        {
+          "MagicValue": 1260201,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "have_dress_up_item_condition",
+                      "Op": 1,
+                      "Param": [
+                        "0",
+                        "1260101"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "MagicValue": 3120101,
+      "Ensemble": [
+        {
+          "MagicValue": 3120102,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "have_dress_up_item_condition",
+                      "Op": 1,
+                      "Param": [
+                        "2",
+                        "3120202"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "MagicValue": 3120202,
+      "Ensemble": [
+        {
+          "MagicValue": 3120201,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "have_dress_up_item_condition",
+                      "Op": 1,
+                      "Param": [
+                        "2",
+                        "3120101"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "MagicValue": 3140101,
+      "Ensemble": [
+        {
+          "MagicValue": 3140102,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "have_dress_up_item_condition",
+                      "Op": 1,
+                      "Param": [
+                        "2",
+                        "3140202"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "MagicValue": 3140202,
+      "Ensemble": [
+        {
+          "MagicValue": 3140201,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "have_dress_up_item_condition",
+                      "Op": 1,
+                      "Param": [
+                        "2",
+                        "3140101"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "MagicValue": 3150101,
+      "Ensemble": [
+        {
+          "MagicValue": 3150102,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "have_dress_up_item_condition",
+                      "Op": 1,
+                      "Param": [
+                        "2",
+                        "3150202"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "MagicValue": 3150202,
+      "Ensemble": [
+        {
+          "MagicValue": 3150201,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "have_dress_up_item_condition",
+                      "Op": 1,
+                      "Param": [
+                        "2",
+                        "3150101"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

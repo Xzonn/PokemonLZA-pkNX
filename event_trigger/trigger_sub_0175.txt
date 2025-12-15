@@ -1,0 +1,186 @@
+File: trigger_sub_0175.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub175_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_175", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_175_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_175", "1"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub175_001", "sk/sub_175", "msg_Ev_sub_175_001_talk_09", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_175", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub175_002
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_175_finish", "TRUE"
+Command: 22 - "Ev_sub_175_010"
+Command: 92 - "SYS_WORK_sub175_COUNT", "1"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_175", "10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_175_011"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_175_012"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_175_010"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_175_010"
+Command: 92 - "SYS_WORK_sub175_COUNT", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_175", "10"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_175_010"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub175_002", "sk/sub_175", "msg_Ev_sub_175_010_talk_07", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_175", "10", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub175_003
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_175_finish", "TRUE"
+Command: 22 - "Ev_sub_175_011"
+Command: 92 - "SYS_WORK_sub175_COUNT", "1"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_175", "10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_175_010"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_175_012"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_175_011"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_175_011"
+Command: 92 - "SYS_WORK_sub175_COUNT", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_175", "10"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_175_011"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub175_003", "sk/sub_175", "msg_Ev_sub_175_011_talk_07", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_175", "10", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub175_004
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_175_finish", "TRUE"
+Command: 22 - "Ev_sub_175_012"
+Command: 92 - "SYS_WORK_sub175_COUNT", "1"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_175", "10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_175_010"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_175_011"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_175_012"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_175_012"
+Command: 92 - "SYS_WORK_sub175_COUNT", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_175", "10"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_175_012"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub175_004", "sk/sub_175", "msg_Ev_sub_175_012_talk_06", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_175", "10", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub175_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_175_020"
+Command: 65 - "sub_0175"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_175", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub175_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub175_001", "sk/sub_175", "msg_Ev_sub_175_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_175", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub175_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub175_001", "sk/sub_175", "msg_Ev_sub_175_255_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_175", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub175_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub175_002", "sk/sub_175", "msg_Ev_sub_175_255_talk_03", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_175", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub175_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub175_002", "sk/sub_175", "msg_Ev_sub_175_255_talk_04", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_175", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub175_003
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub175_003", "sk/sub_175", "msg_Ev_sub_175_255_talk_05", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_175", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub175_003
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub175_003", "sk/sub_175", "msg_Ev_sub_175_255_talk_06", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_175", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub175_004
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub175_004", "sk/sub_175", "msg_Ev_sub_175_255_talk_07", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_175", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub175_004
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub175_004", "sk/sub_175", "msg_Ev_sub_175_255_talk_08", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_175", "255"

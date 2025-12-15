@@ -1,0 +1,369 @@
+{
+  "Table": [
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_kakerashop_02"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "is_disable_aoc",
+                    "Op": 1
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_196",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sys_AOCerror_sub"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_196",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_196_001"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_kakerashop_02"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_196",
+                      "10"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sys_kakera2"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_sys_kakera2",
+          "0"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_196",
+                      "10"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 55,
+                    "Param": [
+                      "MegaKakeraShop",
+                      "megashop_02",
+                      "None",
+                      "None",
+                      "None",
+                      "SYS_SHOP_INTERACT",
+                      "SYS_SHOP_FINISH"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_sys_kakera2",
+          "10"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_196",
+                      "10"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "have_item_whole_condition",
+                    "Op": 5,
+                    "Param": [
+                      "ITEMID_AKUAKASETTO",
+                      "1"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "have_item_whole_condition",
+                    "Op": 5,
+                    "Param": [
+                      "ITEMID_INAZUMAKASETTO",
+                      "1"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "have_item_whole_condition",
+                    "Op": 5,
+                    "Param": [
+                      "ITEMID_BUREIZUKASETTO",
+                      "1"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "have_item_whole_condition",
+                    "Op": 5,
+                    "Param": [
+                      "ITEMID_HURIIZUKASETTO",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_sub_196_010",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_196_010",
+                      "0"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_196",
+                      "10"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_196_010"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 4,
+        "Param": [
+          "pos_subquest196_01"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_196",
+                      "20"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_196_020"
+                    ]
+                  },
+                  {
+                    "Command": 160
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_subquest196_02"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_196",
+                      "30"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_196_030"
+                    ]
+                  },
+                  {
+                    "Command": 53,
+                    "Param": [
+                      "btl_Ev_sub_196_030"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

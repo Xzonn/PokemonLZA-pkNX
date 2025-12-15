@@ -1,0 +1,49 @@
+File: trigger_sub_0146.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_secretary
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_146", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_146_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_146", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_secretary
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_146_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_146", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_146_010
+			10
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_146_010", "TRUE"
+Command: 8 - "TEMP_FLAG_sub146", "TRUE"
+Command: 65 - "sub_0146"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_146", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_secretary
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "d_npc_main_secretary", "sk/sub_146", "msg_Ev_sub_146_10_talk_07", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_146", "255"

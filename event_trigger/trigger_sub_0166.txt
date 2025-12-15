@@ -1,0 +1,100 @@
+File: trigger_sub_0166.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			sub166_horo_npc_main_ga_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_166", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_166_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_166", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_166_001
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 61 - "-93.8", "0", "-19.5", "0"
+Command: 23 - "btl_Ev_sub_166_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_166", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			sub166_npc_main_ga_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_166_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_166", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			sub166_npc_main_ga_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_166_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_166", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_166_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 61 - "-93.8", "0", "-19.5", "0"
+Command: 23 - "btl_Ev_sub_166_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_166", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			sub166_npc_main_ju_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "sub166_npc_main_ju_leader", "sk/sub_166", "msg_Ev_sub_166_10_talk_07", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_166", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			sub166_npc_main_ga_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "sub166_npc_main_ga_boss", "sk/sub_166", "msg_Ev_sub_166_11_talk_13", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_166", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			sub166_npc_main_ga_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "sub166_npc_main_ga_leader", "sk/sub_166", "msg_Ev_sub_166_11_talk_14", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_166", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			sub166_npc_main_ju_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "sub166_npc_main_ju_leader", "sk/sub_166", "msg_Ev_sub_166_11_talk_15", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_166", "255"

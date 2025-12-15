@@ -1,0 +1,136 @@
+File: trigger_sub_0182.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub182_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_182", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_182_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_182", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub182_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_182_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_182", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_182_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_182_010", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_182", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub182_002
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_182_011"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_182", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_182_011
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_182_011", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_182", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub182_003
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_182_012"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_182", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_182_012
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_182_012", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_182", "10"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest182_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_182_013"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_182", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_182_013
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_182_013", "TRUE"
+Command: 53 - "btl_Ev_sub_182_042"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_182", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_182_013
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 61 - "-916.82", "30.89", "-562.64", "121.37"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_182", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub182_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub182_001", "sk/sub_182", "msg_Ev_sub_182_001_talk_08", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_182", "10"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub182_001", "sk/sub_182", "msg_Ev_sub_182_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_182", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub182_005
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub182_005", "sk/sub_182", "msg_Ev_sub_182_255_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_182", "255"

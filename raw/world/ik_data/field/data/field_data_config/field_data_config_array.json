@@ -30,6 +30,90 @@
     },
     {
       "Info": {
+        "Type": 64,
+        "Category": "",
+        "BasePath": "world/ik_data/field/dimension/dimension_boss_lottery/dimension_boss_lottery/dimension_boss_lottery_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 69,
+        "Category": "",
+        "BasePath": "world/ik_data/field/dimension/dimension_config/dimension_config/dimension_config"
+      }
+    },
+    {
+      "Info": {
+        "Type": 59,
+        "Category": "",
+        "BasePath": "world/ik_data/field/dimension/dimension_gate_object/dimension_gate_object/dimension_gate_object_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 60,
+        "Category": "",
+        "BasePath": "world/ik_data/field/dimension/dimension_gate_spawner/dimension_gate_spawner/dimension_gate_spawner_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 67,
+        "Category": "",
+        "BasePath": "world/ik_data/field/dimension/dimension_gimmick_item/dimension_gimmick_item/dimension_gimmick_item_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 63,
+        "Category": "",
+        "BasePath": "world/ik_data/field/dimension/dimension_map/dimension_map/dimension_map_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 61,
+        "Category": "",
+        "BasePath": "world/ik_data/field/dimension/dimension_progress/dimension_progress/dimension_progress_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 62,
+        "Category": "",
+        "BasePath": "world/ik_data/field/dimension/dimension_rank/dimension_rank/dimension_rank_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 68,
+        "Category": "",
+        "BasePath": "world/ik_data/field/dimension/dimension_special_lottery/dimension_special_lottery/dimension_special_lottery_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 70,
+        "Category": "",
+        "BasePath": "world/ik_data/field/dimension/dimension_unique_lottery/dimension_unique_lottery/dimension_unique_lottery_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 66,
+        "Category": "",
+        "BasePath": "world/ik_data/field/dimension/dimension_wild_pokemon/dimension_wild_pokemon/dimension_wild_pokemon_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 65,
+        "Category": "",
+        "BasePath": "world/ik_data/field/dimension/dimension_zone_lottery/dimension_zone_lottery/dimension_zone_lottery_array"
+      }
+    },
+    {
+      "Info": {
         "Type": 32,
         "Category": "",
         "BasePath": "world/ik_data/field/weather/distant_view_effect/distant_view_effect"
@@ -103,6 +187,13 @@
         "Type": 0,
         "Category": "",
         "BasePath": "world/ik_data/field/area/field_wild_zone/field_wild_zone_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 71,
+        "Category": "",
+        "BasePath": "world/ik_data/field/flavor/flavor_item/flavor_item/flavor_item_array"
       }
     },
     {

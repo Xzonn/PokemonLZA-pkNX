@@ -1,0 +1,39 @@
+File: trigger_sub_0129.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub129_0001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_129", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_129_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_129", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub129_0001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_129_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_129", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_129_010
+			10
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_129_010", "TRUE"
+Command: 65 - "sub_0129"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_129", "10"

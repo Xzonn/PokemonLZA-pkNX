@@ -1,0 +1,88 @@
+File: trigger_sub_0132.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub132_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_132", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_132_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_132", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub132_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_132_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_132", "10"
+	Trigger:
+		Start:
+		Condition: 23
+		Params:
+			t1_ar005_19
+			t1_rose_streaming_s
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_132_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_132", "10"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest132_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_132_019"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_132", "20"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest132_02
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_132_020"
+Command: 65 - "sub_0132"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_132", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub132_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_132_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_132", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub132_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub132_001", "sk/sub_132", "msg_Ev_sub_132_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_132", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub132
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub132", "sk/sub_132", "msg_Ev_sub_132_255_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_132", "255"

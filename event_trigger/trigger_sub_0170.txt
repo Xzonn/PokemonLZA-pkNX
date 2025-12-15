@@ -1,0 +1,99 @@
+File: trigger_sub_0170.bin
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest170_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+Command: 61 - "13.35", "0.53", "-4.99", "-172.30"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_170", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_170_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_170", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_170_001
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_Ev_sub_170_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_170", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			sub170_npc_main_nu_boss_f
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_170_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_170", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			sub170_npc_main_nu_boss_m
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_170_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_170", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_170_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_Ev_sub_170_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_170", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			sub170_npc_main_co_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "sub170_npc_main_co_leader", "sk/sub_170", "msg_Ev_sub_170_10_talk_07", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_170", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			sub170_npc_main_nu_boss_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "sub170_npc_main_nu_boss_m", "sk/sub_170", "msg_Ev_sub_170_11_wait_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_170", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			sub170_npc_main_nu_boss_f
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "sub170_npc_main_nu_boss_f", "sk/sub_170", "msg_Ev_sub_170_11_wait_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_170", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			sub170_npc_main_co_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "sub170_npc_main_co_leader", "sk/sub_170", "msg_Ev_sub_170_11_wait_03", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_170", "255"

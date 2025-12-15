@@ -1,0 +1,91 @@
+File: trigger_sub_0198.bin
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest198_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+Command: 61 - "-0.19", "0.01", "-13.17", "0.22"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_198", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_198_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_198", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_198_001
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_198_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_198", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_198_001
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 61 - "-0.19", "0.01", "-13.17", "0.22"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_198", "1"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest198_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_198_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_198", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_198_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_198_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_198", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_198_010
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 61 - "-0.19", "0.01", "-13.17", "0.22"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_198", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub198_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub198_001", "sk/sub_198", "msg_Ev_sub_198_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_198", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub198_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub198_002", "sk/sub_198", "msg_Ev_sub_198_255_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_198", "255"

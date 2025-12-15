@@ -13405,6 +13405,275 @@
           ]
         }
       ]
+    },
+    {
+      "Data": [
+        {
+          "Id": "table_rnd_zdm_10_001",
+          "ItemLotteryDataList": [
+            {
+              "ItemId": "2137",
+              "Weight": 76,
+              "MaxCount": 0,
+              "Type": 1,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "18",
+              "Weight": 2,
+              "MaxCount": 0,
+              "Type": 1,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "19",
+              "Weight": 2,
+              "MaxCount": 0,
+              "Type": 1,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "20",
+              "Weight": 2,
+              "MaxCount": 0,
+              "Type": 1,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "21",
+              "Weight": 2,
+              "MaxCount": 0,
+              "Type": 1,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "22",
+              "Weight": 2,
+              "MaxCount": 0,
+              "Type": 1,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "27",
+              "Weight": 2,
+              "MaxCount": 0,
+              "Type": 1,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "25",
+              "Weight": 2,
+              "MaxCount": 0,
+              "Type": 1,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "33",
+              "Weight": 2,
+              "MaxCount": 0,
+              "Type": 1,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "28",
+              "Weight": 2,
+              "MaxCount": 0,
+              "Type": 1,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "4",
+              "Weight": 2,
+              "MaxCount": 0,
+              "Type": 1,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "3",
+              "Weight": 2,
+              "MaxCount": 0,
+              "Type": 1,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "2",
+              "Weight": 2,
+              "MaxCount": 0,
+              "Type": 1,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

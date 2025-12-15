@@ -1,0 +1,399 @@
+{
+  "Table": [
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_sub199_001"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "is_disable_aoc",
+                    "Op": 1
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_199",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sys_AOCerror_sub"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_199",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_199_001"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_sub199_001"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_199",
+                      "10"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_199_010"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_sub_199_010",
+          "10"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_199",
+                      "10"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_sub_199_010",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_sub_199_Phase20_end",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_QUEST_199",
+                      "255"
+                    ]
+                  },
+                  {
+                    "Command": 26,
+                    "Param": [
+                      "ITEMID_MEGAKAKERA",
+                      "999"
+                    ]
+                  },
+                  {
+                    "Command": 25,
+                    "Param": [
+                      "ITEMID_MAGIANAITO",
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 10,
+                    "Param": [
+                      "sub_addpoke_magiana",
+                      "npc_sub199_001",
+                      "981300",
+                      "NONE",
+                      "MAPNAME_QUASAR"
+                    ]
+                  },
+                  {
+                    "Command": 65,
+                    "Param": [
+                      "sub_0199"
+                    ]
+                  },
+                  {
+                    "Command": 13
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_sub_199_010",
+          "20"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_199",
+                      "10"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_sub_199_010",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_sub_199_boxfull",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 26,
+                    "Param": [
+                      "ITEMID_MEGAKAKERA",
+                      "999"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_sub199_001"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_199",
+                      "20"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_199_010"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_sub_199_010",
+          "30"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_199",
+                      "20"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_sub_199_Phase20_end",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 25,
+                    "Param": [
+                      "ITEMID_MAGIANAITO",
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 10,
+                    "Param": [
+                      "sub_addpoke_magiana",
+                      "npc_sub199_001",
+                      "981300",
+                      "NONE",
+                      "MAPNAME_QUASAR"
+                    ]
+                  },
+                  {
+                    "Command": 65,
+                    "Param": [
+                      "sub_0199"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main_president"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_199",
+                      "255"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main_president",
+                      "sk/sub_199",
+                      "msg_Ev_sub_199_255_talk_01",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+File: trigger_sub_0187.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub187_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_187", "1"
+		(Triggers: 1)
+			- Command: 25 - "ITEMID_TAURIN", "1"
+Command: 22 - "Ev_sub_187_001"
+Command: 65 - "sub_0187"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_187", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub187_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub187_001", "sk/sub_187", "msg_Ev_sub_187_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_187", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub187_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub187_001", "sk/sub_187", "msg_Ev_sub_187_255_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_187", "255"

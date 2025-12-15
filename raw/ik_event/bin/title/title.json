@@ -2780,6 +2780,293 @@
           }
         ]
       }
+    },
+    {
+      "Index": 49,
+      "Name": "btlspot_degree_049",
+      "Text": "btlspot_degree_049_text",
+      "Count": "btlspot_degree_none_next",
+      "Complete": "btlspot_degree_002_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "never_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "flag_condition",
+                "Op": 1,
+                "Param": [
+                  "flag_get_dark"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 50,
+      "Name": "btlspot_degree_050",
+      "Text": "btlspot_degree_050_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "work_condition",
+              "Op": 5,
+              "Param": [
+                "SYS_WORK_DLC_PHASE",
+                "10200"
+              ]
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0033",
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0033",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0033",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 51,
+      "Name": "btlspot_degree_051",
+      "Text": "btlspot_degree_051_text",
+      "Count": "btlspot_degree_none_next",
+      "Complete": "btlspot_degree_027_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "work_condition",
+              "Op": 5,
+              "Param": [
+                "SYS_WORK_DLC_PHASE",
+                "11000"
+              ]
+            }
+          ]
+        }
+      ],
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "complete_dimension_encyclopedia_condition",
+                "Op": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 52,
+      "Name": "btlspot_degree_052",
+      "Text": "btlspot_degree_052_text",
+      "Count": "btlspot_degree_none_next",
+      "Complete": "btlspot_degree_002_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "work_condition",
+              "Op": 5,
+              "Param": [
+                "SYS_WORK_DLC_PHASE",
+                "80000"
+              ]
+            }
+          ]
+        }
+      ],
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "flag_condition",
+                "Op": 1,
+                "Param": [
+                  "flag_BoumegaRush_allclear"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 53,
+      "Name": "btlspot_degree_053",
+      "Text": "btlspot_degree_053_text",
+      "Count": "btlspot_degree_none_next",
+      "Complete": "btlspot_degree_002_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "work_condition",
+              "Op": 5,
+              "Param": [
+                "SYS_WORK_DLC_PHASE",
+                "51000"
+              ]
+            }
+          ]
+        }
+      ],
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "work_condition",
+                "Op": 5,
+                "Param": [
+                  "SYS_WORK_QUEST_147",
+                  "255"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 54,
+      "Name": "btlspot_degree_054",
+      "Text": "btlspot_degree_054_text",
+      "Count": "btlspot_degree_none_next",
+      "Complete": "btlspot_degree_002_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "work_condition",
+              "Op": 5,
+              "Param": [
+                "SYS_WORK_DLC_PHASE",
+                "60200"
+              ]
+            }
+          ]
+        }
+      ],
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "work_condition",
+                "Op": 5,
+                "Param": [
+                  "SYS_WORK_QUEST_186",
+                  "255"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 55,
+      "Name": "btlspot_degree_055",
+      "Text": "btlspot_degree_055_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "work_condition",
+              "Op": 5,
+              "Param": [
+                "SYS_WORK_DLC_PHASE",
+                "10200"
+              ]
+            }
+          ]
+        }
+      ],
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "sub_quest_completed_num_condition",
+                "Op": 5,
+                "Param": [
+                  "200"
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

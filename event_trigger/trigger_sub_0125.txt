@@ -1,0 +1,111 @@
+File: trigger_sub_0125.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub125_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_125", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_125_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_125", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_125_001
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_125_001", "TRUE"
+Command: 25 - "ITEMID_TAISETSUNATEGAMI", "1"
+Command: 141 - No Args
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_125", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub125_002
+		Activators:
+		(Triggers: 1)
+			- Command: 26 - "ITEMID_TAISETSUNATEGAMI", "1"
+Command: 22 - "Ev_sub_125_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_125", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub125_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub125_001", "sk/sub_125", "msg_Ev_sub_125_001_talk_08", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_125", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ga_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_125_020"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_125", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ga_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_125_030"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_125", "30"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_125_030
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_Ev_sub_125_030_strongest"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_125", "30"
+			- Condition: work_condition - 5 - "SYS_WORK_M10_RewardBattle_Count", "20"
+			- Condition: work_condition - 5 - "SYS_WORK_DLC_PHASE", "70000"
+			- Condition: phase_condition - 5 - "103000"
+		(Triggers: 1)
+			- Command: 23 - "btl_Ev_sub_125_030_strong"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_125", "30"
+			- Condition: work_condition - 5 - "SYS_WORK_M10_RewardBattle_Count", "20"
+		(Triggers: 1)
+			- Command: 23 - "btl_Ev_sub_125_030"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_125", "30"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub125_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub125_002", "sk/sub_125", "msg_Ev_sub_125_010_wait_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_125", "20"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub125_002", "sk/sub_125", "msg_Ev_sub_125_020_talk_20", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_125", "30"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub125_002", "sk/sub_125", "msg_Ev_sub_125_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_125", "255"

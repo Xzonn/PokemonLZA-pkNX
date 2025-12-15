@@ -1,0 +1,38 @@
+File: trigger_sub_0184.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub184_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_184", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_184_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_184", "1"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest184_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_184_010"
+Command: 8 - "TEMP_FLAG_sub148_after_victory", "TRUE"
+Command: 53 - "btl_Ev_sub_184_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_184", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub184_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_184_talk"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args

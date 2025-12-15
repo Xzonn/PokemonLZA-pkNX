@@ -1,0 +1,122 @@
+File: trigger_sub_0128.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub128_0001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_128", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_128_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_128", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub128_0001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_128_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_128", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_128_010
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_128_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_128", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub128_0001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub128_0001", "sk/sub_128", "msg_Ev_sub_128_020_talk_04", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_128", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub128_1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_128_020"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_128", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub128_2
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_128_020"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_128", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub128_3
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_128_020"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_128", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_128_020
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_cats_main", "1"
+Command: 22 - "Ev_sub_128_021"
+Command: 8 - "flag_Ev_sub_128_021", "TRUE"
+Command: 65 - "sub_0128"
+Command: 13 - "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_128", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_128_020
+			2
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_cats_main", "2"
+Command: 22 - "Ev_sub_128_021"
+Command: 8 - "flag_Ev_sub_128_021", "TRUE"
+Command: 65 - "sub_0128"
+Command: 13 - "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_128", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_128_020
+			3
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_cats_main", "3"
+Command: 22 - "Ev_sub_128_021"
+Command: 8 - "flag_Ev_sub_128_021", "TRUE"
+Command: 65 - "sub_0128"
+Command: 13 - "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_128", "20"

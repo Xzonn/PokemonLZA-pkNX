@@ -1,0 +1,98 @@
+File: trigger_sub_0136.bin
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest136_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+Command: 61 - "-178.05", "0.02", "-290.82", "-31.22"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_136", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_136_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_136", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub136_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_136_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_136", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub136_002
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_136_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_136", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub136_003
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_136_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_136", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_136_010
+			10
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_136_010", "TRUE"
+Command: 8 - "flag_Ev_sub_136_CHOICE_A", "TRUE"
+Command: 65 - "sub_0136"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_136", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_136_010
+			20
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_136_010", "TRUE"
+Command: 8 - "flag_Ev_sub_136_CHOICE_B", "TRUE"
+Command: 65 - "sub_0136"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_136", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_136_010
+			30
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_136_010", "TRUE"
+Command: 8 - "flag_Ev_sub_136_CHOICE_C", "TRUE"
+Command: 65 - "sub_0136"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_136", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_136_010
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_136_010", "TRUE"
+Command: 65 - "sub_0136"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_136", "10"

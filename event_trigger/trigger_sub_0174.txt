@@ -1,0 +1,94 @@
+File: trigger_sub_0174.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub174_002
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_174", "1"
+		(Triggers: 1)
+			- Command: 25 - "ITEMID_YOGORETASUKAAHU", "1"
+Command: 22 - "Ev_sub_174_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_174", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub174_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_174", "1"
+		(Triggers: 1)
+			- Command: 25 - "ITEMID_YOGORETASUKAAHU", "1"
+Command: 22 - "Ev_sub_174_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_174", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main07_0001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_174_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_174", "10"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest174_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_174_020"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_174", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub174_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_174_030"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_174", "30"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_174_030
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_174_030"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_174", "30"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub174_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub174_002", "sk/sub_174", "msg_Ev_sub_174_001_talk_14", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_174", "10", "30"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub174_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub174_001", "sk/sub_174", "msg_Ev_sub_174_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_174", "255"

@@ -1,0 +1,95 @@
+{
+  "Table": [
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_subquest181_01"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_181",
+                      "10"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_181_010"
+                    ]
+                  },
+                  {
+                    "Command": 53,
+                    "Param": [
+                      "btl_Ev_sub_181_010"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 92,
+        "Param": [
+          "t4_06_sub181"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_181",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_181_001"
+                    ]
+                  },
+                  {
+                    "Command": 61,
+                    "Param": [
+                      "-10.73",
+                      "2.21",
+                      "-68.54",
+                      "-18.00"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

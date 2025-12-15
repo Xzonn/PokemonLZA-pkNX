@@ -1,0 +1,80 @@
+File: trigger_sub_0171.bin
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest171_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+Command: 61 - "-688.53", "6.13", "-506.26", "160.44"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_171", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_171_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_171", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ju_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_171_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_171", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_171_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 61 - "-688.53", "6.13", "-506.26", "160.44"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_171", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_171_010
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_Ev_sub_171_010_01"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_171", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_171_010
+			2
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_Ev_sub_171_010_02"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_171", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub171_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub171_002", "sk/sub_171", "msg_Ev_sub_171_001_talk_15", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_171", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub171_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub171_001", "sk/sub_171", "msg_Ev_sub_171_001_talk_16", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_171", "10"

@@ -1138,6 +1138,1243 @@ Moves:
 - 岩石封锁
 - 碎岩
 
+===
+btl_ect_boss_0359_z_01
+===
+阿勃梭鲁-2 (超级阿勃梭鲁Ｚ)
+Level: 75
+Gender: Female
+Shiny: Never
+Nature: 冷静
+Scale: 255
+IVs: 31/31/20/31/18/28
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 拍落
+- 暗袭要害
+- 大声咆哮
+- 影子偷袭
+
+===
+btl_ect_boss_0398_01
+===
+姆克鹰-1 (超级姆克鹰)
+Level: 75
+Gender: Male
+Shiny: Never
+Nature: 固执
+Scale: 255
+IVs: 31/31/15/31/20/24
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 真气弹
+- 双翼
+- 舍身冲撞
+- 近身战
+
+===
+btl_ect_boss_0952_01
+===
+米立龙-3 (超级米立龙)
+Level: 75
+Gender: Male
+Shiny: Never
+Nature: 胆小
+Scale: 255
+IVs: 31/31/16/31/28/30
+EVs: 150 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 攀瀑
+- 冰冻光束
+- 龙之俯冲
+- 潮旋
+
+===
+btl_ect_boss_0678_01
+===
+超能妙喵-2 (超级超能妙喵)
+Level: 75
+Gender: Male
+Shiny: Never
+Nature: 温和
+Scale: 255
+IVs: 31/31/22/31/25/24
+EVs: 220 HP / 10 Atk / 13 Def / 10 SpA / 13 SpD / 10 Spe
+Moves:
+- 精神强念
+- 反射壁
+- 光墙
+- 幻象光线
+
+===
+btl_ect_boss_0485_01
+===
+席多蓝恩-1 (超级席多蓝恩)
+Level: 80
+Gender: Male
+Shiny: Never
+Nature: 大胆
+Scale: 128
+IVs: 31/31/28/31/25/8
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 熔岩风暴
+- 加农光炮
+- 重踏
+- 过热
+
+===
+ect_boss_0491_01
+===
+达克莱伊
+Level: 85
+Shiny: Never
+Nature: 慎重
+Scale: 128
+IVs: 31/31/18/31/21/26
+EVs: 180 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 暗黑洞
+- 预知未来
+- 食梦
+- 大声咆哮
+
+===
+btl_ect_boss_0491_01
+===
+达克莱伊-1 (超级达克莱伊)
+Level: 85
+Shiny: Never
+Nature: 慎重
+Scale: 128
+IVs: 31/31/18/31/21/26
+EVs: 220 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 暗黑洞
+- 预知未来
+- 食梦
+- 大声咆哮
+
+===
+ect_boss_0491_01_follower01
+===
+达克莱伊-1 (超级达克莱伊)
+Level: 85
+Shiny: Never
+Nature: 慎重
+Scale: 128
+IVs: 31/31/18/31/21/26
+EVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 暗黑洞
+- 预知未来
+- 食梦
+- 大声咆哮
+
+===
+ect_boss_0383_01
+===
+固拉多
+Level: 80
+Shiny: Never
+Nature: 淘气
+Scale: 128
+IVs: 31/31/24/31/18/25
+EVs: 180 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 断崖之剑
+- 大字爆炎
+- 日光束
+- 热沙大地
+
+===
+btl_ect_boss_0383_01
+===
+固拉多-1 (原始回归的样子)
+Level: 80
+Shiny: Never
+Nature: 淘气
+Scale: 128
+IVs: 31/31/24/31/18/25
+EVs: 220 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 断崖之剑
+- 大字爆炎
+- 日光束
+- 热沙大地
+
+===
+ect_boss_0382_01
+===
+盖欧卡
+Level: 80
+Shiny: Never
+Nature: 内敛
+Scale: 128
+IVs: 31/31/12/31/28/22
+EVs: 180 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 根源波动
+- 冰冻光束
+- 冲浪
+- 打雷
+
+===
+btl_ect_boss_0382_01
+===
+盖欧卡-1 (原始回归的样子)
+Level: 80
+Shiny: Never
+Nature: 内敛
+Scale: 128
+IVs: 31/31/12/31/28/22
+EVs: 220 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 根源波动
+- 冰冻光束
+- 冲浪
+- 打雷
+
+===
+ect_boss_0384_01
+===
+烈空坐
+Level: 85
+Shiny: Never
+Nature: 勇敢
+Scale: 128
+IVs: 31/31/29/31/29/20
+EVs: 180 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 画龙点睛
+- 巨声
+- 流星光束
+- 逆鳞
+
+===
+btl_ect_boss_0384_01
+===
+烈空坐-1 (超级烈空坐)
+Level: 85
+Shiny: Never
+Nature: 勇敢
+Scale: 128
+IVs: 31/31/29/31/29/20
+EVs: 220 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 画龙点睛
+- 巨声
+- 流星光束
+- 逆鳞
+
+===
+btl_ect_boss_0807_01
+===
+捷拉奥拉-1 (超级捷拉奥拉)
+Level: 85
+Shiny: Never
+Nature: 勇敢
+Scale: 128
+IVs: 31/31/19/31/15/27
+EVs: 400 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 等离子闪电拳
+- 爆裂拳
+- 电网
+- 疯狂伏特
+
+===
+btl_ect_boss_0359_z_01_re
+===
+阿勃梭鲁-2 (超级阿勃梭鲁Ｚ)
+Level: 100
+Gender: Female
+Shiny: Never
+Nature: 冷静
+Scale: 255
+IVs: 31/31/20/31/18/28
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 拍落
+- 暗袭要害
+- 大声咆哮
+- 影子偷袭
+
+===
+btl_ect_boss_0398_01_re
+===
+姆克鹰-1 (超级姆克鹰)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 固执
+Scale: 255
+IVs: 31/31/15/31/20/24
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 真气弹
+- 双翼
+- 舍身冲撞
+- 近身战
+
+===
+btl_ect_boss_0952_01_re
+===
+米立龙-3 (超级米立龙)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 胆小
+Scale: 255
+IVs: 31/31/16/31/28/30
+EVs: 180 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 攀瀑
+- 冰冻光束
+- 龙之俯冲
+- 潮旋
+
+===
+btl_ect_boss_0678_01_re
+===
+超能妙喵-2 (超级超能妙喵)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 温和
+Scale: 255
+IVs: 31/31/22/31/25/24
+EVs: 220 HP / 10 Atk / 13 Def / 10 SpA / 13 SpD / 10 Spe
+Moves:
+- 精神强念
+- 反射壁
+- 光墙
+- 幻象光线
+
+===
+btl_ect_boss_0485_01_re
+===
+席多蓝恩-1 (超级席多蓝恩)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 大胆
+Scale: 128
+IVs: 31/31/28/31/25/8
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 熔岩风暴
+- 加农光炮
+- 重踏
+- 过热
+
+===
+ect_boss_0491_01_re
+===
+达克莱伊
+Level: 100
+Shiny: Never
+Nature: 慎重
+Scale: 128
+IVs: 31/31/18/31/21/26
+EVs: 180 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 暗黑洞
+- 预知未来
+- 食梦
+- 大声咆哮
+
+===
+btl_ect_boss_0491_01_re
+===
+达克莱伊-1 (超级达克莱伊)
+Level: 100
+Shiny: Never
+Nature: 慎重
+Scale: 128
+IVs: 31/31/18/31/21/26
+EVs: 220 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 暗黑洞
+- 预知未来
+- 食梦
+- 大声咆哮
+
+===
+ect_boss_0491_01_re_follower01
+===
+达克莱伊-1 (超级达克莱伊)
+Level: 100
+Shiny: Never
+Nature: 慎重
+Scale: 128
+IVs: 31/31/18/31/21/26
+EVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 暗黑洞
+- 预知未来
+- 食梦
+- 大声咆哮
+
+===
+ect_boss_0383_01_re
+===
+固拉多
+Level: 100
+Shiny: Never
+Nature: 淘气
+Scale: 128
+IVs: 31/31/24/31/18/25
+EVs: 180 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 断崖之剑
+- 大字爆炎
+- 日光束
+- 热沙大地
+
+===
+btl_ect_boss_0383_01_re
+===
+固拉多-1 (原始回归的样子)
+Level: 100
+Shiny: Never
+Nature: 淘气
+Scale: 128
+IVs: 31/31/24/31/18/25
+EVs: 220 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 断崖之剑
+- 大字爆炎
+- 日光束
+- 热沙大地
+
+===
+ect_boss_0382_01_re
+===
+盖欧卡
+Level: 100
+Shiny: Never
+Nature: 内敛
+Scale: 128
+IVs: 31/31/12/31/28/22
+EVs: 180 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 根源波动
+- 冰冻光束
+- 冲浪
+- 打雷
+
+===
+btl_ect_boss_0382_01_re
+===
+盖欧卡-1 (原始回归的样子)
+Level: 100
+Shiny: Never
+Nature: 内敛
+Scale: 128
+IVs: 31/31/12/31/28/22
+EVs: 220 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 根源波动
+- 冰冻光束
+- 冲浪
+- 打雷
+
+===
+ect_boss_0384_01_re
+===
+烈空坐
+Level: 100
+Shiny: Never
+Nature: 勇敢
+Scale: 128
+IVs: 31/31/29/31/29/20
+EVs: 180 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 画龙点睛
+- 巨声
+- 流星光束
+- 逆鳞
+
+===
+btl_ect_boss_0384_01_re
+===
+烈空坐-1 (超级烈空坐)
+Level: 100
+Shiny: Never
+Nature: 勇敢
+Scale: 128
+IVs: 31/31/29/31/29/20
+EVs: 220 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 画龙点睛
+- 巨声
+- 流星光束
+- 逆鳞
+
+===
+btl_ect_boss_0807_01_re
+===
+捷拉奥拉-1 (超级捷拉奥拉)
+Level: 100
+Shiny: Never
+Nature: 勇敢
+Scale: 128
+IVs: 31/31/19/31/15/27
+EVs: 400 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 等离子闪电拳
+- 爆裂拳
+- 电网
+- 疯狂伏特
+
+===
+btl_ect_boss_0718_01_re
+===
+基格尔德-2 (１０％形态)
+Level: 100
+Shiny: Never
+Nature: 冷静
+Scale: 128
+IVs: 31/31/15/31/28/19
+EVs: 120 HP / 20 Atk / 10 Def / 20 SpA / 10 SpD / 10 Spe
+Moves:
+- 核心惩罚者
+- 千箭齐发
+- 千波激荡
+- 大地神力
+
+===
+btl_ect_boss_0718_02_re
+===
+基格尔德-3 (５０％形态)
+Level: 100
+Shiny: Never
+Nature: 冷静
+Scale: 128
+IVs: 31/31/15/31/28/19
+EVs: 130 HP / 20 Atk / 10 Def / 15 SpA / 10 SpD / 10 Spe
+Moves:
+- 核心惩罚者
+- 千箭齐发
+- 千波激荡
+- 大地神力
+
+===
+btl_ect_boss_0718_03_re
+===
+基格尔德-4 (完全体形态)
+Level: 100
+Shiny: Never
+Nature: 冷静
+Scale: 128
+IVs: 31/31/15/31/28/19
+EVs: 150 HP / 20 Atk / 10 Def / 20 SpA / 10 SpD / 10 Spe
+Moves:
+- 核心惩罚者
+- 千箭齐发
+- 千波激荡
+- 大地神力
+
+===
+btl_ect_boss_0359_z_01_re_dim
+===
+阿勃梭鲁-2 (超级阿勃梭鲁Ｚ)
+Level: 100
+Gender: Female
+Shiny: Never
+Nature: 冷静
+Scale: 255
+IVs: 31/31/20/31/18/28
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 拍落
+- 暗袭要害
+- 大声咆哮
+- 影子偷袭
+
+===
+btl_ect_boss_0398_01_re_dim
+===
+姆克鹰-1 (超级姆克鹰)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 固执
+Scale: 255
+IVs: 31/31/15/31/20/24
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 真气弹
+- 双翼
+- 舍身冲撞
+- 近身战
+
+===
+btl_ect_boss_0952_01_re_dim
+===
+米立龙-3 (超级米立龙)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 胆小
+Scale: 255
+IVs: 31/31/16/31/28/30
+EVs: 180 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 攀瀑
+- 冰冻光束
+- 龙之俯冲
+- 潮旋
+
+===
+btl_ect_boss_0678_01_re_dim
+===
+超能妙喵-2 (超级超能妙喵)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 温和
+Scale: 255
+IVs: 31/31/22/31/25/24
+EVs: 220 HP / 10 Atk / 13 Def / 10 SpA / 13 SpD / 10 Spe
+Moves:
+- 精神强念
+- 反射壁
+- 光墙
+- 幻象光线
+
+===
+btl_ect_boss_0485_01_re_dim
+===
+席多蓝恩-1 (超级席多蓝恩)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 大胆
+Scale: 128
+IVs: 31/31/28/31/25/8
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 熔岩风暴
+- 加农光炮
+- 重踏
+- 过热
+
+===
+btl_ect_boss_0359_re
+===
+阿勃梭鲁-1 (超级阿勃梭鲁)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 恶之波动
+- 金属爪
+- 奇异之光
+- 瞪眼
+
+===
+btl_ect_boss_0080_re
+===
+呆壳兽-1 (超级呆壳兽)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 瞬间失忆
+- 水炮
+- 幻象光线
+- 高速旋转
+
+===
+btl_ect_boss_0323_re
+===
+喷火驼-1 (超级喷火驼)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 喷射火焰
+- 泥巴射击
+- 岩石封锁
+- 碎岩
+
+===
+btl_ect_boss_0071_re
+===
+大食花-1 (超级大食花)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 终极吸取
+- 飞叶快刀
+- 污泥炸弹
+- 毒针
+
+===
+btl_ect_boss_0015_re
+===
+大针蜂-1 (超级大针蜂)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 240 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 电光一闪
+- 飞弹针
+- 毒针
+- 瞪眼
+
+===
+btl_ect_boss_0701_re
+===
+摔角鹰人-1 (超级摔角鹰人)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 13 SpA / 10 SpD / 10 Spe
+Moves:
+- 喷射火焰
+- 泥巴射击
+- 岩石封锁
+- 碎岩
+
+===
+btl_ect_boss_0354_re
+===
+诅咒娃娃-1 (超级诅咒娃娃)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 暗影球
+- 暗影爪
+
+===
+btl_ect_boss_0181_re
+===
+电龙-1 (超级电龙)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 喷射火焰
+- 泥巴射击
+- 岩石封锁
+- 碎岩
+
+===
+btl_ect_boss_0689_re
+===
+龟足巨铠-1 (超级龟足巨铠)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 喷射火焰
+- 泥巴射击
+- 岩石封锁
+- 碎岩
+
+===
+btl_ect_boss_0303_re
+===
+大嘴娃-1 (超级大嘴娃)
+Level: 100
+Gender: Female
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 喷射火焰
+- 泥巴射击
+- 岩石封锁
+- 碎岩
+
+===
+btl_ect_boss_0478_re
+===
+雪妖女-1 (超级雪妖女)
+Level: 100
+Gender: Female
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 240 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 喷射火焰
+- 泥巴射击
+- 岩石封锁
+- 碎岩
+
+===
+btl_ect_boss_0334_re
+===
+七夕青鸟-1 (超级七夕青鸟)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 喷射火焰
+- 泥巴射击
+- 岩石封锁
+- 碎岩
+
+===
+btl_ect_boss_0003_re
+===
+妙蛙花-1 (超级妙蛙花)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 寄生种子
+- 藤鞭
+- 终极吸取
+- 污泥炸弹
+
+===
+btl_ect_boss_0149_re
+===
+快龙-1 (超级快龙)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 喷射火焰
+- 泥巴射击
+- 岩石封锁
+- 碎岩
+
+===
+btl_ect_boss_0248_re
+===
+班基拉斯-1 (超级班基拉斯)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 喷射火焰
+- 泥巴射击
+- 岩石封锁
+- 碎岩
+
+===
+btl_ect_boss_0121_re
+===
+宝石海星-1 (超级宝石海星)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 喷射火焰
+- 泥巴射击
+- 岩石封锁
+- 碎岩
+
+===
+btl_ect_boss_0359_rush
+===
+阿勃梭鲁-1 (超级阿勃梭鲁)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 恶之波动
+- 金属爪
+- 奇异之光
+- 瞪眼
+
+===
+btl_ect_boss_0080_rush
+===
+呆壳兽-1 (超级呆壳兽)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 瞬间失忆
+- 水炮
+- 幻象光线
+- 高速旋转
+
+===
+btl_ect_boss_0323_rush
+===
+喷火驼-1 (超级喷火驼)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 喷射火焰
+- 泥巴射击
+- 岩石封锁
+- 碎岩
+
+===
+btl_ect_boss_0071_rush
+===
+大食花-1 (超级大食花)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 终极吸取
+- 飞叶快刀
+- 污泥炸弹
+- 毒针
+
+===
+btl_ect_boss_0015_rush
+===
+大针蜂-1 (超级大针蜂)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 240 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 电光一闪
+- 飞弹针
+- 毒针
+- 瞪眼
+
+===
+ect_boss_0015_rush_follower01
+===
+铁壳蛹
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: Random
+IVs: Random
+EVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 毒针
+
+===
+ect_boss_0015_rush_follower02
+===
+大针蜂
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: Random
+IVs: Random
+EVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 毒针
+- 毒击
+
+===
+btl_ect_boss_0701_rush
+===
+摔角鹰人-1 (超级摔角鹰人)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 13 SpA / 10 SpD / 10 Spe
+Moves:
+- 喷射火焰
+- 泥巴射击
+- 岩石封锁
+- 碎岩
+
+===
+btl_ect_boss_0354_rush
+===
+诅咒娃娃-1 (超级诅咒娃娃)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 暗影球
+- 暗影爪
+
+===
+ect_boss_0354_rush_follower01
+===
+诅咒娃娃-1 (超级诅咒娃娃)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 暗影球
+- 暗影爪
+
+===
+btl_ect_boss_0181_rush
+===
+电龙-1 (超级电龙)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 喷射火焰
+- 泥巴射击
+- 岩石封锁
+- 碎岩
+
+===
+btl_ect_boss_0689_rush
+===
+龟足巨铠-1 (超级龟足巨铠)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 喷射火焰
+- 泥巴射击
+- 岩石封锁
+- 碎岩
+
+===
+ect_boss_0689_rush_follower01
+===
+龟脚脚
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: Random
+IVs: Random
+EVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 水枪
+- 劈开
+- 重踏
+- 水枪
+
+===
+ect_boss_0689_rush_follower02
+===
+龟脚脚
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: Random
+IVs: Random
+EVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 水枪
+- 劈开
+- 重踏
+- 水枪
+
+===
+btl_ect_boss_0303_rush
+===
+大嘴娃-1 (超级大嘴娃)
+Level: 100
+Gender: Female
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 喷射火焰
+- 泥巴射击
+- 岩石封锁
+- 碎岩
+
+===
+btl_ect_boss_0478_rush
+===
+雪妖女-1 (超级雪妖女)
+Level: 100
+Gender: Female
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 240 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 喷射火焰
+- 泥巴射击
+- 岩石封锁
+- 碎岩
+
+===
+btl_ect_boss_0334_rush
+===
+七夕青鸟-1 (超级七夕青鸟)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 喷射火焰
+- 泥巴射击
+- 岩石封锁
+- 碎岩
+
+===
+btl_ect_boss_0003_rush
+===
+妙蛙花-1 (超级妙蛙花)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 寄生种子
+- 藤鞭
+- 终极吸取
+- 污泥炸弹
+
+===
+btl_ect_boss_0149_rush
+===
+快龙-1 (超级快龙)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 喷射火焰
+- 泥巴射击
+- 岩石封锁
+- 碎岩
+
+===
+btl_ect_boss_0248_rush
+===
+班基拉斯-1 (超级班基拉斯)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 喷射火焰
+- 泥巴射击
+- 岩石封锁
+- 碎岩
+
+===
+btl_ect_boss_0121_rush
+===
+宝石海星-1 (超级宝石海星)
+Level: 100
+Gender: Male
+Shiny: Never
+Nature: 勤奋
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 200 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 喷射火焰
+- 泥巴射击
+- 岩石封锁
+- 碎岩
+
 Table: 1
 ===
 sub_003_ghost
@@ -2299,6 +3536,683 @@ Scale: 255
 IVs: 31/31/31/31/31/31
 Alpha Probability: 100%
 Alpha Additional Level: +10
+
+===
+d00_00_01
+===
+猴怪
+Level: 100
+Shiny: Never
+Nature: 固执
+Scale: 128
+IVs: Random
+EVs: 30 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 撞击
+- 瞪眼
+- 碎岩
+- 下盘踢
+
+===
+d00_00_02
+===
+猴怪
+Level: 100
+Shiny: Never
+Nature: 固执
+Scale: 144
+IVs: Random
+EVs: 30 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 撞击
+- 瞪眼
+- 碎岩
+- 下盘踢
+
+===
+d00_00_03
+===
+猴怪
+Level: 100
+Shiny: Never
+Nature: 固执
+Scale: 160
+IVs: Random
+EVs: 30 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 撞击
+- 瞪眼
+- 碎岩
+- 下盘踢
+
+===
+d00_00_04
+===
+猴怪
+Level: 100
+Shiny: Never
+Nature: 固执
+Scale: 112
+IVs: Random
+EVs: 30 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 撞击
+- 瞪眼
+- 碎岩
+- 下盘踢
+
+===
+d00_00_05
+===
+猴怪
+Level: 100
+Shiny: Never
+Nature: 固执
+Scale: 80
+IVs: Random
+EVs: 30 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 撞击
+- 瞪眼
+- 碎岩
+- 下盘踢
+
+===
+sub_126_hakadog
+===
+墓扬犬
+Level: 75
+Shiny: Never
+Nature: 淘气
+Scale: 128
+IVs: Random
+Moves:
+- 潜灵奇袭
+- 嬉闹
+- 撒娇
+- 咬碎
+
+===
+sub_126_bochi_1
+===
+墓仔狗
+Level: 50
+Shiny: Never
+Nature: 淘气
+Scale: 128
+IVs: Random
+Moves:
+- 影子偷袭
+- 舌舔
+- 大声咆哮
+- 吼叫
+
+===
+sub_126_bochi_2
+===
+墓仔狗
+Level: 50
+Shiny: Never
+Nature: 淘气
+Scale: 128
+IVs: Random
+Moves:
+- 影子偷袭
+- 舌舔
+- 大声咆哮
+- 吼叫
+
+===
+sub_126_bochi_3
+===
+墓仔狗
+Level: 50
+Shiny: Never
+Nature: 淘气
+Scale: 128
+IVs: Random
+Moves:
+- 影子偷袭
+- 舌舔
+- 大声咆哮
+- 吼叫
+
+===
+sub_126_bochi_4
+===
+墓仔狗
+Level: 50
+Shiny: Never
+Nature: 淘气
+Scale: 128
+IVs: Random
+Moves:
+- 影子偷袭
+- 舌舔
+- 大声咆哮
+- 吼叫
+
+===
+sub_152_020_1
+===
+黑眼鳄
+Level: 38
+Shiny: Never
+Nature: 固执
+Scale: 128
+IVs: Random
+Moves:
+- 咬住
+- 瞪眼
+- 咬碎
+- 挖洞
+
+===
+sub_152_020_2
+===
+黑眼鳄
+Level: 38
+Shiny: Never
+Nature: 固执
+Scale: 128
+IVs: Random
+Moves:
+- 咬住
+- 瞪眼
+- 咬碎
+- 挖洞
+
+===
+sub_152_020_3
+===
+混混鳄
+Level: 50
+Shiny: Never
+Nature: 固执
+Scale: 128
+IVs: Random
+Moves:
+- 咬住
+- 瞪眼
+- 咬碎
+- 流沙深渊
+
+===
+sub_153_010_kojio
+===
+盐石宝
+Level: 40
+Gender: Female
+Shiny: Never
+Nature: 淘气
+Scale: 128
+IVs: Random
+Moves:
+- 隐形岩
+- 铁壁
+- 落石
+- 自我再生
+
+===
+Ev_sub_157_010_1
+===
+沙丘娃
+Level: 40
+Shiny: Never
+Nature: 淘气
+Scale: 128
+IVs: Random
+Moves:
+- 流沙深渊
+- 重踏
+- 铁壁
+- 终极吸取
+
+===
+Ev_sub_157_010_2
+===
+沙丘娃
+Level: 40
+Shiny: Never
+Nature: 淘气
+Scale: 128
+IVs: Random
+Moves:
+- 流沙深渊
+- 重踏
+- 铁壁
+- 终极吸取
+
+===
+Ev_sub_157_010_3
+===
+沙丘娃
+Level: 40
+Shiny: Never
+Nature: 淘气
+Scale: 128
+IVs: Random
+Moves:
+- 流沙深渊
+- 重踏
+- 铁壁
+- 终极吸取
+
+===
+Ev_sub_157_010_4
+===
+沙丘娃
+Level: 40
+Shiny: Never
+Nature: 淘气
+Scale: 128
+IVs: Random
+Moves:
+- 流沙深渊
+- 重踏
+- 铁壁
+- 终极吸取
+
+===
+Ev_sub_157_010_5
+===
+沙丘娃
+Level: 40
+Shiny: Never
+Nature: 淘气
+Scale: 128
+IVs: Random
+Moves:
+- 流沙深渊
+- 重踏
+- 铁壁
+- 终极吸取
+
+===
+Ev_sub_158_020
+===
+吃吼霸
+Level: 67
+Gender: Male
+Shiny: Never
+Nature: 淘气
+Scale: 255
+IVs: Random
+Alpha Probability: 100%
+Moves:
+- 上菜
+- 地震
+- 地裂
+- 水流裂破
+
+===
+Ev_sub_160_040
+===
+狡小狐
+Level: 15
+Gender: Female
+Shiny: Never
+Nature: 顽皮
+Scale: 128
+IVs: Random
+Moves:
+- 吼叫
+- 大声咆哮
+- 电光一闪
+- 摇尾巴
+
+===
+Ev_sys_izigen_mega01
+===
+风铃铃-1 (超级风铃铃)
+Level: 35
+Shiny: Never
+Nature: 内敛
+Scale: 255
+IVs: Random
+EVs: 100 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 爆音波
+- 精神强念
+- 加农光炮
+- 金属音
+
+===
+Ev_sys_izigen_mega02
+===
+烈咬陆鲨-2 (超级烈咬陆鲨Ｚ)
+Level: 25
+Shiny: Never
+Nature: 固执
+Scale: 255
+IVs: Random
+EVs: 100 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 大地之力
+- 流星群
+- 旋风刀
+- 破坏光线
+
+===
+Ev_sys_izigen_mega03
+===
+泥偶巨人-1 (超级泥偶巨人)
+Level: 40
+Shiny: Never
+Nature: 固执
+Scale: 255
+IVs: Random
+EVs: 100 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 潜灵奇袭
+- 重磅冲撞
+- 爆裂拳
+- 地震
+
+===
+Ev_sys_izigen_mega04
+===
+具甲武者-1 (超级具甲武者)
+Level: 30
+Shiny: Never
+Nature: 固执
+Scale: 255
+IVs: Random
+EVs: 100 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 剑舞
+- 汲取
+- 铁头
+- 水流裂破
+
+===
+Ev_sys_izigen_mega05
+===
+狠辣椒-1 (超级狠辣椒)
+Level: 25
+Shiny: Never
+Nature: 固执
+Scale: 255
+IVs: Random
+EVs: 100 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 日光束
+- 过热
+- 辣椒精华
+- 闪焰冲锋
+
+===
+Ev_sys_izigen_mega06
+===
+晶光花-1 (超级晶光花)
+Level: 45
+Shiny: Never
+Nature: 内敛
+Scale: 255
+IVs: Random
+EVs: 100 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 酸液炸弹
+- 流星光束
+- 力量宝石
+- 晶光转转
+
+===
+Ev_sys_izigen_mega07
+===
+戟脊龙-1 (超级戟脊龙)
+Level: 55
+Shiny: Never
+Nature: 固执
+Scale: 255
+IVs: Random
+EVs: 100 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 冰锤
+- 巨剑突击
+- 冰柱坠击
+- 冰锥
+
+===
+Ev_sub_182_013
+===
+弃世猴
+Level: 99
+Gender: Female
+Shiny: Never
+Nature: 爽朗
+Scale: 255
+IVs: 31/31/31/31/31/31
+EVs: 11 HP / 12 Atk / 12 Def / 10 SpA / 12 SpD / 10 Spe
+Alpha Probability: 100%
+Moves:
+- 垃圾射击
+- 吸取拳
+- 健美
+- 愤怒之拳
+
+===
+Ev_sub_184_010_1
+===
+怒鹦哥 (绿羽毛)
+Level: 75
+Gender: Male
+Shiny: Never
+Nature: 顽皮
+Scale: 128
+IVs: Random
+Moves:
+- 无理取闹
+- 挑衅
+- 燕返
+- 叫声
+
+===
+Ev_sub_184_010_2
+===
+怒鹦哥-1 (蓝羽毛)
+Level: 75
+Gender: Male
+Shiny: Never
+Nature: 顽皮
+Scale: 128
+IVs: Random
+Moves:
+- 无理取闹
+- 挑衅
+- 燕返
+- 抛下狠话
+
+===
+Ev_sub_184_010_3
+===
+怒鹦哥-2 (黄羽毛)
+Level: 75
+Gender: Male
+Shiny: Never
+Nature: 顽皮
+Scale: 128
+IVs: Random
+Moves:
+- 无理取闹
+- 挑衅
+- 勇鸟猛攻
+- 虚张声势
+
+===
+Ev_sub_184_010_4
+===
+怒鹦哥-3 (白羽毛)
+Level: 75
+Gender: Male
+Shiny: Never
+Nature: 顽皮
+Scale: 128
+IVs: Random
+Moves:
+- 无理取闹
+- 挑衅
+- 模仿
+- 巨声
+
+===
+Ev_sub_200_010
+===
+美录坦
+Level: 70
+Shiny: Never
+Nature: Random
+Scale: 128
+IVs: 3 Flawless
+Moves:
+- 加农光炮
+- 溶化
+- 狂舞挥打
+
+===
+Ev_sub_202_010
+===
+胡帕-1 (解放胡帕)
+Level: 60
+Shiny: Never
+Nature: Random
+Scale: 128
+IVs: 3 Flawless
+EVs: 50 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 异次元猛攻
+- 精神强念
+- 诡计
+- 潜灵奇袭
+
+===
+Ev_sub_201_011
+===
+波尔凯尼恩
+Level: 80
+Shiny: Never
+Nature: Random
+Scale: 128
+IVs: 3 Flawless
+EVs: 50 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 蒸汽爆炸
+- 水炮
+- 黑雾
+- 过热
+
+===
+Ev_sub_195_010_1
+===
+莫鲁贝可 (满腹花纹)
+Level: 70
+Gender: Male
+Shiny: Never
+Nature: 勇敢
+Scale: 128
+IVs: Random
+Moves:
+- 气场轮
+- 电光一闪
+- 种子机关枪
+
+===
+Ev_sub_195_010_2
+===
+莫鲁贝可 (满腹花纹)
+Level: 70
+Gender: Female
+Shiny: Never
+Nature: 勇敢
+Scale: 128
+IVs: Random
+Moves:
+- 气场轮
+- 电光一闪
+- 种子炸弹
+
+===
+Ev_sub_197_010
+===
+玛夏多
+Level: 80
+Shiny: Never
+Nature: Random
+Scale: 128
+IVs: 3 Flawless
+EVs: 50 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 暗影偷盗
+- 近身战
+- 暗影拳
+- 影子偷袭
+
+===
+Ev_sub_196_030
+===
+盖诺赛克特
+Level: 60
+Shiny: Never
+Nature: Random
+Scale: 128
+IVs: 3 Flawless
+EVs: 50 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Moves:
+- 高科技光炮
+- 加农光炮
+- 猛扑
+- 虫鸣
+
+===
+Ev_sub_181_010_01
+===
+好胜毛蟹-1 (超级好胜毛蟹)
+Level: 19
+Gender: Male
+Shiny: Never
+Nature: 固执
+Scale: 255
+IVs: Random
+Alpha Probability: 100%
+Moves:
+- 冰锤
+- 爆裂拳
+- 碎岩
+- 冰冻拳
+
+===
+Ev_sub_181_010_02
+===
+好胜毛蟹-1 (超级好胜毛蟹)
+Level: 21
+Gender: Male
+Shiny: Never
+Nature: 固执
+Scale: 255
+IVs: Random
+Alpha Probability: 100%
+Moves:
+- 冰锤
+- 爆裂拳
+- 碎岩
+- 冰冻拳
+
+===
+Ev_sub_177_025
+===
+迭失棺
+Level: 75
+Gender: Female
+Shiny: Never
+Nature: 怕寂寞
+Scale: 255
+IVs: Random
+Alpha Probability: 100%
+Moves:
+- 精神强念
+- 暗影球
+- 精神冲击
+- 潜灵奇袭
 
 Table: 2
 ===
@@ -18588,4 +20502,7960 @@ Max Level: 19
 Shiny: Random
 Nature: Random
 IVs: Random
+
+Table: 12
+===
+ect_subq147_p1
+===
+雷丘
+Level: 60
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 255
+IVs: Random
+Alpha Probability: 100%
+Moves:
+- 打雷
+- 破坏光线
+- 火箭头锤
+Param[0] force_condition - 0 - NO PARAM
+
+===
+ect_subq147_p2
+===
+河马兽
+Level: 60
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 255
+IVs: Random
+Moves:
+- 地震
+- 地裂
+Param[0] force_condition - 0 - NO PARAM
+
+===
+ect_subq147_p2b
+===
+河马兽
+Level: 60
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 255
+IVs: Random
+Moves:
+- 挖洞
+- 隐形岩
+- 岩崩
+Param[0] force_condition - 0 - NO PARAM
+
+===
+ect_subq147_p3
+===
+电龙
+Level: 60
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 255
+IVs: Random
+Moves:
+- 充电光束
+- 打雷
+Param[0] force_condition - 0 - NO PARAM
+
+===
+ect_subq147_p3b
+===
+电龙
+Level: 60
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 255
+IVs: Random
+Moves:
+- 电磁炮
+- 高速星星
+Param[0] force_condition - 0 - NO PARAM
+
+===
+ect_subq173_349
+===
+丑丑鱼
+Min Level: 17
+Max Level: 19
+Shiny: Random
+Nature: Random
+IVs: Random
+
+===
+ect_zdm406_sp01_638_sp
+===
+勾帕路翁
+Level: 60
+Shiny: Random
+Nature: Random
+Scale: 128
+IVs: 12/31/31/16/7/31
+
+===
+ect_zdm406_sp01_067
+===
+豪力
+Min Level: 28
+Max Level: 30
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm406_sp01_068
+===
+怪力
+Min Level: 42
+Max Level: 44
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm406_sp01_095
+===
+大岩蛇
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm406_sp01_208
+===
+大钢蛇
+Min Level: 25
+Max Level: 27
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm406_sp01_214
+===
+赫拉克罗斯
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm406_sp01_305
+===
+可多拉
+Min Level: 32
+Max Level: 34
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm406_sp01_306
+===
+波士可多拉
+Min Level: 42
+Max Level: 44
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm406_sp01_447
+===
+利欧路
+Min Level: 10
+Max Level: 12
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm406_sp01_448
+===
+路卡利欧
+Min Level: 32
+Max Level: 34
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm406_sp01_052_02
+===
+喵喵-2 (伽勒尔的样子)
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm406_sp01_863
+===
+喵头目
+Min Level: 29
+Max Level: 31
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm406_sp02_639_sp
+===
+代拉基翁
+Level: 60
+Shiny: Random
+Nature: Random
+Scale: 128
+IVs: 31/31/16/12/7/31
+
+===
+ect_zdm406_sp02_067
+===
+豪力
+Min Level: 28
+Max Level: 30
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm406_sp02_068
+===
+怪力
+Min Level: 42
+Max Level: 44
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm406_sp02_246
+===
+幼基拉斯
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm406_sp02_247
+===
+沙基拉斯
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm406_sp02_559
+===
+滑滑小子
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm406_sp02_560
+===
+头巾混混
+Min Level: 39
+Max Level: 41
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm406_sp02_674
+===
+顽皮熊猫
+Min Level: 17
+Max Level: 19
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm406_sp02_675
+===
+霸道熊猫
+Min Level: 33
+Max Level: 35
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm406_sp02_688
+===
+龟脚脚
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm406_sp02_689
+===
+龟足巨铠
+Min Level: 39
+Max Level: 41
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm406_sp02_933
+===
+盐石垒
+Min Level: 24
+Max Level: 26
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm406_sp02_934
+===
+盐石巨灵
+Min Level: 38
+Max Level: 40
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm406_sp03_640_sp
+===
+毕力吉翁
+Level: 60
+Shiny: Random
+Nature: Random
+Scale: 128
+IVs: 16/31/12/31/7/31
+
+===
+ect_zdm406_sp03_070
+===
+口呆花
+Min Level: 21
+Max Level: 23
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm406_sp03_071
+===
+大食花
+Min Level: 31
+Max Level: 33
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm406_sp03_315
+===
+毒蔷薇
+Min Level: 15
+Max Level: 17
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm406_sp03_407
+===
+罗丝雷朵
+Min Level: 26
+Max Level: 28
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm406_sp03_511
+===
+花椰猴
+Min Level: 12
+Max Level: 14
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm406_sp03_512
+===
+花椰猿
+Min Level: 22
+Max Level: 24
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm406_sp03_701
+===
+摔角鹰人
+Min Level: 31
+Max Level: 33
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm406_sp03_538
+===
+投摔鬼
+Min Level: 24
+Max Level: 26
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm406_sp03_539
+===
+打击鬼
+Min Level: 24
+Max Level: 26
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm402_sp04_647_sp
+===
+凯路迪欧 (平常的样子)
+Level: 60
+Shiny: Never
+Nature: Random
+Scale: 128
+IVs: 7/31/31/16/12/31
+
+===
+ect_zdm402_sp04_067
+===
+豪力
+Min Level: 28
+Max Level: 30
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm402_sp04_068
+===
+怪力
+Min Level: 42
+Max Level: 44
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm402_sp04_129
+===
+鲤鱼王
+Min Level: 11
+Max Level: 13
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm402_sp04_130
+===
+暴鲤龙
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm402_sp04_515
+===
+冷水猴
+Min Level: 12
+Max Level: 14
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm402_sp04_516
+===
+冷水猿
+Min Level: 22
+Max Level: 24
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm402_sp04_674
+===
+顽皮熊猫
+Min Level: 17
+Max Level: 19
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm402_sp04_675
+===
+霸道熊猫
+Min Level: 33
+Max Level: 35
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm402_sp04_688
+===
+龟脚脚
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm402_sp04_689
+===
+龟足巨铠
+Min Level: 39
+Max Level: 41
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm402_sp04_852
+===
+拳拳蛸
+Min Level: 19
+Max Level: 21
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm402_sp04_853
+===
+八爪武师
+Min Level: 36
+Max Level: 38
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm402_sp05_648_sp
+===
+美洛耶塔 (歌声形态)
+Level: 60
+Shiny: Never
+Nature: Random
+Scale: 128
+IVs: 7/31/12/31/16/31
+
+===
+ect_zdm402_sp05_035
+===
+皮皮
+Min Level: 21
+Max Level: 23
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm402_sp05_036
+===
+皮可西
+Min Level: 31
+Max Level: 33
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm402_sp05_281
+===
+奇鲁莉安
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm402_sp05_282
+===
+沙奈朵
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm402_sp05_677
+===
+妙喵
+Min Level: 13
+Max Level: 15
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm402_sp05_678
+===
+超能妙喵 (雄性的样子)
+Min Level: 25
+Max Level: 27
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm402_sp05_684
+===
+绵绵泡芙
+Min Level: 12
+Max Level: 14
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm402_sp05_685
+===
+胖甜妮
+Min Level: 24
+Max Level: 26
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm402_sp05_039
+===
+胖丁
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm402_sp05_040
+===
+胖可丁
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm402_sp05_517
+===
+食梦梦
+Min Level: 12
+Max Level: 14
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm402_sp05_518
+===
+梦梦蚀
+Min Level: 23
+Max Level: 25
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm404_sp06_380_sp
+===
+拉帝亚斯
+Level: 60
+Gender: Female
+Shiny: Random
+Nature: Random
+Scale: 128
+IVs: 12/7/31/31/31/16
+
+===
+ect_zdm404_sp06_017
+===
+比比鸟
+Min Level: 18
+Max Level: 20
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm404_sp06_018
+===
+大比鸟
+Min Level: 36
+Max Level: 38
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm404_sp06_333
+===
+青绵鸟
+Min Level: 18
+Max Level: 20
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm404_sp06_334
+===
+七夕青鸟
+Min Level: 35
+Max Level: 37
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm404_sp06_662
+===
+火箭雀
+Min Level: 17
+Max Level: 19
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm404_sp06_663
+===
+烈箭鹰
+Min Level: 35
+Max Level: 37
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm404_sp06_701
+===
+摔角鹰人
+Min Level: 31
+Max Level: 33
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm404_sp06_714
+===
+嗡蝠
+Min Level: 25
+Max Level: 27
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm404_sp06_715
+===
+音波龙
+Min Level: 48
+Max Level: 50
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm404_sp07_381_sp
+===
+拉帝欧斯
+Level: 60
+Gender: Male
+Shiny: Random
+Nature: Random
+Scale: 128
+IVs: 31/31/31/16/7/16
+
+===
+ect_zdm404_sp07_017
+===
+比比鸟
+Min Level: 18
+Max Level: 20
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm404_sp07_018
+===
+大比鸟
+Min Level: 36
+Max Level: 38
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm404_sp07_333
+===
+青绵鸟
+Min Level: 18
+Max Level: 20
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm404_sp07_334
+===
+七夕青鸟
+Min Level: 35
+Max Level: 37
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm404_sp07_662
+===
+火箭雀
+Min Level: 17
+Max Level: 19
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm404_sp07_663
+===
+烈箭鹰
+Min Level: 35
+Max Level: 37
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm404_sp07_701
+===
+摔角鹰人
+Min Level: 31
+Max Level: 33
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm404_sp07_714
+===
+嗡蝠
+Min Level: 25
+Max Level: 27
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm404_sp07_715
+===
+音波龙
+Min Level: 48
+Max Level: 50
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_001
+===
+妙蛙种子
+Min Level: 9
+Max Level: 11
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_002
+===
+妙蛙草
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_003
+===
+妙蛙花
+Min Level: 35
+Max Level: 37
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_004
+===
+小火龙
+Min Level: 9
+Max Level: 11
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_005
+===
+火恐龙
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_006
+===
+喷火龙
+Min Level: 36
+Max Level: 38
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_007
+===
+杰尼龟
+Min Level: 9
+Max Level: 11
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_008
+===
+卡咪龟
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_009
+===
+水箭龟
+Min Level: 36
+Max Level: 38
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_013
+===
+独角虫
+Min Level: 5
+Max Level: 7
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_014
+===
+铁壳蛹
+Min Level: 8
+Max Level: 10
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_015
+===
+大针蜂
+Min Level: 11
+Max Level: 13
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_016
+===
+波波
+Min Level: 10
+Max Level: 12
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_017
+===
+比比鸟
+Min Level: 18
+Max Level: 20
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_018
+===
+大比鸟
+Min Level: 36
+Max Level: 38
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_023
+===
+阿柏蛇
+Min Level: 12
+Max Level: 14
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_024
+===
+阿柏怪
+Min Level: 22
+Max Level: 24
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_025
+===
+皮卡丘
+Min Level: 18
+Max Level: 20
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_026
+===
+雷丘
+Min Level: 27
+Max Level: 29
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_026_01
+===
+雷丘-1 (阿罗拉的样子)
+Min Level: 28
+Max Level: 30
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_035
+===
+皮皮
+Min Level: 21
+Max Level: 23
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_036
+===
+皮可西
+Min Level: 31
+Max Level: 33
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_063
+===
+凯西
+Min Level: 9
+Max Level: 11
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_064
+===
+勇基拉
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_065
+===
+胡地
+Min Level: 24
+Max Level: 26
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_066
+===
+腕力
+Min Level: 15
+Max Level: 17
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_067
+===
+豪力
+Min Level: 28
+Max Level: 30
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_068
+===
+怪力
+Min Level: 42
+Max Level: 44
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_069
+===
+喇叭芽
+Min Level: 11
+Max Level: 13
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_070
+===
+口呆花
+Min Level: 21
+Max Level: 23
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_071
+===
+大食花
+Min Level: 31
+Max Level: 33
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_079
+===
+呆呆兽
+Min Level: 19
+Max Level: 21
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_079_01
+===
+呆呆兽-1 (伽勒尔的样子)
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_080
+===
+呆壳兽
+Min Level: 37
+Max Level: 39
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_080_01
+===
+呆壳兽-2 (伽勒尔的样子)
+Min Level: 38
+Max Level: 40
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_092
+===
+鬼斯
+Min Level: 13
+Max Level: 15
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_093
+===
+鬼斯通
+Min Level: 25
+Max Level: 27
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_094
+===
+耿鬼
+Min Level: 37
+Max Level: 39
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_095
+===
+大岩蛇
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_115
+===
+袋兽
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_120
+===
+海星星
+Min Level: 19
+Max Level: 21
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_121
+===
+宝石海星
+Min Level: 29
+Max Level: 31
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_123
+===
+飞天螳螂
+Min Level: 21
+Max Level: 23
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_127
+===
+凯罗斯
+Min Level: 29
+Max Level: 31
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_129
+===
+鲤鱼王
+Min Level: 11
+Max Level: 13
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_130
+===
+暴鲤龙
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_133
+===
+伊布
+Min Level: 12
+Max Level: 14
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_133_A
+===
+伊布
+Min Level: 12
+Max Level: 14
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 10%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_134
+===
+水伊布
+Min Level: 18
+Max Level: 20
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_135
+===
+雷伊布
+Min Level: 18
+Max Level: 20
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_136
+===
+火伊布
+Min Level: 18
+Max Level: 20
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_142
+===
+化石翼龙
+Min Level: 31
+Max Level: 33
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_147
+===
+迷你龙
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_148
+===
+哈克龙
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_149
+===
+快龙
+Min Level: 55
+Max Level: 57
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_152
+===
+菊草叶
+Min Level: 9
+Max Level: 11
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_153
+===
+月桂叶
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_154
+===
+大竺葵
+Min Level: 35
+Max Level: 37
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_158
+===
+小锯鳄
+Min Level: 10
+Max Level: 12
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_159
+===
+蓝鳄
+Min Level: 18
+Max Level: 20
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_160
+===
+大力鳄
+Min Level: 34
+Max Level: 36
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_167
+===
+圆丝蛛
+Min Level: 12
+Max Level: 14
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_168
+===
+阿利多斯
+Min Level: 22
+Max Level: 24
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_172
+===
+皮丘
+Min Level: 10
+Max Level: 12
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_173
+===
+皮宝宝
+Min Level: 11
+Max Level: 13
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_179
+===
+咩利羊
+Min Level: 8
+Max Level: 10
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_180
+===
+茸茸羊
+Min Level: 15
+Max Level: 17
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_181
+===
+电龙
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_196
+===
+太阳伊布
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_197
+===
+月亮伊布
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_199
+===
+呆呆王
+Min Level: 37
+Max Level: 39
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_199_01
+===
+呆呆王-1 (伽勒尔的样子)
+Min Level: 38
+Max Level: 40
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_208
+===
+大钢蛇
+Min Level: 25
+Max Level: 27
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_212
+===
+巨钳螳螂
+Min Level: 31
+Max Level: 33
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_214
+===
+赫拉克罗斯
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_225
+===
+信使鸟
+Min Level: 21
+Max Level: 23
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_227
+===
+盔甲鸟
+Min Level: 22
+Max Level: 24
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_228
+===
+戴鲁比
+Min Level: 13
+Max Level: 15
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_229
+===
+黑鲁加
+Min Level: 24
+Max Level: 26
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_246
+===
+幼基拉斯
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_247
+===
+沙基拉斯
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_248
+===
+班基拉斯
+Min Level: 55
+Max Level: 57
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_280
+===
+拉鲁拉丝
+Min Level: 11
+Max Level: 13
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_281
+===
+奇鲁莉安
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_282
+===
+沙奈朵
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_302
+===
+勾魂眼
+Min Level: 22
+Max Level: 24
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_303
+===
+大嘴娃
+Min Level: 24
+Max Level: 26
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_304
+===
+可可多拉
+Min Level: 17
+Max Level: 19
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_305
+===
+可多拉
+Min Level: 32
+Max Level: 34
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_306
+===
+波士可多拉
+Min Level: 42
+Max Level: 44
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_307
+===
+玛沙那
+Min Level: 19
+Max Level: 21
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_308
+===
+恰雷姆
+Min Level: 37
+Max Level: 39
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_309
+===
+落雷兽
+Min Level: 14
+Max Level: 16
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_310
+===
+雷电兽
+Min Level: 26
+Max Level: 28
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_315
+===
+毒蔷薇
+Min Level: 15
+Max Level: 17
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_318
+===
+利牙鱼
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_319
+===
+巨牙鲨
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_322
+===
+呆火驼
+Min Level: 17
+Max Level: 19
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_323
+===
+喷火驼
+Min Level: 33
+Max Level: 35
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_333
+===
+青绵鸟
+Min Level: 18
+Max Level: 20
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_334
+===
+七夕青鸟
+Min Level: 35
+Max Level: 37
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_353
+===
+怨影娃娃
+Min Level: 19
+Max Level: 21
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_354
+===
+诅咒娃娃
+Min Level: 37
+Max Level: 39
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_359
+===
+阿勃梭鲁
+Min Level: 25
+Max Level: 27
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_361
+===
+雪童子
+Min Level: 22
+Max Level: 24
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_362
+===
+冰鬼护
+Min Level: 42
+Max Level: 44
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_371
+===
+宝贝龙
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_372
+===
+甲壳龙
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_373
+===
+暴飞龙
+Min Level: 50
+Max Level: 52
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_374
+===
+铁哑铃
+Min Level: 11
+Max Level: 13
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_375
+===
+金属怪
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_376
+===
+巨金怪
+Min Level: 45
+Max Level: 47
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_406
+===
+含羞苞
+Min Level: 8
+Max Level: 10
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_407
+===
+罗丝雷朵
+Min Level: 26
+Max Level: 28
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_427
+===
+卷卷耳
+Min Level: 12
+Max Level: 14
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_428
+===
+长耳兔
+Min Level: 24
+Max Level: 26
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_443
+===
+圆陆鲨
+Min Level: 13
+Max Level: 15
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_444
+===
+尖牙陆鲨
+Min Level: 24
+Max Level: 26
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_445
+===
+烈咬陆鲨
+Min Level: 48
+Max Level: 50
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_447
+===
+利欧路
+Min Level: 10
+Max Level: 12
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_448
+===
+路卡利欧
+Min Level: 32
+Max Level: 34
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_449
+===
+沙河马
+Min Level: 18
+Max Level: 20
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_450
+===
+河马兽
+Min Level: 34
+Max Level: 36
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_459
+===
+雪笠怪
+Min Level: 21
+Max Level: 23
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_460
+===
+暴雪王
+Min Level: 40
+Max Level: 42
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_470
+===
+叶伊布
+Min Level: 22
+Max Level: 24
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_471
+===
+冰伊布
+Min Level: 22
+Max Level: 24
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_475
+===
+艾路雷朵
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_478
+===
+雪妖女
+Min Level: 42
+Max Level: 44
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_498
+===
+暖暖猪
+Min Level: 9
+Max Level: 11
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_499
+===
+炒炒猪
+Min Level: 17
+Max Level: 19
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_500
+===
+炎武王
+Min Level: 36
+Max Level: 38
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_504
+===
+探探鼠
+Min Level: 11
+Max Level: 13
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_505
+===
+步哨鼠
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_511
+===
+花椰猴
+Min Level: 12
+Max Level: 14
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_512
+===
+花椰猿
+Min Level: 22
+Max Level: 24
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_513
+===
+爆香猴
+Min Level: 12
+Max Level: 14
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_514
+===
+爆香猿
+Min Level: 22
+Max Level: 24
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_515
+===
+冷水猴
+Min Level: 12
+Max Level: 14
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_516
+===
+冷水猿
+Min Level: 22
+Max Level: 24
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_529
+===
+螺钉地鼠
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_530
+===
+龙头地鼠
+Min Level: 31
+Max Level: 33
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_531
+===
+差不多娃娃
+Min Level: 33
+Max Level: 35
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_543
+===
+百足蜈蚣
+Min Level: 12
+Max Level: 14
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_544
+===
+车轮球
+Min Level: 22
+Max Level: 24
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_545
+===
+蜈蚣王
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_551
+===
+黑眼鳄
+Min Level: 15
+Max Level: 17
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_552
+===
+混混鳄
+Min Level: 29
+Max Level: 31
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_553
+===
+流氓鳄
+Min Level: 40
+Max Level: 42
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_559
+===
+滑滑小子
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_560
+===
+头巾混混
+Min Level: 39
+Max Level: 41
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_568
+===
+破破袋
+Min Level: 19
+Max Level: 21
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_569
+===
+灰尘山
+Min Level: 36
+Max Level: 38
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_582
+===
+迷你冰
+Min Level: 18
+Max Level: 20
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_583
+===
+多多冰
+Min Level: 35
+Max Level: 37
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_584
+===
+双倍多多冰
+Min Level: 47
+Max Level: 49
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_587
+===
+电飞鼠
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_602
+===
+麻麻小鱼
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_603
+===
+麻麻鳗
+Min Level: 39
+Max Level: 41
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_604
+===
+麻麻鳗鱼王
+Min Level: 44
+Max Level: 46
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_607
+===
+烛光灵
+Min Level: 21
+Max Level: 23
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_608
+===
+灯火幽灵
+Min Level: 41
+Max Level: 43
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_609
+===
+水晶灯火灵
+Min Level: 46
+Max Level: 48
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_618
+===
+泥巴鱼
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_618_01
+===
+泥巴鱼-1 (伽勒尔的样子)
+Min Level: 22
+Max Level: 24
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_650
+===
+哈力栗
+Min Level: 9
+Max Level: 11
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_651
+===
+胖胖哈力
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_652
+===
+布里卡隆
+Min Level: 36
+Max Level: 38
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_653
+===
+火狐狸
+Min Level: 9
+Max Level: 11
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_654
+===
+长尾火狐
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_655
+===
+妖火红狐
+Min Level: 36
+Max Level: 38
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_656
+===
+呱呱泡蛙
+Min Level: 9
+Max Level: 11
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_657
+===
+呱头蛙
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_658
+===
+甲贺忍蛙
+Min Level: 36
+Max Level: 38
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_659
+===
+掘掘兔
+Min Level: 11
+Max Level: 13
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_660
+===
+掘地兔
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_661
+===
+小箭雀
+Min Level: 10
+Max Level: 12
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_662
+===
+火箭雀
+Min Level: 17
+Max Level: 19
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_663
+===
+烈箭鹰
+Min Level: 35
+Max Level: 37
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_664
+===
+粉蝶虫
+Min Level: 6
+Max Level: 8
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_665
+===
+粉蝶蛹
+Min Level: 9
+Max Level: 11
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_666
+===
+彩粉蝶-4 (庭园花纹)
+Min Level: 12
+Max Level: 14
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_667
+===
+小狮狮
+Min Level: 18
+Max Level: 20
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_668
+===
+火炎狮
+Min Level: 35
+Max Level: 37
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_668_m
+===
+火炎狮
+Min Level: 35
+Max Level: 37
+Gender: Male
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_668_f
+===
+火炎狮
+Min Level: 35
+Max Level: 37
+Gender: Female
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_669_00
+===
+花蓓蓓 (红花)
+Min Level: 10
+Max Level: 12
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_669_01
+===
+花蓓蓓-1 (黄花)
+Min Level: 10
+Max Level: 12
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_669_02
+===
+花蓓蓓-2 (橙花)
+Min Level: 10
+Max Level: 12
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_669_03
+===
+花蓓蓓-3 (蓝花)
+Min Level: 10
+Max Level: 12
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_669_04
+===
+花蓓蓓-4 (白花)
+Min Level: 10
+Max Level: 12
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_670_00
+===
+花叶蒂 (红花)
+Min Level: 19
+Max Level: 21
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_670_01
+===
+花叶蒂-1 (黄花)
+Min Level: 19
+Max Level: 21
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_670_02
+===
+花叶蒂-2 (橙花)
+Min Level: 19
+Max Level: 21
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_670_03
+===
+花叶蒂-3 (蓝花)
+Min Level: 19
+Max Level: 21
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_670_04
+===
+花叶蒂-4 (白花)
+Min Level: 19
+Max Level: 21
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_671_00
+===
+花洁夫人 (红花)
+Min Level: 28
+Max Level: 30
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_671_01
+===
+花洁夫人-1 (黄花)
+Min Level: 28
+Max Level: 30
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_671_02
+===
+花洁夫人-2 (橙花)
+Min Level: 28
+Max Level: 30
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_671_03
+===
+花洁夫人-3 (蓝花)
+Min Level: 28
+Max Level: 30
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_671_04
+===
+花洁夫人-4 (白花)
+Min Level: 28
+Max Level: 30
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_672
+===
+坐骑小羊
+Min Level: 17
+Max Level: 19
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_673
+===
+坐骑山羊
+Min Level: 32
+Max Level: 34
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_674
+===
+顽皮熊猫
+Min Level: 17
+Max Level: 19
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_675
+===
+霸道熊猫
+Min Level: 33
+Max Level: 35
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_676
+===
+多丽米亚 (野生的样子)
+Min Level: 19
+Max Level: 21
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_677
+===
+妙喵
+Min Level: 13
+Max Level: 15
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_678_00
+===
+超能妙喵 (雄性的样子)
+Min Level: 25
+Max Level: 27
+Gender: Male
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_678_01
+===
+超能妙喵-1 (雌性的样子)
+Min Level: 25
+Max Level: 27
+Gender: Female
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_679
+===
+独剑鞘
+Min Level: 18
+Max Level: 20
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_680
+===
+双剑鞘
+Min Level: 35
+Max Level: 37
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_681
+===
+坚盾剑怪 (盾牌形态)
+Min Level: 40
+Max Level: 42
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_682
+===
+粉香香
+Min Level: 13
+Max Level: 15
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_683
+===
+芳香精
+Min Level: 25
+Max Level: 27
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_684
+===
+绵绵泡芙
+Min Level: 12
+Max Level: 14
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_685
+===
+胖甜妮
+Min Level: 24
+Max Level: 26
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_686
+===
+好啦鱿
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_687
+===
+乌贼王
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_688
+===
+龟脚脚
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_689
+===
+龟足巨铠
+Min Level: 39
+Max Level: 41
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_690
+===
+垃垃藻
+Min Level: 25
+Max Level: 27
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_691
+===
+毒藻龙
+Min Level: 48
+Max Level: 50
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_692
+===
+铁臂枪虾
+Min Level: 18
+Max Level: 20
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_693
+===
+钢炮臂虾
+Min Level: 37
+Max Level: 39
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_694
+===
+伞电蜥
+Min Level: 15
+Max Level: 17
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_695
+===
+光电伞蜥
+Min Level: 29
+Max Level: 31
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_696
+===
+宝宝暴龙
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_697
+===
+怪颚龙
+Min Level: 39
+Max Level: 41
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_698
+===
+冰雪龙
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_699
+===
+冰雪巨龙
+Min Level: 39
+Max Level: 41
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_700
+===
+仙子伊布
+Min Level: 22
+Max Level: 24
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_701
+===
+摔角鹰人
+Min Level: 31
+Max Level: 33
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_702
+===
+咚咚鼠
+Min Level: 28
+Max Level: 30
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_703
+===
+小碎钻
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_704
+===
+黏黏宝
+Min Level: 21
+Max Level: 23
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_705
+===
+黏美儿
+Min Level: 40
+Max Level: 42
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_705_01
+===
+黏美儿-1 (洗翠的样子)
+Min Level: 41
+Max Level: 43
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_706
+===
+黏美龙
+Min Level: 50
+Max Level: 52
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_706_01
+===
+黏美龙-1 (洗翠的样子)
+Min Level: 51
+Max Level: 53
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_707
+===
+钥圈儿
+Min Level: 24
+Max Level: 26
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_708
+===
+小木灵
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_709
+===
+朽木妖
+Min Level: 31
+Max Level: 33
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_710
+===
+南瓜精 (中颗种)
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_711
+===
+南瓜怪人 (中颗种)
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_712
+===
+冰宝
+Min Level: 19
+Max Level: 21
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_713
+===
+冰岩怪
+Min Level: 37
+Max Level: 39
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_713_01
+===
+冰岩怪-1 (洗翠的样子)
+Min Level: 38
+Max Level: 40
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_714
+===
+嗡蝠
+Min Level: 25
+Max Level: 27
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_715
+===
+音波龙
+Min Level: 48
+Max Level: 50
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_780
+===
+老翁龙
+Min Level: 34
+Max Level: 36
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_870
+===
+列阵兵
+Min Level: 31
+Max Level: 33
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_039
+===
+胖丁
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_040
+===
+胖可丁
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_041
+===
+超音蝠
+Min Level: 12
+Max Level: 14
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_042
+===
+大嘴蝠
+Min Level: 22
+Max Level: 24
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_052
+===
+喵喵
+Min Level: 15
+Max Level: 17
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_052_01
+===
+喵喵-1 (阿罗拉的样子)
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_052_02
+===
+喵喵-2 (伽勒尔的样子)
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_053
+===
+猫老大
+Min Level: 28
+Max Level: 30
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_053_01
+===
+猫老大-1 (阿罗拉的样子)
+Min Level: 29
+Max Level: 31
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_056
+===
+猴怪
+Min Level: 15
+Max Level: 17
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_057
+===
+火暴猴
+Min Level: 28
+Max Level: 30
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_083
+===
+大葱鸭
+Min Level: 13
+Max Level: 15
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_083_01
+===
+大葱鸭-1 (伽勒尔的样子)
+Min Level: 14
+Max Level: 16
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_104
+===
+卡拉卡拉
+Min Level: 15
+Max Level: 17
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+- 10% 粗骨头 (×1)
+
+===
+ect_zdm_random_lv1_105
+===
+嘎啦嘎啦
+Min Level: 28
+Max Level: 30
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+- 10% 粗骨头 (×1)
+
+===
+ect_zdm_random_lv1_105_01
+===
+嘎啦嘎啦-1 (阿罗拉的样子)
+Min Level: 29
+Max Level: 31
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+- 10% 粗骨头 (×1)
+
+===
+ect_zdm_random_lv1_122
+===
+魔墙人偶
+Min Level: 33
+Max Level: 35
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_122_01
+===
+魔墙人偶-1 (伽勒尔的样子)
+Min Level: 33
+Max Level: 35
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_137
+===
+多边兽
+Min Level: 11
+Max Level: 13
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_169
+===
+叉字蝠
+Min Level: 27
+Max Level: 29
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_174
+===
+宝宝丁
+Min Level: 11
+Max Level: 13
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_211
+===
+千针鱼
+Min Level: 15
+Max Level: 17
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_211_01
+===
+千针鱼-1 (洗翠的样子)
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_233
+===
+多边兽２型
+Min Level: 22
+Max Level: 24
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_252
+===
+木守宫
+Min Level: 9
+Max Level: 11
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_253
+===
+森林蜥蜴
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_254
+===
+蜥蜴王
+Min Level: 36
+Max Level: 38
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_255
+===
+火稚鸡
+Min Level: 9
+Max Level: 11
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_256
+===
+力壮鸡
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_257
+===
+火焰鸡
+Min Level: 36
+Max Level: 38
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_258
+===
+水跃鱼
+Min Level: 9
+Max Level: 11
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_259
+===
+沼跃鱼
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_260
+===
+巨沼怪
+Min Level: 36
+Max Level: 38
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_316
+===
+溶食兽
+Min Level: 14
+Max Level: 16
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_317
+===
+吞食兽
+Min Level: 26
+Max Level: 28
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_325
+===
+跳跳猪
+Min Level: 17
+Max Level: 19
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_326
+===
+噗噗猪
+Min Level: 32
+Max Level: 34
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_335
+===
+猫鼬斩
+Min Level: 23
+Max Level: 25
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_336
+===
+饭匙蛇
+Min Level: 23
+Max Level: 25
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_349
+===
+丑丑鱼
+Min Level: 17
+Max Level: 19
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_350
+===
+美纳斯
+Min Level: 33
+Max Level: 35
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_352
+===
+变隐龙
+Min Level: 24
+Max Level: 26
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_358
+===
+风铃铃
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_396
+===
+姆克儿
+Min Level: 8
+Max Level: 10
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_397
+===
+姆克鸟
+Min Level: 14
+Max Level: 16
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_398
+===
+姆克鹰
+Min Level: 34
+Max Level: 36
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_433
+===
+铃铛响
+Min Level: 11
+Max Level: 13
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_439
+===
+魔尼尼
+Min Level: 17
+Max Level: 19
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_474
+===
+多边兽乙型
+Min Level: 33
+Max Level: 35
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_479_00
+===
+洛托姆
+Min Level: 19
+Max Level: 21
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_479_01
+===
+洛托姆-1 (加热洛托姆)
+Min Level: 21
+Max Level: 23
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_479_02
+===
+洛托姆-2 (清洗洛托姆)
+Min Level: 21
+Max Level: 23
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_479_03
+===
+洛托姆-3 (结冰洛托姆)
+Min Level: 21
+Max Level: 23
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_479_04
+===
+洛托姆-4 (旋转洛托姆)
+Min Level: 21
+Max Level: 23
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_479_05
+===
+洛托姆-5 (切割洛托姆)
+Min Level: 21
+Max Level: 23
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_509
+===
+扒手猫
+Min Level: 11
+Max Level: 13
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_510
+===
+酷豹
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_517
+===
+食梦梦
+Min Level: 12
+Max Level: 14
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_518
+===
+梦梦蚀
+Min Level: 23
+Max Level: 25
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_538
+===
+投摔鬼
+Min Level: 24
+Max Level: 26
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_539
+===
+打击鬼
+Min Level: 24
+Max Level: 26
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_562
+===
+哭哭面具
+Min Level: 18
+Max Level: 20
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_562_01
+===
+哭哭面具-1 (伽勒尔的样子)
+Min Level: 19
+Max Level: 21
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_563
+===
+迭失棺
+Min Level: 34
+Max Level: 36
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_590
+===
+哎呀球菇
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_591
+===
+败露球菇
+Min Level: 39
+Max Level: 41
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_615
+===
+几何雪花
+Min Level: 23
+Max Level: 25
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_622
+===
+泥偶小人
+Min Level: 22
+Max Level: 24
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_623
+===
+泥偶巨人
+Min Level: 43
+Max Level: 45
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_739
+===
+好胜蟹
+Min Level: 14
+Max Level: 16
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_740
+===
+好胜毛蟹
+Min Level: 26
+Max Level: 28
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_767
+===
+胆小虫
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_768
+===
+具甲武者
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_769
+===
+沙丘娃
+Min Level: 22
+Max Level: 24
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_770
+===
+噬沙堡爷
+Min Level: 42
+Max Level: 44
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_778
+===
+谜拟丘 (化形的样子)
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_821
+===
+稚山雀
+Min Level: 10
+Max Level: 12
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_822
+===
+蓝鸦
+Min Level: 18
+Max Level: 20
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_823
+===
+钢铠鸦
+Min Level: 38
+Max Level: 40
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_827
+===
+狡小狐
+Min Level: 10
+Max Level: 12
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_828
+===
+猾大狐
+Min Level: 18
+Max Level: 20
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_848
+===
+电音婴
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_849_00
+===
+颤弦蝾螈 (高调的样子)
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_849_01
+===
+颤弦蝾螈-1 (低调的样子)
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_852
+===
+拳拳蛸
+Min Level: 19
+Max Level: 21
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_853
+===
+八爪武师
+Min Level: 36
+Max Level: 38
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_863
+===
+喵头目
+Min Level: 29
+Max Level: 31
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_865
+===
+葱游兵
+Min Level: 26
+Max Level: 28
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_866
+===
+踏冰人偶
+Min Level: 42
+Max Level: 44
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_867
+===
+迭失板
+Min Level: 35
+Max Level: 37
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_876_00
+===
+爱管侍 (雄性的样子)
+Min Level: 20
+Max Level: 22
+Gender: Male
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_876_01
+===
+爱管侍-1 (雌性的样子)
+Min Level: 20
+Max Level: 22
+Gender: Female
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_877
+===
+莫鲁贝可 (满腹花纹)
+Min Level: 20
+Max Level: 22
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_900
+===
+劈斧螳螂
+Min Level: 31
+Max Level: 33
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_904
+===
+万针鱼
+Min Level: 29
+Max Level: 31
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_926
+===
+狗仔包
+Min Level: 14
+Max Level: 16
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_927
+===
+麻花犬
+Min Level: 26
+Max Level: 28
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_931_00
+===
+怒鹦哥 (绿羽毛)
+Min Level: 17
+Max Level: 19
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_931_01
+===
+怒鹦哥-1 (蓝羽毛)
+Min Level: 17
+Max Level: 19
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_931_02
+===
+怒鹦哥-2 (黄羽毛)
+Min Level: 17
+Max Level: 19
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_931_03
+===
+怒鹦哥-3 (白羽毛)
+Min Level: 17
+Max Level: 19
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_932
+===
+盐石宝
+Min Level: 13
+Max Level: 15
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_933
+===
+盐石垒
+Min Level: 24
+Max Level: 26
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_934
+===
+盐石巨灵
+Min Level: 38
+Max Level: 40
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_935
+===
+炭小侍
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_936
+===
+红莲铠骑
+Min Level: 31
+Max Level: 33
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_937
+===
+苍炎刃鬼
+Min Level: 31
+Max Level: 33
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_942
+===
+偶叫獒
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_943
+===
+獒教父
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_944
+===
+滋汁鼹
+Min Level: 15
+Max Level: 17
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_945
+===
+涂标客
+Min Level: 28
+Max Level: 30
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_951
+===
+热辣娃
+Min Level: 12
+Max Level: 14
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_952
+===
+狠辣椒
+Min Level: 23
+Max Level: 25
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_957
+===
+小锻匠
+Min Level: 13
+Max Level: 15
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 20% 经验糖果Ｍ (×3)
+- 60% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_958
+===
+巧锻匠
+Min Level: 24
+Max Level: 26
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_959
+===
+巨锻匠
+Min Level: 38
+Max Level: 40
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_967
+===
+摩托蜥
+Min Level: 26
+Max Level: 28
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_969
+===
+晶光芽
+Min Level: 18
+Max Level: 20
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 50% 经验糖果Ｌ (×3)
+- 30% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_970
+===
+晶光花
+Min Level: 35
+Max Level: 37
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_971
+===
+墓仔狗
+Min Level: 16
+Max Level: 18
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｍ (×3)
+- 40% 经验糖果Ｌ (×3)
+
+===
+ect_zdm_random_lv1_972
+===
+墓扬犬
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_973
+===
+缠红鹤
+Min Level: 22
+Max Level: 24
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_977
+===
+吃吼霸
+Min Level: 23
+Max Level: 25
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_978_00
+===
+米立龙 (上弓姿势)
+Min Level: 24
+Max Level: 26
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_978_01
+===
+米立龙-1 (下垂姿势)
+Min Level: 24
+Max Level: 26
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_978_02
+===
+米立龙-2 (平挺姿势)
+Min Level: 24
+Max Level: 26
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 40% 经验糖果Ｌ (×3)
+- 40% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_979
+===
+弃世猴
+Min Level: 36
+Max Level: 38
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_996
+===
+凉脊龙
+Min Level: 18
+Max Level: 20
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_997
+===
+冻脊龙
+Min Level: 35
+Max Level: 37
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_998
+===
+戟脊龙
+Min Level: 54
+Max Level: 56
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_999_00
+===
+索财灵 (宝箱形态)
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_999_01
+===
+索财灵-1 (徒步形态)
+Min Level: 30
+Max Level: 32
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
+
+===
+ect_zdm_random_lv1_1000
+===
+赛富豪
+Min Level: 40
+Max Level: 42
+Shiny: Random
+Nature: Random
+IVs: Random
+Alpha Probability: 1%
+Alpha Additional Level: +9
+Param[0] phase_condition - 5 - 0
+Alpha Item Drops:
+- 20% 精通种子 (×3)
+- 30% 经验糖果Ｌ (×3)
+- 50% 经验糖果ＸＬ (×3)
 

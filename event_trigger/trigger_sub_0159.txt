@@ -1,0 +1,60 @@
+File: trigger_sub_0159.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_t1jaune01_pclady
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_159", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_159_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_159", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_t1jaune01_pclady
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_159_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_159", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_159_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_159_010", "TRUE"
+Command: 65 - "sub_0159"
+Command: 116 - No Args
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_159", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_159_010
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "PokemonCenterEvent"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_159", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub159_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub159_001", "sk/sub_159", "msg_Ev_sub_159_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_159", "255"

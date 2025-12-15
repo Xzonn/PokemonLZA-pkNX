@@ -1,0 +1,79 @@
+File: trigger_sub_0196.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_kakerashop_02
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_196", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_196_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_196", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_kakerashop_02
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_kakera2"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_196", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_kakera2
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 55 - "MegaKakeraShop", "megashop_02", "None", "None", "None", "SYS_SHOP_INTERACT", "SYS_SHOP_FINISH"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_196", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_kakera2
+			10
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_196_010", "TRUE"
+Command: 22 - "Ev_sub_196_010", "0"
+		Elements: 5
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_196", "10"
+			- Condition: have_item_whole_condition - 5 - "ITEMID_AKUAKASETTO", "1"
+			- Condition: have_item_whole_condition - 5 - "ITEMID_INAZUMAKASETTO", "1"
+			- Condition: have_item_whole_condition - 5 - "ITEMID_BUREIZUKASETTO", "1"
+			- Condition: have_item_whole_condition - 5 - "ITEMID_HURIIZUKASETTO", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_196_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_196", "10"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest196_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_196_020"
+Command: 160 - No Args
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_196", "20"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest196_02
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_196_030"
+Command: 53 - "btl_Ev_sub_196_030"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_196", "30"

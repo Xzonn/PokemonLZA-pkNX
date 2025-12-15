@@ -1,0 +1,23 @@
+File: trigger_sub_0181.bin
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest181_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_181_010"
+Command: 53 - "btl_Ev_sub_181_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_181", "10"
+	Trigger:
+		Start:
+		Condition: 92
+		Params:
+			t4_06_sub181
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_181_001"
+Command: 61 - "-10.73", "2.21", "-68.54", "-18.00"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_181", "1"

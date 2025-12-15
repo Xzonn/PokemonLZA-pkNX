@@ -247,6 +247,26 @@
     {
       "Name": "timer_pause_ditherfade_sec",
       "Value": "0.15"
+    },
+    {
+      "Name": "time_to_stop_cal_max",
+      "Value": "10"
+    },
+    {
+      "Name": "add_time_to_stop_cal",
+      "Value": "10"
+    },
+    {
+      "Name": "dimension_end_hud_count_01",
+      "Value": "90"
+    },
+    {
+      "Name": "dimension_end_hud_count_02",
+      "Value": "60"
+    },
+    {
+      "Name": "dimension_end_hud_count_03",
+      "Value": "10"
     }
   ]
 }

@@ -1,0 +1,47 @@
+File: trigger_sub_0176.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub176_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_176", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_176_001"
+Command: 11 - "ITEMID_NAGANEGI", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_176", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub176_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub176_001", "sk/sub_176", "msg_Ev_sub_176_001_talk_06", "1"
+Command: 3 - "npc_sub176_001", "sk/sub_176", "msg_Ev_sub_176_010_talk_01", "1"
+Command: 22 - "Ev_sys_contextshop", "nuts_0002_2"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_176", "10"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest176_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_176_010", "0"
+Command: 23 - "btr_Ev_sub_176_010"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_176", "10"
+			- Condition: time_night_condition - 1 - No Args
+			- Condition: have_pokemon_hand_total_condition - 1 - "1"
+			- Condition: have_pokemon_with_item_party_condition - 1 - "83", "ITEMID_NAGANEGI", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_176_010", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_176", "10"

@@ -5878,6 +5878,1822 @@
               "Op": 0
             }
           ]
+        },
+        {
+          "GroupId": "EMW0434_RANKIRYU_IN",
+          "ObjectName": [
+            "emw0434_rankiryu_in"
+          ],
+          "GimmickId": "EMW0434_RANKIRYU_IN",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0434_U_RANKIRYU_IN",
+          "ObjectName": [
+            "emw0434_u_rankiryu_in"
+          ],
+          "GimmickId": "EMW0434_U_RANKIRYU_IN",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0434_RANKIRYU_OUT",
+          "ObjectName": [
+            "emw0434_rankiryu_out"
+          ],
+          "GimmickId": "EMW0434_RANKIRYU_OUT",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0434_U_RANKIRYU_OUT",
+          "ObjectName": [
+            "emw0434_u_rankiryu_out"
+          ],
+          "GimmickId": "EMW0434_U_RANKIRYU_OUT",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0620_RANKIRYU_TARGET",
+          "ObjectName": [
+            "emw0620_rankiryu_target"
+          ],
+          "GimmickId": "EMW0620_RANKIRYU_TARGET",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0620_RANKIRYU_BIG",
+          "ObjectName": [
+            "emw0620_rankiryu_big"
+          ],
+          "GimmickId": "EMW0620_RANKIRYU_BIG",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0620_RANKIRYU_MID",
+          "ObjectName": [
+            "emw0620_rankiryu_mid"
+          ],
+          "GimmickId": "EMW0620_RANKIRYU_MID",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0620_RANKIRYU_SML",
+          "ObjectName": [
+            "emw0620_rankiryu_sml"
+          ],
+          "GimmickId": "EMW0620_RANKIRYU_SML",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "RANKIRYU_COLLISION",
+          "ObjectName": [
+            "rankiryu_collision"
+          ],
+          "GimmickId": "RANKIRYU_COLLISION",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0620_RANKIRYU_COLLISION_BIG",
+          "ObjectName": [
+            "emw0620_rankiryu_collision_big"
+          ],
+          "GimmickId": "EMW0620_RANKIRYU_COLLISION_BIG",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0620_RANKIRYU_COLLISION_MID",
+          "ObjectName": [
+            "emw0620_rankiryu_collision_mid"
+          ],
+          "GimmickId": "EMW0620_RANKIRYU_COLLISION_MID",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0620_RANKIRYU_COLLISION_SML",
+          "ObjectName": [
+            "emw0620_rankiryu_collision_sml"
+          ],
+          "GimmickId": "EMW0620_RANKIRYU_COLLISION_SML",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0094_WALL_TARGET",
+          "ObjectName": [
+            "emw0094_wall_target"
+          ],
+          "GimmickId": "EMW0094_WALL_TARGET",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0094_WALL_TARGET_H2",
+          "ObjectName": [
+            "emw0094_wall_target_h2"
+          ],
+          "GimmickId": "EMW0094_WALL_TARGET_H2",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0094_WALL",
+          "ObjectName": [
+            "emw0094_wall"
+          ],
+          "GimmickId": "EMW0094_WALL",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0094_WALL_BROKEN",
+          "ObjectName": [
+            "emw0094_wall_broken"
+          ],
+          "GimmickId": "EMW0094_WALL_BROKEN",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0094_WALL_BROKEN_2",
+          "ObjectName": [
+            "emw0094_wall_broken_2"
+          ],
+          "GimmickId": "EMW0094_WALL_BROKEN_2",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0094_WALL_H2",
+          "ObjectName": [
+            "emw0094_wall_h2"
+          ],
+          "GimmickId": "EMW0094_WALL_H2",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0094_WALL_H2_BROKEN",
+          "ObjectName": [
+            "emw0094_wall_h2_broken"
+          ],
+          "GimmickId": "EMW0094_WALL_H2_BROKEN",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0094_WALL_H2_BROKEN_2",
+          "ObjectName": [
+            "emw0094_wall_h2_broken_2"
+          ],
+          "GimmickId": "EMW0094_WALL_H2_BROKEN_2",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0094_WALL_KNOCKBACK_COLLISION",
+          "ObjectName": [
+            "emw0094_wall_knockback_collision"
+          ],
+          "GimmickId": "EMW0094_WALL_KNOCKBACK_COLLISION",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0094_PARTNERWARP_GIMMICK",
+          "ObjectName": [
+            "emw0094_partnerwarp_gimmick"
+          ],
+          "GimmickId": "EMW0094_PARTNERWARP_GIMMICK",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0094_PARTNERWARP_GIMMICK2",
+          "ObjectName": [
+            "emw0094_partnerwarp_gimmick2"
+          ],
+          "GimmickId": "EMW0094_PARTNERWARP_GIMMICK2",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0619_GIMMICK_1",
+          "ObjectName": [
+            "emw0619_gimmick_1"
+          ],
+          "GimmickId": "EMW0619_GIMMICK_1",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0619_GIMMICK_2",
+          "ObjectName": [
+            "emw0619_gimmick_2"
+          ],
+          "GimmickId": "EMW0619_GIMMICK_2",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0619_GIMMICK_3",
+          "ObjectName": [
+            "emw0619_gimmick_3"
+          ],
+          "GimmickId": "EMW0619_GIMMICK_3",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0721_GIMMICK_1",
+          "ObjectName": [
+            "emw0721_gimmick_1"
+          ],
+          "GimmickId": "EMW0721_GIMMICK_1",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0721_GIMMICK_2",
+          "ObjectName": [
+            "emw0721_gimmick_2"
+          ],
+          "GimmickId": "EMW0721_GIMMICK_2",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0721_GIMMICK_3",
+          "ObjectName": [
+            "emw0721_gimmick_3"
+          ],
+          "GimmickId": "EMW0721_GIMMICK_3",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0721_GIMMICK_4",
+          "ObjectName": [
+            "emw0721_gimmick_4"
+          ],
+          "GimmickId": "EMW0721_GIMMICK_4",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0721_GIMMICK_5",
+          "ObjectName": [
+            "emw0721_gimmick_5"
+          ],
+          "GimmickId": "EMW0721_GIMMICK_5",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "EMW0721_GIMMICK_6",
+          "ObjectName": [
+            "emw0721_gimmick_6"
+          ],
+          "GimmickId": "EMW0721_GIMMICK_6",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Table": [
+        {
+          "GroupId": "TEST_MOKUJIN_01",
+          "ObjectName": [
+            "mokujin_test_01",
+            "mokujin_test_02",
+            "mokujin_test_03",
+            "mokujin_test_04",
+            "mokujin_test_05",
+            "mokujin_test_06"
+          ],
+          "GimmickId": "MOKUJIN_01",
+          "RepopInterval": 1,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_ALL_WAZA_OBJ301A_SPAWN",
+          "ObjectName": [
+            "zd01_field_item301a_spn"
+          ],
+          "GimmickId": "ALL_WAZA_OBJ301_01",
+          "RepopInterval": 600,
+          "RepopOffset": 0,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "id_wazagim_item_spn_mega_01"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_ALL_WAZA_OBJ301B_SPAWN",
+          "ObjectName": [
+            "zd01_field_item301b_spn"
+          ],
+          "GimmickId": "ALL_WAZA_OBJ301_02",
+          "RepopInterval": 600,
+          "RepopOffset": 0,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "id_wazagim_item_spn_mega_11"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_ALL_WAZA_OBJ301C_SPAWN",
+          "ObjectName": [
+            "zd01_field_item301c_spn"
+          ],
+          "GimmickId": "ALL_WAZA_OBJ301_03",
+          "RepopInterval": 600,
+          "RepopOffset": 0,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "id_wazagim_item_spn_mega_01"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_ALL_WAZA_OBJ301D_SPAWN",
+          "ObjectName": [
+            "zd01_field_item301d_spn"
+          ],
+          "GimmickId": "ALL_WAZA_OBJ301_04",
+          "RepopInterval": 600,
+          "RepopOffset": 0,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "id_wazagim_item_spn_mega_11"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_ALL_WAZA_OBJ301E_SPAWN",
+          "ObjectName": [
+            "zd01_field_item301e_spn"
+          ],
+          "GimmickId": "ALL_WAZA_OBJ301_05",
+          "RepopInterval": 600,
+          "RepopOffset": 0,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "id_wazagim_item_spn_mega_01"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_ALL_WAZA_OBJ301F_SPAWN",
+          "ObjectName": [
+            "zd01_field_item301f_spn"
+          ],
+          "GimmickId": "ALL_WAZA_OBJ301_06",
+          "RepopInterval": 600,
+          "RepopOffset": 0,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "id_wazagim_item_spn_mega_11"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_ALL_WAZA_OBJ301G_SPAWN",
+          "ObjectName": [
+            "zd01_field_item301g_spn"
+          ],
+          "GimmickId": "ALL_WAZA_OBJ301_07",
+          "RepopInterval": 600,
+          "RepopOffset": 0,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "id_wazagim_item_spn_mega_01"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_ALL_WAZA_OBJ301H_SPAWN",
+          "ObjectName": [
+            "zd01_field_item301h_spn"
+          ],
+          "GimmickId": "ALL_WAZA_OBJ301_08",
+          "RepopInterval": 600,
+          "RepopOffset": 0,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "id_wazagim_item_spn_mega_11"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_ROCK_WALL_S_SPAWN",
+          "ObjectName": [
+            "zd01_field_item302a_spn"
+          ],
+          "GimmickId": "ROCK_WALL_01",
+          "RepopInterval": 600,
+          "RepopOffset": 0,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_TSUTA_WALL_S_SPAWN",
+          "ObjectName": [
+            "zd01_field_item303a_spn"
+          ],
+          "GimmickId": "TSUTA_WALL_01",
+          "RepopInterval": 600,
+          "RepopOffset": 0,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_HEDORO_WALL_S_SPAWN",
+          "ObjectName": [
+            "zd01_field_item304a_spn"
+          ],
+          "GimmickId": "HEDORO_WALL_01",
+          "RepopInterval": 600,
+          "RepopOffset": 0,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_DIM_BOX_S_SPAWN",
+          "ObjectName": [
+            "zd01_dim_box_s_spn"
+          ],
+          "GimmickId": "DIM_BOX_01",
+          "RepopInterval": 600,
+          "RepopOffset": 0,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "id_wazagim_item_spn_dimbox_s_r1"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_DIM_BOX_L_SPAWN",
+          "ObjectName": [
+            "zd01_dim_box_l_spn"
+          ],
+          "GimmickId": "DIM_BOX_02",
+          "RepopInterval": 600,
+          "RepopOffset": 0,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "id_wazagim_item_spn_dimbox_s_r1"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_DIM_BOX_G_SPAWN",
+          "ObjectName": [
+            "zd01_dim_box_g_spn"
+          ],
+          "GimmickId": "DIM_BOX_03",
+          "RepopInterval": 600,
+          "RepopOffset": 0,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "id_wazagim_item_spn_dimbox_s_r1"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_MEGA_CRYSTAL_DA_SPAWN",
+          "ObjectName": [
+            "zd01_field_item901a_spn"
+          ],
+          "GimmickId": "MEGA_CRYSTAL_D01",
+          "RepopInterval": 600,
+          "RepopOffset": 0,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "id_wazagim_item_spn_mega_05"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_MEGA_CRYSTAL_DB_SPAWN",
+          "ObjectName": [
+            "zd01_field_item901b_spn"
+          ],
+          "GimmickId": "MEGA_CRYSTAL_D02",
+          "RepopInterval": 600,
+          "RepopOffset": 0,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "id_wazagim_item_spn_mega_15"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_MEGA_CRYSTAL_DC_SPAWN",
+          "ObjectName": [
+            "zd01_field_item901c_spn"
+          ],
+          "GimmickId": "MEGA_CRYSTAL_D03",
+          "RepopInterval": 600,
+          "RepopOffset": 0,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "id_wazagim_item_spn_mega_05"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_MEGA_CRYSTAL_DD_SPAWN",
+          "ObjectName": [
+            "zd01_field_item901d_spn"
+          ],
+          "GimmickId": "MEGA_CRYSTAL_D04",
+          "RepopInterval": 600,
+          "RepopOffset": 0,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "id_wazagim_item_spn_mega_15"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_ROCK_WALL_D_SPAWN",
+          "ObjectName": [
+            "zd01_field_item902a_spn"
+          ],
+          "GimmickId": "ROCK_WALL_D01",
+          "RepopInterval": 600,
+          "RepopOffset": 0,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_TSUTA_WALL_D_SPAWN",
+          "ObjectName": [
+            "zd01_field_item903a_spn"
+          ],
+          "GimmickId": "TSUTA_WALL_D01",
+          "RepopInterval": 600,
+          "RepopOffset": 0,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_HEDORO_WALL_D_SPAWN",
+          "ObjectName": [
+            "zd01_field_item904a_spn"
+          ],
+          "GimmickId": "HEDORO_WALL_D01",
+          "RepopInterval": 600,
+          "RepopOffset": 0,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "BOSS_DIM_BOX_L_SPAWN",
+          "ObjectName": [
+            "boss_dim_box_l_spn"
+          ],
+          "GimmickId": "DIM_BOX_03RE",
+          "RepopInterval": 600,
+          "RepopOffset": 0,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "id_wazagim_item_spn_dimbox_l_boss"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_ICE_BRIDGE_S601_GR1",
+          "ObjectName": [
+            "field_item203_601_t5_01"
+          ],
+          "GimmickId": "ICE_BRIDGE_601_T5",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_ICE_BRIDGE_S602_GR2",
+          "ObjectName": [
+            "field_item203_602_t5_01"
+          ],
+          "GimmickId": "ICE_BRIDGE_602_T5",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ZD01_ROCK_WALL_S_01",
+          "ObjectName": [
+            "field_item302a_a0101_001"
+          ],
+          "GimmickId": "ROCK_WALL_01",
+          "RepopInterval": 0,
+          "RepopOffset": 0,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "DM_CPT1_MAIN_OBJ_BOX_L01",
+          "ObjectName": [
+            "dm_cpt1_main_obj_01"
+          ],
+          "GimmickId": "DIM_BOX_03RE",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "work_condition",
+              "Op": 1,
+              "Param": [
+                "SYS_WORK_DLC_PHASE",
+                "13150"
+              ]
+            }
+          ]
+        },
+        {
+          "GroupId": "DM_CPT2_MAIN_OBJ_BOX_L01",
+          "ObjectName": [
+            "dm_cpt2_main_obj_01"
+          ],
+          "GimmickId": "DIM_BOX_03RE",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "work_condition",
+              "Op": 1,
+              "Param": [
+                "SYS_WORK_DLC_PHASE",
+                "22250"
+              ]
+            }
+          ]
+        },
+        {
+          "GroupId": "DM_CPT3_MAIN_OBJ_BOX_L01",
+          "ObjectName": [
+            "dm_cpt3_main_obj_01"
+          ],
+          "GimmickId": "DIM_BOX_03RE",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "work_condition",
+              "Op": 1,
+              "Param": [
+                "SYS_WORK_DLC_PHASE",
+                "31350"
+              ]
+            }
+          ]
+        },
+        {
+          "GroupId": "DM_CPT4_MAIN_OBJ_BOX_L01",
+          "ObjectName": [
+            "dm_cpt4_main_obj_01"
+          ],
+          "GimmickId": "DIM_BOX_03RE",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "work_condition",
+              "Op": 1,
+              "Param": [
+                "SYS_WORK_DLC_PHASE",
+                "42150"
+              ]
+            }
+          ]
+        },
+        {
+          "GroupId": "DM_CPT5_MAIN_OBJ_BOX_L01",
+          "ObjectName": [
+            "dm_cpt5_main_obj_01"
+          ],
+          "GimmickId": "DIM_BOX_03RE",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "work_condition",
+              "Op": 1,
+              "Param": [
+                "SYS_WORK_DLC_PHASE",
+                "51250"
+              ]
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_11A_131",
+          "ObjectName": [
+            "obj_quest_gimmick_11a"
+          ],
+          "GimmickId": "QUEST_GIM_11A",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_11B_131",
+          "ObjectName": [
+            "obj_quest_gimmick_11b"
+          ],
+          "GimmickId": "QUEST_GIM_11B",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_11C_131",
+          "ObjectName": [
+            "obj_quest_gimmick_11c"
+          ],
+          "GimmickId": "QUEST_GIM_11C",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_11D_131",
+          "ObjectName": [
+            "obj_quest_gimmick_11d"
+          ],
+          "GimmickId": "QUEST_GIM_11D",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_11E_131",
+          "ObjectName": [
+            "obj_quest_gimmick_11e"
+          ],
+          "GimmickId": "QUEST_GIM_11E",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_11F_131",
+          "ObjectName": [
+            "obj_quest_gimmick_11f"
+          ],
+          "GimmickId": "QUEST_GIM_11F",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_11G_131",
+          "ObjectName": [
+            "obj_quest_gimmick_11g"
+          ],
+          "GimmickId": "QUEST_GIM_11G",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_11H_131",
+          "ObjectName": [
+            "obj_quest_gimmick_11h"
+          ],
+          "GimmickId": "QUEST_GIM_11H",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_11I_131",
+          "ObjectName": [
+            "obj_quest_gimmick_11i"
+          ],
+          "GimmickId": "QUEST_GIM_11I",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_11J_131",
+          "ObjectName": [
+            "obj_quest_gimmick_11j"
+          ],
+          "GimmickId": "QUEST_GIM_11J",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_11K_131",
+          "ObjectName": [
+            "obj_quest_gimmick_11k"
+          ],
+          "GimmickId": "QUEST_GIM_11K",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_11L_131",
+          "ObjectName": [
+            "obj_quest_gimmick_11l"
+          ],
+          "GimmickId": "QUEST_GIM_11L",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_11M_131",
+          "ObjectName": [
+            "obj_quest_gimmick_11m"
+          ],
+          "GimmickId": "QUEST_GIM_11M",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_12A_150",
+          "ObjectName": [
+            "obj_quest_gimmick_12a"
+          ],
+          "GimmickId": "QUEST_GIM_12A",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "work_condition",
+              "Op": 1,
+              "Param": [
+                "SYS_WORK_QUEST_150",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_12B_150",
+          "ObjectName": [
+            "obj_quest_gimmick_12b"
+          ],
+          "GimmickId": "QUEST_GIM_12B",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "work_condition",
+              "Op": 1,
+              "Param": [
+                "SYS_WORK_QUEST_150",
+                "20"
+              ]
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_13A_149",
+          "ObjectName": [
+            "obj_quest_gimmick_13a"
+          ],
+          "GimmickId": "QUEST_GIM_13A",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "work_condition",
+              "Op": 1,
+              "Param": [
+                "SYS_WORK_QUEST_149",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_14A_158",
+          "ObjectName": [
+            "obj_quest_gimmick_14a"
+          ],
+          "GimmickId": "QUEST_GIM_14A",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_15A_177",
+          "ObjectName": [
+            "obj_quest_gimmick_15a"
+          ],
+          "GimmickId": "QUEST_GIM_15A",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "work_condition",
+              "Op": 1,
+              "Param": [
+                "SYS_WORK_QUEST_177",
+                "20"
+              ]
+            },
+            {
+              "Condition": "flag_condition",
+              "Op": 2,
+              "Param": [
+                "flag_Ev_sub_177_021"
+              ]
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_15B_177",
+          "ObjectName": [
+            "obj_quest_gimmick_15b"
+          ],
+          "GimmickId": "QUEST_GIM_15B",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "work_condition",
+              "Op": 1,
+              "Param": [
+                "SYS_WORK_QUEST_177",
+                "20"
+              ]
+            },
+            {
+              "Condition": "flag_condition",
+              "Op": 2,
+              "Param": [
+                "flag_Ev_sub_177_022"
+              ]
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_15C_177",
+          "ObjectName": [
+            "obj_quest_gimmick_15c"
+          ],
+          "GimmickId": "QUEST_GIM_15C",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "work_condition",
+              "Op": 1,
+              "Param": [
+                "SYS_WORK_QUEST_177",
+                "20"
+              ]
+            },
+            {
+              "Condition": "flag_condition",
+              "Op": 2,
+              "Param": [
+                "flag_Ev_sub_177_023"
+              ]
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_15D_177",
+          "ObjectName": [
+            "obj_quest_gimmick_15d"
+          ],
+          "GimmickId": "QUEST_GIM_15D",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "work_condition",
+              "Op": 1,
+              "Param": [
+                "SYS_WORK_QUEST_177",
+                "20"
+              ]
+            },
+            {
+              "Condition": "flag_condition",
+              "Op": 2,
+              "Param": [
+                "flag_Ev_sub_177_024"
+              ]
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_15E_177",
+          "ObjectName": [
+            "obj_quest_gimmick_15e"
+          ],
+          "GimmickId": "QUEST_GIM_15E",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": true,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        },
+        {
+          "GroupId": "ID_QUEST_GIMMICK_15F_177",
+          "ObjectName": [
+            "obj_quest_gimmick_15f"
+          ],
+          "GimmickId": "QUEST_GIM_15F",
+          "RepopInterval": 0,
+          "RepopOffset": -49,
+          "Spawner": false,
+          "Extension": {
+            "PokemonPopId": "none",
+            "ItemPopId": "none"
+          },
+          "ActivationConditionParamList": [
+            {
+              "Condition": "work_condition",
+              "Op": 1,
+              "Param": [
+                "SYS_WORK_QUEST_177",
+                "30"
+              ]
+            },
+            {
+              "Condition": "flag_condition",
+              "Op": 2,
+              "Param": [
+                "flag_Ev_sub_177_027"
+              ]
+            }
+          ]
         }
       ]
     }

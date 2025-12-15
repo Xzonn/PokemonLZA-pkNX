@@ -37,15 +37,22 @@ File: trigger_sub_0117.bin
 			0
 		Activators:
 		(Triggers: 1)
-			- Command: 23 - "btl_npc_sub117_0001"
-		Elements: 2
+			- Command: 23 - "btl_npc_sub117_0003_strongest"
+		Elements: 4
 			- Condition: force_condition - 0 - No Args
-			- Condition: work_condition - 8 - "SYS_WORK_M10_RewardBattle_Count", "0", "20"
+			- Condition: work_condition - 5 - "SYS_WORK_M10_RewardBattle_Count", "20"
+			- Condition: work_condition - 5 - "SYS_WORK_DLC_PHASE", "70000"
+			- Condition: phase_condition - 5 - "103000"
 		(Triggers: 1)
 			- Command: 23 - "btl_npc_sub117_0002"
 		Elements: 2
 			- Condition: force_condition - 0 - No Args
-			- Condition: work_condition - 5 - "SYS_WORK_M10_RewardBattle_Count", "21"
+			- Condition: work_condition - 5 - "SYS_WORK_M10_RewardBattle_Count", "20"
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub117_0001"
+		Elements: 2
+			- Condition: force_condition - 0 - No Args
+			- Condition: work_condition - 8 - "SYS_WORK_M10_RewardBattle_Count", "0", "19"
 	Trigger:
 		Start:
 		Condition: 1

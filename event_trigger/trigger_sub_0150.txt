@@ -1,0 +1,123 @@
+File: trigger_sub_0150.bin
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest150_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+Command: 61 - "-439.97", "0.29", "-167.22", "-0.18"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_150", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_150_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_150", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_150_001
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_150_001", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_150", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_150_001
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_150_001_second", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_150", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub150_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub150_001", "sk/sub_150", "msg_Ev_sub_150_10_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_150", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub150_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub150_002", "sk/sub_150", "msg_Ev_sub_150_01_talk_16", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_150", "10"
+	Trigger:
+		Start:
+		Condition: 57
+		Params:
+			obj_quest_gimmick_12a
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub150_001", "sk/sub_150", "msg_Ev_sub_150_10_talk_01", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_150", "10"
+			- Condition: selected_waza_condition - 2 - "WAZA_SAIMINZYUTU"
+	Trigger:
+		Start:
+		Condition: 76
+		Params:
+			QUEST_GIM_12A
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_150_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_150", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub150_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub150_001", "sk/sub_150", "msg_Ev_sub_150_20_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_150", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub150_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub150_002", "sk/sub_150", "msg_Ev_sub_150_01_talk_15", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_150", "10", "20"
+	Trigger:
+		Start:
+		Condition: 57
+		Params:
+			obj_quest_gimmick_12b
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub150_001", "sk/sub_150", "msg_Ev_sub_150_20_talk_01", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_150", "20"
+			- Condition: selected_waza_condition - 2 - "WAZA_YUMEKUI"
+	Trigger:
+		Start:
+		Condition: 76
+		Params:
+			QUEST_GIM_12B
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_150_020"
+Command: 65 - "sub_0150"
+Command: 61 - "-439.07", "0.29", "-162.40", "6.82"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_150", "20"

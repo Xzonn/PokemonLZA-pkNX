@@ -223,6 +223,13 @@
       "Type2": -1,
       "Type3": 0,
       "Flag4": false
+    },
+    {
+      "Index": "TITLE_COUNT_0033",
+      "Type1": 16,
+      "Type2": -1,
+      "Type3": 0,
+      "Flag4": false
     }
   ]
 }

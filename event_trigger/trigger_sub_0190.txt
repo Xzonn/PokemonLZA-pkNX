@@ -1,0 +1,47 @@
+File: trigger_sub_0190.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub190_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_190", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_190_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_190", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub190_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_190_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_190", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_190_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_190_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_190", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub190_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub190_001", "sk/sub_190", "msg_Ev_sub_190_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_190", "255"

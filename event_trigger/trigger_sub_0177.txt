@@ -1,0 +1,104 @@
+File: trigger_sub_0177.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub177_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_177", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_177_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_177", "1"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub177_001", "sk/sub_177", "msg_Ev_sub_177_010_talk_11", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_177", "10"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub177_001", "sk/sub_177", "msg_Ev_sub_177_020_wait_01", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_177", "20", "30"
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t3_2
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_177_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_177", "10"
+	Trigger:
+		Start:
+		Condition: 76
+		Params:
+			QUEST_GIM_15A
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_177_021"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_177", "20"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_177_021"
+	Trigger:
+		Start:
+		Condition: 76
+		Params:
+			QUEST_GIM_15B
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_177_022"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_177", "20"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_177_022"
+	Trigger:
+		Start:
+		Condition: 76
+		Params:
+			QUEST_GIM_15C
+		Activators:
+		(Triggers: 1)
+			- Command: 25 - "ITEMID_KINNOTAMA", "1"
+Command: 22 - "Ev_sub_177_023"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_177", "20"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_177_023"
+	Trigger:
+		Start:
+		Condition: 76
+		Params:
+			QUEST_GIM_15D
+		Activators:
+		(Triggers: 1)
+			- Command: 25 - "ITEMID_KINNOTAMA", "1"
+Command: 22 - "Ev_sub_177_024"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_177", "20"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_177_024"
+	Trigger:
+		Start:
+		Condition: 41
+		Params:
+			QUEST_GIM_15E
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_177_025"
+Command: 53 - "btl_Ev_sub_177_025"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_177", "20"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_177_026"
+	Trigger:
+		Start:
+		Condition: 41
+		Params:
+			QUEST_GIM_15F
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_177_027"
+Command: 65 - "sub_0177"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_177", "30"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_177_027"

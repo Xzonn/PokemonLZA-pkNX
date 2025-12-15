@@ -1441,138 +1441,6 @@ Scale: 127
 IVs: Random
 
 ===
-npc_pokemon_252
-===
-木守宫
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
-npc_pokemon_253
-===
-森林蜥蜴
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
-npc_pokemon_254_normal
-===
-蜥蜴王
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
-npc_pokemon_254_mega
-===
-蜥蜴王
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
-npc_pokemon_255
-===
-火稚鸡
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
-npc_pokemon_256
-===
-力壮鸡
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
-npc_pokemon_257_normal
-===
-火焰鸡
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
-npc_pokemon_257_mega
-===
-火焰鸡
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
-npc_pokemon_258
-===
-水跃鱼
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
-npc_pokemon_259
-===
-沼跃鱼
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
-npc_pokemon_260_normal
-===
-巨沼怪
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
-npc_pokemon_260_mega
-===
-巨沼怪
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
 npc_pokemon_280
 ===
 拉鲁拉丝
@@ -2167,72 +2035,6 @@ Scale: 127
 IVs: Random
 
 ===
-npc_pokemon_380_normal
-===
-拉帝亚斯
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
-npc_pokemon_380_mega
-===
-拉帝亚斯
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
-npc_pokemon_381_normal
-===
-拉帝欧斯
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
-npc_pokemon_381_mega
-===
-拉帝欧斯
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
-npc_pokemon_384_normal
-===
-烈空坐
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
-npc_pokemon_384_mega
-===
-烈空坐
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
 npc_pokemon_406
 ===
 含羞苞
@@ -2654,50 +2456,6 @@ IVs: Random
 npc_pokemon_478_mega
 ===
 雪妖女
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
-npc_pokemon_485_normal
-===
-席多蓝恩
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
-npc_pokemon_485_mega
-===
-席多蓝恩
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
-npc_pokemon_491_normal
-===
-达克莱伊
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
-npc_pokemon_491_mega
-===
-达克莱伊
 Level: 0
 Gender: Male
 Shiny: Never
@@ -4171,7 +3929,7 @@ IVs: Random
 ===
 npc_pokemon_720_earnest
 ===
-胡帕 (惩戒胡帕)
+胡帕-1 (解放胡帕)
 Level: 0
 Gender: Male
 Shiny: Never
@@ -4213,28 +3971,6 @@ Scale: 127
 IVs: Random
 
 ===
-npc_pokemon_807_normal
-===
-捷拉奥拉
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
-npc_pokemon_807_mega
-===
-捷拉奥拉
-Level: 0
-Gender: Male
-Shiny: Never
-Nature: Random
-Scale: 127
-IVs: Random
-
-===
 npc_pokemon_870_normal
 ===
 列阵兵
@@ -4249,6 +3985,2173 @@ IVs: Random
 npc_pokemon_870_mega
 ===
 列阵兵
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_026_megax
+===
+雷丘-2 (超级雷丘Ｘ)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_026_megay
+===
+雷丘-3 (超级雷丘Ｙ)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_39
+===
+胖丁
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_40
+===
+胖可丁
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_41_ｍ
+===
+超音蝠
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_41_f
+===
+超音蝠
+Level: 0
+Gender: Female
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_42_m
+===
+大嘴蝠
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_42_f
+===
+大嘴蝠
+Level: 0
+Gender: Female
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_52
+===
+喵喵
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_52_alola
+===
+喵喵-1 (阿罗拉的样子)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_52_galar
+===
+喵喵-2 (伽勒尔的样子)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_53
+===
+猫老大
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_53_alola
+===
+猫老大-1 (阿罗拉的样子)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_56
+===
+猴怪
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_57
+===
+火暴猴
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_83
+===
+大葱鸭
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_83_galar
+===
+大葱鸭-1 (伽勒尔的样子)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_104
+===
+卡拉卡拉
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_105
+===
+嘎啦嘎啦
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_105_alola
+===
+嘎啦嘎啦-1 (阿罗拉的样子)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_122
+===
+魔墙人偶
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_122_galar
+===
+魔墙人偶-1 (伽勒尔的样子)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_137
+===
+多边兽
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_169
+===
+叉字蝠
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_174
+===
+宝宝丁
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_211
+===
+千针鱼
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_211_hisui
+===
+千针鱼-1 (洗翠的样子)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_233
+===
+多边兽２型
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_252
+===
+木守宫
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_253
+===
+森林蜥蜴
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_254_normal
+===
+蜥蜴王
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_254_mega
+===
+蜥蜴王-1 (超级蜥蜴王)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_255
+===
+火稚鸡
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_256
+===
+力壮鸡
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_257_normal
+===
+火焰鸡
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_257_mega
+===
+火焰鸡-1 (超级火焰鸡)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_258
+===
+水跃鱼
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_259
+===
+沼跃鱼
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_260_normal
+===
+巨沼怪
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_260_mega
+===
+巨沼怪-1 (超级巨沼怪)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_316_m
+===
+溶食兽
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_316_f
+===
+溶食兽
+Level: 0
+Gender: Female
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_317_m
+===
+吞食兽
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_317_f
+===
+吞食兽
+Level: 0
+Gender: Female
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_325
+===
+跳跳猪
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_326
+===
+噗噗猪
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_335
+===
+猫鼬斩
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_349
+===
+丑丑鱼
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_350_m
+===
+美纳斯
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_350_f
+===
+美纳斯
+Level: 0
+Gender: Female
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_352
+===
+变隐龙
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_358_normal
+===
+风铃铃
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_358_mega
+===
+风铃铃-1 (超级风铃铃)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_359_megaz
+===
+阿勃梭鲁-2 (超级阿勃梭鲁Ｚ)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_380_normal
+===
+拉帝亚斯
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_380_mega
+===
+拉帝亚斯-1 (超级拉帝亚斯)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_381_normal
+===
+拉帝欧斯
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_381_mega
+===
+拉帝欧斯-1 (超级拉帝欧斯)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_382_normal
+===
+盖欧卡
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_382_alpha
+===
+盖欧卡-1 (原始回归的样子)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_383_normal
+===
+固拉多
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_383_omega
+===
+固拉多-1 (原始回归的样子)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_384_normal
+===
+烈空坐
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_384_delta
+===
+烈空坐-1 (超级烈空坐)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_396_m
+===
+姆克儿
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_396_f
+===
+姆克儿
+Level: 0
+Gender: Female
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_397_m
+===
+姆克鸟
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_397_f
+===
+姆克鸟
+Level: 0
+Gender: Female
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_398_m
+===
+姆克鹰
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_398_f
+===
+姆克鹰
+Level: 0
+Gender: Female
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_398_mega
+===
+姆克鹰-1 (超级姆克鹰)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_433
+===
+铃铛响
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_439
+===
+魔尼尼
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_445_megaz
+===
+烈咬陆鲨-2 (超级烈咬陆鲨Ｚ)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_448_megaz
+===
+路卡利欧-2 (超级路卡利欧Ｚ)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_474
+===
+多边兽乙型
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_479_normal
+===
+洛托姆
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_479_hot
+===
+洛托姆-1 (加热洛托姆)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_479_wash
+===
+洛托姆-2 (清洗洛托姆)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_479_cold
+===
+洛托姆-3 (结冰洛托姆)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_479_fan
+===
+洛托姆-4 (旋转洛托姆)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_479_cut
+===
+洛托姆-5 (切割洛托姆)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_485_normal
+===
+席多蓝恩
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_485_mega
+===
+席多蓝恩-1 (超级席多蓝恩)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_491_normal
+===
+达克莱伊
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_491_mega
+===
+达克莱伊-1 (超级达克莱伊)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_509
+===
+扒手猫
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_510
+===
+酷豹
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_517
+===
+食梦梦
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_518
+===
+梦梦蚀
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_538
+===
+投摔鬼
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_539
+===
+打击鬼
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_562_normal
+===
+哭哭面具
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_562_galar
+===
+哭哭面具-1 (伽勒尔的样子)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_563
+===
+迭失棺
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_590
+===
+哎呀球菇
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_591
+===
+败露球菇
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_615
+===
+几何雪花
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_622
+===
+泥偶小人
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_623_normal
+===
+泥偶巨人
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_623_mega
+===
+泥偶巨人-1 (超级泥偶巨人)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_638
+===
+勾帕路翁
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_639
+===
+代拉基翁
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_640
+===
+毕力吉翁
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_647_normal
+===
+凯路迪欧 (平常的样子)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_647_sword
+===
+凯路迪欧-1 (觉悟的样子)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_648_voice
+===
+美洛耶塔 (歌声形态)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_648_step
+===
+美洛耶塔-1 (舞步形态)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_649_normal
+===
+盖诺赛克特
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_649_aqua
+===
+盖诺赛克特-1 (水流卡带)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_649_inazuma
+===
+盖诺赛克特-2 (闪电卡带)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_649_blaze
+===
+盖诺赛克特-3 (火焰卡带)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_649_freeze
+===
+盖诺赛克特-4 (冰冻卡带)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_678_mega
+===
+超能妙喵-2 (超级超能妙喵)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_739
+===
+好胜蟹
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_740_normal
+===
+好胜毛蟹
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_740_mega
+===
+好胜毛蟹-1 (超级好胜毛蟹)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_767
+===
+胆小虫
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_768_normal
+===
+具甲武者
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_768_mega
+===
+具甲武者-1 (超级具甲武者)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_769
+===
+沙丘娃
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_770
+===
+噬沙堡爷
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_778_normal
+===
+谜拟丘 (化形的样子)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_778_kubiore
+===
+谜拟丘-1 (现形的样子)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_801_present
+===
+玛机雅娜
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_801_past
+===
+玛机雅娜-1 (５００年前的颜色)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_801_mega
+===
+玛机雅娜-2 (超级玛机雅娜)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_801_mega500
+===
+玛机雅娜-3 (超级玛机雅娜)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_802
+===
+玛夏多
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_807_normal
+===
+捷拉奥拉
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_807_mega
+===
+捷拉奥拉-1 (超级捷拉奥拉)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_808
+===
+美录坦
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_809
+===
+美录梅塔
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_821
+===
+稚山雀
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_822
+===
+蓝鸦
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_823
+===
+钢铠鸦
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_827
+===
+狡小狐
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_828
+===
+猾大狐
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_848
+===
+电音婴
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_849_guitar
+===
+颤弦蝾螈 (高调的样子)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_849_bass
+===
+颤弦蝾螈-1 (低调的样子)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_852
+===
+拳拳蛸
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_853
+===
+八爪武师
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_863
+===
+喵头目
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_865
+===
+葱游兵
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_866
+===
+踏冰人偶
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_867
+===
+迭失板
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_876_waiter
+===
+爱管侍 (雄性的样子)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_876_maid
+===
+爱管侍-1 (雌性的样子)
+Level: 0
+Gender: Female
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_877_light
+===
+莫鲁贝可 (满腹花纹)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_877_dark
+===
+莫鲁贝可-1 (空腹花纹)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_900
+===
+劈斧螳螂
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_904
+===
+万针鱼
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_926
+===
+狗仔包
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_927
+===
+麻花犬
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_931_green
+===
+怒鹦哥 (绿羽毛)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_931_blue
+===
+怒鹦哥-1 (蓝羽毛)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_931_yellow
+===
+怒鹦哥-2 (黄羽毛)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_931_white
+===
+怒鹦哥-3 (白羽毛)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_932
+===
+盐石宝
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_933
+===
+盐石垒
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_934
+===
+盐石巨灵
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_935
+===
+炭小侍
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_936
+===
+红莲铠骑
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_937
+===
+苍炎刃鬼
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_942
+===
+偶叫獒
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_943
+===
+獒教父
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_944
+===
+滋汁鼹
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_945
+===
+涂标客
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_951
+===
+热辣娃
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_952_normal
+===
+狠辣椒
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_952_mega
+===
+狠辣椒-1 (超级狠辣椒)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_957
+===
+小锻匠
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_958
+===
+巧锻匠
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_959
+===
+巨锻匠
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_967
+===
+摩托蜥
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_969
+===
+晶光芽
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_970_normal
+===
+晶光花
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_970_mega
+===
+晶光花-1 (超级晶光花)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_971
+===
+墓仔狗
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_972
+===
+墓扬犬
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_973
+===
+缠红鹤
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_977
+===
+吃吼霸
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_978_warped
+===
+米立龙 (上弓姿势)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_978_drooping
+===
+米立龙-1 (下垂姿势)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_978_extended
+===
+米立龙-2 (平挺姿势)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_978_megaa
+===
+米立龙-3 (超级米立龙)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_978_megab
+===
+米立龙-4 (超级米立龙)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_978_megac
+===
+米立龙-5 (超级米立龙)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_979
+===
+弃世猴
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_996
+===
+凉脊龙
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_997
+===
+冻脊龙
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_998_normal
+===
+戟脊龙
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_998_mega
+===
+戟脊龙-1 (超级戟脊龙)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_999_chest
+===
+索财灵 (宝箱形态)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_999_money
+===
+索财灵-1 (徒步形态)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_1000
+===
+赛富豪
 Level: 0
 Gender: Male
 Shiny: Never
@@ -5965,6 +7868,608 @@ Nature: Random
 Scale: 127
 IVs: Random
 
+===
+npc_pokemon_720_Event_fupa
+===
+胡帕 (惩戒胡帕)
+Level: 0
+Gender: Female
+Shiny: Never
+Nature: Random
+Scale: 1
+IVs: Random
+
+===
+npc_pokemon_sub133_001
+===
+多边兽
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub127_001
+===
+洛托姆
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub128_001
+===
+喵喵
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub128_002
+===
+喵喵-1 (阿罗拉的样子)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub128_003
+===
+喵喵-2 (伽勒尔的样子)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub130_001
+===
+巨钳螳螂
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub130_002
+===
+巧锻匠
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub134_001
+===
+溶食兽
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub151_001
+===
+阿柏怪
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub152_001
+===
+魔尼尼
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub152_002
+===
+黑眼鳄
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub152_003
+===
+混混鳄
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub152_004
+===
+流氓鳄
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+Alpha Probability: 100%
+
+===
+npc_pokemon_sub153_001
+===
+盐石宝
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub154_001
+===
+索财灵 (宝箱形态)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub154_002
+===
+索财灵-1 (徒步形态)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub156_001
+===
+狗仔包
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub158_001
+===
+吃吼霸
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+Alpha Probability: 100%
+
+===
+npc_pokemon_sub159_001
+===
+哎呀球菇
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub160_001
+===
+狡小狐
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub160_002
+===
+电音婴
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub172_001
+===
+炭小侍
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub172_002
+===
+苍炎刃鬼
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub172_003
+===
+红莲铠骑
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub172_004
+===
+红莲铠骑
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub172_005
+===
+苍炎刃鬼
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub173_001
+===
+丑丑鱼
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub174_001
+===
+蓝鸦
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub175_001
+===
+凉脊龙
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub175_002
+===
+冰宝
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub175_003
+===
+火稚鸡
+Level: 0
+Gender: Female
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub175_004
+===
+猫鼬斩
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub178_001
+===
+胖可丁
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+Alpha Probability: 100%
+
+===
+npc_pokemon_sub179_001
+===
+噬沙堡爷
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+Alpha Probability: 100%
+
+===
+npc_pokemon_sub182_001
+===
+毒蔷薇
+Level: 0
+Gender: Female
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub182_002
+===
+花洁夫人 (红花)
+Level: 0
+Gender: Female
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub182_003
+===
+晶光花
+Level: 0
+Gender: Female
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub182_004
+===
+弃世猴
+Level: 0
+Gender: Female
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+Alpha Probability: 100%
+
+===
+npc_pokemon_sub184_001
+===
+怒鹦哥 (绿羽毛)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub184_002
+===
+怒鹦哥-1 (蓝羽毛)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub184_003
+===
+怒鹦哥-2 (黄羽毛)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub184_004
+===
+怒鹦哥-3 (白羽毛)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub181_001
+===
+好胜毛蟹-1 (超级好胜毛蟹)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+Alpha Probability: 100%
+
+===
+npc_pokemon_sub181_002
+===
+好胜毛蟹-1 (超级好胜毛蟹)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+Alpha Probability: 100%
+
+===
+npc_pokemon_sub177_001
+===
+迭失棺
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub177_002
+===
+迭失棺
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+Alpha Probability: 100%
+
+===
+npc_pokemon_sub192_001_01
+===
+摩托蜥
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub192_002_01
+===
+摩托蜥
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+npc_pokemon_sub192_003_01
+===
+摩托蜥
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
+===
+dlc_Boumega_001
+===
+阿勃梭鲁
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 255
+IVs: Random
+
+===
+dlc_Boumega_002
+===
+姆克鹰
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 255
+IVs: Random
+
+===
+dlc_Boumega_003
+===
+超能妙喵 (雄性的样子)
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 255
+IVs: Random
+
+===
+dlc_Boumega_005
+===
+席多蓝恩
+Level: 0
+Gender: Male
+Shiny: Never
+Nature: Random
+Scale: 127
+IVs: Random
+
 Table: 1
 ===
 test_encount_init_poke_0
@@ -6319,6 +8824,62 @@ Moves:
 - 瞪眼
 - 挺住
 - 飞弹针
+
+===
+sub_tradepoke_poligon2
+===
+多边兽
+Level: 50
+Shiny: Never
+Nature: 内敛
+Scale: 128
+IVs: Random
+Held Item: 升级数据
+
+===
+sub_addpoke_korekure
+===
+索财灵 (宝箱形态)
+Level: 5
+Shiny: Never
+Nature: 大胆
+Scale: 128
+IVs: 3 Flawless
+
+===
+sub_addpoke_magiana
+===
+玛机雅娜
+Level: 80
+Shiny: Never
+Nature: 内敛
+Scale: 128
+IVs: 3 Flawless
+
+===
+sub_addpoke_merumetal
+===
+美录梅塔
+Level: 80
+Shiny: Never
+Nature: 固执
+Scale: 128
+IVs: 3 Flawless
+
+===
+sub_addpoke_huupa
+===
+胡帕 (惩戒胡帕)
+Level: 80
+Shiny: Never
+Nature: 怕寂寞
+Scale: 128
+IVs: 3 Flawless
+Moves:
+- 异次元洞
+- 精神强念
+- 诡计
+- 潜灵奇袭
 
 Table: 2
 ===

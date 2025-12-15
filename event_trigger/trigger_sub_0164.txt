@@ -1,0 +1,107 @@
+File: trigger_sub_0164.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_pa_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_164", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_164_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_164", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_pa_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_164", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_164_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_164", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_164_001
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_Ev_sub_164_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_164", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_pa_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_164_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_164", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_pa_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_164_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_164", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_164_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_Ev_sub_164_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_164", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_pa_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "d_npc_main_pa_boss", "sk/sub_164", "msg_Ev_sub_164_11_wait_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_164", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_pa_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "d_npc_main_pa_leader", "sk/sub_164", "msg_Ev_sub_164_11_wait_03", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_164", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			sub164_npc_main_friend_f
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "sub164_npc_main_friend_f", "sk/sub_164", "msg_Ev_sub_164_10_talk_07", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_164", "10"
+		(Triggers: 1)
+			- Command: 3 - "sub164_npc_main_friend_f", "sk/sub_164", "msg_Ev_sub_164_11_wait_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_164", "255"

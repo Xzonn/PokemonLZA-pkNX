@@ -191,6 +191,11 @@
       "Group": "dressup_item_group_917"
     },
     {
+      "Name": "upb_n_1",
+      "Value": 39,
+      "Group": "dressup_item_group_931"
+    },
+    {
       "Name": "lwb_skinny_1",
       "Value": 101,
       "Group": "dressup_item_group_101"
@@ -311,6 +316,11 @@
       "Group": "dressup_item_group_921"
     },
     {
+      "Name": "lwb_n_1",
+      "Value": 125,
+      "Group": "dressup_item_group_938"
+    },
+    {
       "Name": "drs_moutoncoat_1",
       "Value": 201,
       "Group": "dressup_item_group_201"
@@ -364,6 +374,26 @@
       "Name": "drs_coat_1",
       "Value": 211,
       "Group": "dressup_item_group_211"
+    },
+    {
+      "Name": "drs_g_1",
+      "Value": 212,
+      "Group": "dressup_item_group_934"
+    },
+    {
+      "Name": "drs_p_1",
+      "Value": 215,
+      "Group": "dressup_item_group_935"
+    },
+    {
+      "Name": "drs_j_1",
+      "Value": 213,
+      "Group": "dressup_item_group_936"
+    },
+    {
+      "Name": "drs_c_1",
+      "Value": 214,
+      "Group": "dressup_item_group_937"
     },
     {
       "Name": "hdw_default_1",
@@ -546,6 +576,11 @@
       "Group": "dressup_item_group_911"
     },
     {
+      "Name": "hdw_p_1",
+      "Value": 338,
+      "Group": "dressup_item_group_928"
+    },
+    {
       "Name": "eyw_square_1",
       "Value": 401,
       "Group": "dressup_item_group_401"
@@ -581,6 +616,16 @@
       "Group": "dressup_item_group_913"
     },
     {
+      "Name": "eyw_n_1",
+      "Value": 409,
+      "Group": "dressup_item_group_929"
+    },
+    {
+      "Name": "eyw_c_1",
+      "Value": 408,
+      "Group": "dressup_item_group_930"
+    },
+    {
       "Name": "glv_leather_1",
       "Value": 501,
       "Group": "dressup_item_group_501"
@@ -604,6 +649,16 @@
       "Name": "glv_ju_1",
       "Value": 505,
       "Group": "dressup_item_group_505"
+    },
+    {
+      "Name": "glv_p_1",
+      "Value": 507,
+      "Group": "dressup_item_group_932"
+    },
+    {
+      "Name": "glv_j_1",
+      "Value": 506,
+      "Group": "dressup_item_group_933"
     },
     {
       "Name": "lgw_lawcrew_1",
@@ -764,6 +819,11 @@
       "Name": "lgw_tightssocks_2",
       "Value": 632,
       "Group": "dressup_item_group_632"
+    },
+    {
+      "Name": "lgw_p_1",
+      "Value": 633,
+      "Group": "dressup_item_group_939"
     },
     {
       "Name": "ftw_sneakers_1",
@@ -931,6 +991,21 @@
       "Group": "dressup_item_group_925"
     },
     {
+      "Name": "ftw_p_1",
+      "Value": 735,
+      "Group": "dressup_item_group_940"
+    },
+    {
+      "Name": "ftw_j_1",
+      "Value": 734,
+      "Group": "dressup_item_group_941"
+    },
+    {
+      "Name": "ftw_n_1",
+      "Value": 736,
+      "Group": "dressup_item_group_942"
+    },
+    {
       "Name": "bag_round_1",
       "Value": 801,
       "Group": "dressup_item_group_801"
@@ -1029,6 +1104,31 @@
       "Name": "bag_round_y",
       "Value": 820,
       "Group": "dressup_item_group_927"
+    },
+    {
+      "Name": "bag_g_1",
+      "Value": 821,
+      "Group": "dressup_item_group_943"
+    },
+    {
+      "Name": "bag_n_1",
+      "Value": 825,
+      "Group": "dressup_item_group_944"
+    },
+    {
+      "Name": "bag_p_1",
+      "Value": 824,
+      "Group": "dressup_item_group_945"
+    },
+    {
+      "Name": "bag_c_1",
+      "Value": 823,
+      "Group": "dressup_item_group_946"
+    },
+    {
+      "Name": "bag_j_1",
+      "Value": 822,
+      "Group": "dressup_item_group_947"
     },
     {
       "Name": "acc_thorn_1",

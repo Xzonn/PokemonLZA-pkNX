@@ -20,6 +20,54 @@
                     ]
                   }
                 ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 2,
+                    "Param": [
+                      "SYS_WORK_DLC_PHASE",
+                      "41100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 2,
+                    "Param": [
+                      "SYS_WORK_DLC_PHASE",
+                      "42000"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 2,
+                    "Param": [
+                      "SYS_WORK_DLC_PHASE",
+                      "42100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 2,
+                    "Param": [
+                      "SYS_WORK_DLC_PHASE",
+                      "42150"
+                    ]
+                  }
+                ]
               }
             ],
             "Triggers": [
@@ -58,6 +106,54 @@
                     ]
                   }
                 ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 2,
+                    "Param": [
+                      "SYS_WORK_DLC_PHASE",
+                      "41100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 2,
+                    "Param": [
+                      "SYS_WORK_DLC_PHASE",
+                      "42000"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 2,
+                    "Param": [
+                      "SYS_WORK_DLC_PHASE",
+                      "42100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 2,
+                    "Param": [
+                      "SYS_WORK_DLC_PHASE",
+                      "42150"
+                    ]
+                  }
+                ]
               }
             ],
             "Triggers": [
@@ -93,6 +189,54 @@
                     "Param": [
                       "SYS_WORK_QUEST_88",
                       "1"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 2,
+                    "Param": [
+                      "SYS_WORK_DLC_PHASE",
+                      "41100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 2,
+                    "Param": [
+                      "SYS_WORK_DLC_PHASE",
+                      "42000"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 2,
+                    "Param": [
+                      "SYS_WORK_DLC_PHASE",
+                      "42100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 2,
+                    "Param": [
+                      "SYS_WORK_DLC_PHASE",
+                      "42150"
                     ]
                   }
                 ]
@@ -360,6 +504,57 @@
               {
                 "Param": [
                   {
+                    "Condition": "work_condition",
+                    "Op": 5,
+                    "Param": [
+                      "SYS_WORK_M10_RewardBattle_Count",
+                      "20"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 5,
+                    "Param": [
+                      "SYS_WORK_DLC_PHASE",
+                      "70000"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 5,
+                    "Param": [
+                      "103000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 23,
+                    "Param": [
+                      "btl_za_inf_pa_boss_sub088_strongest"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
                     "Condition": "force_condition",
                     "Op": 0
                   }
@@ -390,6 +585,57 @@
           "0"
         ],
         "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 5,
+                    "Param": [
+                      "SYS_WORK_M10_RewardBattle_Count",
+                      "20"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 5,
+                    "Param": [
+                      "SYS_WORK_DLC_PHASE",
+                      "70000"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 5,
+                    "Param": [
+                      "103000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 23,
+                    "Param": [
+                      "btl_za_inf_pa_boss_sub088_strongest"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
           {
             "Element": [
               {
@@ -430,6 +676,57 @@
               {
                 "Param": [
                   {
+                    "Condition": "work_condition",
+                    "Op": 5,
+                    "Param": [
+                      "SYS_WORK_M10_RewardBattle_Count",
+                      "20"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 5,
+                    "Param": [
+                      "SYS_WORK_DLC_PHASE",
+                      "70000"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 5,
+                    "Param": [
+                      "103000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 23,
+                    "Param": [
+                      "btl_za_inf_pa_boss_sub088_strongest"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
                     "Condition": "force_condition",
                     "Op": 0
                   }
@@ -465,6 +762,57 @@
               {
                 "Param": [
                   {
+                    "Condition": "work_condition",
+                    "Op": 5,
+                    "Param": [
+                      "SYS_WORK_M10_RewardBattle_Count",
+                      "20"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 5,
+                    "Param": [
+                      "SYS_WORK_DLC_PHASE",
+                      "70000"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 5,
+                    "Param": [
+                      "103000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 23,
+                    "Param": [
+                      "btl_za_inf_pa_boss_sub088_strongest"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
                     "Condition": "force_condition",
                     "Op": 0
                   }
@@ -495,6 +843,57 @@
           "0"
         ],
         "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 5,
+                    "Param": [
+                      "SYS_WORK_M10_RewardBattle_Count",
+                      "20"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 5,
+                    "Param": [
+                      "SYS_WORK_DLC_PHASE",
+                      "70000"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 5,
+                    "Param": [
+                      "103000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 23,
+                    "Param": [
+                      "btl_za_inf_pa_boss_sub088_strongest"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
           {
             "Element": [
               {

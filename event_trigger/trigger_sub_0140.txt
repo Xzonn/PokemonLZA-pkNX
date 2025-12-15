@@ -1,0 +1,198 @@
+File: trigger_sub_0140.bin
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t1_i001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_140_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_140", "1"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest140_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_140_010"
+Command: 6 - "t1_i001", "1.04", "0.01", "-9.2", "0.0", "0", "0.0"
+Command: 22 - "Ev_sub_140_011"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_140", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_rival_m
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_140_020"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_140", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_140_020
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 16 - No Args
+Command: 107 - No Args
+Command: 23 - "btl_Ev_sub_140_020_kusa"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_140", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "0"
+		(Triggers: 1)
+			- Command: 16 - No Args
+Command: 107 - No Args
+Command: 23 - "btl_Ev_sub_140_020_hono"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_140", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "1"
+		(Triggers: 1)
+			- Command: 16 - No Args
+Command: 107 - No Args
+Command: 23 - "btl_Ev_sub_140_020_mizu"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_140", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "2"
+	Trigger:
+		Start:
+		Condition: 3
+		Params:
+			mj_t1_i001_ev1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_elevator_hotelZ", "0"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_140", "30"
+	Trigger:
+		Start:
+		Condition: 3
+		Params:
+			mj_t1_i001_4_ev1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_elevator_hotelZ", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_140", "30"
+	Trigger:
+		Start:
+		Condition: 3
+		Params:
+			mj_t1_1b_ev1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_elevator_hotelZ", "2"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_140", "30"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_elevator_hotelZ
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 73 - "t1_i001", "1.04", "0.01", "-9.2", "0.0", "0", "0.0", "MJ_T1_I001_EV1_OPEN", "MJ_T1_I001_EV1_CLOSE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_140", "30"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_elevator_hotelZ
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 73 - "t1_i001_4", "-12.2", "0.13", "7.4", "0.0", "180", "0.0", "MJ_T1_I001_4_EV1_OPEN", "MJ_T1_I001_4_EV1_CLOSE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_140", "30"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_elevator_hotelZ
+			2
+		Activators:
+		(Triggers: 1)
+			- Command: 73 - "t1", "-654.426", "24.712", "-864.576", "0.0", "0", "0.0", "EV_D00_0100_OPEN", "EV_D00_0100_CLOSE"
+Command: 22 - "Ev_sub_140_030"
+Command: 65 - "sub_0140"
+Command: 6 - "t1_i001", "0.76", "0.01", "-4.93", "0", "0.28", "0"
+Command: 46 - "EV_STOP_LYER_EVENT_0S"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_140", "30"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_m", "sk/sub_140", "msg_Ev_sub_140_20_wait_05", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_140", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_f
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_f", "sk/sub_140", "msg_Ev_sub_140_20_wait_04", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_140", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_president
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_president", "sk/sub_140", "msg_Ev_sub_140_20_wait_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_140", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub134_1
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub134_1", "sk/sub_140", "msg_Ev_sub_140_20_wait_03", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_140", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_korrina
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_korrina", "sk/sub_140", "msg_Ev_sub_140_20_wait_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_140", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub140_ansha
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub140_ansha", "sk/sub_140", "msg_Ev_sub_140_20_wait_06", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_140", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_pokemon_fupa
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "d_npc_pokemon_fupa", "sk/sub_140", "msg_Ev_sub_140_20_wait_07", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_140", "20"

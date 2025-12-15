@@ -1,0 +1,64 @@
+File: trigger_sub_0173.bin
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest173_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+Command: 61 - "-552.66", "0.01", "-713.31", "84.47"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_173", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_173_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_173", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub173_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_173_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_173", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_173_010
+			10
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_173_010", "TRUE"
+Command: 65 - "sub_0173"
+Command: 8 - "TEMP_FLAG_sub173", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_173", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub173_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub173_001", "sk/sub_173", "msg_Ev_sub_173_255_talk_01", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_173", "255"
+			- Condition: flag_condition - 1 - "TEMP_FLAG_sub173"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub173_001", "sk/sub_173", "msg_Ev_sub_173_255_talk_03", "1"
+Command: 3 - "npc_sub173_001", "sk/sub_173", "msg_Ev_sub_173_255_talk_04", "1"
+Command: 3 - "npc_sub173_001", "sk/sub_173", "msg_Ev_sub_173_255_talk_05", "1"
+Command: 8 - "flag_Ev_sub_173_Talk", "TRUE"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_173", "255"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_173_Talk"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub173_001", "sk/sub_173", "msg_Ev_sub_173_255_talk_06", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_173", "255"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_173_Talk"

@@ -1,0 +1,47 @@
+File: trigger_sub_0178.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub178_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_178", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_178_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_178", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub178_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_178_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_178", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_178_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_178_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_178", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub178_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub178_001", "sk/sub_178", "msg_Ev_sub_178_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 5 - "SYS_WORK_QUEST_178", "255"

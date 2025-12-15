@@ -1,0 +1,83 @@
+File: trigger_sub_0185.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub185_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_185", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_185_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_185", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub185_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_185_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_185", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_185_010
+			10
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_185_011", "1"
+Command: 22 - "Ev_sub_185_014"
+Command: 65 - "sub_0185"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_185", "10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_185_012"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_185_013"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_185_011", "0"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_185", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_185_010
+			20
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_185_012", "1"
+Command: 22 - "Ev_sub_185_014"
+Command: 65 - "sub_0185"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_185", "10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_185_011"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_185_013"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_185_012", "0"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_185", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_185_010
+			30
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_185_013", "1"
+Command: 22 - "Ev_sub_185_014"
+Command: 65 - "sub_0185"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_185", "10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_185_011"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_185_012"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_185_013", "0"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_185", "10"

@@ -1,0 +1,62 @@
+File: trigger_sub_0123.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub123_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_123", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_123_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_123", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub123_1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_123", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_123_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_123", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub123_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_123_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_123", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_123_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_Ev_sub_123_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_123", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub123_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub123_001", "sk/sub_123", "msg_Ev_sub_123_011_talk_100", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_123", "255"

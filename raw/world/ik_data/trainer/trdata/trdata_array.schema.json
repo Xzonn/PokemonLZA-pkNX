@@ -306,6 +306,26 @@
           "Padding": 0
         },
         {
+          "Name": "isOybn",
+          "Type": {
+            "BaseType": 2,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          },
+          "Id": 16,
+          "Offset": 36,
+          "DefaultInteger": 0,
+          "DefaultReal": 0,
+          "Deprecated": false,
+          "Required": false,
+          "Key": false,
+          "Optional": false,
+          "Padding": 0
+        },
+        {
           "Name": "item",
           "Type": {
             "BaseType": 7,
@@ -1701,6 +1721,26 @@
           },
           "Id": 14,
           "Offset": 32,
+          "DefaultInteger": 0,
+          "DefaultReal": 0,
+          "Deprecated": false,
+          "Required": false,
+          "Key": false,
+          "Optional": false,
+          "Padding": 0
+        },
+        {
+          "Name": "isOybn",
+          "Type": {
+            "BaseType": 2,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          },
+          "Id": 44,
+          "Offset": 92,
           "DefaultInteger": 0,
           "DefaultReal": 0,
           "Deprecated": false,
@@ -4930,6 +4970,54 @@
           }
         },
         {
+          "Name": "ITEMID_AKUAKASETTO",
+          "Value": 116,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_INAZUMAKASETTO",
+          "Value": 117,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_BUREIZUKASETTO",
+          "Value": 118,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_HURIIZUKASETTO",
+          "Value": 119,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
           "Name": "ITEMID_KURABONOMI",
           "Value": 149,
           "UnionType": {
@@ -5854,8 +5942,44 @@
           }
         },
         {
+          "Name": "ITEMID_APPUGUREEDO",
+          "Value": 252,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
           "Name": "ITEMID_KAIGARANOSUZU",
           "Value": 253,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_HUTOIHONE",
+          "Value": 258,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_NAGANEGI",
+          "Value": 259,
           "UnionType": {
             "BaseType": 0,
             "Element": 0,
@@ -6192,6 +6316,18 @@
         {
           "Name": "ITEMID_KODAWARIMEGANE",
           "Value": 297,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_AYASIIPATTI",
+          "Value": 324,
           "UnionType": {
             "BaseType": 0,
             "Element": 0,
@@ -7392,6 +7528,42 @@
         {
           "Name": "ITEMID_KONPEBOORU",
           "Value": 499,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_BENIIRONOTAMA",
+          "Value": 534,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_AIIRONOTAMA",
+          "Value": 535,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_KIREINAUROKO",
+          "Value": 537,
           "UnionType": {
             "BaseType": 0,
             "Element": 0,
@@ -9010,6 +9182,18 @@
           }
         },
         {
+          "Name": "ITEMID_ROTOMUNOKATAROGU",
+          "Value": 1278,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
           "Name": "ITEMID_GARANATUBURESU",
           "Value": 1582,
           "UnionType": {
@@ -9048,6 +9232,30 @@
         {
           "Name": "ITEMID_TOKUSEIPATTI",
           "Value": 1606,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_KURONOKISEKI",
+          "Value": 1691,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_NOROINOYOROI",
+          "Value": 1861,
           "UnionType": {
             "BaseType": 0,
             "Element": 0,
@@ -9120,6 +9328,18 @@
         {
           "Name": "ITEMID_SENTOUBAFFA6",
           "Value": 1886,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_SOZAI182",
+          "Value": 2137,
           "UnionType": {
             "BaseType": 0,
             "Element": 0,
@@ -9994,6 +10214,18 @@
           }
         },
         {
+          "Name": "ITEMID_IWAINOYOROI",
+          "Value": 2344,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
           "Name": "ITEMID_YOUSEINOHANE",
           "Value": 2401,
           "UnionType": {
@@ -10522,7 +10754,7 @@
           }
         },
         {
-          "Name": "ITEMID_DAIZINAMONO14",
+          "Name": "ITEMID_BEIKINGUPAUDAA",
           "Value": 2601,
           "UnionType": {
             "BaseType": 0,
@@ -10534,7 +10766,7 @@
           }
         },
         {
-          "Name": "ITEMID_DAIZINAMONO15",
+          "Name": "ITEMID_IJIGENPAUDAA1",
           "Value": 2602,
           "UnionType": {
             "BaseType": 0,
@@ -10546,7 +10778,7 @@
           }
         },
         {
-          "Name": "ITEMID_DAIZINAMONO16",
+          "Name": "ITEMID_IJIGENPAUDAA2",
           "Value": 2603,
           "UnionType": {
             "BaseType": 0,
@@ -10558,7 +10790,7 @@
           }
         },
         {
-          "Name": "ITEMID_DAIZINAMONO17",
+          "Name": "ITEMID_IJIGENPAUDAA3",
           "Value": 2604,
           "UnionType": {
             "BaseType": 0,
@@ -10570,7 +10802,7 @@
           }
         },
         {
-          "Name": "ITEMID_DAIZINAMONO18",
+          "Name": "ITEMID_IJIGENPAUDAA4",
           "Value": 2605,
           "UnionType": {
             "BaseType": 0,
@@ -10582,7 +10814,7 @@
           }
         },
         {
-          "Name": "ITEMID_DAIZINAMONO19",
+          "Name": "ITEMID_IJIGENPAUDAA5",
           "Value": 2606,
           "UnionType": {
             "BaseType": 0,
@@ -10594,7 +10826,7 @@
           }
         },
         {
-          "Name": "ITEMID_DAIZINAMONO20",
+          "Name": "ITEMID_HOUENNOARAJIO",
           "Value": 2607,
           "UnionType": {
             "BaseType": 0,
@@ -10606,7 +10838,7 @@
           }
         },
         {
-          "Name": "ITEMID_DAIZINAMONO21",
+          "Name": "ITEMID_SUPAISUBURAKKU",
           "Value": 2608,
           "UnionType": {
             "BaseType": 0,
@@ -10618,7 +10850,7 @@
           }
         },
         {
-          "Name": "ITEMID_DAIZINAMONO22",
+          "Name": "ITEMID_ORIIBUAOIRU",
           "Value": 2609,
           "UnionType": {
             "BaseType": 0,
@@ -10630,7 +10862,7 @@
           }
         },
         {
-          "Name": "ITEMID_DAIZINAMONO23",
+          "Name": "ITEMID_PACHIPACHIKYANDII",
           "Value": 2610,
           "UnionType": {
             "BaseType": 0,
@@ -10642,7 +10874,7 @@
           }
         },
         {
-          "Name": "ITEMID_DAIZINAMONO24",
+          "Name": "ITEMID_TAISETSUNATEGAMI",
           "Value": 2611,
           "UnionType": {
             "BaseType": 0,
@@ -10654,7 +10886,7 @@
           }
         },
         {
-          "Name": "ITEMID_DAIZINAMONO25",
+          "Name": "ITEMID_OMOIDENOYUBIWA2",
           "Value": 2612,
           "UnionType": {
             "BaseType": 0,
@@ -10666,7 +10898,7 @@
           }
         },
         {
-          "Name": "ITEMID_DAIZINAMONO26",
+          "Name": "ITEMID_YOGORETASUKAAHU",
           "Value": 2613,
           "UnionType": {
             "BaseType": 0,
@@ -10920,6 +11152,606 @@
         {
           "Name": "ITEMID_AONOKANARYINUI3",
           "Value": 2634,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_RAITYUUNAITOx",
+          "Value": 2635,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_RAITYUUNAITOy",
+          "Value": 2636,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_TIRIINNAITO",
+          "Value": 2637,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_ABUSORUNAITOz",
+          "Value": 2638,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_MUKUHOOKUNAITO",
+          "Value": 2639,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_GABURIASUNAITOz",
+          "Value": 2640,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_RUKARIONAITOz",
+          "Value": 2641,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_GORUUGUNAITO",
+          "Value": 2642,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_NYAONIKUSUNAITO",
+          "Value": 2643,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_KEKENKANINAITO",
+          "Value": 2644,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_GUSOKUMUSYANAITO",
+          "Value": 2645,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_MAGIANAITO",
+          "Value": 2646,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_SUKOBUIRANAITO",
+          "Value": 2647,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_SEGUREIBUNAITO",
+          "Value": 2648,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_SHARITATSUNAITO",
+          "Value": 2649,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_KIRAHURORUNAITO",
+          "Value": 2650,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENKURABONOMI",
+          "Value": 2651,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENKAGONOMI",
+          "Value": 2652,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENMOMONNOMI",
+          "Value": 2653,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENTIIGONOMI",
+          "Value": 2654,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENNANASINOMI",
+          "Value": 2655,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENORENNOMI",
+          "Value": 2656,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENKIINOMI",
+          "Value": 2657,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENRAMUNOMI",
+          "Value": 2658,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENOBONNOMI",
+          "Value": 2659,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENZAROKUNOMI",
+          "Value": 2660,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENNEKOBUNOMI",
+          "Value": 2661,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENTAPORUNOMI",
+          "Value": 2662,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENROMENOMI",
+          "Value": 2663,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENUBUNOMI",
+          "Value": 2664,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENMATOMANOMI",
+          "Value": 2665,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENOKKANOMI",
+          "Value": 2666,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENITOKENOMI",
+          "Value": 2667,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENSOKUNONOMI",
+          "Value": 2668,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENRINDONOMI",
+          "Value": 2669,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENYATHENOMI",
+          "Value": 2670,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENYOPUNOMI",
+          "Value": 2671,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENBIAANOMI",
+          "Value": 2672,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENSYUKANOMI",
+          "Value": 2673,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENBAKOUNOMI",
+          "Value": 2674,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENUTANNOMI",
+          "Value": 2675,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENTANGANOMI",
+          "Value": 2676,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENYOROGINOMI",
+          "Value": 2677,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENKASIBUNOMI",
+          "Value": 2678,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENHABANNOMI",
+          "Value": 2679,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENNAMONOMI",
+          "Value": 2680,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENRIRIBANOMI",
+          "Value": 2681,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENHOZUNOMI",
+          "Value": 2682,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_IJIGENROZERUNOMI",
+          "Value": 2683,
+          "UnionType": {
+            "BaseType": 0,
+            "Element": 0,
+            "Index": -1,
+            "FixedLength": 0,
+            "BaseSize": 4,
+            "ElementSize": 0
+          }
+        },
+        {
+          "Name": "ITEMID_KANARIIPAN",
+          "Value": 2684,
           "UnionType": {
             "BaseType": 0,
             "Element": 0,

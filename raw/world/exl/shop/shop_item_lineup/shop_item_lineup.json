@@ -2427,6 +2427,765 @@
           ]
         }
       ]
+    },
+    {
+      "Name": "megashop_02_lineup1",
+      "Inventory": [
+        {
+          "Item": 116,
+          "DisplayIndex": 1,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "work_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "SYS_WORK_QUEST_196",
+                        "10"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 117,
+          "DisplayIndex": 2,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "work_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "SYS_WORK_QUEST_196",
+                        "10"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 118,
+          "DisplayIndex": 3,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "work_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "SYS_WORK_QUEST_196",
+                        "10"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 119,
+          "DisplayIndex": 4,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "work_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "SYS_WORK_QUEST_196",
+                        "10"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2170,
+          "DisplayIndex": 7,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2181,
+          "DisplayIndex": 17,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2182,
+          "DisplayIndex": 18,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2185,
+          "DisplayIndex": 23,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2186,
+          "DisplayIndex": 24,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2187,
+          "DisplayIndex": 34,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2188,
+          "DisplayIndex": 35,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2189,
+          "DisplayIndex": 5,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2190,
+          "DisplayIndex": 6,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2191,
+          "DisplayIndex": 8,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2192,
+          "DisplayIndex": 9,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2193,
+          "DisplayIndex": 10,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2195,
+          "DisplayIndex": 11,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2196,
+          "DisplayIndex": 12,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2197,
+          "DisplayIndex": 13,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2198,
+          "DisplayIndex": 14,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2200,
+          "DisplayIndex": 15,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2201,
+          "DisplayIndex": 16,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2202,
+          "DisplayIndex": 19,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2203,
+          "DisplayIndex": 20,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2204,
+          "DisplayIndex": 21,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2205,
+          "DisplayIndex": 22,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2208,
+          "DisplayIndex": 25,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2211,
+          "DisplayIndex": 26,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2212,
+          "DisplayIndex": 27,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2213,
+          "DisplayIndex": 28,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2214,
+          "DisplayIndex": 29,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2215,
+          "DisplayIndex": 30,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2216,
+          "DisplayIndex": 31,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2217,
+          "DisplayIndex": 32,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2218,
+          "DisplayIndex": 33,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 565,
+          "DisplayIndex": 36,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 566,
+          "DisplayIndex": 37,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 567,
+          "DisplayIndex": 38,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 568,
+          "DisplayIndex": 39,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 569,
+          "DisplayIndex": 40,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 570,
+          "DisplayIndex": 41,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

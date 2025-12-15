@@ -1,0 +1,47 @@
+File: trigger_sub_0149.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub149_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_149", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_149_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_149", "1"
+	Trigger:
+		Start:
+		Condition: 57
+		Params:
+			obj_quest_gimmick_13a
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "None", "sk/sub_149", "msg_Ev_sub_149_10_talk_02", "2"
+		Elements: 1
+			- Condition: selected_waza_condition - 2 - "WAZA_TAKOGATAME"
+	Trigger:
+		Start:
+		Condition: 76
+		Params:
+			QUEST_GIM_13A
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_149_010"
+Command: 65 - "sub_0149"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_149", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub149_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "None", "sk/sub_149", "msg_Ev_sub_149_10_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_149", "10"

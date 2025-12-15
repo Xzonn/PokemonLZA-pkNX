@@ -1,0 +1,594 @@
+File: trigger_sub_0122.bin
+	Trigger:
+		Start:
+		Condition: 95
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_d00_0000"
+		Elements: 5
+			- Condition: phase_condition - 5 - "101000"
+			- Condition: flag_condition - 2 - "flag_Ev_d00_0000"
+			- Condition: work_condition - 6 - "SYS_WORK_QUEST_122", "1"
+			- Condition: work_condition - 4 - "SYS_WORK_DLC_PHASE", "10000"
+			- Condition: is_disable_aoc - 2 - No Args
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_d00_0000
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_d00_0100", "from_pos"
+Command: 6 - "t1_i001", "1.04", "0.01", "-9.2", "0.0", "0", "0.0"
+Command: 9 - "SYS_WORK_DLC_PHASE", "100"
+Command: 9 - "SYS_WORK_QUEST_122", "20"
+Command: 22 - "Ev_d00_0110"
+Command: 116 - "True"
+		Elements: 3
+			- Condition: phase_condition - 5 - "101000"
+			- Condition: flag_condition - 2 - "flag_Ev_d00_0100"
+			- Condition: is_disable_aoc - 2 - No Args
+	Trigger:
+		Start:
+		Condition: 3
+		Params:
+			mj_t1_i001_ev1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_elevator_hotelZ", "0"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "1"
+			- Condition: is_disable_aoc - 2 - No Args
+	Trigger:
+		Start:
+		Condition: 3
+		Params:
+			mj_t1_i001_4_ev1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_elevator_hotelZ", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "1"
+			- Condition: is_disable_aoc - 2 - No Args
+	Trigger:
+		Start:
+		Condition: 3
+		Params:
+			mj_t1_1b_ev1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_elevator_hotelZ", "2"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "1"
+			- Condition: is_disable_aoc - 2 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_elevator_hotelZ
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 73 - "t1_i001", "1.04", "0.01", "-9.2", "0.0", "0", "0.0", "MJ_T1_I001_EV1_OPEN", "MJ_T1_I001_EV1_CLOSE"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "1"
+			- Condition: is_disable_aoc - 2 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_elevator_hotelZ
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 73 - "t1_i001_4", "-12.2", "0.13", "7.4", "0.0", "180", "0.0", "MJ_T1_I001_4_EV1_OPEN", "MJ_T1_I001_4_EV1_CLOSE"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "1"
+			- Condition: is_disable_aoc - 2 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_elevator_hotelZ
+			2
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_d00_0000", "TRUE"
+Command: 9 - "SYS_WORK_DLC_PHASE", "100"
+Command: 73 - "t1", "-654.426", "24.712", "-864.576", "0.0", "0", "0.0", "EV_D00_0100_OPEN", "EV_D00_0100_CLOSE"
+Command: 22 - "Ev_d00_0100"
+Command: 6 - "t1_i001", "1.04", "0.01", "-9.2", "0.0", "0", "0.0"
+Command: 22 - "Ev_d00_0110"
+Command: 116 - "True"
+Command: 61 - "0.34", "0.01", "-3.17", "0.90"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "1"
+			- Condition: is_disable_aoc - 2 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_A03_z01_04_0016
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_d00_1000"
+Command: 23 - "btl_Ev_d00_1010_01_kusa"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "20"
+			- Condition: work_condition - 4 - "SYS_WORK_M10_RewardBattle_Count", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "0"
+			- Condition: za_battlezone_activated - 2 - "a0301_b01"
+		(Triggers: 1)
+			- Command: 22 - "Ev_d00_1000"
+Command: 23 - "btl_Ev_d00_1010_01_hono"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "20"
+			- Condition: work_condition - 4 - "SYS_WORK_M10_RewardBattle_Count", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "1"
+			- Condition: za_battlezone_activated - 2 - "a0301_b01"
+		(Triggers: 1)
+			- Command: 22 - "Ev_d00_1000"
+Command: 23 - "btl_Ev_d00_1010_01_mizu"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "20"
+			- Condition: work_condition - 4 - "SYS_WORK_M10_RewardBattle_Count", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "2"
+			- Condition: za_battlezone_activated - 2 - "a0301_b01"
+		(Triggers: 1)
+			- Command: 22 - "Ev_d00_1000"
+Command: 23 - "btl_Ev_d00_1010_02_kusa"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "0"
+			- Condition: za_battlezone_activated - 2 - "a0301_b01"
+		(Triggers: 1)
+			- Command: 22 - "Ev_d00_1000"
+Command: 23 - "btl_Ev_d00_1010_02_hono"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "1"
+			- Condition: za_battlezone_activated - 2 - "a0301_b01"
+		(Triggers: 1)
+			- Command: 22 - "Ev_d00_1000"
+Command: 23 - "btl_Ev_d00_1010_02_mizu"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "2"
+			- Condition: za_battlezone_activated - 2 - "a0301_b01"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_d00_1100
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_d00_1100"
+Command: 16 - No Args
+Command: 107 - No Args
+Command: 13 - "True"
+Command: 61 - "1.39", "0.02", "-1.77", "-152.84"
+Command: 87 - "3.644", "0.564"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "30"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ansha_apron
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_d00_1100"
+Command: 16 - No Args
+Command: 107 - No Args
+Command: 13 - "True"
+Command: 61 - "1.39", "0.02", "-1.77", "-152.84"
+Command: 87 - "3.644", "0.564"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "30"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ansha_apron
+		Activators:
+		(Triggers: 1)
+			- Command: 25 - "ITEMID_MOMONNOMI", "10"
+Command: 25 - "ITEMID_ORENNOMI", "10"
+Command: 22 - "Ev_d00_1200"
+Command: 22 - "Ev_sys_donut_make"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "40"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_donut_make
+			10
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_d00_1200", "TRUE"
+Command: 22 - "Ev_d00_1210"
+Command: 13 - "True"
+Command: 61 - "0.5", "0.03", "5.23", "0.42"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "40"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_d00_2000
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_d00_2000"
+Command: 30 - "10"
+Command: 8 - "flag_d00_2000_is_night", "TRUE"
+Command: 51 - "sunny"
+Command: 22 - "Ev_d00_2010"
+Command: 8 - "flag_dlcphase_0_dim", "TRUE"
+Command: 6 - "t4_01_chapter0", "-44.62", "24.54", "19.59", "0", "144.02", "0"
+Command: 22 - "Ev_d00_2020"
+Command: 61 - "-50.98", "0.02", "7.25", "163.89"
+Command: 16 - No Args
+Command: 107 - No Args
+Command: 31 - "sa_main_hud", "msg_sa_main_002100_hud_00", "TRUE", "chara_003_main_n"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "50"
+			- Condition: time_night_condition - 1 - No Args
+		(Triggers: 1)
+			- Command: 22 - "Ev_d00_2000"
+Command: 30 - "10"
+Command: 51 - "sunny"
+Command: 22 - "Ev_d00_2010"
+Command: 8 - "flag_dlcphase_0_dim", "TRUE"
+Command: 6 - "t4_01_chapter0", "-44.62", "24.54", "19.59", "0", "144.02", "0"
+Command: 22 - "Ev_d00_2020"
+Command: 61 - "-50.98", "0.02", "7.25", "163.89"
+Command: 16 - No Args
+Command: 107 - No Args
+Command: 31 - "sa_main_hud", "msg_sa_main_002100_hud_00", "TRUE", "chara_003_main_n"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "50"
+			- Condition: time_noon_condition - 1 - No Args
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_d00_2100
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_d00_2100"
+Command: 16 - No Args
+Command: 107 - No Args
+Command: 53 - "btl_Ev_d00_2100"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "60"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_Ev_d00_deurotalk_01_01
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_deuro_Talk_02", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "60"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_Ev_d00_deurotalk_01_02
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_deuro_Talk_02", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "60"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_Ev_d00_deurotalk_02_01
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_deuro_Talk_03", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "60"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_Ev_d00_deurotalk_03_01
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_deuro_Talk_04", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "60"
+	Trigger:
+		Start:
+		Condition: 38
+		Params:
+			pos_Ev_d00_deurotalk_01_01
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_deuro_Talk_02", "FALSE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "60"
+	Trigger:
+		Start:
+		Condition: 38
+		Params:
+			pos_Ev_d00_deurotalk_01_02
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_deuro_Talk_02", "FALSE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "60"
+	Trigger:
+		Start:
+		Condition: 38
+		Params:
+			pos_Ev_d00_deurotalk_02_01
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_deuro_Talk_03", "FALSE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "60"
+	Trigger:
+		Start:
+		Condition: 38
+		Params:
+			pos_Ev_d00_deurotalk_03_01
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_deuro_Talk_04", "FALSE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "60"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_d00_2200
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_d00_2200"
+Command: 64 - No Args
+Command: 65 - "sub_0122"
+Command: 8 - "flag_dlcphase_0_dim", "False"
+Command: 6 - "t1", "-638.31", "-4.19", "-520.73", "0", "162.16", "0"
+Command: 51 - "Sunny"
+Command: 22 - "Ev_d00_2300"
+Command: 27 - "ZAROYALE_END", "RoyaleEndResult"
+Command: 52 - "True"
+Command: 6 - "t1_i001", "1.04", "0.01", "-9.2", "0.0", "0", "0.0"
+Command: 22 - "Ev_d01_0010"
+Command: 9 - "SYS_WORK_QUEST_250", "10"
+Command: 61 - "7.91", "0.33", "3.02", "-58.83"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "70"
+			- Condition: flag_condition - 1 - "flag_d00_2000_is_night"
+		(Triggers: 1)
+			- Command: 22 - "Ev_d00_2200"
+Command: 8 - "flag_dlcphase_0_dim", "False"
+Command: 65 - "sub_0122"
+Command: 6 - "t1", "-638.31", "-4.19", "-520.73", "0", "162.16", "0"
+Command: 51 - "Sunny"
+Command: 22 - "Ev_d00_2300"
+Command: 52 - "True"
+Command: 6 - "t1_i001", "1.04", "0.01", "-9.2", "0.0", "0", "0.0"
+Command: 22 - "Ev_d01_0010"
+Command: 9 - "SYS_WORK_QUEST_250", "10"
+Command: 61 - "7.91", "0.33", "3.02", "-58.83"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "70"
+			- Condition: flag_condition - 2 - "flag_d00_2000_is_night"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_f
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_f", "sk/main_d_00", "msg_Ev_d00_0110_wait_01", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_DLC_PHASE", "1000", "1100"
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_f", "sk/main_d_00", "msg_Ev_d00_1100_wait_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_DLC_PHASE", "1200"
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_f", "sk/main_d_00", "msg_Ev_d00_1200_wait_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_DLC_PHASE", "2000"
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_f", "sk/main_d_00", "msg_Ev_d00_2110_wait_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_DLC_PHASE", "2200"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_f_DLC
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_f_DLC", "sk/main_d_00", "msg_Ev_d00_2020_talk_14", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_DLC_PHASE", "2100"
+			- Condition: flag_condition - 1 - "flag_deuro_Talk_02"
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_f_DLC", "sk/main_d_00", "msg_Ev_d00_2020_talk_15", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_DLC_PHASE", "2100"
+			- Condition: flag_condition - 1 - "flag_deuro_Talk_03"
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_f_DLC", "sk/main_d_00", "msg_Ev_d00_2020_talk_16", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_DLC_PHASE", "2100"
+			- Condition: flag_condition - 1 - "flag_deuro_Talk_04"
+		(Triggers: 1)
+			- Command: 8 - "flag_deuro_Talk_01", "FALSE"
+Command: 3 - "npc_main_friend_f_DLC", "sk/main_d_00", "msg_Ev_d00_2020_talk_12", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_DLC_PHASE", "2100"
+			- Condition: flag_condition - 1 - "flag_deuro_Talk_01"
+		(Triggers: 1)
+			- Command: 8 - "flag_deuro_Talk_01", "TRUE"
+Command: 3 - "npc_main_friend_f_DLC", "sk/main_d_00", "msg_Ev_d00_2020_talk_13", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_DLC_PHASE", "2100"
+			- Condition: flag_condition - 2 - "flag_deuro_Talk_01"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_m", "sk/main_d_00", "msg_Ev_d00_0110_wait_02", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_DLC_PHASE", "1000", "1100"
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_m", "sk/main_d_00", "msg_Ev_d00_1100_wait_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_DLC_PHASE", "1200"
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_m", "sk/main_d_00", "msg_Ev_d00_1200_wait_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_DLC_PHASE", "2000"
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_m", "sk/main_d_00", "msg_Ev_d00_2110_wait_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_DLC_PHASE", "2200"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_rival_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_rival_m", "sk/main_d_00", "msg_Ev_d00_2110_wait_03", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_DLC_PHASE", "2200"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ansha
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_ansha", "sk/main_d_00", "msg_Ev_d00_0110_wait_03", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_DLC_PHASE", "1000"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_pokemon_fupa
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "d_npc_pokemon_fupa", "sk/main_d_00", "msg_Ev_d00_0110_wait_04", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_DLC_PHASE", "1000"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_floette
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_floette", "sk/main_d_00", "msg_Ev_d00_0110_wait_05", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "20"
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_floette", "sk/main_d_00", "msg_Ev_d00_0110_wait_05", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_122", "30", "40"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_A03_z01_04_0016
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_A03_z01_04_0016", "sk/main_d_00", "msg_Ev_d00_1000_talk_15", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "20"
+			- Condition: za_battlezone_activated - 1 - "a0301_b01"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_Ev_d00_hud01
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_d00_hudMessage_01", "TRUE"
+Command: 31 - "sa_main_hud", "msg_sa_main_002100_hud_01", "TRUE", "chara_003_main_n"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "60"
+			- Condition: flag_condition - 2 - "flag_Ev_d00_hudMessage_01"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_Ev_d00_hud02
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_d00_hudMessage_02", "TRUE"
+Command: 33 - "sa_main_hud", "msg_sa_main_002100_hud_02_m", "TRUE", "chara_002_main_f_n"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "60"
+			- Condition: flag_condition - 2 - "flag_Ev_d00_hudMessage_02"
+			- Condition: player_sex_condition - 1 - "0"
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_d00_hudMessage_02", "TRUE"
+Command: 33 - "sa_main_hud", "msg_sa_main_002100_hud_02_f", "TRUE", "chara_002_main_m_n"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "60"
+			- Condition: flag_condition - 2 - "flag_Ev_d00_hudMessage_02"
+			- Condition: player_sex_condition - 1 - "1"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_Ev_d00_hud03
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_d00_hudMessage_03", "TRUE"
+Command: 33 - "sa_main_hud", "msg_sa_main_002100_hud_03", "TRUE", "chara_004_main_n"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "60"
+			- Condition: flag_condition - 2 - "flag_Ev_d00_hudMessage_03"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_Ev_d00_hud04
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_d00_hudMessage_04", "TRUE"
+Command: 31 - "sa_main_hud", "msg_sa_main_002100_hud_04", "TRUE", "chara_003_main_n"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "60"
+			- Condition: flag_condition - 2 - "flag_Ev_d00_hudMessage_04"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_Ev_d00_hud05
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_d00_hudMessage_05", "TRUE"
+Command: 33 - "sa_main_hud", "msg_sa_main_002100_hud_05", "TRUE", "chara_004_main_n"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "60"
+			- Condition: flag_condition - 2 - "flag_Ev_d00_hudMessage_05"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_Ev_d00_hud06
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_d00_hudMessage_06", "TRUE"
+Command: 31 - "sa_main_hud", "msg_sa_main_002100_hud_06", "TRUE", "chara_003_main_n"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_122", "60"
+			- Condition: flag_condition - 2 - "flag_Ev_d00_hudMessage_06"

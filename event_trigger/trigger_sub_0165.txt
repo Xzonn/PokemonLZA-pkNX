@@ -1,0 +1,107 @@
+File: trigger_sub_0165.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_nu_boss_m
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_165", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_165_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_165", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_nu_boss_f
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_165", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_165_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_165", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_165_001
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_Ev_sub_165_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_165", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_nu_boss_m
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_165_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_165", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_nu_boss_f
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_165_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_165", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_165_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_Ev_sub_165_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_165", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			sub165_npc_main_detective
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "sub165_npc_main_detective", "sk/sub_165", "msg_Ev_sub_165_10_talk_07", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_165", "10"
+		(Triggers: 1)
+			- Command: 3 - "sub165_npc_main_detective", "sk/sub_165", "msg_Ev_sub_165_11_wait_03", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_165", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_nu_boss_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "d_npc_main_nu_boss_m", "sk/sub_165", "msg_Ev_sub_165_11_wait_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_165", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_nu_boss_f
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "d_npc_main_nu_boss_f", "sk/sub_165", "msg_Ev_sub_165_11_wait_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_165", "255"

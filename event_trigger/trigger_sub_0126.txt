@@ -1,0 +1,62 @@
+File: trigger_sub_0126.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub126_0001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_126", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_126_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_126", "1"
+	Trigger:
+		Start:
+		Condition: 48
+		Params:
+			t1_wild_a0402_w01_entrance_02
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_126_009"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_126", "10"
+			- Condition: time_night_condition - 1 - No Args
+			- Condition: have_pokemon_hand_total_condition - 1 - "1"
+			- Condition: is_inside_wild_zone - 2 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_126_009
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 69 - No Args
+Command: 22 - "Ev_sub_126_010"
+Command: 53 - "btl_Ev_sub_126_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_126", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub126_0001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub126_0001", "sk/sub_126", "msg_Ev_sub_126_001_talk_09", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_126", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub126_0001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub126_0001", "sk/sub_126", "msg_Ev_sub_126_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_126", "255"

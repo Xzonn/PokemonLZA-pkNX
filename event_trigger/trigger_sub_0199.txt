@@ -1,0 +1,91 @@
+File: trigger_sub_0199.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub199_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_199", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_199_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_199", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub199_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_199_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_199", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_199_010
+			10
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_199_010", "TRUE"
+Command: 8 - "flag_Ev_sub_199_Phase20_end", "TRUE"
+Command: 9 - "SYS_WORK_QUEST_199", "255"
+Command: 26 - "ITEMID_MEGAKAKERA", "999"
+Command: 25 - "ITEMID_MAGIANAITO", "1"
+Command: 10 - "sub_addpoke_magiana", "npc_sub199_001", "981300", "NONE", "MAPNAME_QUASAR"
+Command: 65 - "sub_0199"
+Command: 13 - No Args
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_199", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_199_010
+			20
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_199_010", "TRUE"
+Command: 8 - "flag_Ev_sub_199_boxfull", "TRUE"
+Command: 26 - "ITEMID_MEGAKAKERA", "999"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_199", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub199_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_199_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_199", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_199_010
+			30
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_199_Phase20_end", "TRUE"
+Command: 25 - "ITEMID_MAGIANAITO", "1"
+Command: 10 - "sub_addpoke_magiana", "npc_sub199_001", "981300", "NONE", "MAPNAME_QUASAR"
+Command: 65 - "sub_0199"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_199", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_president
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_president", "sk/sub_199", "msg_Ev_sub_199_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_199", "255"

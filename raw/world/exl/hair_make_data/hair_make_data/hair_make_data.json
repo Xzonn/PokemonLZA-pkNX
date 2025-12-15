@@ -155,6 +155,61 @@
       "Pattern2": -1
     },
     {
+      "Value": 15,
+      "Resource": "p0_hrs1000_00_g",
+      "Type": 0,
+      "Bool03": true,
+      "Color": "#FFFFFF",
+      "Name": "dressup_item_hair_15",
+      "SortOrder": 15,
+      "Pattern1": -1,
+      "Pattern2": -1
+    },
+    {
+      "Value": 16,
+      "Resource": "p0_hrs1001_00_p",
+      "Type": 0,
+      "Bool03": true,
+      "Color": "#FFFFFF",
+      "Name": "dressup_item_hair_16",
+      "SortOrder": 16,
+      "Pattern1": -1,
+      "Pattern2": -1
+    },
+    {
+      "Value": 17,
+      "Resource": "p0_hrs1002_00_j",
+      "Type": 0,
+      "Bool03": true,
+      "Color": "#FFFFFF",
+      "Name": "dressup_item_hair_17",
+      "SortOrder": 17,
+      "Pattern1": -1,
+      "Pattern2": -1
+    },
+    {
+      "Value": 18,
+      "Resource": "p0_hrs1003_00_c",
+      "Type": 0,
+      "Bool03": true,
+      "Color": "#FFFFFF",
+      "Name": "dressup_item_hair_18",
+      "SortOrder": 18,
+      "Pattern1": -1,
+      "Pattern2": -1
+    },
+    {
+      "Value": 19,
+      "Resource": "p0_hrs1004_00_n",
+      "Type": 0,
+      "Bool03": true,
+      "Color": "#FFFFFF",
+      "Name": "dressup_item_hair_19",
+      "SortOrder": 19,
+      "Pattern1": -1,
+      "Pattern2": -1
+    },
+    {
       "Value": 101,
       "Resource": "default",
       "Type": 2,

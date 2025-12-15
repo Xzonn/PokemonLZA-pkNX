@@ -1,0 +1,563 @@
+File: trigger_sub_0156.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_A05_z02_06_0003
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_A05_z02_06_0003
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "10"
+		(Triggers: 1)
+			- Command: 3 - "npc_A05_z02_06_0003", "sk/sub_156", "msg_Ev_sub_156_10_talk_07", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_156", "20", "40"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_156_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_156_010", "TRUE"
+Command: 95 - No Args
+Command: 8 - "flag_zaroyale_disable", "TRUE"
+Command: 8 - "FLAG_REPORT_ENABLE", "FALSE"
+Command: 61 - "-877.67", "12.01", "-376.35", "94.19"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "10"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest156_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_020"
+Command: 61 - "-824.4", "12.01", "-333.48", "23.03"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "20"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest156_02
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_030"
+Command: 61 - "-833.62", "3.01", "-244.58", "-68.99"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "30"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest156_03
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_040"
+Command: 61 - "-879.65", "6.01", "-324.88", "-98.78"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "40"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest156_04
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_050"
+Command: 65 - "sub_0156"
+Command: 29 - No Args
+Command: 8 - "flag_zaroyale_disable", "FALSE"
+Command: 8 - "FLAG_REPORT_ENABLE", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_A05_z02_06_0003
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_050"
+Command: 65 - "sub_0156"
+Command: 29 - No Args
+Command: 8 - "flag_zaroyale_disable", "FALSE"
+Command: 8 - "FLAG_REPORT_ENABLE", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub156_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub156_001", "sk/sub_156", "msg_Ev_sub_156_255_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_A05_z02_06_0003
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_A05_z02_06_0003", "sk/sub_156", "msg_Ev_sub_156_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_A05_z01_06_0018_2
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_A05_z01_06_0018_2", "sk/sub_156", "msg_Ev_sub_156_40_wait_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_A05_z01_06_0019_2
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_A05_z01_06_0019_2", "sk/sub_156", "msg_Ev_sub_156_40_wait_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_A05_z01_06_0020_2
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_A05_z01_06_0020_2", "sk/sub_156", "msg_Ev_sub_156_40_wait_03", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub156_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub156_001", "sk/sub_156", "msg_Ev_sub_156_20_wait_01", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_156", "20", "50"
+	Trigger:
+		Start:
+		Condition: 61
+		Params:
+			npc_pokemon_sub156_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_lost"
+Command: 6 - "t1", "-877.67", "12.01", "-376.35", "0", "94.19"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "10"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_lost"
+Command: 6 - "t1", "-877.67", "12.01", "-376.35", "0", "94.19"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "20"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_lost"
+Command: 6 - "t1", "-824.4", "12.01", "-333.48", "0", "23.03"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "30"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_lost"
+Command: 6 - "t1", "-833.62", "3.01", "-244.58", "0", "-68.99"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "40"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_lost"
+Command: 6 - "t1", "-879.65", "6.01", "-324.88", "0", "-98.78"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"
+	Trigger:
+		Start:
+		Condition: 48
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "20"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "30"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "40"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"
+	Trigger:
+		Start:
+		Condition: 55
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "20"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "30"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "40"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"
+	Trigger:
+		Start:
+		Condition: 47
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "20"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "30"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "40"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest156_stop_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "20"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "30"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "40"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest156_stop_02
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "20"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "30"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "40"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest156_stop_03
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "20"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "30"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "40"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest156_stop_04
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "20"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "30"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "40"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest156_stop_05
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "20"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "30"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "40"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest156_stop_06
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "20"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "30"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "40"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest156_stop_07
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "20"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "30"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "40"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest156_stop_09
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "20"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "30"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "40"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest156_stop_10
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "20"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "30"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "40"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest156_return_stop_11
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "20"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "30"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "40"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest156_return_stop_12
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "20"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "30"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "40"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest156_return_stop_13
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "20"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "30"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "40"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest156_wall_05
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "20"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "30"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "40"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"
+	Trigger:
+		Start:
+		Condition: 91
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "20"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "30"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "40"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_156_Stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_156", "50"

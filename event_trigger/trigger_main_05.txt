@@ -854,9 +854,10 @@ Command: 61 - "-266.65", "0.13", "-875.32", "62.21"
 		Activators:
 		(Triggers: 1)
 			- Command: 3 - "npc_main_detective", "main_05_01", "msg_Ev_m05_2010_talk_16", "1"
-		Elements: 2
+		Elements: 3
 			- Condition: phase_condition - 1 - "52010"
 			- Condition: selected_waza_condition - 2 - "WAZA_REITOUBIIMU", "WAZA_HUBUKI", "WAZA_HURIIZUDORAI"
+			- Condition: selected_waza_condition - 2 - "WAZA_ZETTAIREIDO"
 	Trigger:
 		Start:
 		Condition: 1

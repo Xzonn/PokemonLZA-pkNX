@@ -1,0 +1,144 @@
+File: trigger_sub_0152.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub152_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_152", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_152_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_152", "1"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub152_001", "sk/sub_152", "msg_Ev_sub_152_20_talk_03", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_152", "20", "30"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub152_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_152", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_152_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_152", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub152_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_152_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_152", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_152_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_152_010", "TRUE"
+Command: 95 - No Args
+Command: 8 - "flag_zaroyale_disable", "TRUE"
+Command: 8 - "FLAG_REPORT_ENABLE", "FALSE"
+Command: 61 - "-624.88", "0.01", "-549.84", "-106.13"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_152", "10"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest152_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_152_020"
+Command: 53 - "btl_Ev_sub_152_020"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_152", "20"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest152_03
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_152_020"
+Command: 53 - "btl_Ev_sub_152_020"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_152", "20"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest152_02
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_152_030"
+Command: 29 - No Args
+Command: 8 - "flag_zaroyale_disable", "FALSE"
+Command: 8 - "FLAG_REPORT_ENABLE", "TRUE"
+Command: 65 - "sub_0152"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_152", "30"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub152_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub152_001", "sk/sub_152", "msg_Ev_sub_152_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_152", "255"
+	Trigger:
+		Start:
+		Condition: 61
+		Params:
+			npc_pokemon_sub152_001
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_152_010", "FALSE"
+Command: 22 - "Ev_sub_152_lost"
+Command: 29 - No Args
+Command: 8 - "FLAG_REPORT_ENABLE", "TRUE"
+Command: 8 - "flag_zaroyale_disable", "FALSE"
+Command: 9 - "SYS_WORK_QUEST_152", "10"
+Command: 6 - "t1", "-625.72", "0.01", "-549.50", "0", "163.37"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_152", "20"
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_152_010", "FALSE"
+Command: 8 - "flag_Ev_sub_152_020", "FALSE"
+Command: 8 - "flag_Ev_sub_152_021", "FALSE"
+Command: 8 - "flag_Ev_sub_152_Battle_lose", "FALSE"
+Command: 22 - "Ev_sub_152_lost"
+Command: 29 - No Args
+Command: 8 - "FLAG_REPORT_ENABLE", "TRUE"
+Command: 9 - "SYS_WORK_QUEST_152", "10"
+Command: 8 - "flag_zaroyale_disable", "FALSE"
+Command: 6 - "t1", "-625.72", "0.01", "-549.50", "0", "163.37"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_152", "30"
+	Trigger:
+		Start:
+		Condition: 91
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "none", "sk/sub_152", "msg_Ev_sub_152_lost_talk_03", "4"
+		Elements: 2
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_152", "20", "30"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_152_Battle_lose"

@@ -1,0 +1,482 @@
+File: trigger_sub_0124.bin
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest124_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+Command: 61 - "2.88", "0.16", "22.87", "4.60"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_124_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001
+			101
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001
+			102
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_002"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001
+			103
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_003"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001
+			104
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_004"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001
+			105
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_005"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001
+			106
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_006"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001
+			107
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_007"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001
+			108
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_008"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001
+			109
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_009"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001
+			110
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001
+			111
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_011"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001
+			112
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_012"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001
+			113
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_013"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001
+			114
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_014"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001
+			115
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_015"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001
+			116
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_016"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 61 - "2.88", "0.16", "22.87", "4.60"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub124_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_124_001_after"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub124_002
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_124_001_after"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub124_1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_124_001_after"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub124_2
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_124_001_after"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001_after
+			101
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001_after
+			102
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_002"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001_after
+			103
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_003"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001_after
+			104
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_004"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001_after
+			105
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_005"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001_after
+			106
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_006"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001_after
+			107
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_007"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001_after
+			108
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_008"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001_after
+			109
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_009"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001_after
+			110
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001_after
+			111
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_011"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001_after
+			112
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_012"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001_after
+			113
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_013"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001_after
+			114
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_014"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001_after
+			115
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_015"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001_after
+			116
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_124_016"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_124_001_after
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 61 - "4.72", "0.16", "28.91", "-11.79"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "10"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest124_02
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_124_010"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "255"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_124_010"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub124_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub124_001", "sk/sub_124", "msg_Ev_sub_124_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub124_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub124_002", "sk/sub_124", "msg_Ev_sub_124_255_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub124_1
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub124_1", "sk/sub_124", "msg_Ev_sub_124_255_talk_03", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub124_2
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub124_2", "sk/sub_124", "msg_Ev_sub_124_255_talk_04", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_124", "255"

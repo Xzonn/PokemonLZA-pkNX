@@ -1,0 +1,39 @@
+File: trigger_sub_0201.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_researcher
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_201", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_201_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_201", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_researcher
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_201_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_201", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_201_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 6 - "t4_ev001", "0", "0", "0", "0", "0", "0"
+Command: 22 - "Ev_sub_201_011"
+Command: 53 - "btl_Ev_sub_201_011"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_201", "10"

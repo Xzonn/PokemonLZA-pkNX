@@ -1,0 +1,105 @@
+File: trigger_sub_0127.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub127_0001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_127", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_127_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_127", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub127_0002
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_127", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_127_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_127", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub127_1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_127", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_127_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_127", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub127_0001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_127_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_127", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_127_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_127_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_127", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub127_0001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub127_0001", "sk/sub_127", "msg_Ev_sub_127_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_127", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub127_0002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub127_0002", "sk/sub_127", "msg_Ev_sub_127_010_wait_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_127", "10"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub127_0002", "sk/sub_127", "msg_Ev_sub_127_255_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_127", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub127_1
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub127_1", "sk/sub_127", "msg_Ev_sub_127_255_talk_03", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_127", "10"
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub127_1", "sk/sub_127", "msg_Ev_sub_127_255_talk_03", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_127", "255"

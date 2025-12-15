@@ -1,0 +1,525 @@
+File: trigger_sub_0131.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub131_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_131_001"
+		Elements: 2
+			- Condition: work_condition - 5 - "SYS_WORK_QUEST_22", "255"
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub131_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_131_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_131_010
+			10
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_010", "TRUE"
+Command: 6 - "t1_i004b_subq", "13.52", "0.53", "-2.35", "0", "4.10"
+Command: 22 - "Ev_sub_131_011"
+Command: 61 - "13.48", "-1.00", "-22.09", "0.00"
+Command: 16 - No Args
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "10"
+	Trigger:
+		Start:
+		Condition: 41
+		Params:
+			QUEST_GIM_11A
+			WazaHabaneroFes
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_1", "TRUE"
+Command: 22 - "Ev_sub_131_020_1", "1"
+Command: 61 - "13.9", "-1.00", "-24.57", "175.93"
+Command: 22 - "Ev_sub_131_021"
+Command: 65 - "sub_0131"
+Command: 6 - "t1", "-311.34", "0.01", "-225.48", "0", "125.73"
+Command: 46 - "EV_CMN_AREA_TRANSITION_OFF"
+		Elements: 13
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_2"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_3"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_4"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_5"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_6"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_7"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_8"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_9"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_11"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_12"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_13"
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_1", "TRUE"
+Command: 22 - "Ev_sub_131_020_1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+	Trigger:
+		Start:
+		Condition: 41
+		Params:
+			QUEST_GIM_11B
+			WazaHabaneroFes
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_2", "TRUE"
+Command: 22 - "Ev_sub_131_020_2", "1"
+Command: 61 - "13.9", "-1.00", "-24.57", "175.93"
+Command: 22 - "Ev_sub_131_021"
+Command: 65 - "sub_0131"
+Command: 6 - "t1", "-311.34", "0.01", "-225.48", "0", "125.73"
+Command: 46 - "EV_CMN_AREA_TRANSITION_OFF"
+		Elements: 13
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_1"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_3"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_4"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_5"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_6"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_7"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_8"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_9"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_11"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_12"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_13"
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_2", "TRUE"
+Command: 22 - "Ev_sub_131_020_2"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+	Trigger:
+		Start:
+		Condition: 41
+		Params:
+			QUEST_GIM_11C
+			WazaHabaneroFes
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_3", "TRUE"
+Command: 22 - "Ev_sub_131_020_3", "1"
+Command: 61 - "13.9", "-1.00", "-24.57", "175.93"
+Command: 22 - "Ev_sub_131_021"
+Command: 65 - "sub_0131"
+Command: 6 - "t1", "-311.34", "0.01", "-225.48", "0", "125.73"
+Command: 46 - "EV_CMN_AREA_TRANSITION_OFF"
+		Elements: 13
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_1"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_2"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_4"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_5"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_6"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_7"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_8"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_9"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_11"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_12"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_13"
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_3", "TRUE"
+Command: 22 - "Ev_sub_131_020_3"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+	Trigger:
+		Start:
+		Condition: 41
+		Params:
+			QUEST_GIM_11D
+			WazaHabaneroFes
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_4", "TRUE"
+Command: 22 - "Ev_sub_131_020_4", "1"
+Command: 61 - "13.9", "-1.00", "-24.57", "175.93"
+Command: 22 - "Ev_sub_131_021"
+Command: 65 - "sub_0131"
+Command: 6 - "t1", "-311.34", "0.01", "-225.48", "0", "125.73"
+Command: 46 - "EV_CMN_AREA_TRANSITION_OFF"
+		Elements: 13
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_1"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_2"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_3"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_5"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_6"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_7"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_8"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_9"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_11"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_12"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_13"
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_4", "TRUE"
+Command: 22 - "Ev_sub_131_020_4"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+	Trigger:
+		Start:
+		Condition: 41
+		Params:
+			QUEST_GIM_11E
+			WazaHabaneroFes
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_5", "TRUE"
+Command: 22 - "Ev_sub_131_020_5", "1"
+Command: 61 - "13.9", "-1.00", "-24.57", "175.93"
+Command: 22 - "Ev_sub_131_021"
+Command: 65 - "sub_0131"
+Command: 6 - "t1", "-311.34", "0.01", "-225.48", "0", "125.73"
+Command: 46 - "EV_CMN_AREA_TRANSITION_OFF"
+		Elements: 13
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_1"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_2"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_3"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_4"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_6"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_7"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_8"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_9"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_11"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_12"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_13"
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_5", "TRUE"
+Command: 22 - "Ev_sub_131_020_5"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+	Trigger:
+		Start:
+		Condition: 41
+		Params:
+			QUEST_GIM_11F
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_6", "TRUE"
+Command: 22 - "Ev_sub_131_020_6", "1"
+Command: 61 - "13.9", "-1.00", "-24.57", "175.93"
+Command: 22 - "Ev_sub_131_021"
+Command: 65 - "sub_0131"
+Command: 6 - "t1", "-311.34", "0.01", "-225.48", "0", "125.73"
+Command: 46 - "EV_CMN_AREA_TRANSITION_OFF"
+		Elements: 13
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_1"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_2"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_3"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_4"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_5"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_7"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_8"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_9"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_11"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_12"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_13"
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_6", "TRUE"
+Command: 22 - "Ev_sub_131_020_6"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+	Trigger:
+		Start:
+		Condition: 41
+		Params:
+			QUEST_GIM_11G
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_7", "TRUE"
+Command: 22 - "Ev_sub_131_020_7", "1"
+Command: 61 - "13.9", "-1.00", "-24.57", "175.93"
+Command: 22 - "Ev_sub_131_021"
+Command: 65 - "sub_0131"
+Command: 6 - "t1", "-311.34", "0.01", "-225.48", "0", "125.73"
+Command: 46 - "EV_CMN_AREA_TRANSITION_OFF"
+		Elements: 13
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_1"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_2"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_3"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_4"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_5"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_6"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_8"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_9"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_11"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_12"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_13"
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_7", "TRUE"
+Command: 22 - "Ev_sub_131_020_7"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+	Trigger:
+		Start:
+		Condition: 41
+		Params:
+			QUEST_GIM_11H
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_8", "TRUE"
+Command: 22 - "Ev_sub_131_020_8", "1"
+Command: 61 - "13.9", "-1.00", "-24.57", "175.93"
+Command: 22 - "Ev_sub_131_021"
+Command: 65 - "sub_0131"
+Command: 6 - "t1", "-311.34", "0.01", "-225.48", "0", "125.73"
+Command: 46 - "EV_CMN_AREA_TRANSITION_OFF"
+		Elements: 13
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_1"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_2"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_3"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_4"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_5"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_6"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_7"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_9"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_11"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_12"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_13"
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_8", "TRUE"
+Command: 22 - "Ev_sub_131_020_8"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+	Trigger:
+		Start:
+		Condition: 41
+		Params:
+			QUEST_GIM_11I
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_9", "TRUE"
+Command: 22 - "Ev_sub_131_020_9", "1"
+Command: 61 - "13.9", "-1.00", "-24.57", "175.93"
+Command: 22 - "Ev_sub_131_021"
+Command: 65 - "sub_0131"
+Command: 6 - "t1", "-311.34", "0.01", "-225.48", "0", "125.73"
+Command: 46 - "EV_CMN_AREA_TRANSITION_OFF"
+		Elements: 13
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_1"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_2"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_3"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_4"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_5"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_6"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_7"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_8"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_11"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_12"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_13"
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_9", "TRUE"
+Command: 22 - "Ev_sub_131_020_9"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+	Trigger:
+		Start:
+		Condition: 41
+		Params:
+			QUEST_GIM_11J
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_10", "TRUE"
+Command: 22 - "Ev_sub_131_020_10", "1"
+Command: 61 - "13.9", "-1.00", "-24.57", "175.93"
+Command: 22 - "Ev_sub_131_021"
+Command: 65 - "sub_0131"
+Command: 6 - "t1", "-311.34", "0.01", "-225.48", "0", "125.73"
+Command: 46 - "EV_CMN_AREA_TRANSITION_OFF"
+		Elements: 13
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_1"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_2"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_3"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_4"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_5"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_6"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_7"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_8"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_9"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_11"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_12"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_13"
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_10", "TRUE"
+Command: 22 - "Ev_sub_131_020_10"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+	Trigger:
+		Start:
+		Condition: 41
+		Params:
+			QUEST_GIM_11K
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_11", "TRUE"
+Command: 22 - "Ev_sub_131_020_11", "1"
+Command: 61 - "13.9", "-1.00", "-24.57", "175.93"
+Command: 22 - "Ev_sub_131_021"
+Command: 65 - "sub_0131"
+Command: 6 - "t1", "-311.34", "0.01", "-225.48", "0", "125.73"
+Command: 46 - "EV_CMN_AREA_TRANSITION_OFF"
+		Elements: 13
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_1"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_2"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_3"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_4"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_5"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_6"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_7"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_8"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_9"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_12"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_13"
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_11", "TRUE"
+Command: 22 - "Ev_sub_131_020_11"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+	Trigger:
+		Start:
+		Condition: 41
+		Params:
+			QUEST_GIM_11L
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_12", "TRUE"
+Command: 22 - "Ev_sub_131_020_12", "1"
+Command: 61 - "13.9", "-1.00", "-24.57", "175.93"
+Command: 22 - "Ev_sub_131_021"
+Command: 65 - "sub_0131"
+Command: 6 - "t1", "-311.34", "0.01", "-225.48", "0", "125.73"
+Command: 46 - "EV_CMN_AREA_TRANSITION_OFF"
+		Elements: 13
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_1"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_2"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_3"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_4"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_5"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_6"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_7"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_8"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_9"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_11"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_13"
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_12", "TRUE"
+Command: 22 - "Ev_sub_131_020_12"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+	Trigger:
+		Start:
+		Condition: 41
+		Params:
+			QUEST_GIM_11M
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_13", "TRUE"
+Command: 22 - "Ev_sub_131_020_13", "1"
+Command: 61 - "13.9", "-1.00", "-24.57", "175.93"
+Command: 22 - "Ev_sub_131_021"
+Command: 65 - "sub_0131"
+Command: 6 - "t1", "-311.34", "0.01", "-225.48", "0", "125.73"
+Command: 46 - "EV_CMN_AREA_TRANSITION_OFF"
+		Elements: 13
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_1"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_2"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_3"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_4"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_5"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_6"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_7"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_8"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_9"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_11"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_131_020_12"
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_131_020_13", "TRUE"
+Command: 22 - "Ev_sub_131_020_13"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub131_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_131_giveup"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_131_giveup
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 9 - "SYS_WORK_QUEST_131", "10"
+Command: 8 - "flag_Ev_sub_131_020_1", "FALSE"
+Command: 8 - "flag_Ev_sub_131_020_2", "FALSE"
+Command: 8 - "flag_Ev_sub_131_020_3", "FALSE"
+Command: 8 - "flag_Ev_sub_131_020_4", "FALSE"
+Command: 8 - "flag_Ev_sub_131_020_5", "FALSE"
+Command: 8 - "flag_Ev_sub_131_020_6", "FALSE"
+Command: 8 - "flag_Ev_sub_131_020_7", "FALSE"
+Command: 8 - "flag_Ev_sub_131_020_8", "FALSE"
+Command: 8 - "flag_Ev_sub_131_020_9", "FALSE"
+Command: 8 - "flag_Ev_sub_131_020_10", "FALSE"
+Command: 8 - "flag_Ev_sub_131_020_11", "FALSE"
+Command: 8 - "flag_Ev_sub_131_020_12", "FALSE"
+Command: 8 - "flag_Ev_sub_131_020_13", "FALSE"
+Command: 8 - "flag_Ev_sub_131_010", "FALSE"
+Command: 8 - "flag_Ev_sub_131_011", "FALSE"
+Command: 6 - "t1", "-311.34", "0.01", "-225.48", "0", "125.73"
+Command: 16 - No Args
+Command: 46 - "EV_CMN_AREA_TRANSITION_OFF"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub131_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub131_001", "sk/sub_131", "msg_Ev_sub_131_021_talk_08", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_131", "255"

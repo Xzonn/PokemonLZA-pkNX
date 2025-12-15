@@ -1,0 +1,90 @@
+File: trigger_sub_0154.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub154_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_154", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_154_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_154", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_154_001
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 11 - "ITEMID_SOZAI182", "413"
+Command: 10 - "sub_addpoke_korekure", "npc_sub154_001", "115090", "trade_a_nickname_06", "MAPNAME_RougeSector1", "UNKNOWN"
+Command: 8 - "flag_Ev_sub_154_001", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_154", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub154_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_154_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_154", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_154_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_sub154_givecoin", "TRUE"
+Command: 65 - "sub_0154"
+Command: 8 - "flag_Ev_sub_154_010", "TRUE"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_154", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_154_010
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 65 - "sub_0154"
+Command: 8 - "flag_Ev_sub_154_010", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_154", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub154_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub154_001", "sk/sub_154", "msg_Ev_sub_154_255_talk_01", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_154", "255"
+			- Condition: flag_condition - 1 - "flag_sub154_givecoin"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub154_001", "sk/sub_154", "msg_Ev_sub_154_255_talk_03", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_154", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub153_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub153_001", "sk/sub_154", "msg_Ev_sub_154_255_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_154", "255"

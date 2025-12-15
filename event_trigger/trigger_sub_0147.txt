@@ -1,0 +1,38 @@
+File: trigger_sub_0147.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ga_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_147", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_147_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_147", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ga_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_147_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_147", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_147_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 151 - "t1_i011_sub147", "13.98", "0.01", "-3.40", "0", "174.12", "0"
+Command: 148 - "30", "flag_marugoshi_enable"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_147", "10"

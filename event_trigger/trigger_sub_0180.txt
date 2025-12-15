@@ -1,0 +1,85 @@
+File: trigger_sub_0180.bin
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest180_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+Command: 61 - "-607.77", "0.01", "-41.32", "-10.52"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_180", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_180_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_180", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub180_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_180_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_180", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_180_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_zaroyale_disable", "TRUE"
+Command: 95 - No Args
+Command: 8 - "flag_Ev_sub_180_010", "TRUE"
+Command: 61 - "-605.33", "15.29", "-50.13", "-8.92"
+Command: 87 - "-5.065", "0.859"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_180", "10"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest180_03
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_180_020"
+Command: 23 - "btr_Ev_sub_180_020"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_180", "20"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest180_04
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_180_030"
+Command: 23 - "btr_Ev_sub_180_030"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_180", "30"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest180_05
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_180_040"
+Command: 23 - "btr_Ev_sub_180_040"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_180", "40"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub180_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub180_001", "sk/sub_180", "msg_Ev_sub_180_stop_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_180", "20"

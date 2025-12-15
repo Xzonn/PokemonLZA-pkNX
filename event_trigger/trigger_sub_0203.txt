@@ -1,0 +1,150 @@
+File: trigger_sub_0203.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ansha_apron
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "FLAG_NEED_SPECIAL_DONUT_ZERA", "TRUE"
+Command: 22 - "Ev_sub_203_000"
+		Elements: 5
+			- Condition: work_condition - 5 - "SYS_WORK_DLC_PHASE", "80000"
+			- Condition: work_condition - 5 - "SYS_WORK_QUEST_119", "255"
+			- Condition: work_condition - 5 - "SYS_WORK_QUEST_120", "255"
+			- Condition: have_item_whole_condition - 5 - "ITEMID_PACHIPACHIKYANDII", "1"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_203_000"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ansha_apron
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_donut_make"
+		Elements: 3
+			- Condition: work_condition - 5 - "SYS_WORK_DLC_PHASE", "80000"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_203_000"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_203_001"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_donut_make
+			10
+		Activators:
+		(Triggers: 1)
+			- Command: 9 - "SYS_WORK_QUEST_203", "10"
+Command: 22 - "Ev_sub_203_001"
+Command: 116 - No Args
+Command: 130 - "True"
+		Elements: 3
+			- Condition: work_condition - 5 - "SYS_WORK_DLC_PHASE", "80000"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_203_000"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_203_001"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_detective
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_203_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_203", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_detective
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_203_020"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_203", "20"
+			- Condition: add_item_whole_condition - 1 - "1"
+			- Condition: have_special_donuts_condition - 1 - "202"
+		(Triggers: 1)
+			- Command: 3 - "npc_main_detective", "sk/sub_203", "msg_Ev_sub_203_020_talk_05", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_203", "20"
+			- Condition: have_special_donuts_condition - 2 - "202"
+		(Triggers: 1)
+			- Command: 3 - "npc_main_detective", "sk/sub_203", "msg_Ev_sub_203_020_talk_04", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_203", "20"
+			- Condition: add_item_whole_condition - 1 - "0"
+	Trigger:
+		Start:
+		Condition: 91
+		Params:
+			id_spn_boss_0807_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_203_020"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_203", "20"
+			- Condition: add_item_whole_condition - 1 - "1"
+		(Triggers: 1)
+			- Command: 3 - "npc_main_detective", "sk/sub_203", "msg_Ev_sub_203_020_talk_04", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_203", "20"
+			- Condition: add_item_whole_condition - 1 - "0"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_203_020
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 125 - "id_spn_boss_0807_01"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_203", "20"
+	Trigger:
+		Start:
+		Condition: 92
+		Params:
+			ba_battle_area_0807_01
+		Activators:
+		(Triggers: 1)
+			- Command: 16 - No Args
+Command: 107 - No Args
+Command: 22 - "Ev_sub_203_021"
+Command: 127 - "spn_boss_0807_01"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_203", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_tryagain_mega_dlc
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 146 - "spn_boss_0807_01"
+		Elements: 1
+			- Condition: last_lose_battle_condition - 1 - "spn_boss_0807_01"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_tryagain_mega_dlc
+			2
+		Activators:
+		(Triggers: 1)
+			- Command: 137 - No Args
+Command: 83 - "t1", "-780.25", "0.01", "-877.59", "0", "-9.38", "0"
+Command: 46 - "SYS_UNLOCK_GAME_OVER"
+		Elements: 1
+			- Condition: last_lose_battle_condition - 1 - "spn_boss_0807_01"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			sub203_npc_main_korrina
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "sub203_npc_main_korrina", "sk/sub_203", "msg_Ev_sub_203_020_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_203", "20"

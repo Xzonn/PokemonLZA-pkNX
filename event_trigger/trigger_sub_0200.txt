@@ -1,0 +1,109 @@
+File: trigger_sub_0200.bin
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest200_00
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+Command: 61 - "-421.49", "0.15", "-373.47", "-48.98"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_200", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_200_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_200", "1"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest200_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_200_010"
+Command: 53 - "btl_Ev_sub_200_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_200", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub200_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub200_001", "sk/sub_200", "msg_Ev_sub_200_01_talk_07", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_200", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub200_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub200_001", "sk/sub_200", "msg_Ev_sub_200_12_talk_04", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_200", "20", "30"
+	Trigger:
+		Start:
+		Condition: 91
+		Params:
+			id_spn_sub200_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_donut_choice"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_200", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_donut_choice
+			10
+		Activators:
+		(Triggers: 1)
+			- Command: 125 - No Args
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_200", "20"
+	Trigger:
+		Start:
+		Condition: 92
+		Params:
+			t4_03_sub200
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_200_020"
+Command: 61 - "12.24", "0.16", "25.16", "-97.63"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_200", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub200_002
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_200_030", "TRUE"
+Command: 22 - "Ev_sub_200_030", "0"
+Command: 10 - "sub_addpoke_merumetal", "NONE", "NONE", "NONE", "MAPNAME_DIM"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_200", "30"
+			- Condition: add_item_whole_condition - 1 - "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_200_030", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_200", "30"
+	Trigger:
+		Start:
+		Condition: 93
+		Activators:
+		(Triggers: 1)
+			- Command: 160 - "True"
+Command: 22 - "Ev_sub_200_040"
+Command: 65 - "sub_0200"
+Command: 107 - No Args
+Command: 16 - No Args
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_200", "40"

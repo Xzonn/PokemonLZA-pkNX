@@ -3937,6 +3937,17 @@
                     ]
                   }
                 ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "selected_waza_condition",
+                    "Op": 2,
+                    "Param": [
+                      "WAZA_ZETTAIREIDO"
+                    ]
+                  }
+                ]
               }
             ],
             "Triggers": [

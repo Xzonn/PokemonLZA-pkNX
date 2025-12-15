@@ -1388,6 +1388,501 @@
               ]
             }
           ]
+        },
+        {
+          "Id": "drop_item_table_oyabun_r01",
+          "ItemLotteryDataList": [
+            {
+              "ItemId": "2558",
+              "Weight": 20,
+              "MaxCount": 3,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "1126",
+              "Weight": 40,
+              "MaxCount": 3,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "1127",
+              "Weight": 40,
+              "MaxCount": 3,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "drop_item_table_oyabun_r02",
+          "ItemLotteryDataList": [
+            {
+              "ItemId": "2558",
+              "Weight": 20,
+              "MaxCount": 3,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "1126",
+              "Weight": 20,
+              "MaxCount": 3,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "1127",
+              "Weight": 60,
+              "MaxCount": 3,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "drop_item_table_oyabun_r03",
+          "ItemLotteryDataList": [
+            {
+              "ItemId": "2558",
+              "Weight": 20,
+              "MaxCount": 3,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "1127",
+              "Weight": 50,
+              "MaxCount": 3,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "1128",
+              "Weight": 30,
+              "MaxCount": 3,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "drop_item_table_oyabun_r04",
+          "ItemLotteryDataList": [
+            {
+              "ItemId": "2558",
+              "Weight": 20,
+              "MaxCount": 3,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "1127",
+              "Weight": 40,
+              "MaxCount": 3,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "1128",
+              "Weight": 40,
+              "MaxCount": 3,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "drop_item_table_oyabun_r05",
+          "ItemLotteryDataList": [
+            {
+              "ItemId": "2558",
+              "Weight": 20,
+              "MaxCount": 3,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "1127",
+              "Weight": 30,
+              "MaxCount": 3,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "1128",
+              "Weight": 50,
+              "MaxCount": 3,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "drop_item_table_oyabun_r01_hone",
+          "ItemLotteryDataList": [
+            {
+              "ItemId": "2558",
+              "Weight": 20,
+              "MaxCount": 3,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "1126",
+              "Weight": 40,
+              "MaxCount": 3,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "1127",
+              "Weight": 40,
+              "MaxCount": 3,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "258",
+              "Weight": 10,
+              "MaxCount": 1,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "drop_item_table_oyabun_r04_hone",
+          "ItemLotteryDataList": [
+            {
+              "ItemId": "2558",
+              "Weight": 20,
+              "MaxCount": 3,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "1127",
+              "Weight": 40,
+              "MaxCount": 3,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "1128",
+              "Weight": 40,
+              "MaxCount": 3,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ItemId": "258",
+              "Weight": 10,
+              "MaxCount": 1,
+              "Type": 0,
+              "ActivationConditionArray": [
+                {
+                  "Element": [
+                    {
+                      "Param": [
+                        {
+                          "Condition": "force_condition",
+                          "Op": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }

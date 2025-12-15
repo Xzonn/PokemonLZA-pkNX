@@ -1,0 +1,93 @@
+File: trigger_sub_0161.bin
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest161_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+Command: 61 - "-1.22", "0.33", "-7.71", "60.26"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_161", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_161_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_161", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_161_001
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_Ev_sub_161_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_161", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_ga_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_161_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_161", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_ga_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_161_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_161", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_161_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_Ev_sub_161_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_161", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_friend_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "d_npc_main_friend_m", "sk/sub_161", "msg_Ev_sub_161_10_talk_07", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_161", "10"
+		(Triggers: 1)
+			- Command: 3 - "d_npc_main_friend_m", "sk/sub_161", "msg_Ev_sub_161_11_wait_03", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_161", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_ga_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "d_npc_main_ga_boss", "sk/sub_161", "msg_Ev_sub_161_11_wait_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_161", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			d_npc_main_ga_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "d_npc_main_ga_leader", "sk/sub_161", "msg_Ev_sub_161_11_wait_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_161", "255"

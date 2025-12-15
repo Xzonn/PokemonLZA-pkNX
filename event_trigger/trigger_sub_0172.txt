@@ -1,0 +1,129 @@
+File: trigger_sub_0172.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub172_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_172", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_172_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_172", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub172_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_172_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_172", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_172_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_selectedArmor", "TRUE"
+Command: 8 - "flag_Ev_sub_172_010", "TRUE"
+Command: 25 - "ITEMID_IWAINOYOROI", "1"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_172", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_172_010
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_172_021", "TRUE"
+Command: 9 - "SYS_WORK_QUEST_172", "120"
+Command: 8 - "flag_Ev_sub_172_010", "TRUE"
+Command: 25 - "ITEMID_NOROINOYOROI", "1"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_172", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub172_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_172_020"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_172", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_172_020
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_172_020_01"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_172", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub172_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_172_120"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_172", "120"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_172_120
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_172_020", "TRUE"
+Command: 8 - "flag_Ev_sub_172_021", "TRUE"
+Command: 23 - "btr_Ev_sub_172_020_02"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_172", "120"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub172_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub172_001", "sk/sub_172", "msg_Ev_sub_172_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_172", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub172_005
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub172_005", "sk/sub_172", "msg_Ev_sub_172_255_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_172", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub172_004
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub172_004", "sk/sub_172", "msg_Ev_sub_172_255_talk_03", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_172", "255"

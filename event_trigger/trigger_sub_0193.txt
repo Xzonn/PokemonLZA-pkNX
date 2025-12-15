@@ -1,0 +1,58 @@
+File: trigger_sub_0193.bin
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest193_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_AOCerror_sub"
+Command: 61 - "-697.13", "5.23", "-750.30", "-57.12"
+		Elements: 2
+			- Condition: is_disable_aoc - 1 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_193", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_193_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_193", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub193_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_193_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_193", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_193_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_Ev_sub_193_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_193", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub193_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub193_001", "sk/sub_193", "msg_Ev_sub_193_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_193", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub193_001_01
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub193_001_01", "sk/sub_193", "msg_Ev_sub_193_255_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_193", "255"
