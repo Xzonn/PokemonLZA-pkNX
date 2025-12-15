@@ -1,0 +1,1630 @@
+{
+  "Table": [
+    {
+      "Name": "SYS_FLAG_00"
+    },
+    {
+      "Name": "SYS_FLAG_START_NEW_GAME"
+    },
+    {
+      "Name": "SYS_FLAG_TRAVEL_BAG"
+    },
+    {
+      "Name": "SYS_FLAG_EQUIP_BANGLE"
+    },
+    {
+      "Name": "SYS_FLAG_04"
+    },
+    {
+      "Name": "SYS_FLAG_05"
+    },
+    {
+      "Name": "FLAG_POKELIST_ENABLE"
+    },
+    {
+      "Name": "FLAG_MAINMENU_ENABLE"
+    },
+    {
+      "Name": "FLAG_BOX_ENABLE"
+    },
+    {
+      "Name": "FLAG_BAG_ENABLE"
+    },
+    {
+      "Name": "FLAG_POKEDEX_ENABLE"
+    },
+    {
+      "Name": "FLAG_MAP_ENABLE"
+    },
+    {
+      "Name": "FLAG_ROYALE_APP_ENABLE"
+    },
+    {
+      "Name": "FLAG_NETCONNECT_ENABLE"
+    },
+    {
+      "Name": "FLAG_MOMIJI_ENABLE"
+    },
+    {
+      "Name": "FLAG_MINIMAP_ENABLE"
+    },
+    {
+      "Name": "FLAG_DRESSUP_ENABLE"
+    },
+    {
+      "Name": "FLAG_REPORT_ENABLE"
+    },
+    {
+      "Name": "FLAG_TIPS_ENABLE"
+    },
+    {
+      "Name": "FLAG_PHOTOMODE_ENABLE"
+    },
+    {
+      "Name": "FLAG_GUIDE_ENABLE"
+    },
+    {
+      "Name": "FLAG_CANT_RELEASE_ABUSORU"
+    },
+    {
+      "Name": "FLAG_ENABLE_HIDEN_BOX"
+    },
+    {
+      "Name": "FLAG_LAST_BATTLE_NIGHT"
+    },
+    {
+      "Name": "FLAG_ROYALE_APP_DEFAULT_PHOTO"
+    },
+    {
+      "Name": "FLAG_ROYALE_APP_PHOTO"
+    },
+    {
+      "Name": "FLAG_ROTOM_GLIDE_ENABLE"
+    },
+    {
+      "Name": "FLAG_ROYALE_TUTORIAL_NIGHT"
+    },
+    {
+      "Name": "FLAG_TRAINER_RANK_INFINITE_OPEN"
+    },
+    {
+      "Name": "FLAG_CANT_USE_ITEM_IN_BATTLE"
+    },
+    {
+      "Name": "FLAG_BALL_THROW_ENABLE"
+    },
+    {
+      "Name": "FLAG_ROLLING_ENABLE"
+    },
+    {
+      "Name": "FLAG_FULL_DASH_ENABLE"
+    },
+    {
+      "Name": "FLAG_LOADING_TIPS_ENABLE"
+    },
+    {
+      "Name": "flag_PokemonCenterEvent"
+    },
+    {
+      "Name": "flag_PokemonCenterEvent_Shop"
+    },
+    {
+      "Name": "flag_PokemonCenterEvent_BirthSet"
+    },
+    {
+      "Name": "flag_g02_1_replace_01"
+    },
+    {
+      "Name": "flag_g02_1_replace_02"
+    },
+    {
+      "Name": "flag_deurochair_sitdown"
+    },
+    {
+      "Name": "flag_Maru_Success"
+    },
+    {
+      "Name": "flag_Maru_Success_en"
+    },
+    {
+      "Name": "flag_Quizzone_Enable"
+    },
+    {
+      "Name": "flag_Quizzone_Enable_en"
+    },
+    {
+      "Name": "flag_Batsu_Success"
+    },
+    {
+      "Name": "flag_co_ladder"
+    },
+    {
+      "Name": "flag_BAG_enable"
+    },
+    {
+      "Name": "flag_Towerfura_Disable"
+    },
+    {
+      "Name": "flag_replace_meal"
+    },
+    {
+      "Name": "flag_replace_pulesand01"
+    },
+    {
+      "Name": "flag_replace_teacup01"
+    },
+    {
+      "Name": "flag_replace_teacup02"
+    },
+    {
+      "Name": "flag_replace_teacup03"
+    },
+    {
+      "Name": "flag_replace_teacup04"
+    },
+    {
+      "Name": "flag_replace_teapot"
+    },
+    {
+      "Name": "flag_replace_t1_last_yukari"
+    },
+    {
+      "Name": "flag_Tournament_1st"
+    },
+    {
+      "Name": "flag_Tournament_2nd"
+    },
+    {
+      "Name": "flag_Tournament_3rd"
+    },
+    {
+      "Name": "flag_Tournament_4th"
+    },
+    {
+      "Name": "flag_Tournament_4th_2"
+    },
+    {
+      "Name": "flag_Tournament_ex"
+    },
+    {
+      "Name": "flag_Tournament_Finish"
+    },
+    {
+      "Name": "flag_Main7_yukarizone01"
+    },
+    {
+      "Name": "flag_Main7_yukarizone02_loop"
+    },
+    {
+      "Name": "flag_Main7_yukarizone02_in"
+    },
+    {
+      "Name": "flag_Main7_yukarizone02_out"
+    },
+    {
+      "Name": "flag_replace_croissantcurry"
+    },
+    {
+      "Name": "flag_replace_pulesand02"
+    },
+    {
+      "Name": "flag_co_ladder_off"
+    },
+    {
+      "Name": "flag_t3_LadderReplace"
+    },
+    {
+      "Name": "flag_replace_nonrival"
+    },
+    {
+      "Name": "flag_replace_crystals_enable"
+    },
+    {
+      "Name": "flag_Ev_m09_1100_replace"
+    },
+    {
+      "Name": "flag_Main03_konseki_Break"
+    },
+    {
+      "Name": "flag_Ev_sys_lucario"
+    },
+    {
+      "Name": "flag_sub104_nestBall"
+    },
+    {
+      "Name": "flag_t2_3F_Light"
+    },
+    {
+      "Name": "flag_Phase020200_pin"
+    },
+    {
+      "Name": "flag_M6_PokeSpawner01"
+    },
+    {
+      "Name": "flag_M6_PokeSpawner02"
+    },
+    {
+      "Name": "flag_M6_PokeSpawner03"
+    },
+    {
+      "Name": "flag_Ev_m06_2500_pos"
+    },
+    {
+      "Name": "flag_Ev_m08_3500_pos"
+    },
+    {
+      "Name": "flag_Main10_X_Oyabun_01"
+    },
+    {
+      "Name": "flag_Main10_X_Oyabun_02"
+    },
+    {
+      "Name": "flag_Main10_X_Oyabun_03"
+    },
+    {
+      "Name": "flag_Main10_Y_Bousou_01"
+    },
+    {
+      "Name": "flag_Main10_Y_Bousou_02"
+    },
+    {
+      "Name": "flag_Main10_Y_Bousou_03"
+    },
+    {
+      "Name": "flag_Main10_Xerneas_pos"
+    },
+    {
+      "Name": "flag_Main10_Yveltal_pos"
+    },
+    {
+      "Name": "flag_Main10_RewarBattle_01"
+    },
+    {
+      "Name": "flag_Main10_RewarBattle_02"
+    },
+    {
+      "Name": "flag_Main01_Stopprogress_01"
+    },
+    {
+      "Name": "flag_Ev_m05_0090_pos"
+    },
+    {
+      "Name": "flag_YukariZone_Heal"
+    },
+    {
+      "Name": "flag_Main05_mega_jupe"
+    },
+    {
+      "Name": "flag_Rest_Battle"
+    },
+    {
+      "Name": "flag_M5_Talk_01"
+    },
+    {
+      "Name": "flag_M5_Talk_02"
+    },
+    {
+      "Name": "flag_M5_Talk_03"
+    },
+    {
+      "Name": "flag_M5_Talk_04"
+    },
+    {
+      "Name": "flag_M5_Talk_05"
+    },
+    {
+      "Name": "flag_M5_Talk_06"
+    },
+    {
+      "Name": "flag_M5_Talk_07"
+    },
+    {
+      "Name": "flag_M5_Talk_08"
+    },
+    {
+      "Name": "flag_M5_Talk_09"
+    },
+    {
+      "Name": "flag_M5_Talk_10"
+    },
+    {
+      "Name": "flag_ReceiveNPC_01"
+    },
+    {
+      "Name": "flag_ReceiveNPC_02"
+    },
+    {
+      "Name": "flag_ReceiveNPC_03"
+    },
+    {
+      "Name": "flag_ReceiveNPC_04"
+    },
+    {
+      "Name": "flag_ReceiveNPC_05"
+    },
+    {
+      "Name": "flag_ReceiveNPC_06"
+    },
+    {
+      "Name": "flag_ReceiveNPC_07"
+    },
+    {
+      "Name": "flag_ReceiveNPC_08"
+    },
+    {
+      "Name": "flag_ReceiveNPC_09"
+    },
+    {
+      "Name": "flag_ReceiveNPC_10"
+    },
+    {
+      "Name": "flag_ReceiveNPC_11"
+    },
+    {
+      "Name": "flag_ReceiveNPC_12"
+    },
+    {
+      "Name": "flag_ReceiveNPC_13"
+    },
+    {
+      "Name": "flag_ReceiveNPC_14"
+    },
+    {
+      "Name": "flag_ReceiveNPC_15"
+    },
+    {
+      "Name": "flag_ReceiveNPC_16"
+    },
+    {
+      "Name": "flag_ReceiveNPC_17"
+    },
+    {
+      "Name": "flag_ReceiveNPC_18"
+    },
+    {
+      "Name": "flag_ReceiveNPC_19"
+    },
+    {
+      "Name": "flag_ReceiveNPC_20"
+    },
+    {
+      "Name": "flag_ReceiveNPC_21"
+    },
+    {
+      "Name": "flag_ReceiveNPC_22"
+    },
+    {
+      "Name": "flag_ReceiveNPC_23"
+    },
+    {
+      "Name": "flag_ReceiveNPC_24"
+    },
+    {
+      "Name": "flag_ReceiveNPC_25"
+    },
+    {
+      "Name": "flag_ReceiveNPC_26"
+    },
+    {
+      "Name": "flag_M4_Boumega"
+    },
+    {
+      "Name": "flag_bgm_select_21"
+    },
+    {
+      "Name": "flag_phase093000_zygarde_final_point"
+    },
+    {
+      "Name": "flag_Bed_Time"
+    },
+    {
+      "Name": "flag_Ev_m05_0090_pos_2"
+    },
+    {
+      "Name": "flag_bgm_select_24"
+    },
+    {
+      "Name": "flag_Main10_Xerneas_2nd_pos"
+    },
+    {
+      "Name": "flag_Main10_Yveltal_2nd_pos"
+    },
+    {
+      "Name": "flag_Reward_Battle"
+    },
+    {
+      "Name": "flag_M9_siroHUD"
+    },
+    {
+      "Name": "flag_M9_tragonHUD_01"
+    },
+    {
+      "Name": "flag_M9_tragonHUD_02"
+    },
+    {
+      "Name": "flag_Main10_Ev_m10_9300_pos"
+    },
+    {
+      "Name": "flag_M3_rivalHUD_01"
+    },
+    {
+      "Name": "flag_M1_WaitressLOSE"
+    },
+    {
+      "Name": "flag_M9_RivalWIN"
+    },
+    {
+      "Name": "flag_M9_RivalLOSE"
+    },
+    {
+      "Name": "flag_M3_HUDMessage_01"
+    },
+    {
+      "Name": "flag_M3_HUDMessage_02"
+    },
+    {
+      "Name": "flag_M3_HUDMessage_03"
+    },
+    {
+      "Name": "flag_M3_HUDMessage_04"
+    },
+    {
+      "Name": "flag_M6_HUDMessage_01"
+    },
+    {
+      "Name": "flag_M7_HUDMessage_01"
+    },
+    {
+      "Name": "flag_M8_HUDMessage_01"
+    },
+    {
+      "Name": "flag_M9_HUDMessage_01"
+    },
+    {
+      "Name": "flag_M9_HUDMessage_02"
+    },
+    {
+      "Name": "flag_M9_HUDMessage_03"
+    },
+    {
+      "Name": "flag_M9_HUDMessage_04"
+    },
+    {
+      "Name": "flag_M9_HUDMessage_05"
+    },
+    {
+      "Name": "flag_Fushigina_Okurimono_sub_0119"
+    },
+    {
+      "Name": "flag_Fushigina_Okurimono_sub_0120"
+    },
+    {
+      "Name": "flag_M4_MegaUsed"
+    },
+    {
+      "Name": "flag_tips_battle_tutorial_0001"
+    },
+    {
+      "Name": "flag_tips_lockon_tutorial_0001"
+    },
+    {
+      "Name": "flag_tips_capture_tutorial_0001"
+    },
+    {
+      "Name": "flag_tips_zukanapp_tutorial_0001"
+    },
+    {
+      "Name": "flag_tips_zukan_tutorial_0001"
+    },
+    {
+      "Name": "flag_tips_kuridashi_tutorial_0001"
+    },
+    {
+      "Name": "flag_tips_map_tutorial_0001"
+    },
+    {
+      "Name": "flag_tips_fasttravel_tutorial_0001"
+    },
+    {
+      "Name": "flag_tips_tsuchi_tutorial_0001"
+    },
+    {
+      "Name": "flag_tips_momijiquest_tutorial_0001"
+    },
+    {
+      "Name": "flag_wild_zone_disable"
+    },
+    {
+      "Name": "flag_zaroyale_disable"
+    },
+    {
+      "Name": "flag_megaevo_disable"
+    },
+    {
+      "Name": "flag_lost_ball_add"
+    },
+    {
+      "Name": "flag_battle_common_temp_01"
+    },
+    {
+      "Name": "flag_battle_common_temp_02"
+    },
+    {
+      "Name": "flag_battle_common_temp_03"
+    },
+    {
+      "Name": "flag_battle_common_temp_04"
+    },
+    {
+      "Name": "flag_battle_common_temp_05"
+    },
+    {
+      "Name": "flag_battle_common_temp_06"
+    },
+    {
+      "Name": "flag_battle_common_temp_07"
+    },
+    {
+      "Name": "flag_battle_common_temp_08"
+    },
+    {
+      "Name": "flag_battle_common_temp_09"
+    },
+    {
+      "Name": "flag_battle_common_temp_10"
+    },
+    {
+      "Name": "flag_battle_common_temp_11"
+    },
+    {
+      "Name": "flag_battle_common_temp_12"
+    },
+    {
+      "Name": "flag_battle_common_temp_13"
+    },
+    {
+      "Name": "flag_battle_common_temp_14"
+    },
+    {
+      "Name": "flag_battle_common_temp_15"
+    },
+    {
+      "Name": "flag_battle_common_temp_16"
+    },
+    {
+      "Name": "flag_battle_common_temp_17"
+    },
+    {
+      "Name": "flag_battle_common_temp_18"
+    },
+    {
+      "Name": "flag_battle_common_temp_19"
+    },
+    {
+      "Name": "flag_battle_common_temp_20"
+    },
+    {
+      "Name": "flag_finish_tips_0000"
+    },
+    {
+      "Name": "flag_finish_tips_0010"
+    },
+    {
+      "Name": "flag_finish_tips_0011"
+    },
+    {
+      "Name": "flag_finish_tips_0020"
+    },
+    {
+      "Name": "flag_finish_tips_0021"
+    },
+    {
+      "Name": "flag_finish_tips_0022"
+    },
+    {
+      "Name": "flag_finish_tips_0023"
+    },
+    {
+      "Name": "flag_finish_tips_0024"
+    },
+    {
+      "Name": "flag_finish_tips_0025"
+    },
+    {
+      "Name": "flag_finish_tips_0030"
+    },
+    {
+      "Name": "flag_finish_tips_0031"
+    },
+    {
+      "Name": "flag_finish_tips_0040"
+    },
+    {
+      "Name": "flag_finish_tips_0050"
+    },
+    {
+      "Name": "flag_finish_tips_0051"
+    },
+    {
+      "Name": "flag_finish_tips_0070"
+    },
+    {
+      "Name": "flag_finish_tips_0071"
+    },
+    {
+      "Name": "flag_finish_tips_0080"
+    },
+    {
+      "Name": "flag_finish_tips_0081"
+    },
+    {
+      "Name": "flag_finish_tips_0090"
+    },
+    {
+      "Name": "flag_finish_tips_1000"
+    },
+    {
+      "Name": "flag_finish_tips_1009"
+    },
+    {
+      "Name": "flag_finish_tips_1010"
+    },
+    {
+      "Name": "flag_finish_tips_1011"
+    },
+    {
+      "Name": "flag_finish_tips_1020"
+    },
+    {
+      "Name": "flag_finish_tips_1021"
+    },
+    {
+      "Name": "flag_finish_tips_1030"
+    },
+    {
+      "Name": "flag_finish_tips_1040"
+    },
+    {
+      "Name": "flag_finish_tips_2000"
+    },
+    {
+      "Name": "flag_finish_tips_2005"
+    },
+    {
+      "Name": "flag_finish_tips_2010"
+    },
+    {
+      "Name": "flag_finish_tips_2020"
+    },
+    {
+      "Name": "flag_finish_tips_2030"
+    },
+    {
+      "Name": "flag_finish_tips_2031"
+    },
+    {
+      "Name": "flag_finish_tips_2032"
+    },
+    {
+      "Name": "flag_finish_tips_2040"
+    },
+    {
+      "Name": "flag_finish_tips_2100"
+    },
+    {
+      "Name": "flag_finish_tips_2200"
+    },
+    {
+      "Name": "flag_finish_tips_2210"
+    },
+    {
+      "Name": "flag_finish_tips_2220"
+    },
+    {
+      "Name": "flag_finish_tips_2230"
+    },
+    {
+      "Name": "flag_finish_tips_2300"
+    },
+    {
+      "Name": "flag_finish_tips_3000"
+    },
+    {
+      "Name": "flag_finish_tips_3100"
+    },
+    {
+      "Name": "flag_finish_tips_3200"
+    },
+    {
+      "Name": "flag_FastTravel_Spot_tower"
+    },
+    {
+      "Name": "flag_FastTravel_Spot_cafe_temp"
+    },
+    {
+      "Name": "flag_FastTravel_Spot_t3"
+    },
+    {
+      "Name": "flag_FastTravel_Spot_i003"
+    },
+    {
+      "Name": "flag_FastTravel_Spot_t3_2"
+    },
+    {
+      "Name": "flag_FastTravel_a06_01"
+    },
+    {
+      "Name": "flag_FastTravel_a06_02"
+    },
+    {
+      "Name": "flag_FastTravel_a01_01"
+    },
+    {
+      "Name": "flag_FastTravel_a01_02"
+    },
+    {
+      "Name": "flag_FastTravel_a01_03"
+    },
+    {
+      "Name": "flag_FastTravel_a01_04"
+    },
+    {
+      "Name": "flag_FastTravel_a01_05"
+    },
+    {
+      "Name": "flag_FastTravel_a01_06"
+    },
+    {
+      "Name": "flag_FastTravel_a02_01"
+    },
+    {
+      "Name": "flag_FastTravel_a02_02"
+    },
+    {
+      "Name": "flag_FastTravel_a02_03"
+    },
+    {
+      "Name": "flag_FastTravel_a02_04"
+    },
+    {
+      "Name": "flag_FastTravel_a03_01"
+    },
+    {
+      "Name": "flag_FastTravel_a03_02"
+    },
+    {
+      "Name": "flag_FastTravel_a03_03"
+    },
+    {
+      "Name": "flag_FastTravel_a03_04"
+    },
+    {
+      "Name": "flag_FastTravel_a03_05"
+    },
+    {
+      "Name": "flag_FastTravel_a04_01"
+    },
+    {
+      "Name": "flag_FastTravel_a04_02"
+    },
+    {
+      "Name": "flag_FastTravel_a04_03"
+    },
+    {
+      "Name": "flag_FastTravel_a04_04"
+    },
+    {
+      "Name": "flag_FastTravel_a04_05"
+    },
+    {
+      "Name": "flag_FastTravel_a05_01"
+    },
+    {
+      "Name": "flag_FastTravel_a05_02"
+    },
+    {
+      "Name": "flag_FastTravel_a05_03"
+    },
+    {
+      "Name": "flag_FastTravel_a05_04"
+    },
+    {
+      "Name": "flag_FastTravel_Restaurant01"
+    },
+    {
+      "Name": "flag_FastTravel_Restaurant02"
+    },
+    {
+      "Name": "flag_FastTravel_Restaurant03"
+    },
+    {
+      "Name": "flag_FastTravel_Restaurant04"
+    },
+    {
+      "Name": "flag_FastTravel_wild_a06_01"
+    },
+    {
+      "Name": "flag_FastTravel_wild_a01_01"
+    },
+    {
+      "Name": "flag_FastTravel_wild_a01_02"
+    },
+    {
+      "Name": "flag_FastTravel_wild_a02_01"
+    },
+    {
+      "Name": "flag_FastTravel_wild_a02_02"
+    },
+    {
+      "Name": "flag_FastTravel_wild_a02_03"
+    },
+    {
+      "Name": "flag_FastTravel_wild_a03_01"
+    },
+    {
+      "Name": "flag_FastTravel_wild_a03_02"
+    },
+    {
+      "Name": "flag_FastTravel_wild_a03_03"
+    },
+    {
+      "Name": "flag_FastTravel_wild_a04_01"
+    },
+    {
+      "Name": "flag_FastTravel_wild_a04_02"
+    },
+    {
+      "Name": "flag_FastTravel_wild_a05_01"
+    },
+    {
+      "Name": "flag_FastTravel_wild_a05_02"
+    },
+    {
+      "Name": "flag_FastTravel_wild_a05_03"
+    },
+    {
+      "Name": "flag_FastTravel_wild_a05_04"
+    },
+    {
+      "Name": "flag_FastTravel_Cafe_01"
+    },
+    {
+      "Name": "flag_FastTravel_Cafe_02"
+    },
+    {
+      "Name": "flag_FastTravel_Cafe_03"
+    },
+    {
+      "Name": "flag_FastTravel_Cafe_04"
+    },
+    {
+      "Name": "flag_FastTravel_Cafe_05"
+    },
+    {
+      "Name": "flag_FastTravel_Cafe_06"
+    },
+    {
+      "Name": "flag_FastTravel_Cafe_07"
+    },
+    {
+      "Name": "flag_FastTravel_Cafe_08"
+    },
+    {
+      "Name": "flag_FastTravel_Cafe_09"
+    },
+    {
+      "Name": "flag_FastTravel_Cafe_10"
+    },
+    {
+      "Name": "flag_FastTravel_Cafe_11"
+    },
+    {
+      "Name": "flag_FastTravel_Cafe_12"
+    },
+    {
+      "Name": "flag_FastTravel_Cafe_13"
+    },
+    {
+      "Name": "flag_FastTravel_Cafe_14"
+    },
+    {
+      "Name": "flag_FastTravel_Cafe_15"
+    },
+    {
+      "Name": "flag_FastTravel_Battle_01"
+    },
+    {
+      "Name": "flag_FastTravel_Battle_02"
+    },
+    {
+      "Name": "flag_FastTravel_Battle_03"
+    },
+    {
+      "Name": "flag_FastTravel_Battle_04"
+    },
+    {
+      "Name": "flag_FastTravel_Battle_05"
+    },
+    {
+      "Name": "flag_FastTravel_Battle_06"
+    },
+    {
+      "Name": "flag_FastTravel_Battle_07"
+    },
+    {
+      "Name": "flag_FastTravel_Battle_08"
+    },
+    {
+      "Name": "flag_FastTravel_Battle_09"
+    },
+    {
+      "Name": "flag_FastTravel_Battle_10"
+    },
+    {
+      "Name": "flag_FastTravel_Battle_11"
+    },
+    {
+      "Name": "flag_FastTravel_Battle_12"
+    },
+    {
+      "Name": "flag_FastTravel_Cafe_16"
+    },
+    {
+      "Name": "flag_FastTravel_Cafe_17"
+    },
+    {
+      "Name": "flag_BattleZone_Active_01"
+    },
+    {
+      "Name": "flag_BattleZone_Active_02"
+    },
+    {
+      "Name": "flag_BattleZone_Active_03"
+    },
+    {
+      "Name": "flag_BattleZone_Active_04"
+    },
+    {
+      "Name": "flag_BattleZone_Active_05"
+    },
+    {
+      "Name": "flag_BattleZone_Active_06"
+    },
+    {
+      "Name": "flag_BattleZone_Active_07"
+    },
+    {
+      "Name": "flag_BattleZone_Active_08"
+    },
+    {
+      "Name": "flag_BattleZone_Active_09"
+    },
+    {
+      "Name": "flag_BattleZone_Active_10"
+    },
+    {
+      "Name": "flag_BattleZone_Active_11"
+    },
+    {
+      "Name": "flag_BattleZone_Active_12"
+    },
+    {
+      "Name": "flag_capture_force_success"
+    },
+    {
+      "Name": "flag_capture_force_failed"
+    },
+    {
+      "Name": "flag_waza_prohibit"
+    },
+    {
+      "Name": "flag_FastTravel_Enable"
+    },
+    {
+      "Name": "flag_FastTravel_Prohibit"
+    },
+    {
+      "Name": "flag_SimpleMegaevo"
+    },
+    {
+      "Name": "flag_ForceNormalMegaevo"
+    },
+    {
+      "Name": "SYS_FLAG_GAME_CLEAR"
+    },
+    {
+      "Name": "flag_pokedex_regist_disable"
+    },
+    {
+      "Name": "flag_complete_first_pluswaza_event"
+    },
+    {
+      "Name": "flag_lab_power_on_00"
+    },
+    {
+      "Name": "flag_lab_power_on_01"
+    },
+    {
+      "Name": "flag_lab_power_on_02"
+    },
+    {
+      "Name": "flag_lab_power_on_03"
+    },
+    {
+      "Name": "SYS_FLAG_PRISM_TOWER_PHASE"
+    },
+    {
+      "Name": "SYS_FLAG_PRIORITY_UP_DUMMY"
+    },
+    {
+      "Name": "flag_infinite_capture_chance"
+    },
+    {
+      "Name": "flag_get_big_kanary_doll"
+    },
+    {
+      "Name": "flag_athletic_time_attack_01"
+    },
+    {
+      "Name": "flag_athletic_time_attack_02"
+    },
+    {
+      "Name": "flag_athletic_time_attack_03"
+    },
+    {
+      "Name": "flag_first_random_dressup"
+    },
+    {
+      "Name": "flag_used_random_dressup"
+    },
+    {
+      "Name": "flag_today_used_random_dressup"
+    },
+    {
+      "Name": "flag_reset_kisopoint_first"
+    },
+    {
+      "Name": "flag_tokkn_first"
+    },
+    {
+      "Name": "flag_enable_momiji_quest"
+    },
+    {
+      "Name": "hud_tips_debug_flag_01"
+    },
+    {
+      "Name": "hud_tips_debug_flag_02"
+    },
+    {
+      "Name": "hud_tips_debug_flag_03"
+    },
+    {
+      "Name": "hud_tips_flag_0001"
+    },
+    {
+      "Name": "hud_tips_flag_0002"
+    },
+    {
+      "Name": "hud_tips_flag_0003"
+    },
+    {
+      "Name": "hud_tips_flag_0004"
+    },
+    {
+      "Name": "hud_tips_flag_0005"
+    },
+    {
+      "Name": "hud_tips_flag_0006"
+    },
+    {
+      "Name": "hud_tips_flag_0007"
+    },
+    {
+      "Name": "hud_tips_flag_0008"
+    },
+    {
+      "Name": "hud_tips_flag_0009"
+    },
+    {
+      "Name": "hud_tips_flag_0010"
+    },
+    {
+      "Name": "flag_has_checked_report_tips"
+    },
+    {
+      "Name": "flag_has_checked_map_quest_tips"
+    },
+    {
+      "Name": "flag_has_checked_box_tips"
+    },
+    {
+      "Name": "flag_has_checked_pokedex_tips"
+    },
+    {
+      "Name": "flag_has_checked_royale_app_tips"
+    },
+    {
+      "Name": "flag_has_checked_evolution_tips"
+    },
+    {
+      "Name": "flag_has_checked_photo_mode_tips"
+    },
+    {
+      "Name": "flag_has_checked_net_battle_tips"
+    },
+    {
+      "Name": "flag_has_checked_net_rank_battle_tips"
+    },
+    {
+      "Name": "flag_has_checked_judge_tips"
+    },
+    {
+      "Name": "flag_has_checked_btlspot_tips"
+    },
+    {
+      "Name": "flag_has_checked_ensemble_tips"
+    },
+    {
+      "Name": "disable_auto_save_scenario"
+    },
+    {
+      "Name": "disable_auto_save_event_battle"
+    },
+    {
+      "Name": "flag_has_checked_tips_0021"
+    },
+    {
+      "Name": "flag_has_checked_tips_0022"
+    },
+    {
+      "Name": "flag_has_checked_tips_0023"
+    },
+    {
+      "Name": "flag_has_checked_tips_0024"
+    },
+    {
+      "Name": "flag_has_checked_tips_0025"
+    },
+    {
+      "Name": "flag_has_checked_tips_0051"
+    },
+    {
+      "Name": "flag_has_checked_tips_0070"
+    },
+    {
+      "Name": "flag_has_checked_tips_0080"
+    },
+    {
+      "Name": "flag_has_checked_tips_0081"
+    },
+    {
+      "Name": "flag_has_checked_tips_1000"
+    },
+    {
+      "Name": "flag_has_checked_tips_1009"
+    },
+    {
+      "Name": "flag_has_checked_tips_1010"
+    },
+    {
+      "Name": "flag_has_checked_tips_1011"
+    },
+    {
+      "Name": "flag_has_checked_tips_1020"
+    },
+    {
+      "Name": "flag_has_checked_tips_1021"
+    },
+    {
+      "Name": "flag_has_checked_tips_1030"
+    },
+    {
+      "Name": "flag_has_checked_tips_1040"
+    },
+    {
+      "Name": "flag_has_checked_tips_2000"
+    },
+    {
+      "Name": "flag_has_checked_tips_2005"
+    },
+    {
+      "Name": "flag_has_checked_tips_2010"
+    },
+    {
+      "Name": "flag_has_checked_tips_2020"
+    },
+    {
+      "Name": "flag_has_checked_tips_2030"
+    },
+    {
+      "Name": "flag_has_checked_tips_2031"
+    },
+    {
+      "Name": "flag_has_checked_tips_2032"
+    },
+    {
+      "Name": "flag_has_checked_tips_2040"
+    },
+    {
+      "Name": "flag_has_checked_tips_2100"
+    },
+    {
+      "Name": "flag_has_checked_tips_2200"
+    },
+    {
+      "Name": "flag_has_checked_tips_2210"
+    },
+    {
+      "Name": "flag_has_checked_tips_2220"
+    },
+    {
+      "Name": "flag_has_checked_tips_2230"
+    },
+    {
+      "Name": "flag_has_checked_tips_2300"
+    },
+    {
+      "Name": "flag_holovator_area_veil_01"
+    },
+    {
+      "Name": "flag_holovator_area_veil_02"
+    },
+    {
+      "Name": "flag_holovator_area_veil_03"
+    },
+    {
+      "Name": "flag_holovator_area_veil_04"
+    },
+    {
+      "Name": "flag_holovator_area_blue_01"
+    },
+    {
+      "Name": "flag_holovator_area_blue_02"
+    },
+    {
+      "Name": "flag_holovator_area_blue_03"
+    },
+    {
+      "Name": "flag_holovator_area_blue_04"
+    },
+    {
+      "Name": "flag_holovator_area_rose_01"
+    },
+    {
+      "Name": "flag_holovator_area_rose_02"
+    },
+    {
+      "Name": "flag_holovator_area_rose_03"
+    },
+    {
+      "Name": "flag_holovator_area_rose_04"
+    },
+    {
+      "Name": "flag_holovator_area_rouge_01"
+    },
+    {
+      "Name": "flag_holovator_area_rouge_02"
+    },
+    {
+      "Name": "flag_holovator_area_rouge_03"
+    },
+    {
+      "Name": "flag_holovator_area_rouge_04"
+    },
+    {
+      "Name": "flag_holovator_area_jaune_01"
+    },
+    {
+      "Name": "flag_holovator_area_jaune_02"
+    },
+    {
+      "Name": "flag_holovator_area_jaune_03"
+    },
+    {
+      "Name": "flag_holovator_area_jaune_04"
+    },
+    {
+      "Name": "flag_holovator_area_jaune_05"
+    },
+    {
+      "Name": "flag_holovator_area_veil_05"
+    },
+    {
+      "Name": "flag_holovator_area_veil_06"
+    },
+    {
+      "Name": "flag_entry_area_a01"
+    },
+    {
+      "Name": "flag_entry_area_a02"
+    },
+    {
+      "Name": "flag_entry_area_a03"
+    },
+    {
+      "Name": "flag_entry_area_a04"
+    },
+    {
+      "Name": "flag_entry_area_a05"
+    },
+    {
+      "Name": "flag_entry_area_a06"
+    },
+    {
+      "Name": "flag_entry_area_r01"
+    },
+    {
+      "Name": "flag_entry_area_r02"
+    },
+    {
+      "Name": "flag_entry_area_r03"
+    },
+    {
+      "Name": "flag_entry_area_r04"
+    },
+    {
+      "Name": "flag_entry_area_r05"
+    },
+    {
+      "Name": "flag_entry_area_a01_r01"
+    },
+    {
+      "Name": "flag_entry_area_a01_r02"
+    },
+    {
+      "Name": "flag_entry_area_a01_r03"
+    },
+    {
+      "Name": "flag_entry_area_a01_r04"
+    },
+    {
+      "Name": "flag_entry_area_a01_z01_01"
+    },
+    {
+      "Name": "flag_entry_area_a01_z01_02"
+    },
+    {
+      "Name": "flag_entry_area_a01_z01_03"
+    },
+    {
+      "Name": "flag_entry_area_a01_z01_04"
+    },
+    {
+      "Name": "flag_entry_area_a01_z01_05"
+    },
+    {
+      "Name": "flag_entry_area_a01_z01_06"
+    },
+    {
+      "Name": "flag_entry_area_a01_z02_01"
+    },
+    {
+      "Name": "flag_entry_area_a01_z02_02"
+    },
+    {
+      "Name": "flag_entry_area_a01_z02_03"
+    },
+    {
+      "Name": "flag_entry_area_a01_z02_04"
+    },
+    {
+      "Name": "flag_entry_area_a01_z02_05"
+    },
+    {
+      "Name": "flag_entry_area_a01_z03_01"
+    },
+    {
+      "Name": "flag_entry_area_a02_r01"
+    },
+    {
+      "Name": "flag_entry_area_a02_r02"
+    },
+    {
+      "Name": "flag_entry_area_a02_r03"
+    },
+    {
+      "Name": "flag_entry_area_a02_r04"
+    },
+    {
+      "Name": "flag_entry_area_a02_z01_01"
+    },
+    {
+      "Name": "flag_entry_area_a02_z01_02"
+    },
+    {
+      "Name": "flag_entry_area_a02_z01_03"
+    },
+    {
+      "Name": "flag_entry_area_a02_z01_04"
+    },
+    {
+      "Name": "flag_entry_area_a02_z01_05"
+    },
+    {
+      "Name": "flag_entry_area_a02_z02_01"
+    },
+    {
+      "Name": "flag_entry_area_a02_z02_02"
+    },
+    {
+      "Name": "flag_entry_area_a02_z02_03"
+    },
+    {
+      "Name": "flag_entry_area_a02_z02_04"
+    },
+    {
+      "Name": "flag_entry_area_a02_z02_05"
+    },
+    {
+      "Name": "flag_entry_area_a02_z02_06"
+    },
+    {
+      "Name": "flag_entry_area_a02_z02_07"
+    },
+    {
+      "Name": "flag_entry_area_a02_z03_01"
+    },
+    {
+      "Name": "flag_entry_area_a03_r01"
+    },
+    {
+      "Name": "flag_entry_area_a03_r02"
+    },
+    {
+      "Name": "flag_entry_area_a03_r03"
+    },
+    {
+      "Name": "flag_entry_area_a03_r04"
+    },
+    {
+      "Name": "flag_entry_area_a03_r05"
+    },
+    {
+      "Name": "flag_entry_area_a03_z01_01"
+    },
+    {
+      "Name": "flag_entry_area_a03_z01_02"
+    },
+    {
+      "Name": "flag_entry_area_a03_z01_03"
+    },
+    {
+      "Name": "flag_entry_area_a03_z01_04"
+    },
+    {
+      "Name": "flag_entry_area_a03_z01_05"
+    },
+    {
+      "Name": "flag_entry_area_a03_z02_01"
+    },
+    {
+      "Name": "flag_entry_area_a03_z02_02"
+    },
+    {
+      "Name": "flag_entry_area_a03_z02_03"
+    },
+    {
+      "Name": "flag_entry_area_a03_z02_04"
+    },
+    {
+      "Name": "flag_entry_area_a03_z02_05"
+    },
+    {
+      "Name": "flag_entry_area_a03_z02_06"
+    },
+    {
+      "Name": "flag_entry_area_a03_z03_01"
+    },
+    {
+      "Name": "flag_entry_area_a04_r01"
+    },
+    {
+      "Name": "flag_entry_area_a04_r02"
+    },
+    {
+      "Name": "flag_entry_area_a04_r03"
+    },
+    {
+      "Name": "flag_entry_area_a04_r04"
+    },
+    {
+      "Name": "flag_entry_area_a04_r05"
+    },
+    {
+      "Name": "flag_entry_area_a04_z01_01"
+    },
+    {
+      "Name": "flag_entry_area_a04_z01_02"
+    },
+    {
+      "Name": "flag_entry_area_a04_z01_03"
+    },
+    {
+      "Name": "flag_entry_area_a04_z01_04"
+    },
+    {
+      "Name": "flag_entry_area_a04_z01_05"
+    },
+    {
+      "Name": "flag_entry_area_a04_z02_01"
+    },
+    {
+      "Name": "flag_entry_area_a04_z02_02"
+    },
+    {
+      "Name": "flag_entry_area_a04_z02_03"
+    },
+    {
+      "Name": "flag_entry_area_a04_z02_04"
+    },
+    {
+      "Name": "flag_entry_area_a04_z02_05"
+    },
+    {
+      "Name": "flag_entry_area_a04_z03_01"
+    },
+    {
+      "Name": "flag_entry_area_a05_r01"
+    },
+    {
+      "Name": "flag_entry_area_a05_r02"
+    },
+    {
+      "Name": "flag_entry_area_a05_r03"
+    },
+    {
+      "Name": "flag_entry_area_a05_r04"
+    },
+    {
+      "Name": "flag_entry_area_a05_z01_01"
+    },
+    {
+      "Name": "flag_entry_area_a05_z01_02"
+    },
+    {
+      "Name": "flag_entry_area_a05_z01_03"
+    },
+    {
+      "Name": "flag_entry_area_a05_z01_04"
+    },
+    {
+      "Name": "flag_entry_area_a05_z01_05"
+    },
+    {
+      "Name": "flag_entry_area_a05_z01_06"
+    },
+    {
+      "Name": "flag_entry_area_a05_z02_01"
+    },
+    {
+      "Name": "flag_entry_area_a05_z02_02"
+    },
+    {
+      "Name": "flag_entry_area_a05_z02_03"
+    },
+    {
+      "Name": "flag_entry_area_a05_z02_04"
+    },
+    {
+      "Name": "flag_entry_area_a05_z02_05"
+    },
+    {
+      "Name": "flag_entry_area_a05_z02_06"
+    },
+    {
+      "Name": "flag_entry_area_a05_z02_07"
+    },
+    {
+      "Name": "flag_entry_area_a05_z03_01"
+    },
+    {
+      "Name": "flag_entry_area_wild07"
+    },
+    {
+      "Name": "flag_entry_area_wild08"
+    },
+    {
+      "Name": "flag_entry_area_wild16"
+    }
+  ]
+}

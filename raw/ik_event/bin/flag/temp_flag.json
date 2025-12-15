@@ -1,0 +1,199 @@
+{
+  "Table": [
+    {
+      "Name": "TEMP_FLAG_CAFE_CHAIR_REMOVE"
+    },
+    {
+      "Name": "TEMP_FLAG_OYABUN_NO_POP"
+    },
+    {
+      "Name": "TEMP_FLAG_SERIOUS_MOOD_MODE"
+    },
+    {
+      "Name": "TEMP_FLAG_KAISATSU_MIDDLE"
+    },
+    {
+      "Name": "TEMP_FLAG_KAISATSU_LEFT"
+    },
+    {
+      "Name": "TEMP_FLAG_KAISATSU_RIGHT"
+    },
+    {
+      "Name": "TEMP_FLAG_6"
+    },
+    {
+      "Name": "TEMP_FLAG_7"
+    },
+    {
+      "Name": "TEMP_FLAG_8"
+    },
+    {
+      "Name": "TEMP_FLAG_9"
+    },
+    {
+      "Name": "TEMP_FLAG_10"
+    },
+    {
+      "Name": "TEMP_FLAG_sub011"
+    },
+    {
+      "Name": "TEMP_FLAG_sub012"
+    },
+    {
+      "Name": "TEMP_FLAG_sub013"
+    },
+    {
+      "Name": "TEMP_FLAG_sub016"
+    },
+    {
+      "Name": "TEMP_FLAG_sub017"
+    },
+    {
+      "Name": "TEMP_FLAG_sub026"
+    },
+    {
+      "Name": "TEMP_FLAG_sub045"
+    },
+    {
+      "Name": "TEMP_FLAG_sub058_01"
+    },
+    {
+      "Name": "TEMP_FLAG_sub058_02"
+    },
+    {
+      "Name": "TEMP_FLAG_sub061"
+    },
+    {
+      "Name": "TEMP_FLAG_sub077"
+    },
+    {
+      "Name": "TEMP_FLAG_sub078_079_080"
+    },
+    {
+      "Name": "TEMP_FLAG_sub085_086_087"
+    },
+    {
+      "Name": "TEMP_FLAG_sub088"
+    },
+    {
+      "Name": "TEMP_FLAG_sub089"
+    },
+    {
+      "Name": "TEMP_FLAG_sub096"
+    },
+    {
+      "Name": "TEMP_FLAG_sub100"
+    },
+    {
+      "Name": "TEMP_FLAG_sub106"
+    },
+    {
+      "Name": "TEMP_FLAG_sub114"
+    },
+    {
+      "Name": "TEMP_FLAG_sub118"
+    },
+    {
+      "Name": "TEMP_FLAG_sub111"
+    },
+    {
+      "Name": "TEMP_FLAG_sub019"
+    },
+    {
+      "Name": "TEMP_FLAG_sub021"
+    },
+    {
+      "Name": "TEMP_FLAG_sub112_1st"
+    },
+    {
+      "Name": "TEMP_FLAG_sub112_2nd"
+    },
+    {
+      "Name": "TEMP_FLAG_sub112_3rd"
+    },
+    {
+      "Name": "TEMP_FLAG_sub112_4st"
+    },
+    {
+      "Name": "TEMP_FLAG_sub112_5st"
+    },
+    {
+      "Name": "TEMP_FLAG_39"
+    },
+    {
+      "Name": "TEMP_FLAG_40"
+    },
+    {
+      "Name": "TEMP_FLAG_41"
+    },
+    {
+      "Name": "TEMP_FLAG_42"
+    },
+    {
+      "Name": "TEMP_FLAG_43"
+    },
+    {
+      "Name": "TEMP_FLAG_44"
+    },
+    {
+      "Name": "TEMP_FLAG_45"
+    },
+    {
+      "Name": "TEMP_FLAG_46"
+    },
+    {
+      "Name": "TEMP_FLAG_47"
+    },
+    {
+      "Name": "TEMP_FLAG_48"
+    },
+    {
+      "Name": "TEMP_FLAG_49"
+    },
+    {
+      "Name": "TEMP_FLAG_51"
+    },
+    {
+      "Name": "TEMP_FLAG_52"
+    },
+    {
+      "Name": "TEMP_FLAG_53"
+    },
+    {
+      "Name": "TEMP_FLAG_54"
+    },
+    {
+      "Name": "TEMP_FLAG_55"
+    },
+    {
+      "Name": "TEMP_FLAG_56"
+    },
+    {
+      "Name": "TEMP_FLAG_57"
+    },
+    {
+      "Name": "TEMP_FLAG_58"
+    },
+    {
+      "Name": "TEMP_FLAG_59"
+    },
+    {
+      "Name": "REQUEST_AUTO_SAVE"
+    },
+    {
+      "Name": "TEMP_FLAG_61"
+    },
+    {
+      "Name": "TEMP_FLAG_MEGA_SIMULATOR_CLEAR_TIME"
+    },
+    {
+      "Name": "TEMP_FLAG_CAFE_EVENT_PLAYING"
+    },
+    {
+      "Name": "TEMP_FLAG_SUBQUEST_008_PERORIMU_SPAWN"
+    },
+    {
+      "Name": "TEMP_FLAG_SUBQUEST_099_YUKIMENOKO_SPAWN"
+    }
+  ]
+}

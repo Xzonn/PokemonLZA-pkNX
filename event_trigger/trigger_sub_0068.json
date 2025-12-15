@@ -1,0 +1,276 @@
+{
+  "Table": [
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_sub068_001"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_68",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_068_001"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_sub068_002"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_68",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_068_001"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_sub068_001"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_68",
+                      "10"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_068_010"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_sub_068_010",
+          "0"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 23,
+                    "Param": [
+                      "btl_npc_sub68_0001"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_sub068_002"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_68",
+                      "10"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_sub068_002",
+                      "sub_068",
+                      "msg_Ev_sub_068_002_talk_02",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_sub068_001"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_68",
+                      "255"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_sub068_001",
+                      "sub_068",
+                      "msg_Ev_sub_068_020_talk_12",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_sub068_002"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_68",
+                      "255"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_sub068_002",
+                      "sub_068",
+                      "msg_Ev_sub_068_255_talk_01",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

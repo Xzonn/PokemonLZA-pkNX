@@ -1,0 +1,54 @@
+File: trigger_sub_0114.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub114_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_114_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_114", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub114_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_114_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_114", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_114_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub114_0001"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_114_010
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_kaiden"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_complete_first_pluswaza_event"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub114_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_114_020"
+Command: 53 - "btl_sub_114"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_114", "20"

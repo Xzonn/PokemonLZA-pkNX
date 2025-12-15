@@ -1,0 +1,308 @@
+{
+  "Table": [
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_sub106_001"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_106",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_106_001"
+                    ]
+                  },
+                  {
+                    "Command": 61,
+                    "Param": [
+                      "-497.04",
+                      "0.01",
+                      "-852.34",
+                      "95.02"
+                    ]
+                  },
+                  {
+                    "Command": 87,
+                    "Param": [
+                      "18.345",
+                      "0.352"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_sub106_002"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_106",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_106_001"
+                    ]
+                  },
+                  {
+                    "Command": 61,
+                    "Param": [
+                      "-497.04",
+                      "0.01",
+                      "-852.34",
+                      "95.02"
+                    ]
+                  },
+                  {
+                    "Command": 87,
+                    "Param": [
+                      "18.345",
+                      "0.352"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_sub106_001"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_106",
+                      "10"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_106_010"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_sub_106_010",
+          "0"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 23,
+                    "Param": [
+                      "btl_npc_sub106_0001"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_sub106_002"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_106",
+                      "10"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_sub106_002",
+                      "sub_106",
+                      "msg_Ev_sub_106_002_talk_02",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_sub106_001"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_106",
+                      "255"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_sub106_001",
+                      "sub_106",
+                      "msg_Ev_sub_106_255_talk_01",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_sub106_002"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_106",
+                      "255"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_sub106_002",
+                      "sub_106",
+                      "msg_Ev_sub_106_255_talk_02",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

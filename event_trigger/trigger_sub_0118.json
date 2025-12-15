@@ -1,0 +1,600 @@
+{
+  "Table": [
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "PokemonCenterEvent",
+          "9"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_118",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_118_001"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_subquest118_01"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_118",
+                      "10"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_118_010"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_sub_118_010",
+          "0"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_sub_118_010",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 13,
+                    "Param": [
+                      "True"
+                    ]
+                  },
+                  {
+                    "Command": 61,
+                    "Param": [
+                      "2.31",
+                      "0.06",
+                      "1.11",
+                      "90.61"
+                    ]
+                  },
+                  {
+                    "Command": 87,
+                    "Param": [
+                      "0.802",
+                      "0.753"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_sub_118_010",
+          "1"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_sub_118_010_boxfull",
+                      "TRUE"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_pokemon_sub118_1"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_118",
+                      "20"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_118_020"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_sub_118_020",
+          "0"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_sub_118_020",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 10,
+                    "Param": [
+                      "sub_addpoke_hitokage",
+                      "NONE",
+                      "NONE",
+                      "NONE",
+                      "MAPNAME_Lab"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "TEMP_FLAG_sub118",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 65,
+                    "Param": [
+                      "sub_0118"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_pokemon_sub118_2"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_118",
+                      "20"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_118_021"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_sub_118_021",
+          "0"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_sub_118_020",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 10,
+                    "Param": [
+                      "sub_addpoke_zenigame",
+                      "NONE",
+                      "NONE",
+                      "NONE",
+                      "MAPNAME_Lab"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "TEMP_FLAG_sub118",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 65,
+                    "Param": [
+                      "sub_0118"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_pokemon_sub118_3"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_118",
+                      "20"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_118_022"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_sub_118_022",
+          "0"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_sub_118_020",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 10,
+                    "Param": [
+                      "sub_addpoke_fushigidane",
+                      "NONE",
+                      "NONE",
+                      "NONE",
+                      "MAPNAME_Lab"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "TEMP_FLAG_sub118",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 65,
+                    "Param": [
+                      "sub_0118"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main_researcher"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_118",
+                      "20"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main_researcher",
+                      "sub_118",
+                      "msg_Ev_sub_118_010_talk_08",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main_researcher"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_118",
+                      "255"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 1,
+                    "Param": [
+                      "TEMP_FLAG_sub118"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main_researcher",
+                      "sub_118",
+                      "msg_Ev_sub_118_255_talk_01",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 3,
+        "Param": [
+          "mj_t1_i006_3_ev1"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_118",
+                      "20"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main_researcher",
+                      "sub_118",
+                      "msg_Ev_sub_118_010_talk_12",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

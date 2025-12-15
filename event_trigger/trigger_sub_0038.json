@@ -1,0 +1,156 @@
+{
+  "Table": [
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_sub038_001"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_38",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_038_001"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_sub038_001"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_38",
+                      "10"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_038_010"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_sub_038_010",
+          "0"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 23,
+                    "Param": [
+                      "btl_npc_sub38_0001"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_sub038_001"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_38",
+                      "255"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_sub038_001",
+                      "sub_038",
+                      "msg_Ev_sub_038_255_talk_01",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

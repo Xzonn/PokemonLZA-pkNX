@@ -1,0 +1,1276 @@
+File: trigger_main_05.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_f
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_deurochair_sitdown", "FALSE"
+Command: 22 - "Ev_m05_0040"
+		Elements: 1
+			- Condition: phase_condition - 1 - "50110"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m05_0040
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_m05_0040", "TRUE"
+Command: 61 - "9.38", "0.31", "3.17", "-74.571"
+Command: 8 - "flag_deurochair_sitdown", "TRUE"
+Command: 8 - "flag_Ev_m05_0090_pos_2", "TRUE"
+Command: 46 - "EV_M05_0040_END"
+Command: 16 - "1"
+Command: 33 - "main_hud", "msg_main_050200_hud_01_f", "TRUE", "chara_002_main_f_n"
+		Elements: 2
+			- Condition: phase_condition - 1 - "50110"
+			- Condition: player_sex_condition - 1 - "1"
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_m05_0040", "TRUE"
+Command: 61 - "9.38", "0.31", "3.17", "-74.571"
+Command: 8 - "flag_deurochair_sitdown", "TRUE"
+Command: 8 - "flag_Ev_m05_0090_pos_2", "TRUE"
+Command: 46 - "EV_M05_0040_END"
+Command: 16 - "1"
+Command: 33 - "main_hud", "msg_main_050200_hud_01_m", "TRUE", "chara_002_main_m_n"
+		Elements: 2
+			- Condition: phase_condition - 1 - "50110"
+			- Condition: player_sex_condition - 1 - "0"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_rival_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_rival_m", "main_05_01", "msg_Ev_m05_0040_talk_42", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "50110"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_f
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_f", "main_05_01", "msg_Ev_m05_0030_talk_26", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "50110"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_m", "main_05_01", "msg_Ev_m05_0030_talk_27", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "50110"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_hotel_manager
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_hotel_manager", "main_05_01", "msg_Ev_m05_0030_talk_28", "1"
+		Elements: 1
+			- Condition: phase_condition - 8 - "50110", "50200"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_rival_m
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "FLAG_ROTOM_GLIDE_ENABLE", "TRUE"
+Command: 8 - "flag_Ev_m05_0090_pos", "TRUE"
+Command: 22 - "Ev_m05_0080"
+Command: 8 - "flag_zaroyale_disable", "TRUE"
+Command: 95 - No Args
+Command: 36 - "hud_tips_009"
+		Elements: 3
+			- Condition: phase_condition - 1 - "50200"
+			- Condition: flag_condition - 2 - "flag_Ev_m05_0090"
+			- Condition: flag_condition - 2 - "flag_Ev_m05_0080"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_rival_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_rival_m", "main_05_01", "msg_Ev_m05_0080_talk_11", "1"
+		Elements: 3
+			- Condition: phase_condition - 1 - "50200"
+			- Condition: flag_condition - 2 - "flag_Ev_m05_0090"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_0080"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m05_0090
+		Activators:
+		(Triggers: 1)
+			- Command: 47 - "hud_tips_009"
+Command: 8 - "flag_Ev_m05_0090_pos", "FALSE"
+Command: 22 - "Ev_m05_0090"
+Command: 8 - "flag_Ev_m05_0090_pos_2", "FALSE"
+Command: 29 - "True"
+Command: 8 - "flag_zaroyale_disable", "FALSE"
+Command: 13 - No Args
+Command: 61 - "-633.57", "9.38", "-853.25", "32.66"
+		Elements: 2
+			- Condition: phase_condition - 1 - "50200"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_0090_pos"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m05_0090_2
+		Activators:
+		(Triggers: 1)
+			- Command: 47 - "hud_tips_009"
+Command: 8 - "flag_Ev_m05_0090_pos", "FALSE"
+Command: 22 - "Ev_m05_0090"
+Command: 8 - "flag_Ev_m05_0090_pos_2", "FALSE"
+Command: 29 - "True"
+Command: 8 - "flag_zaroyale_disable", "FALSE"
+Command: 13 - No Args
+Command: 61 - "-633.57", "9.38", "-853.25", "32.66"
+		Elements: 2
+			- Condition: phase_condition - 1 - "50200"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_0090_pos"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m05_0100
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_0100"
+		Elements: 3
+			- Condition: phase_condition - 1 - "50200"
+			- Condition: flag_condition - 2 - "flag_Ev_m05_0110"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_0090"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m05_0100
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 39 - "spn_boss_0015_01"
+		Elements: 2
+			- Condition: force_condition - 0 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "0"
+		(Triggers: 1)
+			- Command: 39 - "spn_boss_0015_02"
+		Elements: 2
+			- Condition: force_condition - 0 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "1"
+		(Triggers: 1)
+			- Command: 39 - "spn_boss_0015_03"
+		Elements: 2
+			- Condition: force_condition - 0 - No Args
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "2"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_rival_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_rival_m", "main_05_01", "msg_Ev_m05_0100_talk_06", "1"
+		Elements: 3
+			- Condition: phase_condition - 1 - "50200"
+			- Condition: flag_condition - 2 - "flag_Ev_m05_0110"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_0090"
+		(Triggers: 1)
+			- Command: 3 - "npc_main_rival_m", "main_05_01", "msg_Ev_m05_0110_talk_13", "1"
+		Elements: 3
+			- Condition: phase_condition - 1 - "50200"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_0110"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_0090"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_tryagain_mega
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 39 - "spn_boss_0015_01"
+		Elements: 1
+			- Condition: last_lose_battle_condition - 1 - "spn_boss_0015_01"
+		(Triggers: 1)
+			- Command: 39 - "spn_boss_0015_02"
+		Elements: 1
+			- Condition: last_lose_battle_condition - 1 - "spn_boss_0015_02"
+		(Triggers: 1)
+			- Command: 39 - "spn_boss_0015_03"
+		Elements: 1
+			- Condition: last_lose_battle_condition - 1 - "spn_boss_0015_03"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_tryagain_mega
+			2
+		Activators:
+		(Triggers: 1)
+			- Command: 83 - "t1", "-600.24", "14.53", "-806.88", "0", "-107.62", "0"
+Command: 22 - "Ev_sys_tryagain"
+Command: 46 - "SYS_UNLOCK_GAME_OVER"
+		Elements: 1
+			- Condition: last_lose_battle_condition - 1 - "spn_boss_0015_01"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_tryagain_mega
+			2
+		Activators:
+		(Triggers: 1)
+			- Command: 83 - "t1", "-600.24", "14.53", "-806.88", "0", "-107.62", "0"
+Command: 22 - "Ev_sys_tryagain"
+Command: 46 - "SYS_UNLOCK_GAME_OVER"
+		Elements: 1
+			- Condition: last_lose_battle_condition - 1 - "spn_boss_0015_02"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_tryagain_mega
+			2
+		Activators:
+		(Triggers: 1)
+			- Command: 83 - "t1", "-600.24", "14.53", "-806.88", "0", "-107.62", "0"
+Command: 22 - "Ev_sys_tryagain"
+Command: 46 - "SYS_UNLOCK_GAME_OVER"
+		Elements: 1
+			- Condition: last_lose_battle_condition - 1 - "spn_boss_0015_03"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_f
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_0190"
+Command: 13 - No Args
+Command: 61 - "-213.51", "15.59", "-560.01", "13.78"
+		Elements: 2
+			- Condition: phase_condition - 1 - "50200"
+			- Condition: flag_condition - 2 - "flag_Ev_m05_0190"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m05_0200
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_0200"
+		Elements: 3
+			- Condition: phase_condition - 1 - "50200"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_0190"
+			- Condition: flag_condition - 2 - "flag_Ev_m05_0210"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m05_0200
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 39 - "spn_boss_0701_01"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_tryagain_mega
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 39 - "spn_boss_0701_01"
+		Elements: 1
+			- Condition: last_lose_battle_condition - 1 - "spn_boss_0701_01"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_tryagain_mega
+			2
+		Activators:
+		(Triggers: 1)
+			- Command: 83 - "t1", "-224.16", "16.6", "-451.87", "0", "38.09", "0"
+Command: 22 - "Ev_sys_tryagain"
+Command: 46 - "SYS_UNLOCK_GAME_OVER"
+		Elements: 1
+			- Condition: last_lose_battle_condition - 1 - "spn_boss_0701_01"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m05_0300
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_0300"
+		Elements: 2
+			- Condition: phase_condition - 1 - "50200"
+			- Condition: flag_condition - 2 - "flag_Ev_m05_0310"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m05_0300
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 39 - "spn_boss_0354_01"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m05_0300
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Main05_mega_jupe", "TRUE"
+Command: 6 - "t1", "-848.15", "18.01", "-410.3", "0", "-78.16", "0"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_m", "main_05_01", "msg_Ev_m05_0300_talk_07", "1"
+		Elements: 2
+			- Condition: phase_condition - 1 - "50200"
+			- Condition: flag_condition - 2 - "flag_Ev_m05_0310"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_tryagain_mega
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 39 - "spn_boss_0354_01"
+		Elements: 1
+			- Condition: last_lose_battle_condition - 1 - "spn_boss_0354_01"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_tryagain_mega
+			2
+		Activators:
+		(Triggers: 1)
+			- Command: 83 - "t1", "-849.71", "18.01", "-407.45", "0", "-76", "0"
+Command: 22 - "Ev_sys_tryagain"
+Command: 46 - "SYS_UNLOCK_GAME_OVER"
+		Elements: 1
+			- Condition: last_lose_battle_condition - 1 - "spn_boss_0354_01"
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t1_i001
+			EV_CMN_TRANSITION_IN
+		Activators:
+		(Triggers: 1)
+			- Command: 9 - "SYS_WORK_ROYALE_MATCHING_INFO", "50"
+Command: 22 - "Ev_m05_1000"
+Command: 16 - "1"
+Command: 32 - "main_hud", "msg_main_051100_hud_mega_01", "TRUE", "chara_001_ob_n"
+		Elements: 1
+			- Condition: phase_condition - 1 - "51000"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_m", "main_05_01", "msg_Ev_m05_1000_talk_24", "1"
+		Elements: 1
+			- Condition: phase_condition - 8 - "51000", "59000"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_f
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_f", "main_05_01", "msg_Ev_m05_1000_talk_23", "1"
+		Elements: 1
+			- Condition: phase_condition - 8 - "51000", "59000"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_rival_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_rival_m", "main_05_01", "msg_Ev_m05_1000_talk_22", "1"
+		Elements: 1
+			- Condition: phase_condition - 8 - "51000", "59000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m05_1100
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_1100", "0"
+Command: 8 - "flag_Ev_m05_1100_2nd", "TRUE"
+		Elements: 3
+			- Condition: phase_condition - 1 - "51100"
+			- Condition: royale_rank_up_condition - 0 - No Args
+			- Condition: flag_condition - 2 - "flag_Ev_m05_1100"
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_1100", "1"
+		Elements: 2
+			- Condition: phase_condition - 1 - "51100"
+			- Condition: flag_condition - 2 - "flag_Ev_m05_1100"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m05_1100
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_tr_battlegirl_f_00"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m05_1100
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_m05_1100_2nd", "TRUE"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main05_0001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_1101", "0"
+Command: 8 - "flag_Ev_m05_1100_2nd", "TRUE"
+		Elements: 2
+			- Condition: phase_condition - 1 - "51100"
+			- Condition: royale_rank_up_condition - 0 - No Args
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_1101", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "51100"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m05_1101
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_tr_battlegirl_f_00"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t1_i005
+			EV_CMN_TRANSITION_IN
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_1200"
+		Elements: 1
+			- Condition: phase_condition - 1 - "51200"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m05_1300
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_1300"
+		Elements: 1
+			- Condition: phase_condition - 1 - "51300"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_detective
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_detective", "main_05_01", "msg_Ev_m05_1200_talk_15", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "51300"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main05_0003
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_1310"
+Command: 8 - "flag_M5_Talk_10", "TRUE"
+Command: 61 - "-855.74", "18.13", "-446.58", "114.25"
+		Elements: 1
+			- Condition: phase_condition - 1 - "51310"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main05_0005
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main05_0005", "main_05_01", "msg_Ev_m05_1300_talk_21", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "51310"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ju_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_ju_boss", "main_05_01", "msg_Ev_m05_1300_talk_14", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "51310"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_A05_z02_04_0008
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_M5_Talk_01", "TRUE"
+Command: 3 - "npc_A05_z02_04_0008", "main_05_01", "msg_Ev_m05_1300_talk_31", "1"
+		Elements: 2
+			- Condition: phase_condition - 1 - "51310"
+			- Condition: flag_condition - 2 - "flag_M5_Talk_01"
+		(Triggers: 1)
+			- Command: 3 - "npc_A05_z02_04_0008", "main_05_01", "msg_Ev_m05_1300_talk_31", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "51310"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_A05_z02_04_0005
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_M5_Talk_02", "TRUE"
+Command: 3 - "npc_A05_z02_04_0005", "main_05_01", "msg_Ev_m05_1300_talk_33", "1"
+		Elements: 2
+			- Condition: phase_condition - 1 - "51310"
+			- Condition: flag_condition - 2 - "flag_M5_Talk_02"
+		(Triggers: 1)
+			- Command: 3 - "npc_A05_z02_04_0005", "main_05_01", "msg_Ev_m05_1300_talk_33", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "51310"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_A05_z02_04_0001
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_M5_Talk_03", "TRUE"
+Command: 3 - "npc_A05_z02_04_0001", "main_05_01", "msg_Ev_m05_1300_talk_35", "1"
+		Elements: 2
+			- Condition: phase_condition - 1 - "51310"
+			- Condition: flag_condition - 2 - "flag_M5_Talk_03"
+		(Triggers: 1)
+			- Command: 3 - "npc_A05_z02_04_0001", "main_05_01", "msg_Ev_m05_1300_talk_35", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "51310"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main05_0002
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_M5_Talk_04", "TRUE"
+Command: 3 - "npc_main05_0002", "main_05_01", "msg_Ev_m05_1300_talk_37", "1"
+		Elements: 2
+			- Condition: phase_condition - 1 - "51310"
+			- Condition: flag_condition - 2 - "flag_M5_Talk_04"
+		(Triggers: 1)
+			- Command: 3 - "npc_main05_0002", "main_05_01", "msg_Ev_m05_1300_talk_37", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "51310"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_A05_z02_04_0030
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_M5_Talk_05", "TRUE"
+Command: 3 - "npc_A05_z02_04_0030", "main_05_01", "msg_Ev_m05_1300_talk_39", "1"
+		Elements: 2
+			- Condition: phase_condition - 1 - "51310"
+			- Condition: flag_condition - 2 - "flag_M5_Talk_05"
+		(Triggers: 1)
+			- Command: 3 - "npc_A05_z02_04_0030", "main_05_01", "msg_Ev_m05_1300_talk_39", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "51310"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_A05_z02_04_0023
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_M5_Talk_06", "TRUE"
+Command: 3 - "npc_A05_z02_04_0023", "main_05_01", "msg_Ev_m05_1300_talk_41", "1"
+		Elements: 2
+			- Condition: phase_condition - 1 - "51310"
+			- Condition: flag_condition - 2 - "flag_M5_Talk_06"
+		(Triggers: 1)
+			- Command: 3 - "npc_A05_z02_04_0023", "main_05_01", "msg_Ev_m05_1300_talk_41", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "51310"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_A05_z02_04_0027
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_M5_Talk_07", "TRUE"
+Command: 3 - "npc_A05_z02_04_0027", "main_05_01", "msg_Ev_m05_1300_talk_43", "1"
+		Elements: 2
+			- Condition: phase_condition - 1 - "51310"
+			- Condition: flag_condition - 2 - "flag_M5_Talk_07"
+		(Triggers: 1)
+			- Command: 3 - "npc_A05_z02_04_0027", "main_05_01", "msg_Ev_m05_1300_talk_43", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "51310"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main05_0006
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_M5_Talk_08", "TRUE"
+Command: 3 - "npc_main05_0006", "main_05_01", "msg_Ev_m05_1300_talk_45", "1"
+		Elements: 2
+			- Condition: phase_condition - 1 - "51310"
+			- Condition: flag_condition - 2 - "flag_M5_Talk_08"
+		(Triggers: 1)
+			- Command: 3 - "npc_main05_0006", "main_05_01", "msg_Ev_m05_1300_talk_45", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "51310"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main05_0004
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_M5_Talk_09", "TRUE"
+Command: 3 - "npc_main05_0004", "main_05_01", "msg_Ev_m05_1300_talk_47", "1"
+		Elements: 2
+			- Condition: phase_condition - 1 - "51310"
+			- Condition: flag_condition - 2 - "flag_M5_Talk_09"
+		(Triggers: 1)
+			- Command: 3 - "npc_main05_0004", "main_05_01", "msg_Ev_m05_1300_talk_47", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "51310"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m05_1400
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_1400"
+Command: 61 - "-545.98", "0.01", "-583.97", "-52.60"
+Command: 87 - "280", "0.5"
+		Elements: 1
+			- Condition: phase_condition - 1 - "51400"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_i011_Ev_m05_1500
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_1500"
+		Elements: 2
+			- Condition: phase_condition - 1 - "51500"
+			- Condition: flag_condition - 2 - "flag_Ev_m05_1500"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m05_1500
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_ga_boss_03"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m05_1500
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 61 - "21.36", "0.01", "-15.13", "131.48"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_i011_Ev_m05_1500
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_1501"
+		Elements: 2
+			- Condition: phase_condition - 1 - "51500"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_1500"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m05_1501
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_ga_boss_03"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m05_1501
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 61 - "21.36", "0.01", "-15.13", "131.48"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ga_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_ga_boss", "main_05_01", "msg_Ev_m05_1500_talk_26", "1"
+		Elements: 1
+			- Condition: phase_condition - 8 - "52000", "52610"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m05_2000
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_2000"
+Command: 83 - "t1", "-254.96", "0.12", "-867.38", "0", "-124.04"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52000"
+	Trigger:
+		Start:
+		Condition: 76
+		Params:
+			FREEZED_GIMMICK
+			WazaFreezeFountain_REITOUBIIMU
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_g02_1_replace_01", "TRUE"
+Command: 22 - "Ev_m05_2010", "0"
+Command: 8 - "flag_g02_1_replace_02", "TRUE"
+Command: 91 - "main_scenario", "SYS_LOAD_M05_2010"
+Command: 61 - "-266.65", "0.13", "-875.32", "62.21"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52010"
+	Trigger:
+		Start:
+		Condition: 76
+		Params:
+			FREEZED_GIMMICK
+			WazaFreezeFountain_HUBUKI
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_g02_1_replace_01", "TRUE"
+Command: 22 - "Ev_m05_2010", "1"
+Command: 8 - "flag_g02_1_replace_02", "TRUE"
+Command: 91 - "main_scenario", "SYS_LOAD_M05_2010"
+Command: 61 - "-266.65", "0.13", "-875.32", "62.21"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52010"
+	Trigger:
+		Start:
+		Condition: 76
+		Params:
+			FREEZED_GIMMICK
+			WazaFreezeFountain_HURIIZUDORAI
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_g02_1_replace_01", "TRUE"
+Command: 22 - "Ev_m05_2010", "2"
+Command: 8 - "flag_g02_1_replace_02", "TRUE"
+Command: 91 - "main_scenario", "SYS_LOAD_M05_2010"
+Command: 61 - "-266.65", "0.13", "-875.32", "62.21"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52010"
+	Trigger:
+		Start:
+		Condition: 57
+		Params:
+			event_waza_gimmick_freezed
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_detective", "main_05_01", "msg_Ev_m05_2010_talk_16", "1"
+		Elements: 2
+			- Condition: phase_condition - 1 - "52010"
+			- Condition: selected_waza_condition - 2 - "WAZA_REITOUBIIMU", "WAZA_HUBUKI", "WAZA_HURIIZUDORAI"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_detective
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_2005"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52010"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ju_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_ju_boss", "main_05_01", "msg_Ev_m05_2010_talk_02", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52010"
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t3
+			EV_CMN_TRANSITION_IN
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_2100"
+Command: 61 - "-0.06", "0.88", "8.76", "-177.29"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52100"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t3_Ev_m05_2200
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_2200"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52200"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_t3_Ev_m05_2202
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_2202"
+Command: 61 - "30.11", "-0.24", "-101.77", "2.19"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52202"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_detective
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_detective", "main_05_01", "msg_Ev_m05_2200_talk_09", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52202"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ju_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_ju_boss", "main_05_01", "msg_Ev_m05_2200_talk_08", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52202"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t3_Ev_m05_2210
+		Activators:
+		(Triggers: 1)
+			- Command: 25 - "ITEMID_HAIPAABOORU", "10"
+Command: 22 - "Ev_m05_2205"
+Command: 61 - "-5.11", "3.02", "-90.20", "-88.87"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52205"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t3_Ev_m05_2215
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_2210"
+Command: 53 - "btl_cleffy"
+		Elements: 2
+			- Condition: phase_condition - 1 - "52210"
+			- Condition: add_item_whole_condition - 1 - "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_2210"
+Command: 61 - "-9.45", "3.02", "-89.83", "-94.08"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52210"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_detective
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_detective", "main_05_01", "msg_Ev_m05_2210_talk_02", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52210"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ju_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_ju_boss", "main_05_01", "msg_Ev_m05_2210_talk_03", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52210"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t3_Ev_m05_2400
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_2400"
+Command: 61 - "59.95", "-0.09", "-228.12", "-179.71"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52400"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t3_Ev_m05_2410
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_2410"
+Command: 61 - "20.36", "3.02", "-269.83", "-89.82"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52410"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_detective
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_detective", "main_05_01", "msg_Ev_m05_2410_talk_06", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52420"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ju_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_ju_boss", "main_05_01", "msg_Ev_m05_2410_talk_07", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52420"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_t3_Ev_m05_2420
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_2420"
+Command: 8 - "flag_Ev_m05_2460", "TRUE"
+Command: 22 - "Ev_m05_2460"
+		Elements: 5
+			- Condition: phase_condition - 1 - "52420"
+			- Condition: flag_condition - 2 - "flag_Ev_m05_2420"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_2430"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_2440"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_2450"
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_2420"
+		Elements: 2
+			- Condition: phase_condition - 1 - "52420"
+			- Condition: flag_condition - 2 - "flag_Ev_m05_2420"
+		(Triggers: 1)
+			- Command: 3 - "none", "main_05_01", "msg_Ev_m05_2420_talk_02", "4"
+		Elements: 2
+			- Condition: phase_condition - 1 - "52420"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_2420"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_t3_Ev_m05_2430
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_2430"
+Command: 8 - "flag_Ev_m05_2460", "TRUE"
+Command: 22 - "Ev_m05_2460"
+		Elements: 5
+			- Condition: phase_condition - 1 - "52420"
+			- Condition: flag_condition - 2 - "flag_Ev_m05_2430"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_2420"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_2440"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_2450"
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_2430"
+		Elements: 2
+			- Condition: phase_condition - 1 - "52420"
+			- Condition: flag_condition - 2 - "flag_Ev_m05_2430"
+		(Triggers: 1)
+			- Command: 3 - "none", "main_05_01", "msg_Ev_m05_2420_talk_02", "4"
+		Elements: 2
+			- Condition: phase_condition - 1 - "52420"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_2430"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_t3_Ev_m05_2440
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_2440"
+Command: 8 - "flag_Ev_m05_2460", "TRUE"
+Command: 22 - "Ev_m05_2460"
+		Elements: 5
+			- Condition: phase_condition - 1 - "52420"
+			- Condition: flag_condition - 2 - "flag_Ev_m05_2440"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_2420"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_2430"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_2450"
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_2440"
+		Elements: 2
+			- Condition: phase_condition - 1 - "52420"
+			- Condition: flag_condition - 2 - "flag_Ev_m05_2440"
+		(Triggers: 1)
+			- Command: 3 - "none", "main_05_01", "msg_Ev_m05_2420_talk_02", "4"
+		Elements: 2
+			- Condition: phase_condition - 1 - "52420"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_2440"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_t3_Ev_m05_2450
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_2450"
+Command: 8 - "flag_Ev_m05_2460", "TRUE"
+Command: 22 - "Ev_m05_2460"
+Command: 61 - "10.97", "3.02", "-269.77", "-91.44"
+		Elements: 5
+			- Condition: phase_condition - 1 - "52420"
+			- Condition: flag_condition - 2 - "flag_Ev_m05_2450"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_2420"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_2430"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_2440"
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_2450"
+		Elements: 2
+			- Condition: phase_condition - 1 - "52420"
+			- Condition: flag_condition - 2 - "flag_Ev_m05_2450"
+		(Triggers: 1)
+			- Command: 3 - "none", "main_05_01", "msg_Ev_m05_2420_talk_02", "4"
+		Elements: 2
+			- Condition: phase_condition - 1 - "52420"
+			- Condition: flag_condition - 1 - "flag_Ev_m05_2450"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t3_Ev_m05_2500
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_m05_2500", "TRUE"
+Command: 22 - "Ev_m05_2500"
+Command: 61 - "-9.98", "2.76", "-271.41", "-179.06"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52500"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_detective
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_detective", "main_05_01", "msg_Ev_m05_2460_talk_12", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52500"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t3_Ev_m05_2600
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_2600"
+Command: 16 - "1"
+Command: 61 - "-40.04", "6.02", "-270.21", "0.13"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52600"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_detective
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_detective", "main_05_01", "msg_Ev_m05_2500_talk_10", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52600"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ju_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_ju_boss", "main_05_01", "msg_Ev_m05_2500_talk_09", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52600"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ju_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_2610"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52610"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m05_2610
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_ju_leader"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ju_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_ju_boss", "main_05_01", "msg_Ev_m05_2600_talk_17", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52610"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_detective
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_detective", "main_05_01", "msg_Ev_m05_2600_talk_16", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "52610"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ju_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_3000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "53000"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m05_3000
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 27 - "rank_up_btl", "btr_ju_leader_02"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m05_0090_02_stopper
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_rival_m", "main_05_01", "msg_Ev_m05_0080_talk_04", "1"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_Ev_m05_0090_pos"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m05_0090_04_stopper
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_rival_m", "main_05_01", "msg_Ev_m05_0080_talk_10", "1"
+		Elements: 1
+			- Condition: flag_condition - 2 - "flag_Ev_m05_0090_pos"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m05_0100
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m05_0101"
+Command: 61 - "-588.47", "14.39", "-804.36", "-103.23"
+		Elements: 2
+			- Condition: phase_condition - 1 - "50200"
+			- Condition: flag_condition - 2 - "flag_Ev_m05_0090"

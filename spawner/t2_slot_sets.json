@@ -1,0 +1,374 @@
+{
+  "Lysandre Labs (234)": [
+    {
+      "Species": 23,
+      "Form": 0,
+      "LevelMin": 47,
+      "LevelMax": 48,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": false,
+      "Shiny": 0
+    },
+    {
+      "Species": 23,
+      "Form": 0,
+      "LevelMin": 57,
+      "LevelMax": 58,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": true,
+      "Shiny": 0
+    },
+    {
+      "Species": 23,
+      "Form": 0,
+      "LevelMin": 47,
+      "LevelMax": 48,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": false,
+      "Shiny": 0
+    },
+    {
+      "Species": 23,
+      "Form": 0,
+      "LevelMin": 57,
+      "LevelMax": 58,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": true,
+      "Shiny": 0
+    },
+    {
+      "Species": 24,
+      "Form": 0,
+      "LevelMin": 59,
+      "LevelMax": 60,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": true,
+      "Shiny": 0
+    },
+    {
+      "Species": 228,
+      "Form": 0,
+      "LevelMin": 47,
+      "LevelMax": 48,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": false,
+      "Shiny": 0
+    },
+    {
+      "Species": 228,
+      "Form": 0,
+      "LevelMin": 57,
+      "LevelMax": 58,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": true,
+      "Shiny": 0
+    },
+    {
+      "Species": 229,
+      "Form": 0,
+      "LevelMin": 49,
+      "LevelMax": 50,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": false,
+      "Shiny": 0
+    },
+    {
+      "Species": 229,
+      "Form": 0,
+      "LevelMin": 59,
+      "LevelMax": 60,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": true,
+      "Shiny": 0
+    },
+    {
+      "Species": 229,
+      "Form": 0,
+      "LevelMin": 49,
+      "LevelMax": 50,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": false,
+      "Shiny": 0
+    },
+    {
+      "Species": 229,
+      "Form": 0,
+      "LevelMin": 59,
+      "LevelMax": 60,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": true,
+      "Shiny": 0
+    },
+    {
+      "Species": 229,
+      "Form": 0,
+      "LevelMin": 49,
+      "LevelMax": 50,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": false,
+      "Shiny": 0
+    },
+    {
+      "Species": 229,
+      "Form": 0,
+      "LevelMin": 59,
+      "LevelMax": 60,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": true,
+      "Shiny": 0
+    },
+    {
+      "Species": 309,
+      "Form": 0,
+      "LevelMin": 47,
+      "LevelMax": 48,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": false,
+      "Shiny": 0
+    },
+    {
+      "Species": 309,
+      "Form": 0,
+      "LevelMin": 57,
+      "LevelMax": 58,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": true,
+      "Shiny": 0
+    },
+    {
+      "Species": 310,
+      "Form": 0,
+      "LevelMin": 49,
+      "LevelMax": 50,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": false,
+      "Shiny": 0
+    },
+    {
+      "Species": 310,
+      "Form": 0,
+      "LevelMin": 59,
+      "LevelMax": 60,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": true,
+      "Shiny": 0
+    },
+    {
+      "Species": 310,
+      "Form": 0,
+      "LevelMin": 49,
+      "LevelMax": 50,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": false,
+      "Shiny": 0
+    },
+    {
+      "Species": 310,
+      "Form": 0,
+      "LevelMin": 59,
+      "LevelMax": 60,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": true,
+      "Shiny": 0
+    },
+    {
+      "Species": 310,
+      "Form": 0,
+      "LevelMin": 49,
+      "LevelMax": 50,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": false,
+      "Shiny": 0
+    },
+    {
+      "Species": 310,
+      "Form": 0,
+      "LevelMin": 59,
+      "LevelMax": 60,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": true,
+      "Shiny": 0
+    },
+    {
+      "Species": 374,
+      "Form": 0,
+      "LevelMin": 49,
+      "LevelMax": 50,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": false,
+      "Shiny": 0
+    },
+    {
+      "Species": 374,
+      "Form": 0,
+      "LevelMin": 59,
+      "LevelMax": 60,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": true,
+      "Shiny": 0
+    },
+    {
+      "Species": 374,
+      "Form": 0,
+      "LevelMin": 49,
+      "LevelMax": 50,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": false,
+      "Shiny": 0
+    },
+    {
+      "Species": 374,
+      "Form": 0,
+      "LevelMin": 59,
+      "LevelMax": 60,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": true,
+      "Shiny": 0
+    },
+    {
+      "Species": 375,
+      "Form": 0,
+      "LevelMin": 49,
+      "LevelMax": 50,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": false,
+      "Shiny": 0
+    },
+    {
+      "Species": 375,
+      "Form": 0,
+      "LevelMin": 59,
+      "LevelMax": 60,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": true,
+      "Shiny": 0
+    },
+    {
+      "Species": 715,
+      "Form": 0,
+      "LevelMin": 49,
+      "LevelMax": 50,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": false,
+      "Shiny": 0
+    },
+    {
+      "Species": 715,
+      "Form": 0,
+      "LevelMin": 59,
+      "LevelMax": 60,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": true,
+      "Shiny": 0
+    },
+    {
+      "Species": 715,
+      "Form": 0,
+      "LevelMin": 49,
+      "LevelMax": 50,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": false,
+      "Shiny": 0
+    },
+    {
+      "Species": 715,
+      "Form": 0,
+      "LevelMin": 59,
+      "LevelMax": 60,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": true,
+      "Shiny": 0
+    },
+    {
+      "Species": 679,
+      "Form": 0,
+      "LevelMin": 47,
+      "LevelMax": 48,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": false,
+      "Shiny": 0
+    },
+    {
+      "Species": 679,
+      "Form": 0,
+      "LevelMin": 57,
+      "LevelMax": 58,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": true,
+      "Shiny": 0
+    },
+    {
+      "Species": 679,
+      "Form": 0,
+      "LevelMin": 47,
+      "LevelMax": 48,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": false,
+      "Shiny": 0
+    },
+    {
+      "Species": 679,
+      "Form": 0,
+      "LevelMin": 57,
+      "LevelMax": 58,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": true,
+      "Shiny": 0
+    },
+    {
+      "Species": 680,
+      "Form": 0,
+      "LevelMin": 49,
+      "LevelMax": 50,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": false,
+      "Shiny": 0
+    },
+    {
+      "Species": 680,
+      "Form": 0,
+      "LevelMin": 59,
+      "LevelMax": 60,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": true,
+      "Shiny": 0
+    }
+  ]
+}

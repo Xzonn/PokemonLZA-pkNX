@@ -1,0 +1,55 @@
+File: trigger_sub_0018.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub018_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_018_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_18", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub018_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_018_010"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_18", "10"
+			- Condition: have_pokemon_whole_condition - 5 - "79", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_018_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_018_010", "TRUE"
+Command: 10 - "sub_addpoke_gyadon", "npc_sub018_001", "934764", "trade_a_nickname_03", "NONE", "MALE"
+Command: 65 - "sub_0018"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub018_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub018_001", "sub_018", "msg_Ev_sub_018_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_18", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub018_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub018_001", "sub_018", "msg_Ev_sub_018_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_18", "255"

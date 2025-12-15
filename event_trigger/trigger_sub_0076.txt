@@ -1,0 +1,79 @@
+File: trigger_sub_0076.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub076_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_076_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_76", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub076_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_076_010"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_76", "10"
+			- Condition: have_pokemon_whole_condition - 5 - "353", "1"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub076_001", "sub_076", "msg_Ev_sub_076_010_talk_03", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_76", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_076_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_076_010", "TRUE"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest076
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_076_020"
+Command: 65 - "sub_0076"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_76", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub076_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub076_001", "sub_076", "msg_Ev_sub_076_020_talk_26", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_76", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub076_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub076_002", "sub_076", "msg_Ev_sub_076_020_talk_24", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_76", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub076_1
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub076_1", "sub_076", "msg_Ev_sub_076_020_talk_25", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_76", "255"

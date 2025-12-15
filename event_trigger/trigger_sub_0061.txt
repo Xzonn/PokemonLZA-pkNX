@@ -1,0 +1,136 @@
+File: trigger_sub_0061.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub031_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_061_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_61", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub061_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_061_010"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_61", "10"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_061_020"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub061_001", "sub_061", "msg_Ev_sub_061_021_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_61", "10", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_061_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub61_0001"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub061_002
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_061_110"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_61", "10"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_061_120"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub061_002", "sub_061", "msg_Ev_sub_061_121_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_61", "10", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_061_110
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub61_0002"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub061_003
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_061_210"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_61", "10"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_061_220"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub061_003", "sub_061", "msg_Ev_sub_061_221_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_61", "10", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_061_210
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub61_0003"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub061_004
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_061_310"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_61", "10"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_061_320"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub061_004", "sub_061", "msg_Ev_sub_061_321_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_61", "10", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_061_310
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub61_0004"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub061_005
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_061_400"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_61", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_061_400
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub61_0005"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args

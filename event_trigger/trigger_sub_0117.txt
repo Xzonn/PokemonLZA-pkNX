@@ -1,0 +1,140 @@
+File: trigger_sub_0117.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub117_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_117_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_117", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub117_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub117_001", "sub_117", "msg_Ev_sub_117_001_talk_06", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_117", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ju_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_117_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_117", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_117_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub117_0001"
+		Elements: 2
+			- Condition: force_condition - 0 - No Args
+			- Condition: work_condition - 8 - "SYS_WORK_M10_RewardBattle_Count", "0", "20"
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub117_0002"
+		Elements: 2
+			- Condition: force_condition - 0 - No Args
+			- Condition: work_condition - 5 - "SYS_WORK_M10_RewardBattle_Count", "21"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ju_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_117_020"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_117", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub117_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub117_001", "sub_117", "msg_Ev_sub_117_020_talk_12", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_117", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ju_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_117_030"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_117", "30"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub117_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub117_001", "sub_117", "msg_Ev_sub_117_030_talk_13", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_117", "30"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ju_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_117_040"
+Command: 65 - "sub_0117"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_117", "40"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub117_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub117_001", "sub_117", "msg_Ev_sub_117_040_talk_17", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_117", "40"
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t1_i007a
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_117_050"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_117", "255"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_117_050"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub117_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub117_001", "sub_117", "msg_Ev_sub_117_255_talk_04", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_117", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			main_genga
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "main_genga", "sub_117", "msg_Ev_sub_117_255_talk_05", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_117", "255"

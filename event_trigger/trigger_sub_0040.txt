@@ -1,0 +1,55 @@
+File: trigger_sub_0040.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub040_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_040_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_40", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub040_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_040_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_40", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_040_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub40_0001"
+		Elements: 1
+			- Condition: weather_condition - 1 - "rain"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_040_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 51 - "rain"
+Command: 22 - "Ev_sub_040_011"
+Command: 23 - "btl_npc_sub40_0001"
+		Elements: 1
+			- Condition: weather_condition - 2 - "rain"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub040_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub040_001", "sub_040", "msg_Ev_sub_040_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_40", "255"

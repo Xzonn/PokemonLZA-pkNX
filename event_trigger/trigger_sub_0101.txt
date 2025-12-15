@@ -1,0 +1,189 @@
+File: trigger_sub_0101.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub101_001
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_101_pos01", "TRUE"
+Command: 8 - "flag_Ev_sub_101_pos02", "TRUE"
+Command: 8 - "flag_Ev_sub_101_pos03", "TRUE"
+Command: 8 - "flag_Ev_sub_101_pos04", "TRUE"
+Command: 8 - "flag_Ev_sub_101_pos05", "TRUE"
+Command: 8 - "flag_Ev_sub_101_pos06", "TRUE"
+Command: 8 - "flag_Ev_sub_101_pos07", "TRUE"
+Command: 8 - "flag_Ev_sub_101_pos08", "TRUE"
+Command: 8 - "flag_Ev_sub_101_pos09", "TRUE"
+Command: 8 - "flag_Ev_sub_101_pos10", "TRUE"
+Command: 8 - "flag_Ev_sub_101_pos11", "TRUE"
+Command: 22 - "Ev_sub_101_001"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_101", "1"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest101_01
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_101_pos01", "FALSE"
+Command: 22 - "Ev_sub_101_010", "0"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_101", "10"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest101_02
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_101_pos02", "FALSE"
+Command: 22 - "Ev_sub_101_010", "1"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_101", "10"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest101_03
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_101_pos03", "FALSE"
+Command: 22 - "Ev_sub_101_010", "2"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_101", "10"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest101_04
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_101_pos04", "FALSE"
+Command: 22 - "Ev_sub_101_010", "3"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_101", "10"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest101_05
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_101_pos05", "FALSE"
+Command: 22 - "Ev_sub_101_010", "4"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_101", "10"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest101_06
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_101_pos06", "FALSE"
+Command: 22 - "Ev_sub_101_010", "5"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_101", "10"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest101_07
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_101_pos07", "FALSE"
+Command: 22 - "Ev_sub_101_010", "6"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_101", "10"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest101_08
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_101_pos08", "FALSE"
+Command: 22 - "Ev_sub_101_010", "7"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_101", "10"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest101_09
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_101_pos09", "FALSE"
+Command: 22 - "Ev_sub_101_010", "8"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_101", "10"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest101_10
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_101_pos10", "FALSE"
+Command: 22 - "Ev_sub_101_010", "9"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_101", "10"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest101_11
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_101_pos11", "FALSE"
+Command: 22 - "Ev_sub_101_010", "10"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_101", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_101_010
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 53 - "btl_sub_101"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_101", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub101_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub101_001", "sub_101", "msg_Ev_sub_101_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_101", "10"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub101_001", "sub_101", "msg_Ev_sub_101_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_101", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub101_1
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub101_1", "sub_101", "msg_Ev_sub_101_255_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_101", "255"

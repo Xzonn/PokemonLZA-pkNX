@@ -1,0 +1,2785 @@
+{
+  "Table": [
+    {
+      "Index": 1,
+      "Name": "btlspot_degree_001",
+      "Text": "btlspot_degree_001_text",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "force_condition",
+                "Op": 0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 2,
+      "Name": "btlspot_degree_002",
+      "Text": "btlspot_degree_002_text",
+      "Count": "btlspot_degree_none_next",
+      "Complete": "btlspot_degree_002_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "never_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "flag_condition",
+                "Op": 1,
+                "Param": [
+                  "SYS_FLAG_GAME_CLEAR"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 3,
+      "Name": "btlspot_degree_003",
+      "Text": "btlspot_degree_003_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 1,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0001",
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0001",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0001",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 4,
+      "Name": "btlspot_degree_004",
+      "Text": "btlspot_degree_004_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 1,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0002",
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0002",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0002",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 5,
+      "Name": "btlspot_degree_005",
+      "Text": "btlspot_degree_005_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 1,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0003",
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0003",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0003",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 6,
+      "Name": "btlspot_degree_006",
+      "Text": "btlspot_degree_006_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 1,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0004",
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0004",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0004",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 7,
+      "Name": "btlspot_degree_007",
+      "Text": "btlspot_degree_007_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 1,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0005",
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0005",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0005",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 8,
+      "Name": "btlspot_degree_008",
+      "Text": "btlspot_degree_008_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 1,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0006",
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0006",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0006",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 9,
+      "Name": "btlspot_degree_009",
+      "Text": "btlspot_degree_009_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 1,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0007",
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0007",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0007",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 10,
+      "Name": "btlspot_degree_010",
+      "Text": "btlspot_degree_010_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 1,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0008",
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0008",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0008",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 11,
+      "Name": "btlspot_degree_011",
+      "Text": "btlspot_degree_011_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 1,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0009",
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0009",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0009",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 12,
+      "Name": "btlspot_degree_012",
+      "Text": "btlspot_degree_012_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 1,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0010",
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0010",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0010",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 13,
+      "Name": "btlspot_degree_013",
+      "Text": "btlspot_degree_013_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 1,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0011",
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0011",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0011",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 14,
+      "Name": "btlspot_degree_014",
+      "Text": "btlspot_degree_014_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 1,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0012",
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0012",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0012",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 15,
+      "Name": "btlspot_degree_015",
+      "Text": "btlspot_degree_015_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 1,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0013",
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0013",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0013",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 16,
+      "Name": "btlspot_degree_016",
+      "Text": "btlspot_degree_016_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 1,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0014",
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0014",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0014",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 17,
+      "Name": "btlspot_degree_017",
+      "Text": "btlspot_degree_017_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 1,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0015",
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0015",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0015",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 18,
+      "Name": "btlspot_degree_018",
+      "Text": "btlspot_degree_018_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 1,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0016",
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0016",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0016",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 19,
+      "Name": "btlspot_degree_019",
+      "Text": "btlspot_degree_019_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 1,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0017",
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0017",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0017",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 20,
+      "Name": "btlspot_degree_020",
+      "Text": "btlspot_degree_020_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 1,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0018",
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0018",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0018",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 21,
+      "Name": "btlspot_degree_021",
+      "Text": "btlspot_degree_021_text",
+      "Count": "btlspot_degree_articles_next",
+      "Complete": "btlspot_degree_articles_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "title_type_entry_count_condition",
+              "Op": 5,
+              "Param": [
+                "10"
+              ]
+            }
+          ]
+        }
+      ],
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_type_entry_count_condition",
+                "Op": 5,
+                "Param": [
+                  "18"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 22,
+      "Name": "btlspot_degree_022",
+      "Text": "btlspot_degree_022_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0019",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0019",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0019",
+                  "300"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 23,
+      "Name": "btlspot_degree_023",
+      "Text": "btlspot_degree_023_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "force_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0020",
+                  "10"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0020",
+                  "30"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0020",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 24,
+      "Name": "btlspot_degree_024",
+      "Text": "btlspot_degree_024_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "title_dedicated_count_condition",
+              "Op": 5,
+              "Param": [
+                "TITLE_COUNT_0020",
+                "50"
+              ]
+            }
+          ]
+        }
+      ],
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0020",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 25,
+      "Name": "btlspot_degree_025",
+      "Text": "btlspot_degree_025_text",
+      "Count": "btlspot_degree_poke_next",
+      "Complete": "btlspot_degree_poke_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "title_count_condition",
+              "Op": 5,
+              "Param": [
+                "10"
+              ]
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0021",
+                  "1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0021",
+                  "5"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0021",
+                  "10"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 26,
+      "Name": "btlspot_degree_026",
+      "Text": "btlspot_degree_026_text",
+      "Count": "btlspot_degree_poke_next",
+      "Complete": "btlspot_degree_poke_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "title_count_condition",
+              "Op": 5,
+              "Param": [
+                "10"
+              ]
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0022",
+                  "1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0022",
+                  "5"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0022",
+                  "10"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 27,
+      "Name": "btlspot_degree_027",
+      "Text": "btlspot_degree_027_text",
+      "Count": "btlspot_degree_none_next",
+      "Complete": "btlspot_degree_027_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "title_count_condition",
+              "Op": 5,
+              "Param": [
+                "10"
+              ]
+            }
+          ]
+        }
+      ],
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "complete_pokemon_encyclopedia_condition",
+                "Op": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 28,
+      "Name": "btlspot_degree_028",
+      "Text": "btlspot_degree_028_text",
+      "Count": "btlspot_degree_money_next",
+      "Complete": "btlspot_degree_money_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "title_count_condition",
+              "Op": 5,
+              "Param": [
+                "10"
+              ]
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0032",
+                  "200000"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0032",
+                  "500000"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0032",
+                  "1000000"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 29,
+      "Name": "btlspot_degree_029",
+      "Text": "btlspot_degree_029_text",
+      "Count": "btlspot_degree_none_next",
+      "Complete": "btlspot_degree_029_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "title_count_condition",
+              "Op": 5,
+              "Param": [
+                "10"
+              ]
+            }
+          ]
+        }
+      ],
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "flag_condition",
+                "Op": 1,
+                "Param": [
+                  "flag_get_big_kanary_doll"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 30,
+      "Name": "btlspot_degree_030",
+      "Text": "btlspot_degree_030_text",
+      "Count": "btlspot_degree_money_next",
+      "Complete": "btlspot_degree_money_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "title_count_condition",
+              "Op": 5,
+              "Param": [
+                "10"
+              ]
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0031",
+                  "500000"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0031",
+                  "1000000"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0031",
+                  "3000000"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 31,
+      "Name": "btlspot_degree_031",
+      "Text": "btlspot_degree_031_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "title_count_condition",
+              "Op": 5,
+              "Param": [
+                "15"
+              ]
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "sub_quest_completed_num_condition",
+                "Op": 5,
+                "Param": [
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "sub_quest_completed_num_condition",
+                "Op": 5,
+                "Param": [
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "sub_quest_completed_num_condition",
+                "Op": 5,
+                "Param": [
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 32,
+      "Name": "btlspot_degree_032",
+      "Text": "btlspot_degree_032_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "title_count_condition",
+              "Op": 5,
+              "Param": [
+                "15"
+              ]
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "momiji_mega_crystal_destroyed_condition",
+                "Op": 5,
+                "Param": [
+                  "MOMIJI_COUNT_0026",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "momiji_mega_crystal_destroyed_condition",
+                "Op": 5,
+                "Param": [
+                  "MOMIJI_COUNT_0026",
+                  "200"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "momiji_mega_crystal_destroyed_condition",
+                "Op": 5,
+                "Param": [
+                  "MOMIJI_COUNT_0026",
+                  "500"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 33,
+      "Name": "btlspot_degree_033",
+      "Text": "btlspot_degree_033_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "title_count_condition",
+              "Op": 5,
+              "Param": [
+                "15"
+              ]
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "momiji_cafe_condition",
+                "Op": 5,
+                "Param": [
+                  "MOMIJI_COUNT_0023",
+                  "5"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "momiji_cafe_condition",
+                "Op": 5,
+                "Param": [
+                  "MOMIJI_COUNT_0023",
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "momiji_cafe_condition",
+                "Op": 5,
+                "Param": [
+                  "MOMIJI_COUNT_0023",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 34,
+      "Name": "btlspot_degree_034",
+      "Text": "btlspot_degree_034_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "title_count_condition",
+              "Op": 5,
+              "Param": [
+                "15"
+              ]
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "momiji_quest_completed_num_condition",
+                "Op": 5,
+                "Param": [
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "momiji_quest_completed_num_condition",
+                "Op": 5,
+                "Param": [
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "momiji_quest_completed_num_condition",
+                "Op": 5,
+                "Param": [
+                  "213"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 35,
+      "Name": "btlspot_degree_035",
+      "Text": "btlspot_degree_035_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "title_count_condition",
+              "Op": 5,
+              "Param": [
+                "20"
+              ]
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0023",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0023",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0023",
+                  "300"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 36,
+      "Name": "btlspot_degree_036",
+      "Text": "btlspot_degree_036_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "title_count_condition",
+              "Op": 5,
+              "Param": [
+                "20"
+              ]
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0024",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0024",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0024",
+                  "300"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 37,
+      "Name": "btlspot_degree_037",
+      "Text": "btlspot_degree_037_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "title_count_condition",
+              "Op": 5,
+              "Param": [
+                "20"
+              ]
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0025",
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0025",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0025",
+                  "100"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 38,
+      "Name": "btlspot_degree_038",
+      "Text": "btlspot_degree_038_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "title_count_condition",
+              "Op": 5,
+              "Param": [
+                "20"
+              ]
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0026",
+                  "30"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0026",
+                  "75"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0026",
+                  "150"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 39,
+      "Name": "btlspot_degree_039",
+      "Text": "btlspot_degree_039_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "title_count_condition",
+              "Op": 5,
+              "Param": [
+                "20"
+              ]
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0027",
+                  "10"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0027",
+                  "25"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0027",
+                  "50"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 40,
+      "Name": "btlspot_degree_040",
+      "Text": "btlspot_degree_040_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "title_count_condition",
+              "Op": 5,
+              "Param": [
+                "20"
+              ]
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0028",
+                  "1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0028",
+                  "5"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0028",
+                  "10"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 41,
+      "Name": "btlspot_degree_041",
+      "Text": "btlspot_degree_041_text",
+      "Count": "btlspot_degree_times_next",
+      "Complete": "btlspot_degree_times_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "flag_condition",
+              "Op": 1,
+              "Param": [
+                "SYS_FLAG_GAME_CLEAR"
+              ]
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "reward_battle_wins_num_condition",
+                "Op": 5,
+                "Param": [
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "reward_battle_wins_num_condition",
+                "Op": 5,
+                "Param": [
+                  "40"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "reward_battle_wins_num_condition",
+                "Op": 5,
+                "Param": [
+                  "60"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 42,
+      "Name": "btlspot_degree_042",
+      "Text": "btlspot_degree_042_text",
+      "Complete": "btlspot_degree_season_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "never_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0029",
+                  "1"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 43,
+      "Name": "btlspot_degree_043",
+      "Text": "btlspot_degree_043_text",
+      "Complete": "btlspot_degree_season_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "never_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0029",
+                  "3"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 44,
+      "Name": "btlspot_degree_044",
+      "Text": "btlspot_degree_044_text",
+      "Complete": "btlspot_degree_season_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "never_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0029",
+                  "5"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 45,
+      "Name": "btlspot_degree_045",
+      "Text": "btlspot_degree_045_text",
+      "Complete": "btlspot_degree_season_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "never_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Bronze": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0030",
+                  "1"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 46,
+      "Name": "btlspot_degree_046",
+      "Text": "btlspot_degree_046_text",
+      "Complete": "btlspot_degree_season_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "never_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Silver": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0030",
+                  "3"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 47,
+      "Name": "btlspot_degree_047",
+      "Text": "btlspot_degree_047_text",
+      "Complete": "btlspot_degree_season_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "never_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0030",
+                  "5"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Index": 48,
+      "Name": "btlspot_degree_048",
+      "Text": "btlspot_degree_048_text",
+      "Complete": "btlspot_degree_season_count",
+      "Type": 0,
+      "Requirement": [
+        {
+          "Param": [
+            {
+              "Condition": "never_condition",
+              "Op": 0
+            }
+          ]
+        }
+      ],
+      "Gold": {
+        "Requirement": [
+          {
+            "Param": [
+              {
+                "Condition": "title_dedicated_count_condition",
+                "Op": 5,
+                "Param": [
+                  "TITLE_COUNT_0030",
+                  "10"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

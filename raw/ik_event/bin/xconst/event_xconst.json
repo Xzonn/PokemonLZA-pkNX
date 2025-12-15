@@ -1,0 +1,252 @@
+{
+  "Table": [
+    {
+      "Name": "chapter_threshold",
+      "Value": "10000"
+    },
+    {
+      "Name": "before_zaroyale_end_hud_count_01",
+      "Value": "120"
+    },
+    {
+      "Name": "before_zaroyale_end_hud_count_02",
+      "Value": "60"
+    },
+    {
+      "Name": "before_zaroyale_end_hud_count_03",
+      "Value": "10"
+    },
+    {
+      "Name": "zaroyale_target_point",
+      "Value": "350"
+    },
+    {
+      "Name": "before_zaroyale_start_hud_count_01",
+      "Value": "240"
+    },
+    {
+      "Name": "before_zaroyale_start_hud_count_02",
+      "Value": "120"
+    },
+    {
+      "Name": "before_zaroyale_start_hud_count_03",
+      "Value": "20"
+    },
+    {
+      "Name": "tagrule_signs_distance",
+      "Value": "9"
+    },
+    {
+      "Name": "tagrule_window_shopping_distance",
+      "Value": "7"
+    },
+    {
+      "Name": "tagrule_pos_quest_guide_hight",
+      "Value": "1.5"
+    },
+    {
+      "Name": "npc_talk_degree",
+      "Value": "75"
+    },
+    {
+      "Name": "halfsit_threshold",
+      "Value": "0.9"
+    },
+    {
+      "Name": "medal_stock_min",
+      "Value": "0"
+    },
+    {
+      "Name": "medal_stock_max",
+      "Value": "9999"
+    },
+    {
+      "Name": "exchange_rate",
+      "Value": "10"
+    },
+    {
+      "Name": "zaroyale_penalty_rate",
+      "Value": "50"
+    },
+    {
+      "Name": "royale_card_stock_max",
+      "Value": "3"
+    },
+    {
+      "Name": "interact_zone_camera_in_time",
+      "Value": "0.55"
+    },
+    {
+      "Name": "interact_zone_camera_out_time",
+      "Value": "0.8"
+    },
+    {
+      "Name": "interact_zone_destination_adjust",
+      "Value": "1.5"
+    },
+    {
+      "Name": "presence_gauge_max",
+      "Value": "100"
+    },
+    {
+      "Name": "presence_add_val",
+      "Value": "2"
+    },
+    {
+      "Name": "presence_distance",
+      "Value": "14"
+    },
+    {
+      "Name": "presence_check_pos_offset",
+      "Value": "10.5"
+    },
+    {
+      "Name": "presence_display_start",
+      "Value": "1.5"
+    },
+    {
+      "Name": "presence_short_distance",
+      "Value": "1.5"
+    },
+    {
+      "Name": "presence_factor_still",
+      "Value": "0.5"
+    },
+    {
+      "Name": "presence_factor_walk",
+      "Value": "1"
+    },
+    {
+      "Name": "presence_factor_runn",
+      "Value": "4"
+    },
+    {
+      "Name": "presence_factor_dash",
+      "Value": "7"
+    },
+    {
+      "Name": "presence_factor_rolling",
+      "Value": "7"
+    },
+    {
+      "Name": "presence_factor_view",
+      "Value": "0"
+    },
+    {
+      "Name": "presence_factor_distance_min",
+      "Value": "1"
+    },
+    {
+      "Name": "presence_factor_distance_max",
+      "Value": "3"
+    },
+    {
+      "Name": "presence_factor_shor_distance",
+      "Value": "30"
+    },
+    {
+      "Name": "presence_found_val_per_second",
+      "Value": "200"
+    },
+    {
+      "Name": "presence_down_time",
+      "Value": "2"
+    },
+    {
+      "Name": "presence_sub_val",
+      "Value": "15"
+    },
+    {
+      "Name": "presence_lower_all_val",
+      "Value": "50"
+    },
+    {
+      "Name": "interact_ray_check_offset_y",
+      "Value": "1.5"
+    },
+    {
+      "Name": "interact_ray_check_offset_y_target",
+      "Value": "0.5"
+    },
+    {
+      "Name": "za_escape_distance",
+      "Value": "25"
+    },
+    {
+      "Name": "za_escape_distance_height",
+      "Value": "12"
+    },
+    {
+      "Name": "npc_talk_turn_degree",
+      "Value": "45"
+    },
+    {
+      "Name": "npc_talk_degree_mid_prio",
+      "Value": "50"
+    },
+    {
+      "Name": "npc_talk_degree_high_prio",
+      "Value": "25"
+    },
+    {
+      "Name": "za_reward_lottery_table_limmit_count",
+      "Value": "100"
+    },
+    {
+      "Name": "za_rank_max",
+      "Value": "26"
+    },
+    {
+      "Name": "za_rank_max_after_clear",
+      "Value": "27"
+    },
+    {
+      "Name": "ex_quest_threshold",
+      "Value": "1000"
+    },
+    {
+      "Name": "bench_interact_ng_range",
+      "Value": "1"
+    },
+    {
+      "Name": "random_dressup_spawner_max",
+      "Value": "10"
+    },
+    {
+      "Name": "player_lookat_around_distance",
+      "Value": "3"
+    },
+    {
+      "Name": "player_lookat_around_hight_from_head",
+      "Value": "1.5"
+    },
+    {
+      "Name": "player_lookat_around_range_degree",
+      "Value": "120"
+    },
+    {
+      "Name": "interact_hight_range_low",
+      "Value": "-0.5"
+    },
+    {
+      "Name": "interact_hight_range_high",
+      "Value": "2"
+    },
+    {
+      "Name": "photomode_relax_awake_move_threshold",
+      "Value": "1"
+    },
+    {
+      "Name": "presence_upper_distance_limit",
+      "Value": "7"
+    },
+    {
+      "Name": "presence_lower_distance_limit",
+      "Value": "6"
+    },
+    {
+      "Name": "timer_pause_ditherfade_sec",
+      "Value": "0.15"
+    }
+  ]
+}

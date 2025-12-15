@@ -1,0 +1,159 @@
+File: trigger_sub_0089.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub089_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_089_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_89", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub089_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_089_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_89", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_089_010
+			10
+		Activators:
+		(Triggers: 1)
+			- Command: 92 - "SYS_WORK_sub089_COUNT", "1"
+Command: 22 - "Ev_sub_089_020"
+Command: 22 - "Ev_sub_089_070"
+Command: 8 - "TEMP_FLAG_sub089", "TRUE"
+Command: 65 - "sub_0089"
+		Elements: 5
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_89", "10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_089_010_yellow"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_089_010_orange"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_089_010_blue"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_089_010_white"
+		(Triggers: 1)
+			- Command: 92 - "SYS_WORK_sub089_COUNT", "1"
+Command: 22 - "Ev_sub_089_020"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_89", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_089_010
+			20
+		Activators:
+		(Triggers: 1)
+			- Command: 92 - "SYS_WORK_sub089_COUNT", "1"
+Command: 22 - "Ev_sub_089_030"
+Command: 22 - "Ev_sub_089_070"
+Command: 8 - "TEMP_FLAG_sub089", "TRUE"
+Command: 65 - "sub_0089"
+		Elements: 5
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_89", "10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_089_010_red"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_089_010_orange"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_089_010_blue"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_089_010_white"
+		(Triggers: 1)
+			- Command: 92 - "SYS_WORK_sub089_COUNT", "1"
+Command: 22 - "Ev_sub_089_030"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_89", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_089_010
+			30
+		Activators:
+		(Triggers: 1)
+			- Command: 92 - "SYS_WORK_sub089_COUNT", "1"
+Command: 22 - "Ev_sub_089_040"
+Command: 22 - "Ev_sub_089_070"
+Command: 8 - "TEMP_FLAG_sub089", "TRUE"
+Command: 65 - "sub_0089"
+		Elements: 5
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_89", "10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_089_010_red"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_089_010_yellow"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_089_010_blue"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_089_010_white"
+		(Triggers: 1)
+			- Command: 92 - "SYS_WORK_sub089_COUNT", "1"
+Command: 22 - "Ev_sub_089_040"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_89", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_089_010
+			40
+		Activators:
+		(Triggers: 1)
+			- Command: 92 - "SYS_WORK_sub089_COUNT", "1"
+Command: 22 - "Ev_sub_089_050"
+Command: 22 - "Ev_sub_089_070"
+Command: 8 - "TEMP_FLAG_sub089", "TRUE"
+Command: 65 - "sub_0089"
+		Elements: 5
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_89", "10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_089_010_red"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_089_010_yellow"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_089_010_orange"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_089_010_white"
+		(Triggers: 1)
+			- Command: 92 - "SYS_WORK_sub089_COUNT", "1"
+Command: 22 - "Ev_sub_089_050"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_89", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_089_010
+			50
+		Activators:
+		(Triggers: 1)
+			- Command: 92 - "SYS_WORK_sub089_COUNT", "1"
+Command: 22 - "Ev_sub_089_060"
+Command: 22 - "Ev_sub_089_070"
+Command: 8 - "TEMP_FLAG_sub089", "TRUE"
+Command: 65 - "sub_0089"
+		Elements: 5
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_89", "10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_089_010_red"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_089_010_yellow"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_089_010_orange"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_089_010_blue"
+		(Triggers: 1)
+			- Command: 92 - "SYS_WORK_sub089_COUNT", "1"
+Command: 22 - "Ev_sub_089_060"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_89", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub089_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub089_001", "sub_089", "msg_Ev_sub_089_020_talk_05", "1"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_89", "255"
+			- Condition: work_condition - 4 - "SYS_WORK_sub090_COUNT", "3"
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_90", "0"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub089_001", "sub_089", "msg_Ev_sub_089_255_talk_01", "1"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_89", "255"
+			- Condition: work_condition - 5 - "SYS_WORK_sub090_COUNT", "3"
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_90", "0"

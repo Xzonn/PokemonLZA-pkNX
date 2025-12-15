@@ -1,0 +1,121 @@
+File: trigger_sub_0113.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub113_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_113_001"
+Command: 22 - "Ev_sub_113_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_113", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub113_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_113_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_113", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_113_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_113_Keromatsu", "TRUE"
+Command: 13 - "True"
+Command: 108 - "30", "flag_athletic_time_attack_01"
+Command: 46 - "EV_SUB_0113_01"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub113_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_113_020"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_113", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_113_020
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_113_Keromatsu", "TRUE"
+Command: 13 - "True"
+Command: 108 - "40", "flag_athletic_time_attack_02"
+Command: 46 - "EV_SUB_0113_02"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub113_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_113_040"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_113", "40"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_113_040
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_113_Keromatsu", "TRUE"
+Command: 13 - "True"
+Command: 108 - "50", "flag_athletic_time_attack_03"
+Command: 46 - "EV_SUB_0113_03"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub113_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_113_041"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_113", "50"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_113_041_boxfull"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_113_041
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_113_041", "TRUE"
+Command: 8 - "flag_Ev_sub_113_041_boxfull", "TRUE"
+Command: 9 - "SYS_WORK_QUEST_113", "255"
+Command: 10 - "sub_addpoke_keromatsu", "NONE", "NONE", "NONE", "MAPNAME_NorthsideSt"
+Command: 123 - "sub_0113"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_113_041
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_113_041_boxfull", "TRUE"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args

@@ -1,0 +1,94 @@
+{
+  "Table": [
+    {
+      "TrEnvId": "test1",
+      "TalkData1": {
+        "EventName": "champ_0010",
+        "Category": 0,
+        "ValueA": 0,
+        "ValueB": 0,
+        "ValueC": 0,
+        "RankEffect": 0
+      },
+      "TalkData2": {
+        "EventName": "",
+        "Category": 0,
+        "ValueA": 1,
+        "ValueB": 0,
+        "ValueC": 0,
+        "RankEffect": 0
+      },
+      "TalkData3": {
+        "EventName": "",
+        "Category": 0,
+        "ValueA": 0,
+        "ValueB": 0,
+        "ValueC": 0,
+        "RankEffect": 0
+      },
+      "TalkData4": {
+        "EventName": "",
+        "Category": 0,
+        "ValueA": 0,
+        "ValueB": 0,
+        "ValueC": 0,
+        "RankEffect": 0
+      },
+      "TalkData5": {
+        "EventName": "",
+        "Category": 0,
+        "ValueA": 0,
+        "ValueB": 0,
+        "ValueC": 0,
+        "RankEffect": 0
+      },
+      "TalkData6": {
+        "EventName": "",
+        "Category": 0,
+        "ValueA": 0,
+        "ValueB": 0,
+        "ValueC": 0,
+        "RankEffect": 0
+      },
+      "TalkData7": {
+        "EventName": "",
+        "Category": 0,
+        "ValueA": 0,
+        "ValueB": 0,
+        "ValueC": 0,
+        "RankEffect": 0
+      },
+      "TalkData8": {
+        "EventName": "",
+        "Category": 0,
+        "ValueA": 0,
+        "ValueB": 0,
+        "ValueC": 0,
+        "RankEffect": 0
+      },
+      "TalkData9": {
+        "EventName": "",
+        "Category": 0,
+        "ValueA": 0,
+        "ValueB": 0,
+        "ValueC": 0,
+        "RankEffect": 0
+      },
+      "TalkData10": {
+        "EventName": "",
+        "Category": 0,
+        "ValueA": 0,
+        "ValueB": 0,
+        "ValueC": 0,
+        "RankEffect": 0
+      },
+      "IntroTml": "",
+      "ThrowTml": "",
+      "CameraObjectName": "",
+      "LoseTml": "",
+      "IntroObjectName": "",
+      "LoseObjectName": "",
+      "BgmEventName": ""
+    }
+  ]
+}

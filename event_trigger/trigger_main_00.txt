@@ -1,0 +1,29 @@
+File: trigger_main_00.bin
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t1_ev001
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_zaroyale_disable", "TRUE"
+Command: 8 - "flag_megaevo_disable", "TRUE"
+Command: 8 - "flag_wild_zone_disable", "TRUE"
+Command: 48 - "1"
+Command: 29 - "True"
+Command: 30 - "20"
+Command: 51 - "sunny"
+Command: 22 - "Ev_m01_0010"
+Command: 8 - "SYS_FLAG_TRAVEL_BAG", "TRUE"
+Command: 13 - No Args
+Command: 22 - "Ev_m01_0012"
+Command: 91 - "main_scenario", "SYS_LOAD_M01_0012"
+Command: 8 - "FLAG_LOADING_TIPS_ENABLE", "TRUE"
+Command: 58 - "10000"
+Command: 25 - "ITEMID_KIZUGUSURI", "3"
+Command: 8 - "SYS_FLAG_START_NEW_GAME", "TRUE"
+Command: 28 - "15"
+Command: 36 - "hud_tips_001"
+		Elements: 2
+			- Condition: flag_condition - 2 - "SYS_FLAG_START_NEW_GAME"
+			- Condition: phase_condition - 1 - "0"

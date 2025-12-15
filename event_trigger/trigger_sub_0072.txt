@@ -1,0 +1,70 @@
+File: trigger_sub_0072.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub072_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_072_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_72", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub072_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_072_010"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_72", "10"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_072_020", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_072_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub72_0001"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_072_020
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_072_030", "TRUE"
+Command: 10 - "sub_addpoke_araichu", "npc_sub072_001", "693489", "trade_a_nickname_04", "NONE", "FEMALE"
+Command: 9 - "SYS_WORK_QUEST_72", "255"
+Command: 123 - "sub_0072"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub072_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_072_020"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_72", "20"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_072_020", "1"
+			- Condition: have_pokemon_whole_condition - 5 - "26", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub072_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub072_001", "sub_072", "msg_Ev_sub_072_020_talk_02", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_72", "20"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_072_020", "1"

@@ -1,0 +1,194 @@
+{
+  "Table": [
+    {
+      "Start": {
+        "Condition": 4,
+        "Param": [
+          "pos_subquest075_Speech"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_75",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_075_001"
+                    ]
+                  },
+                  {
+                    "Command": 13,
+                    "Param": [
+                      "True"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 76,
+        "Param": [
+          "QUEST_GIM_05"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_75",
+                      "10"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sub_075_010"
+                    ]
+                  },
+                  {
+                    "Command": 65,
+                    "Param": [
+                      "sub_0075"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 57,
+        "Param": [
+          "obj_quest_gimmick_05"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_75",
+                      "10"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "selected_waza_power_condition",
+                    "Op": 4,
+                    "Param": [
+                      "100"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "None",
+                      "sub_075",
+                      "msg_Ev_sub_075_010_talk_01",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 4,
+        "Param": [
+          "pos_subquest075_Speech"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_QUEST_75",
+                      "10"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "None",
+                      "sub_075",
+                      "msg_Ev_sub_075_001_talk_02",
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "None",
+                      "sub_075",
+                      "msg_Ev_sub_075_001_sys_01",
+                      "4"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

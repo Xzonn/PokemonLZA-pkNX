@@ -1,0 +1,66 @@
+File: trigger_sub_0043.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub043_001
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest043", "TRUE"
+Command: 22 - "Ev_sub_043_001"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_43", "1"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest043_01
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest043", "FALSE"
+Command: 13 - "True"
+Command: 22 - "Ev_sub_043_010", "0"
+Command: 8 - "flag_Ev_sub_043_010", "TRUE"
+Command: 8 - "flag_Ev_sub_043_020", "TRUE"
+Command: 9 - "SYS_WORK_QUEST_43", "255"
+Command: 10 - "sub_addpoke_gmaggyo", "npc_sub043_001", "250932", "NONE", "MAPNAME_WildZone11", "MALE"
+Command: 123 - "sub_0043"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_43", "10"
+			- Condition: add_item_whole_condition - 1 - "1"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest043", "FALSE"
+Command: 13 - "True"
+Command: 22 - "Ev_sub_043_010", "1"
+Command: 8 - "flag_Ev_sub_043_010", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_43", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub043_001
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_043_020", "TRUE"
+Command: 22 - "Ev_sub_043_020", "0"
+Command: 10 - "sub_addpoke_gmaggyo", "npc_sub043_001", "250932", "NONE", "MAPNAME_WildZone11", "MALE"
+Command: 65 - "sub_0043"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_43", "20"
+			- Condition: add_item_whole_condition - 1 - "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_043_020", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_43", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub043_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub043_001", "sub_043", "msg_Ev_sub_043_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_43", "10"

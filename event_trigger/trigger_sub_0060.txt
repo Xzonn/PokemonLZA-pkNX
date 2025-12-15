@@ -1,0 +1,53 @@
+File: trigger_sub_0060.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub060_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_060_001"
+Command: 8 - "flag_t3_LadderReplace", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_60", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub060_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_060_010"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_60", "10", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_060_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub60_0001"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub060_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub060_001", "sub_060", "msg_Ev_sub_060_000_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_60", "0"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub060_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub060_001", "sub_060", "msg_Ev_sub_060_030_talk_14", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_60", "255"

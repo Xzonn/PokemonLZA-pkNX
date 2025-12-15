@@ -1,0 +1,54 @@
+File: trigger_sub_0107.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub107_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_107_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_107", "1"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest107_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_107_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_107", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_107_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_capture_force_success", "TRUE"
+Command: 53 - "btl_sub_107"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_107_010
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 61 - "-44.25", "19.38", "-478.92", "32.80"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub107_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub107_001", "sub_107", "msg_Ev_sub_107_001_talk_05", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_107", "10"

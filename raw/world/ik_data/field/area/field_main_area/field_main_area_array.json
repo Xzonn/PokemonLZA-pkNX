@@ -1,0 +1,466 @@
+{
+  "Table": [
+    {
+      "AreaInfo": {
+        "AreaName": "a01",
+        "ScenePath": "",
+        "AreaCategory": "",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": false,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 0,
+        "Music": "A_A01",
+        "SoundEffect": "A_A01",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "",
+        "AreaType": 0,
+        "ShadowPresetName": "",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "PLACENAME_A01",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "flag_entry_area_a01",
+        "MapId": ""
+      },
+      "Layer": 1
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "a02",
+        "ScenePath": "",
+        "AreaCategory": "",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": false,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 0,
+        "Music": "A_A02",
+        "SoundEffect": "A_A02",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "",
+        "AreaType": 0,
+        "ShadowPresetName": "",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "PLACENAME_A02",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "flag_entry_area_a02",
+        "MapId": ""
+      },
+      "Layer": 1
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "a03",
+        "ScenePath": "",
+        "AreaCategory": "",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": false,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 0,
+        "Music": "A_A03",
+        "SoundEffect": "A_A03",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "",
+        "AreaType": 0,
+        "ShadowPresetName": "",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "PLACENAME_A03",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "flag_entry_area_a03",
+        "MapId": ""
+      },
+      "Layer": 1
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "a04",
+        "ScenePath": "",
+        "AreaCategory": "",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": false,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 0,
+        "Music": "A_A04",
+        "SoundEffect": "A_A04",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "",
+        "AreaType": 0,
+        "ShadowPresetName": "",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "PLACENAME_A04",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "flag_entry_area_a04",
+        "MapId": ""
+      },
+      "Layer": 1
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "a05",
+        "ScenePath": "",
+        "AreaCategory": "",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": false,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 0,
+        "Music": "A_A05",
+        "SoundEffect": "A_A05",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "",
+        "AreaType": 0,
+        "ShadowPresetName": "",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "PLACENAME_A05",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "flag_entry_area_a05",
+        "MapId": ""
+      },
+      "Layer": 1
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "a06",
+        "ScenePath": "",
+        "AreaCategory": "",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": false,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 0,
+        "Music": "A_A06",
+        "SoundEffect": "A_A06",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "",
+        "AreaType": 0,
+        "ShadowPresetName": "",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "PLACENAME_A06",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "flag_entry_area_a06",
+        "MapId": ""
+      },
+      "Layer": 1
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "r01",
+        "ScenePath": "",
+        "AreaCategory": "",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": false,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 0,
+        "Music": "A_R01",
+        "SoundEffect": "A_R01",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "",
+        "AreaType": 0,
+        "ShadowPresetName": "",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "PLACENAME_R01",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "flag_entry_area_r01",
+        "MapId": ""
+      },
+      "Layer": 1
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "r02",
+        "ScenePath": "",
+        "AreaCategory": "",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": false,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 0,
+        "Music": "A_R02",
+        "SoundEffect": "A_R02",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "",
+        "AreaType": 0,
+        "ShadowPresetName": "",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "PLACENAME_R02",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "flag_entry_area_r02",
+        "MapId": ""
+      },
+      "Layer": 1
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "r03",
+        "ScenePath": "",
+        "AreaCategory": "",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": false,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 0,
+        "Music": "A_R03",
+        "SoundEffect": "A_R03",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "",
+        "AreaType": 0,
+        "ShadowPresetName": "",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "PLACENAME_R03",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "flag_entry_area_r03",
+        "MapId": ""
+      },
+      "Layer": 1
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "r04",
+        "ScenePath": "",
+        "AreaCategory": "",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": false,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 0,
+        "Music": "A_R04",
+        "SoundEffect": "A_R04",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "",
+        "AreaType": 0,
+        "ShadowPresetName": "",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "PLACENAME_R04",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "flag_entry_area_r04",
+        "MapId": ""
+      },
+      "Layer": 1
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "r05",
+        "ScenePath": "",
+        "AreaCategory": "",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": false,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 0,
+        "Music": "A_R05",
+        "SoundEffect": "A_R05",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "",
+        "AreaType": 0,
+        "ShadowPresetName": "",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "PLACENAME_R05",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "flag_entry_area_r05",
+        "MapId": ""
+      },
+      "Layer": 1
+    }
+  ]
+}

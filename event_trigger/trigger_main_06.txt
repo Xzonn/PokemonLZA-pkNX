@@ -1,0 +1,1085 @@
+File: trigger_main_06.bin
+	Trigger:
+		Start:
+		Condition: 3
+		Params:
+			mj_t1_14
+		Activators:
+		(Triggers: 1)
+			- Command: 113 - "t1_i014_1", "15", "0", "-2.85", "0", "180", "0", "MJ_T1_14_OPEN", "MJ_T1_14_CLOSE"
+Command: 8 - "TEMP_FLAG_SERIOUS_MOOD_MODE", "TRUE"
+Command: 22 - "Ev_m06_1199"
+		Elements: 2
+			- Condition: phase_condition - 1 - "61200"
+			- Condition: flag_condition - 2 - "flag_Ev_m06_1199"
+		(Triggers: 1)
+			- Command: 113 - "t1_i014_1", "15", "0", "-2.85", "0", "180", "0", "MJ_T1_14_OPEN", "MJ_T1_14_CLOSE"
+		Elements: 1
+			- Condition: phase_condition - 6 - "63000"
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t1_i014_1
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_SERIOUS_MOOD_MODE", "TRUE"
+		Elements: 1
+			- Condition: phase_condition - 8 - "61200", "63000"
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t1
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_M6_HUDMessage_01", "TRUE"
+Command: 32 - "main_hud", "msg_main_061000_hud_01", "TRUE", "chara_001_ob_n"
+		Elements: 2
+			- Condition: phase_condition - 1 - "61000"
+			- Condition: flag_condition - 2 - "flag_M6_HUDMessage_01"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m06_1000
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_1000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "61000"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m06_1000
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_co_member_m"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m06_1000
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 61 - "-328.75", "0.01", "-651.85", "23.93"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_m", "main_06_01", "msg_Ev_m06_0020_talk_39", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "61000"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_hotel_manager
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_hotel_manager", "main_06_01", "msg_Ev_m06_0020_talk_40", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "61000"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_f
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_f", "main_06_01", "msg_Ev_m06_1000_talk_07", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "61000"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_co_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_1100"
+		Elements: 1
+			- Condition: phase_condition - 1 - "61100"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m06_1100
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_co_leader"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_co_member_m_00
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_co_member_m_00", "main_06_01", "msg_Ev_m06_1010_talk_18", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "61100"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_co_member_f_00
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_co_member_f_00", "main_06_01", "msg_Ev_m06_1010_talk_17", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "61100"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_f
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_f", "main_06_01", "msg_Ev_m06_1010_talk_16", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "61100"
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_f", "main_06_01", "msg_Ev_m06_1110_talk_08", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "61200"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_kisoreset_01
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_kisoreset_01", "reset", "msg_reset_talk_00", "1"
+		Elements: 1
+			- Condition: phase_condition - 8 - "60000", "69999"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_co_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_1200"
+Command: 73 - "t1_i014_2", "15.02", "-0.19", "-1.74", "0", "179.25", "0", "MJ_T1_I014_1_2_OPEN", "MJ_T1_I014_1_2_CLOSE"
+Command: 22 - "Ev_m06_1300"
+Command: 6 - "t1", "-326.70", "0.01", "-645.69", "0", "-161.418"
+Command: 22 - "Ev_m06_1310"
+Command: 8 - "flag_replace_teacup03", "FALSE"
+Command: 61 - "-327.01", "0.01", "-648.00", "-154.56"
+Command: 87 - "48.452", "0.384"
+Command: 32 - "main_hud", "msg_main_061400_hud_mega_01", "TRUE", "chara_001_ob_n"
+		Elements: 1
+			- Condition: phase_condition - 1 - "61200"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_co_member_m_00
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_co_member_m_00", "main_06_01", "msg_Ev_m06_1110_talk_06", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "61200"
+		(Triggers: 1)
+			- Command: 3 - "npc_co_member_m_00", "main_06_01", "msg_Ev_m06_1310_talk_09", "1"
+		Elements: 1
+			- Condition: phase_condition - 8 - "61400", "69999"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_co_member_f_00
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_co_member_f_00", "main_06_01", "msg_Ev_m06_1110_talk_05", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "61200"
+		(Triggers: 1)
+			- Command: 3 - "npc_co_member_f_00", "main_06_01", "msg_Ev_m06_1310_talk_10", "1"
+		Elements: 1
+			- Condition: phase_condition - 8 - "61400", "69999"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_co_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_co_leader", "main_06_01", "msg_Ev_m06_1310_talk_08", "1"
+		Elements: 1
+			- Condition: phase_condition - 8 - "61200", "62980"
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t1_i001
+			EV_CMN_TRANSITION_IN
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_1400"
+		Elements: 1
+			- Condition: phase_condition - 1 - "61400"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_f
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_replace_nonrival", "TRUE"
+Command: 22 - "Ev_m06_2000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "61900"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m06_2000
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_deurochair_sitdown", "TRUE"
+Command: 8 - "flag_Ev_m06_2000", "TRUE"
+Command: 16 - "1"
+Command: 61 - "9.38", "0.31", "3.17", "-74.571"
+		Elements: 1
+			- Condition: phase_condition - 1 - "61900"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m06_2000
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_replace_nonrival", "FALSE"
+		Elements: 1
+			- Condition: phase_condition - 1 - "61900"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_m", "main_06_01", "msg_Ev_m06_1400_talk_14", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "61900"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_hotel_manager
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_hotel_manager", "main_06_01", "msg_Ev_m06_1400_talk_15", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "61900"
+		(Triggers: 1)
+			- Command: 3 - "npc_main_hotel_manager", "main_06_01", "msg_Ev_m06_2000_talk_34", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m06_2200
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_2200"
+		Elements: 2
+			- Condition: phase_condition - 1 - "62000"
+			- Condition: flag_condition - 2 - "flag_Ev_m06_2210"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m06_2200
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 39 - "spn_boss_0303_01"
+		Elements: 2
+			- Condition: phase_condition - 1 - "62000"
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "0"
+		(Triggers: 1)
+			- Command: 39 - "spn_boss_0303_02"
+		Elements: 2
+			- Condition: phase_condition - 1 - "62000"
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "1"
+		(Triggers: 1)
+			- Command: 39 - "spn_boss_0303_03"
+		Elements: 2
+			- Condition: phase_condition - 1 - "62000"
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "2"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m06_2200
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 6 - "t1", "-50.05", "19.36", "-481.9", "0", "45.47", "0"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62000"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_rival_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_rival_m", "main_06_01", "msg_Ev_m06_2200_talk_12", "1"
+		Elements: 2
+			- Condition: phase_condition - 1 - "62000"
+			- Condition: flag_condition - 2 - "flag_Ev_m06_2210"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_tryagain_mega
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 39 - "spn_boss_0303_01"
+		Elements: 1
+			- Condition: last_lose_battle_condition - 1 - "spn_boss_0303_01"
+		(Triggers: 1)
+			- Command: 39 - "spn_boss_0303_02"
+		Elements: 1
+			- Condition: last_lose_battle_condition - 1 - "spn_boss_0303_02"
+		(Triggers: 1)
+			- Command: 39 - "spn_boss_0303_03"
+		Elements: 1
+			- Condition: last_lose_battle_condition - 1 - "spn_boss_0303_03"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_tryagain_mega
+			2
+		Activators:
+		(Triggers: 1)
+			- Command: 83 - "t1", "-50.05", "19.36", "-481.9", "0", "45.47", "0"
+Command: 22 - "Ev_sys_tryagain"
+Command: 46 - "SYS_UNLOCK_GAME_OVER"
+		Elements: 1
+			- Condition: last_lose_battle_condition - 1 - "spn_boss_0303_01"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_tryagain_mega
+			2
+		Activators:
+		(Triggers: 1)
+			- Command: 83 - "t1", "-50.05", "19.36", "-481.9", "0", "45.47", "0"
+Command: 22 - "Ev_sys_tryagain"
+Command: 46 - "SYS_UNLOCK_GAME_OVER"
+		Elements: 1
+			- Condition: last_lose_battle_condition - 1 - "spn_boss_0303_02"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_tryagain_mega
+			2
+		Activators:
+		(Triggers: 1)
+			- Command: 83 - "t1", "-50.05", "19.36", "-481.9", "0", "45.47", "0"
+Command: 22 - "Ev_sys_tryagain"
+Command: 46 - "SYS_UNLOCK_GAME_OVER"
+		Elements: 1
+			- Condition: last_lose_battle_condition - 1 - "spn_boss_0303_03"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m06_2400
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_2400"
+		Elements: 2
+			- Condition: phase_condition - 1 - "62000"
+			- Condition: flag_condition - 2 - "flag_Ev_m06_2410"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m06_2400
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 39 - "spn_boss_0689_01"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62000"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m06_2400
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 6 - "t1", "-332.05", "-5.26", "-798.68", "0", "-36.98", "0"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62000"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_f
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_f", "main_06_01", "msg_Ev_m06_2400_talk_13", "1"
+		Elements: 2
+			- Condition: phase_condition - 1 - "62000"
+			- Condition: flag_condition - 2 - "flag_Ev_m06_2410"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_tryagain_mega
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 39 - "spn_boss_0689_01"
+		Elements: 1
+			- Condition: last_lose_battle_condition - 1 - "spn_boss_0689_01"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_tryagain_mega
+			2
+		Activators:
+		(Triggers: 1)
+			- Command: 83 - "t1", "-332.05", "-5.26", "-798.68", "0", "-36.98", "0"
+Command: 22 - "Ev_sys_tryagain"
+Command: 46 - "SYS_UNLOCK_GAME_OVER"
+		Elements: 1
+			- Condition: last_lose_battle_condition - 1 - "spn_boss_0689_01"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m06_2500
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_m06_2500_pos", "FALSE"
+Command: 22 - "Ev_m06_2500"
+Command: 61 - "-627.59", "0.01", "-192.88", "154.6"
+		Elements: 2
+			- Condition: phase_condition - 1 - "62000"
+			- Condition: flag_condition - 1 - "flag_Ev_m06_2500_pos"
+	Trigger:
+		Start:
+		Condition: 47
+		Params:
+			hologram_warp_rouge_03_bottom
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "none", "main_06_01", "msg_Ev_m06_2500_talk_12", "4"
+		Elements: 2
+			- Condition: phase_condition - 1 - "62000"
+			- Condition: flag_condition - 2 - "flag_Ev_m06_2520"
+	Trigger:
+		Start:
+		Condition: 47
+		Params:
+			hologram_warp_rouge_03_top
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "none", "main_06_01", "msg_Ev_m06_2500_talk_12", "4"
+		Elements: 2
+			- Condition: phase_condition - 1 - "62000"
+			- Condition: flag_condition - 2 - "flag_Ev_m06_2520"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_m", "main_06_01", "msg_Ev_m06_2500_talk_11", "1"
+		Elements: 2
+			- Condition: phase_condition - 1 - "62000"
+			- Condition: flag_condition - 2 - "flag_Ev_m06_2520"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ju_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_2510"
+		Elements: 2
+			- Condition: phase_condition - 1 - "62000"
+			- Condition: flag_condition - 1 - "flag_Ev_m06_2500"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m06_2510
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_ju_leader_2"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m06_2600
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_2600"
+		Elements: 3
+			- Condition: phase_condition - 1 - "62000"
+			- Condition: flag_condition - 2 - "flag_Ev_m06_2610"
+			- Condition: flag_condition - 1 - "flag_Ev_m06_2520"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m06_2600
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 39 - "spn_boss_0181_01"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62000"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m06_2600
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 6 - "t1", "-594.22", "27.48", "-181", "0", "-179.39", "0"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62000"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_m", "main_06_01", "msg_Ev_m06_2600_talk_12", "1"
+		Elements: 3
+			- Condition: phase_condition - 1 - "62000"
+			- Condition: flag_condition - 2 - "flag_Ev_m06_2610"
+			- Condition: flag_condition - 1 - "flag_Ev_m06_2520"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_tryagain_mega
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 39 - "spn_boss_0181_01"
+		Elements: 1
+			- Condition: last_lose_battle_condition - 1 - "spn_boss_0181_01"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_tryagain_mega
+			2
+		Activators:
+		(Triggers: 1)
+			- Command: 83 - "t1", "-594.22", "27.48", "-181", "0", "-179.39", "0"
+Command: 22 - "Ev_sys_tryagain"
+Command: 46 - "SYS_UNLOCK_GAME_OVER"
+		Elements: 1
+			- Condition: last_lose_battle_condition - 1 - "spn_boss_0181_01"
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t1_i001
+			EV_CMN_TRANSITION_IN
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_2850"
+Command: 16 - "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62850"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m06_2900
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_2900"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62900"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m06_2900
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_m06_2900", "TRUE"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62900"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m06_2900
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 6 - "t1", "-170.88", "0.11", "-767.4", "0", "-131.3", "0", "0"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62900"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_m", "main_06_01", "msg_Ev_m06_2850_talk_20", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62900"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_f
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_f", "main_06_01", "msg_Ev_m06_2850_talk_18", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62900"
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t1_i007a
+			EV_CMN_TRANSITION_IN
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_2910"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62910"
+	Trigger:
+		Start:
+		Condition: 88
+		Params:
+			spn_d03_01_ev_001
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_M6_PokeSpawner01", "True"
+		Elements: 2
+			- Condition: phase_condition - 1 - "62920"
+			- Condition: flag_condition - 2 - "flag_M6_PokeSpawner01"
+	Trigger:
+		Start:
+		Condition: 88
+		Params:
+			spn_d03_01_ev_002
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_M6_PokeSpawner02", "True"
+		Elements: 2
+			- Condition: phase_condition - 1 - "62920"
+			- Condition: flag_condition - 2 - "flag_M6_PokeSpawner02"
+	Trigger:
+		Start:
+		Condition: 88
+		Params:
+			spn_d03_01_ev_003
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_M6_PokeSpawner03", "True"
+		Elements: 2
+			- Condition: phase_condition - 1 - "62920"
+			- Condition: flag_condition - 2 - "flag_M6_PokeSpawner03"
+	Trigger:
+		Start:
+		Condition: 89
+		Params:
+			spn_d03_01_ev_001
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_M6_PokeSpawner01", "True"
+		Elements: 2
+			- Condition: phase_condition - 1 - "62920"
+			- Condition: flag_condition - 2 - "flag_M6_PokeSpawner01"
+	Trigger:
+		Start:
+		Condition: 89
+		Params:
+			spn_d03_01_ev_002
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_M6_PokeSpawner02", "True"
+		Elements: 2
+			- Condition: phase_condition - 1 - "62920"
+			- Condition: flag_condition - 2 - "flag_M6_PokeSpawner02"
+	Trigger:
+		Start:
+		Condition: 89
+		Params:
+			spn_d03_01_ev_003
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_M6_PokeSpawner03", "True"
+		Elements: 2
+			- Condition: phase_condition - 1 - "62920"
+			- Condition: flag_condition - 2 - "flag_M6_PokeSpawner03"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main06_0001
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_m06_2920", "True"
+Command: 22 - "Ev_m06_2920", "0"
+Command: 61 - "2.01", "0.03", "2.98", "41.60"
+		Elements: 4
+			- Condition: phase_condition - 1 - "62920"
+			- Condition: flag_condition - 1 - "flag_M6_PokeSpawner01"
+			- Condition: flag_condition - 1 - "flag_M6_PokeSpawner02"
+			- Condition: flag_condition - 1 - "flag_M6_PokeSpawner03"
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_2920", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62920"
+		(Triggers: 1)
+			- Command: 3 - "npc_main06_0001", "main_06_01", "msg_Ev_m06_2920_talk_22", "1"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_Ev_m06_2920"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main06_0002
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_2930"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62930"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m06_2930
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_m06_2930", "TRUE"
+Command: 61 - "-134.87", "-4.69", "-365.66", "-17.70"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t3_2
+			EV_CMN_TRANSITION_IN
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_2935"
+Command: 61 - "-0.05", "0.88", "9.03", "179.49"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62935"
+	Trigger:
+		Start:
+		Condition: 65
+		Params:
+			ALL_WAZA_OBJ301_01_MAIN
+		Activators:
+		(Triggers: 1)
+			- Command: 121 - "SYS_WORK_M6_MegaMate_Break", "1", "27", "Ev_m06_2939", "flag_Ev_m06_2939"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62940"
+	Trigger:
+		Start:
+		Condition: 65
+		Params:
+			ALL_WAZA_OBJ301_02_MAIN
+		Activators:
+		(Triggers: 1)
+			- Command: 121 - "SYS_WORK_M6_MegaMate_Break", "1", "27", "Ev_m06_2939", "flag_Ev_m06_2939"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62940"
+	Trigger:
+		Start:
+		Condition: 65
+		Params:
+			ALL_WAZA_OBJ301_03_MAIN
+		Activators:
+		(Triggers: 1)
+			- Command: 121 - "SYS_WORK_M6_MegaMate_Break", "1", "27", "Ev_m06_2939", "flag_Ev_m06_2939"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62940"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main06_0002
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_2940", "0"
+Command: 6 - "t1", "-135.2", "-4.69", "-363.92", "0", "173.52", "0", "0"
+Command: 22 - "Ev_m06_2945"
+Command: 61 - "-133.85", "-4.69", "-367.16", "-108.09"
+		Elements: 2
+			- Condition: phase_condition - 1 - "62940"
+			- Condition: work_condition - 5 - "SYS_WORK_M6_MegaMate_Break", "27"
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_2940", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62940"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m06_2955
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_2950"
+Command: 61 - "-466.51", "0.23", "-394.06", "-166.80"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62950"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main06_0003
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_2955"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62955"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m06_2955
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_pa_member_01"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_adult_a_m_03
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_adult_a_m_03", "main_06_01", "msg_Ev_m06_2950_talk_06", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62955"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main06_0004
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main06_0004", "main_06_01", "msg_Ev_m06_2950_talk_07", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62955"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_child01_a_m_03
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_child01_a_m_03", "main_06_01", "msg_Ev_m06_2950_talk_11", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62955"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_child_a_m_01
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_child_a_m_01", "main_06_01", "msg_Ev_m06_2950_talk_02", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62955"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_child02_a_f_00
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_child02_a_f_00", "main_06_01", "msg_Ev_m06_2950_talk_12", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62955"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m06_2970
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_2970"
+Command: 23 - "btr_npc_main06_0001"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62970"
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t1_i001
+			EV_CMN_TRANSITION_IN
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_2980"
+		Elements: 1
+			- Condition: phase_condition - 1 - "62980"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_m", "main_06_01", "msg_Ev_m06_2980_talk_12", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "63000"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_f
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_friend_f", "main_06_01", "msg_Ev_m06_2980_talk_11", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "63000"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_co_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_2999"
+Command: 73 - "t1_i014_2", "15.02", "-0.19", "-1.74", "0", "179.25", "0", "MJ_T1_I014_1_2_OPEN", "MJ_T1_I014_1_2_CLOSE"
+Command: 9 - "SYS_WORK_ROYALE_MATCHING_INFO", "60"
+Command: 22 - "Ev_m06_3000", "1"
+Command: 61 - "14.99", "-0.19", "-8.82", "-178.47"
+		Elements: 2
+			- Condition: phase_condition - 1 - "63000"
+			- Condition: royale_rank_up_condition - 0 - No Args
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_2999"
+Command: 73 - "t1_i014_2", "15.02", "-0.19", "-1.74", "0", "179.25", "0", "MJ_T1_I014_1_2_OPEN", "MJ_T1_I014_1_2_CLOSE"
+Command: 9 - "SYS_WORK_ROYALE_MATCHING_INFO", "60"
+Command: 22 - "Ev_m06_3000", "0"
+Command: 61 - "14.99", "-0.19", "-8.82", "-178.47"
+		Elements: 1
+			- Condition: phase_condition - 1 - "63000"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_co_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_4000", "1"
+		Elements: 2
+			- Condition: phase_condition - 1 - "64000"
+			- Condition: royale_rank_up_condition - 0 - No Args
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_4000", "0"
+		Elements: 1
+			- Condition: phase_condition - 1 - "64000"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m06_4000
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 27 - "rank_up_btl", "btr_co_boss"
+		Elements: 1
+			- Condition: phase_condition - 1 - "64000"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m06_4000
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 61 - "15.2", "-0.19", "-11.22", "177.533"
+		Elements: 1
+			- Condition: phase_condition - 1 - "64000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_61100_000
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_61100_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "61100"
+	Trigger:
+		Start:
+		Condition: 3
+		Params:
+			mj_t1_i014_1_1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_61200_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "61300"
+	Trigger:
+		Start:
+		Condition: 3
+		Params:
+			mj_t1_i014_2_ev1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_61200_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "61300"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m06_2600
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m06_2601"
+Command: 61 - "-596", "27.48", "-181.38", "-175.39"
+		Elements: 2
+			- Condition: phase_condition - 1 - "62000"
+			- Condition: flag_condition - 2 - "flag_Ev_m06_2520"

@@ -1,0 +1,105 @@
+File: trigger_sub_0010.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub010_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_010_001"
+Command: 61 - "-732.26", "5.23", "-625.89", "70.83"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_10", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub010_002
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_010_001"
+Command: 61 - "-732.26", "5.23", "-625.89", "70.83"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_10", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub010_002
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_010_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_10", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_010_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub10_0002"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub010_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_010_030"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_10", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_010_030
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub10_0001"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub010_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub010_001", "sub_010", "msg_Ev_sub_010_011_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_10", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub010_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub010_002", "sub_010", "msg_Ev_sub_010_031_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_10", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub010_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub010_001", "sub_010", "msg_Ev_sub_010_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_10", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub010_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub010_002", "sub_010", "msg_Ev_sub_010_255_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_10", "255"

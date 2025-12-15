@@ -1,0 +1,42 @@
+File: trigger_sub_0085.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub085_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_085_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_85", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub085_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_085_010"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_85", "10"
+			- Condition: have_pokemon_with_item_party_condition - 1 - "323", "ITEMID_BAKUUDANAITO", "1"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub085_001", "sub_085", "msg_Ev_sub_085_002_talk_02", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_85", "10"
+			- Condition: have_pokemon_on_hand_condition - 5 - "323", "1"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub085_001", "sub_085", "msg_Ev_sub_085_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_85", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_085_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub85_0001"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args

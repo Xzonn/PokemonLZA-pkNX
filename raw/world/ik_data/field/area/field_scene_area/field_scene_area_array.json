@@ -1,0 +1,3568 @@
+{
+  "Table": [
+    {
+      "AreaInfo": {
+        "AreaName": "ba_battle_area_0003_01",
+        "ScenePath": "world/ik_scene/field/area/boss/ba_battle_area_0003_01_/ba_battle_area_0003_01.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "A_BATTLE_AREA",
+        "LightFileP1": "env_mega_area",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "ba_battle_area_0009_01",
+        "ScenePath": "world/ik_scene/field/area/boss/ba_battle_area_0009_01_/ba_battle_area_0009_01.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "A_BATTLE_AREA",
+        "LightFileP1": "env_mega_area",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "ba_battle_area_0015_01",
+        "ScenePath": "world/ik_scene/field/area/boss/ba_battle_area_0015_01_/ba_battle_area_0015_01.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "A_BATTLE_AREA",
+        "LightFileP1": "env_mega_area",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "ba_battle_area_0071_01",
+        "ScenePath": "world/ik_scene/field/area/boss/ba_battle_area_0071_01_/ba_battle_area_0071_01.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "A_BATTLE_AREA",
+        "LightFileP1": "env_mega_area",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "ba_battle_area_0080_01",
+        "ScenePath": "world/ik_scene/field/area/boss/ba_battle_area_0080_01_/ba_battle_area_0080_01.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "A_BATTLE_AREA",
+        "LightFileP1": "env_mega_area",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "ba_battle_area_0121_01",
+        "ScenePath": "world/ik_scene/field/area/boss/ba_battle_area_0121_01_/ba_battle_area_0121_01.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "A_BATTLE_AREA",
+        "LightFileP1": "env_mega_area",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "ba_battle_area_0149_01",
+        "ScenePath": "world/ik_scene/field/area/boss/ba_battle_area_0149_01_/ba_battle_area_0149_01.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "A_BATTLE_AREA",
+        "LightFileP1": "env_mega_area",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "ba_battle_area_0181_01",
+        "ScenePath": "world/ik_scene/field/area/boss/ba_battle_area_0181_01_/ba_battle_area_0181_01.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "A_BATTLE_AREA",
+        "LightFileP1": "env_mega_area",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "ba_battle_area_0248_01",
+        "ScenePath": "world/ik_scene/field/area/boss/ba_battle_area_0248_01_/ba_battle_area_0248_01.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "A_BATTLE_AREA",
+        "LightFileP1": "env_mega_area",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "ba_battle_area_0303_01",
+        "ScenePath": "world/ik_scene/field/area/boss/ba_battle_area_0303_01_/ba_battle_area_0303_01.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "A_BATTLE_AREA",
+        "LightFileP1": "env_mega_area",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "ba_battle_area_0323_01",
+        "ScenePath": "world/ik_scene/field/area/boss/ba_battle_area_0323_01_/ba_battle_area_0323_01.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "A_BATTLE_AREA",
+        "LightFileP1": "env_mega_area",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "ba_battle_area_0334_01",
+        "ScenePath": "world/ik_scene/field/area/boss/ba_battle_area_0334_01_/ba_battle_area_0334_01.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "A_BATTLE_AREA",
+        "LightFileP1": "env_mega_area",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "ba_battle_area_0354_01",
+        "ScenePath": "world/ik_scene/field/area/boss/ba_battle_area_0354_01_/ba_battle_area_0354_01.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "A_BATTLE_AREA",
+        "LightFileP1": "env_mega_area",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "ba_battle_area_0359_01",
+        "ScenePath": "world/ik_scene/field/area/boss/ba_battle_area_0359_01_/ba_battle_area_0359_01.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "A_BATTLE_AREA",
+        "LightFileP1": "env_mega_area",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "ba_battle_area_0448_01",
+        "ScenePath": "world/ik_scene/field/area/boss/ba_battle_area_0448_01_/ba_battle_area_0448_01.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "A_BATTLE_AREA",
+        "LightFileP1": "env_mega_area",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "ba_battle_area_0478_01",
+        "ScenePath": "world/ik_scene/field/area/boss/ba_battle_area_0478_01_/ba_battle_area_0478_01.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "A_BATTLE_AREA",
+        "LightFileP1": "env_mega_area",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "ba_battle_area_0689_01",
+        "ScenePath": "world/ik_scene/field/area/boss/ba_battle_area_0689_01_/ba_battle_area_0689_01.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "A_BATTLE_AREA",
+        "LightFileP1": "env_mega_area",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "ba_battle_area_0701_01",
+        "ScenePath": "world/ik_scene/field/area/boss/ba_battle_area_0701_01_/ba_battle_area_0701_01.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "A_BATTLE_AREA",
+        "LightFileP1": "env_mega_area",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "ba_battle_area_0718_01",
+        "ScenePath": "world/ik_scene/field/area/boss/ba_battle_area_0718_01_/ba_battle_area_0718_01.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": false,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "A_BATTLE_AREA",
+        "LightFileP1": "env_mega_area_green",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 0,
+          "ShadowClipHeightMinOffset": 0,
+          "ShadowClipFadeWidth": 0
+        },
+        "MainAreaName": "",
+        "SubAreaName": "PLACENAME_wild_a0601_w01",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1",
+        "ScenePath": "world/ik_scene/field/area/t1_/t1.trscn",
+        "AreaCategory": "outdoor",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": true,
+        "ProhibitReadyBallThrow": false,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": -789.134,
+          "Y": 0.156,
+          "Z": -896.159
+        },
+        "DefaultStartYaw": 36.794,
+        "Music": "",
+        "SoundEffect": "",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "weather_table_main",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 330,
+          "ShadowClipHeightMinOffset": -330,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": true,
+        "CacheDeleteScene": true
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_battle1",
+        "ScenePath": "world/ik_scene/field/area/t1_battle1_/t1_battle1.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "weather_table_main",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 330,
+          "ShadowClipHeightMinOffset": -330,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_battle2",
+        "ScenePath": "world/ik_scene/field/area/t1_battle2_/t1_battle2.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "weather_table_main",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 330,
+          "ShadowClipHeightMinOffset": -330,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_battle3",
+        "ScenePath": "world/ik_scene/field/area/t1_battle3_/t1_battle3.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "weather_table_main",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 330,
+          "ShadowClipHeightMinOffset": -330,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_battle4",
+        "ScenePath": "world/ik_scene/field/area/t1_battle4_/t1_battle4.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "weather_table_main",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 330,
+          "ShadowClipHeightMinOffset": -330,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_battle5",
+        "ScenePath": "world/ik_scene/field/area/t1_battle5_/t1_battle5.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "",
+        "SoundEffect": "",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "weather_table_main",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 330,
+          "ShadowClipHeightMinOffset": -330,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_ev001",
+        "ScenePath": "world/ik_scene/field/area/t1_ev001_/t1_ev001.trscn",
+        "AreaCategory": "outdoor",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 1000,
+          "Y": 0.065,
+          "Z": 0
+        },
+        "DefaultStartYaw": 216,
+        "Music": "A_T1_EV001",
+        "SoundEffect": "",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "weather_table_main",
+        "AreaType": 2,
+        "ShadowPresetName": "",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 3000,
+          "ShadowClipHeightMinOffset": -300,
+          "ShadowClipFadeWidth": 0.1
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 0,
+        "GridUnrealizeOffset": 0,
+        "OverrideSensorRealizeOffset": 0,
+        "OverrideSensorUnrealizeOffset": 0,
+        "ConditionalRealizeOffset": 0,
+        "ConditionalUnrealizeOffset": 0
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_ev004",
+        "ScenePath": "world/ik_scene/field/area/t1_/t1.trscn",
+        "AreaCategory": "outdoor",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 2805.383,
+          "Y": 1.014,
+          "Z": 920.936
+        },
+        "DefaultStartYaw": 0,
+        "Music": "",
+        "SoundEffect": "",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "weather_table_main",
+        "AreaType": 2,
+        "ShadowPresetName": "",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 3000,
+          "ShadowClipHeightMinOffset": -300,
+          "ShadowClipFadeWidth": 0.1
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i001",
+        "ScenePath": "world/ik_scene/field/area/t1_i001_/t1_i001.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0.5,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I001",
+        "SoundEffect": "A_T1_I001",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i001",
+        "LightFileP3": "env_t1_i001_pointlight",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "PLACENAME_hotelZ_i001",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i001_2",
+        "ScenePath": "world/ik_scene/field/area/t1_i001_2_/t1_i001_2.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": true,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0.5,
+          "Z": 1
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I001",
+        "SoundEffect": "A_T1_I001_2",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i001",
+        "LightFileP3": "env_t1_i001_2",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "PLACENAME_hotelZ_i001",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i001_3",
+        "ScenePath": "world/ik_scene/field/area/t1_i001_3_/t1_i001_3.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": true,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0.5,
+          "Z": 1
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I001",
+        "SoundEffect": "A_T1_I001_3",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i001",
+        "LightFileP3": "env_t1_i001_3",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "PLACENAME_hotelZ_i001",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i001_4",
+        "ScenePath": "world/ik_scene/field/area/t1_i001_4_/t1_i001_4.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": true,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0.5,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I001",
+        "SoundEffect": "A_T1_I001_4",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i001",
+        "LightFileP3": "env_t1_i001_4",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "PLACENAME_hotelZ_i001",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i001_5",
+        "ScenePath": "world/ik_scene/field/area/t1_i001_5_/t1_i001_5.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": true,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0.5,
+          "Z": 1
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I001",
+        "SoundEffect": "A_T1_I001_5",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i001",
+        "LightFileP3": "env_t1_i001_5",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "PLACENAME_hotelZ_i001",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i001_6",
+        "ScenePath": "world/ik_scene/field/area/t1_i001_6_/t1_i001_6.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": true,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0.5,
+          "Z": 1
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I001",
+        "SoundEffect": "A_T1_I001_6",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i001",
+        "LightFileP3": "env_t1_i001_6",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "PLACENAME_hotelZ_i001",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i003",
+        "ScenePath": "world/ik_scene/field/area/t1_i003_/t1_i003.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0.5,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I003",
+        "SoundEffect": "A_T1_I003",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i003",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "PLACENAME__i003",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "flag_FastTravel_a03_03",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i004",
+        "ScenePath": "world/ik_scene/field/area/t1_i004_/t1_i004.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 1,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I004",
+        "SoundEffect": "A_T1_I004",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "weather_table_main",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i004a",
+        "ScenePath": "world/ik_scene/field/area/t1_i004a_/t1_i004a.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 13.5,
+          "Y": 0.564,
+          "Z": -2.95
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I004A",
+        "SoundEffect": "A_T1_I004A",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i004a",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "PLACENAME_i004a",
+        "LocationName": "",
+        "FastTravelFlagId": "flag_FastTravel_Restaurant01",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i004b",
+        "ScenePath": "world/ik_scene/field/area/t1_i004b_/t1_i004b.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 13.5,
+          "Y": 0.564,
+          "Z": -2.95
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I004B",
+        "SoundEffect": "A_T1_I004B",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i004b",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "PLACENAME_i004b",
+        "LocationName": "",
+        "FastTravelFlagId": "flag_FastTravel_Restaurant02",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": true
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i004c",
+        "ScenePath": "world/ik_scene/field/area/t1_i004c_/t1_i004c.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 13.5,
+          "Y": 0.564,
+          "Z": -2.95
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I004C",
+        "SoundEffect": "A_T1_I004C",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i004c",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "PLACENAME_i004c",
+        "LocationName": "",
+        "FastTravelFlagId": "flag_FastTravel_Restaurant04",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": true
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i004d",
+        "ScenePath": "world/ik_scene/field/area/t1_i004d_/t1_i004d.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 13.5,
+          "Y": 0.564,
+          "Z": -2.95
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I004D",
+        "SoundEffect": "A_T1_I004D",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i004d",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "PLACENAME_i004d",
+        "LocationName": "",
+        "FastTravelFlagId": "flag_FastTravel_Restaurant03",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": true
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i005",
+        "ScenePath": "world/ik_scene/field/area/t1_i005_/t1_i005.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": true,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0.5,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I005",
+        "SoundEffect": "A_T1_I005",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i005",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "PLACENAME_i005",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "flag_FastTravel_a04_02",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i006_1",
+        "ScenePath": "world/ik_scene/field/area/t1_i006_1_/t1_i006_1.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0.5,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I006",
+        "SoundEffect": "A_T1_I006_1",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i006_1",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "PLACENAME_i006",
+        "SubAreaName": "PLACENAME_i00_floor_001",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i006_2",
+        "ScenePath": "world/ik_scene/field/area/t1_i006_2_/t1_i006_2.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0.5,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I006",
+        "SoundEffect": "A_T1_I006_2",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i006_1",
+        "LightFileP3": "env_t1_i006_2",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "PLACENAME_i006",
+        "SubAreaName": "PLACENAME_i00_floor_002",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i006_3",
+        "ScenePath": "world/ik_scene/field/area/t1_i006_3_/t1_i006_3.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0.5,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I006",
+        "SoundEffect": "A_T1_I006_3",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i006_1",
+        "LightFileP3": "env_t1_i006_3",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "PLACENAME_i006",
+        "SubAreaName": "PLACENAME_i00_floor_003",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i007a",
+        "ScenePath": "world/ik_scene/field/area/t1_i007a_/t1_i007a.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": false,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0.5,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I007A",
+        "SoundEffect": "A_T1_I007A",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i007a",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "PLACENAME_i007",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i007b",
+        "ScenePath": "world/ik_scene/field/area/t1_i007b_/t1_i007b.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": false,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 1,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I007B",
+        "SoundEffect": "",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "PLACENAME_i007",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i007c",
+        "ScenePath": "world/ik_scene/field/area/t1_i007c_/t1_i007c.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": false,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 1,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I007C",
+        "SoundEffect": "",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "PLACENAME_i007",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i007d",
+        "ScenePath": "world/ik_scene/field/area/t1_i007d_/t1_i007d.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": false,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 1,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I007D",
+        "SoundEffect": "",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "PLACENAME_i007",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i007e",
+        "ScenePath": "world/ik_scene/field/area/t1_i007e_/t1_i007e.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": false,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 1,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I007E",
+        "SoundEffect": "",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "PLACENAME_i007",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i008_1",
+        "ScenePath": "world/ik_scene/field/area/t1_i008_1_/t1_i008_1.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": true,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0.5,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I008_1",
+        "SoundEffect": "A_T1_I008_1",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i008_1",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "PLACENAME_i008",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "flag_FastTravel_a04_05",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i011",
+        "ScenePath": "world/ik_scene/field/area/t1_i011_/t1_i011.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 3.9,
+          "Y": 0.5,
+          "Z": -1.65
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I011",
+        "SoundEffect": "A_T1_I011",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i011",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 2,
+          "ShadowClipHeightMinOffset": -1,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "PLACENAME_base_i011",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "flag_FastTravel_a01_02",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i012_1",
+        "ScenePath": "world/ik_scene/field/area/t1_i012_1_/t1_i012_1.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 15.75,
+          "Y": 0.5,
+          "Z": -1.05
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I012_1",
+        "SoundEffect": "A_T1_I012_1",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i012_1",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "PLACENAME_base_i012",
+        "SubAreaName": "PLACENAME_base_001",
+        "LocationName": "",
+        "FastTravelFlagId": "flag_FastTravel_a04_03",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i012_2",
+        "ScenePath": "world/ik_scene/field/area/t1_i012_2_/t1_i012_2.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 15.75,
+          "Y": 0.5,
+          "Z": -21.8
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I012_2",
+        "SoundEffect": "A_T1_I012_2",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i012_2",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "PLACENAME_base_i012",
+        "SubAreaName": "PLACENAME_base_003",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i013",
+        "ScenePath": "world/ik_scene/field/area/t1_i013_/t1_i013.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": false,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 1,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I013",
+        "SoundEffect": "",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "weather_table_main",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i014",
+        "ScenePath": "world/ik_scene/field/area/t1_i014_/t1_i014.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 1,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I014",
+        "SoundEffect": "",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "weather_table_main",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i014_1",
+        "ScenePath": "world/ik_scene/field/area/t1_i014_1_/t1_i014_1.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 15,
+          "Y": 0.5,
+          "Z": -6
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I014_1",
+        "SoundEffect": "A_T1_I014_1",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i014_1",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "PLACENAME_base_i014",
+        "SubAreaName": "PLACENAME_base_001",
+        "LocationName": "",
+        "FastTravelFlagId": "flag_FastTravel_a02_02",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i014_2",
+        "ScenePath": "world/ik_scene/field/area/t1_i014_2_/t1_i014_2.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 15,
+          "Y": 0.5,
+          "Z": -1.15
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I014_2",
+        "SoundEffect": "A_T1_I014_2",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i014_2",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "PLACENAME_base_i014",
+        "SubAreaName": "PLACENAME_base_002",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_i015",
+        "ScenePath": "world/ik_scene/field/area/t1_i015_/t1_i015.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0.5,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_I015",
+        "SoundEffect": "A_T1_I015",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t1_i015",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "PLACENAME_i015",
+        "LocationName": "",
+        "FastTravelFlagId": "flag_FastTravel_a03_02",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_last_battle",
+        "ScenePath": "world/ik_scene/field/area/t1_last_battle_/t1_last_battle.trscn",
+        "AreaCategory": "battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": true,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": -479.25,
+          "Y": 15.305,
+          "Z": -647.3
+        },
+        "DefaultStartYaw": 0,
+        "Music": "A_T1_M09",
+        "SoundEffect": "",
+        "LightFileP1": "env_t1_tower_bousou2",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "weather_table_main",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 330,
+          "ShadowClipHeightMinOffset": -330,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": true
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_net_battle1",
+        "ScenePath": "world/ik_scene/field/area/t1_net_battle1_/t1_net_battle1.trscn",
+        "AreaCategory": "net_battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": true,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": true,
+        "DefaultStartPosition": {
+          "X": -789.134,
+          "Y": 0.156,
+          "Z": -896.159
+        },
+        "DefaultStartYaw": 36.794,
+        "Music": "A_T1_NET_BA_1",
+        "SoundEffect": "",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "weather_table_main",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 330,
+          "ShadowClipHeightMinOffset": -330,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": true
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_net_battle2",
+        "ScenePath": "world/ik_scene/field/area/t1_net_battle2_/t1_net_battle2.trscn",
+        "AreaCategory": "net_battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": true,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": true,
+        "DefaultStartPosition": {
+          "X": -33.435,
+          "Y": 0.789,
+          "Z": -348.81
+        },
+        "DefaultStartYaw": -109.579,
+        "Music": "A_T1_NET_BA_2",
+        "SoundEffect": "",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "weather_table_main",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 330,
+          "ShadowClipHeightMinOffset": -330,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": true
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_net_battle3",
+        "ScenePath": "world/ik_scene/field/area/t1_net_battle3_/t1_net_battle3.trscn",
+        "AreaCategory": "net_battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": true,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": true,
+        "DefaultStartPosition": {
+          "X": -500.102,
+          "Y": 0.014,
+          "Z": -14.653
+        },
+        "DefaultStartYaw": -178.881,
+        "Music": "A_T1_NET_BA_3",
+        "SoundEffect": "",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "weather_table_main",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 330,
+          "ShadowClipHeightMinOffset": -330,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": true
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_net_battle4",
+        "ScenePath": "world/ik_scene/field/area/t1_net_battle4_/t1_net_battle4.trscn",
+        "AreaCategory": "net_battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": true,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": true,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0.015,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_NET_BA_4",
+        "SoundEffect": "",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "weather_table_main",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 330,
+          "ShadowClipHeightMinOffset": -330,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": true
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t1_net_battle5",
+        "ScenePath": "world/ik_scene/field/area/t1_net_battle5_/t1_net_battle5.trscn",
+        "AreaCategory": "net_battle",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": false,
+        "IsImportantArea": false,
+        "IsRoom": false,
+        "CanRide": true,
+        "ProhibitReadyBallThrow": true,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": true,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0.015,
+          "Z": 0
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T1_NET_BA_5",
+        "SoundEffect": "",
+        "LightFileP1": "",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "weather_table_main",
+        "AreaType": 2,
+        "ShadowPresetName": "field",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 330,
+          "ShadowClipHeightMinOffset": -330,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": true
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t2",
+        "ScenePath": "world/ik_scene/field/area/t2_/t2.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": false,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 8
+        },
+        "DefaultStartYaw": 0,
+        "Music": "A_T2",
+        "SoundEffect": "",
+        "LightFileP1": "env_interior_24h",
+        "LightFileP2": "env_t2_light3",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "PLACENAME_t2f",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": ""
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": true
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t3",
+        "ScenePath": "world/ik_scene/field/area/t3_/t3.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": false,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 1,
+          "Z": 10
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T3",
+        "SoundEffect": "A_T3",
+        "LightFileP1": "env_t3",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "PLACENAME_t3",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": "SEWER_CHAPTER_5"
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": true
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    },
+    {
+      "AreaInfo": {
+        "AreaName": "t3_2",
+        "ScenePath": "world/ik_scene/field/area/t3_2_/t3_2.trscn",
+        "AreaCategory": "room",
+        "IsSafety": false,
+        "IsInteriorCamera": false,
+        "IsTimerSuspend": true,
+        "IsImportantArea": false,
+        "IsRoom": true,
+        "CanRide": false,
+        "ProhibitReadyBallThrow": false,
+        "ProhibitPartnerPutout": false,
+        "IsOptimizeWaterLight": false,
+        "DefaultStartPosition": {
+          "X": 0,
+          "Y": 1,
+          "Z": 10
+        },
+        "DefaultStartYaw": 180,
+        "Music": "A_T3",
+        "SoundEffect": "A_T3",
+        "LightFileP1": "env_t3",
+        "LightFileP2": "",
+        "LightFileP3": "",
+        "WeatherTable": "room",
+        "AreaType": 4,
+        "ShadowPresetName": "room",
+        "ShadowInfo": {
+          "ShadowClipHeightOffset": 5,
+          "ShadowClipHeightMinOffset": -5,
+          "ShadowClipFadeWidth": 0.5
+        },
+        "MainAreaName": "PLACENAME_t3",
+        "SubAreaName": "",
+        "LocationName": "",
+        "FastTravelFlagId": "",
+        "SubAreaReachedFlgId": "",
+        "MapId": "SEWER_CHAPTER_6"
+      },
+      "Layer": 0,
+      "AreaCacheOption": {
+        "CacheableScene": false,
+        "CacheDeleteScene": false
+      },
+      "AreaStreamingConfig": {
+        "GridRealizeOffset": 30,
+        "GridUnrealizeOffset": 30,
+        "OverrideSensorRealizeOffset": 30,
+        "OverrideSensorUnrealizeOffset": 30,
+        "ConditionalRealizeOffset": 70,
+        "ConditionalUnrealizeOffset": 70
+      }
+    }
+  ]
+}

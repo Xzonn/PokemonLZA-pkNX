@@ -1,0 +1,45 @@
+File: trigger_sub_0075.bin
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest075_Speech
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_075_001"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_75", "1"
+	Trigger:
+		Start:
+		Condition: 76
+		Params:
+			QUEST_GIM_05
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_075_010"
+Command: 65 - "sub_0075"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_75", "10"
+	Trigger:
+		Start:
+		Condition: 57
+		Params:
+			obj_quest_gimmick_05
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "None", "sub_075", "msg_Ev_sub_075_010_talk_01", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_75", "10"
+			- Condition: selected_waza_power_condition - 4 - "100"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest075_Speech
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "None", "sub_075", "msg_Ev_sub_075_001_talk_02", "1"
+Command: 3 - "None", "sub_075", "msg_Ev_sub_075_001_sys_01", "4"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_75", "10"

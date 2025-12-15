@@ -1,0 +1,34 @@
+File: trigger_sub_0032.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub031_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_032_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_32", "1"
+	Trigger:
+		Start:
+		Condition: 76
+		Params:
+			QUEST_GIM_01B
+			WazaMigawari_Happakei
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_032_010"
+Command: 65 - "sub_0032"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_32", "10"
+	Trigger:
+		Start:
+		Condition: 57
+		Params:
+			obj_quest_gimmick_01b
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub031_001", "sub_032", "msg_Ev_sub_032_010_talk_01", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_32", "10"
+			- Condition: selected_waza_condition - 2 - "WAZA_HAPPAKATTAA"

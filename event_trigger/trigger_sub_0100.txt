@@ -1,0 +1,89 @@
+File: trigger_sub_0100.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub100_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_100_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_100", "1"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub100_001", "sub_100", "msg_Ev_sub_100_002_talk_01", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_100", "10"
+			- Condition: time_noon_condition - 0 - No Args
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_100_010", "TRUE"
+Command: 22 - "Ev_sub_100_010", "TRUE"
+Command: 8 - "TEMP_FLAG_sub100", "TRUE"
+Command: 65 - "sub_0100"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_100", "10"
+			- Condition: have_pokemon_on_hand_condition - 5 - "121", "1"
+			- Condition: time_night_condition - 0 - No Args
+		(Triggers: 1)
+			- Command: 3 - "npc_sub100_001", "sub_100", "msg_Ev_sub_100_002_talk_01", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_100", "10"
+			- Condition: time_night_condition - 0 - No Args
+		(Triggers: 1)
+			- Command: 3 - "npc_sub100_001", "sub_100", "msg_Ev_sub_100_010_talk_17", "1"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_100", "255"
+			- Condition: time_night_condition - 0 - No Args
+			- Condition: flag_condition - 1 - "TEMP_FLAG_sub100"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub100_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub100_002", "sub_100", "msg_Ev_sub_100_002_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_100", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub100_003
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub100_003", "sub_100", "msg_Ev_sub_100_002_talk_03", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_100", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub100_004
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub100_004", "sub_100", "msg_Ev_sub_100_002_talk_04", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_100", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub100_005
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub100_005", "sub_100", "msg_Ev_sub_100_002_talk_05", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_100", "10"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest100_01
+		Activators:
+		(Triggers: 1)
+			- Command: 25 - "ITEMID_TUKINOISI", "1"
+Command: 8 - "flag_Ev_sub_100_020", "TRUE"
+Command: 22 - "Ev_sub_100_020"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_100", "255"

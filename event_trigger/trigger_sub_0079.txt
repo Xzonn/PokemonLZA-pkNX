@@ -1,0 +1,98 @@
+File: trigger_sub_0079.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub078_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_079_001"
+Command: 61 - "-606.54", "0.01", "-167.24", "2.70"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_79", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_079_010"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_79", "10"
+			- Condition: time_night_condition - 0 - No Args
+			- Condition: have_pokemon_on_hand_condition - 5 - "709", "1"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub078_001", "sub_079", "msg_Ev_sub_079_002_talk_01", "1"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_79", "10"
+			- Condition: time_night_condition - 0 - No Args
+			- Condition: have_pokemon_on_hand_condition - 1 - "709", "0"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub078_001", "sub_079", "msg_Ev_sub_079_002_talk_04", "1"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_79", "10"
+			- Condition: time_noon_condition - 0 - No Args
+			- Condition: have_pokemon_on_hand_condition - 5 - "709", "1"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub078_001", "sub_079", "msg_Ev_sub_079_002_talk_01", "1"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_79", "10"
+			- Condition: time_noon_condition - 0 - No Args
+			- Condition: have_pokemon_on_hand_condition - 1 - "709", "0"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_079_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_079_010", "TRUE"
+Command: 8 - "TEMP_FLAG_sub078_079_080", "TRUE"
+Command: 65 - "sub_0079"
+Command: 61 - "-606.54", "0.01", "-167.24", "2.70"
+Command: 46 - "EV_CMN_AREA_TRANSITION_OFF"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub078_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub078_001", "sub_079", "msg_Ev_sub_079_255_talk_01", "1"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_79", "255"
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_78", "255"
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_80", "0"
+			- Condition: flag_condition - 1 - "TEMP_FLAG_sub078_079_080"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub078_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub078_002", "sub_079", "msg_Ev_sub_079_002_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_79", "1", "10"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub078_002", "sub_079", "msg_Ev_sub_079_255_talk_02", "1"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_79", "255"
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_78", "255"
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_80", "0"
+			- Condition: flag_condition - 1 - "TEMP_FLAG_sub078_079_080"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub078_003
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub078_003", "sub_079", "msg_Ev_sub_079_002_talk_03", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_79", "1", "10"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub078_003", "sub_079", "msg_Ev_sub_079_255_talk_03", "1"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_79", "255"
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_78", "255"
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_80", "0"
+			- Condition: flag_condition - 1 - "TEMP_FLAG_sub078_079_080"

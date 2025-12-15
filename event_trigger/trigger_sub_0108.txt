@@ -1,0 +1,39 @@
+File: trigger_sub_0108.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub108_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_108_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_108", "1"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest108_01
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_108_010", "TRUE"
+Command: 9 - "SYS_WORK_QUEST_108", "255"
+Command: 22 - "Ev_sub_108_010"
+Command: 123 - "sub_0108"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_108", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub108_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub108_001", "sub_108", "msg_Ev_sub_108_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_108", "10"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub108_001", "sub_108", "msg_Ev_sub_108_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_108", "255"

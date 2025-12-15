@@ -1,0 +1,24 @@
+File: trigger_sub_0008.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_A02_z02_07_0002
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_008_001"
+Command: 13 - "True"
+Command: 8 - "TEMP_FLAG_SUBQUEST_008_PERORIMU_SPAWN", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_8", "1"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest008_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_008_010"
+Command: 65 - "sub_0008"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_8", "10"

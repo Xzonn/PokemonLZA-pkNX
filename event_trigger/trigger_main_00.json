@@ -1,0 +1,159 @@
+{
+  "Table": [
+    {
+      "Start": {
+        "Condition": 2,
+        "Param": [
+          "t1_ev001"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "SYS_FLAG_START_NEW_GAME"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "0"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_zaroyale_disable",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_megaevo_disable",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_wild_zone_disable",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 48,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 29,
+                    "Param": [
+                      "True"
+                    ]
+                  },
+                  {
+                    "Command": 30,
+                    "Param": [
+                      "20"
+                    ]
+                  },
+                  {
+                    "Command": 51,
+                    "Param": [
+                      "sunny"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0010"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "SYS_FLAG_TRAVEL_BAG",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 13
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0012"
+                    ]
+                  },
+                  {
+                    "Command": 91,
+                    "Param": [
+                      "main_scenario",
+                      "SYS_LOAD_M01_0012"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "FLAG_LOADING_TIPS_ENABLE",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 58,
+                    "Param": [
+                      "10000"
+                    ]
+                  },
+                  {
+                    "Command": 25,
+                    "Param": [
+                      "ITEMID_KIZUGUSURI",
+                      "3"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "SYS_FLAG_START_NEW_GAME",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 28,
+                    "Param": [
+                      "15"
+                    ]
+                  },
+                  {
+                    "Command": 36,
+                    "Param": [
+                      "hud_tips_001"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

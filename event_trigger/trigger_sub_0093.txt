@@ -1,0 +1,46 @@
+File: trigger_sub_0093.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub093_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_093_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_93", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub093_1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_093_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_93", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_093_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 53 - "btl_sub_093"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub093_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub093_001", "sub_093", "msg_Ev_sub_093_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_93", "10"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub093_001", "sub_093", "msg_Ev_sub_093_020_talk_11", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_93", "255"

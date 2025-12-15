@@ -1,0 +1,43 @@
+File: trigger_sub_0099.bin
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest099_00
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_099_001"
+Command: 8 - "TEMP_FLAG_SUBQUEST_099_YUKIMENOKO_SPAWN", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_99", "1"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest099_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_099_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_99", "10"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest099_02
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_099_020"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_99", "20"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest099_03
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_099_030"
+Command: 65 - "sub_0099"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_99", "30"

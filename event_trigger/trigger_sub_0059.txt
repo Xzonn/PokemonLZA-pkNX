@@ -1,0 +1,75 @@
+File: trigger_sub_0059.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub059_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_059_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_59", "1"
+	Trigger:
+		Start:
+		Condition: 76
+		Params:
+			QUEST_GIM_04
+			WazaHolovator_KakutouButsuri
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_059_010"
+Command: 65 - "sub_0059"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_59", "10"
+	Trigger:
+		Start:
+		Condition: 57
+		Params:
+			obj_quest_gimmick_04
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub059_001", "sub_059", "msg_Ev_sub_059_010_talk_01", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_59", "10"
+			- Condition: selected_waza_type_condition - 2 - "1"
+	Trigger:
+		Start:
+		Condition: 57
+		Params:
+			obj_quest_gimmick_04
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub059_001", "sub_059", "msg_Ev_sub_059_010_talk_01", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_59", "10"
+			- Condition: selected_waza_damage_type_condition - 2 - "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub059_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub059_001", "sub_059", "msg_Ev_sub_059_000_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_59", "0"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub059_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub059_001", "sub_059", "msg_Ev_sub_059_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_59", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub059_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub059_001", "sub_059", "msg_Ev_sub_059_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_59", "255"

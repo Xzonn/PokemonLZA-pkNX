@@ -1,0 +1,12 @@
+File: trigger_sub_0017.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub017_1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_017_001"
+Command: 23 - "btl_npc_sub17_0001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_17", "1"

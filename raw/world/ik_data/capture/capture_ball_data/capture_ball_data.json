@@ -1,0 +1,50 @@
+{
+  "Poke": 0,
+  "Great": 0,
+  "Ultra": 0,
+  "Net": 0,
+  "Repeat": 0,
+  "Timer": [
+    {
+      "Count": 10,
+      "Ratio": 1
+    },
+    {
+      "Count": 20,
+      "Ratio": 2
+    },
+    {
+      "Count": 30,
+      "Ratio": 3
+    },
+    {
+      "Count": 0,
+      "Ratio": 4
+    }
+  ],
+  "Nest": 0,
+  "Luxury": 0,
+  "Heal": 0,
+  "Dive": 0,
+  "Quick": 3,
+  "Dusk": 0,
+  "Premier": 0,
+  "Beast": 0,
+  "Dream": 0,
+  "Fast": 0,
+  "Friend": 0,
+  "Heavy": [
+    -20,
+    0,
+    20,
+    30
+  ],
+  "Moon": 0,
+  "Love": 0,
+  "Lure": 0,
+  "Level": [
+    2,
+    4,
+    8
+  ]
+}

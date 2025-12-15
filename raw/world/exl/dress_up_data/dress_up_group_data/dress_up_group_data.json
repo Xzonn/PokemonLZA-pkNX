@@ -1,0 +1,1059 @@
+{
+  "Table": [
+    {
+      "Name": "upb_blousonshirt_1",
+      "Value": 1,
+      "Group": "dressup_item_group_001"
+    },
+    {
+      "Name": "upb_blousonoff_1",
+      "Value": 2,
+      "Group": "dressup_item_group_002"
+    },
+    {
+      "Name": "upb_downhoodie_1",
+      "Value": 3,
+      "Group": "dressup_item_group_003"
+    },
+    {
+      "Name": "upb_cardiganshirt_1",
+      "Value": 4,
+      "Group": "dressup_item_group_004"
+    },
+    {
+      "Name": "upb_cardiganblouse_1",
+      "Value": 5,
+      "Group": "dressup_item_group_005"
+    },
+    {
+      "Name": "upb_jacketshirt_1",
+      "Value": 6,
+      "Group": "dressup_item_group_006"
+    },
+    {
+      "Name": "upb_jacketshirt_2",
+      "Value": 7,
+      "Group": "dressup_item_group_007"
+    },
+    {
+      "Name": "upb_longsleeveshirt_1",
+      "Value": 8,
+      "Group": "dressup_item_group_008"
+    },
+    {
+      "Name": "upb_longsleeveshirt_2",
+      "Value": 9,
+      "Group": "dressup_item_group_009"
+    },
+    {
+      "Name": "upb_ribbon_1",
+      "Value": 10,
+      "Group": "dressup_item_group_010"
+    },
+    {
+      "Name": "upb_knitvest_1",
+      "Value": 11,
+      "Group": "dressup_item_group_011"
+    },
+    {
+      "Name": "upb_sweat_1",
+      "Value": 12,
+      "Group": "dressup_item_group_012"
+    },
+    {
+      "Name": "upb_sweat_2",
+      "Value": 13,
+      "Group": "dressup_item_group_013"
+    },
+    {
+      "Name": "upb_sweat_3",
+      "Value": 14,
+      "Group": "dressup_item_group_014"
+    },
+    {
+      "Name": "upb_sweat_4",
+      "Value": 15,
+      "Group": "dressup_item_group_015"
+    },
+    {
+      "Name": "upb_sweat_5",
+      "Value": 16,
+      "Group": "dressup_item_group_016"
+    },
+    {
+      "Name": "upb_sweat_6",
+      "Value": 17,
+      "Group": "dressup_item_group_017"
+    },
+    {
+      "Name": "upb_sweat_7",
+      "Value": 18,
+      "Group": "dressup_item_group_018"
+    },
+    {
+      "Name": "upb_sweat_8",
+      "Value": 19,
+      "Group": "dressup_item_group_019"
+    },
+    {
+      "Name": "upb_roundneck_1",
+      "Value": 20,
+      "Group": "dressup_item_group_020"
+    },
+    {
+      "Name": "upb_turtleneck_1",
+      "Value": 21,
+      "Group": "dressup_item_group_021"
+    },
+    {
+      "Name": "upb_turtleneck_2",
+      "Value": 22,
+      "Group": "dressup_item_group_022"
+    },
+    {
+      "Name": "upb_fluffyknit_1",
+      "Value": 23,
+      "Group": "dressup_item_group_023"
+    },
+    {
+      "Name": "upb_shirtpcoat_1",
+      "Value": 24,
+      "Group": "dressup_item_group_024"
+    },
+    {
+      "Name": "upb_shirtpcoat_2",
+      "Value": 25,
+      "Group": "dressup_item_group_025"
+    },
+    {
+      "Name": "upb_shirtpcoat_3",
+      "Value": 26,
+      "Group": "dressup_item_group_026"
+    },
+    {
+      "Name": "upb_shirttops_1",
+      "Value": 27,
+      "Group": "dressup_item_group_027"
+    },
+    {
+      "Name": "upb_shirttops_2",
+      "Value": 28,
+      "Group": "dressup_item_group_028"
+    },
+    {
+      "Name": "upb_riderjacket_1",
+      "Value": 29,
+      "Group": "dressup_item_group_029"
+    },
+    {
+      "Name": "upb_riderjacket_2",
+      "Value": 30,
+      "Group": "dressup_item_group_030"
+    },
+    {
+      "Name": "upb_cropped_1",
+      "Value": 31,
+      "Group": "dressup_item_group_031"
+    },
+    {
+      "Name": "upb_botton_1",
+      "Value": 32,
+      "Group": "dressup_item_group_032"
+    },
+    {
+      "Name": "upb_tshirt_1",
+      "Value": 33,
+      "Group": "dressup_item_group_033"
+    },
+    {
+      "Name": "upb_off_1",
+      "Value": 34,
+      "Group": "dressup_item_group_034"
+    },
+    {
+      "Name": "upb_blousonshirt_x",
+      "Value": 35,
+      "Group": "dressup_item_group_914"
+    },
+    {
+      "Name": "upb_blousonshirt_y",
+      "Value": 36,
+      "Group": "dressup_item_group_915"
+    },
+    {
+      "Name": "upb_blousonoff_x",
+      "Value": 37,
+      "Group": "dressup_item_group_916"
+    },
+    {
+      "Name": "upb_blousonoff_y",
+      "Value": 38,
+      "Group": "dressup_item_group_917"
+    },
+    {
+      "Name": "lwb_skinny_1",
+      "Value": 101,
+      "Group": "dressup_item_group_101"
+    },
+    {
+      "Name": "lwb_wide_1",
+      "Value": 102,
+      "Group": "dressup_item_group_102"
+    },
+    {
+      "Name": "lwb_wide_2",
+      "Value": 103,
+      "Group": "dressup_item_group_103"
+    },
+    {
+      "Name": "lwb_cargo_1",
+      "Value": 104,
+      "Group": "dressup_item_group_104"
+    },
+    {
+      "Name": "lwb_cargo_2",
+      "Value": 105,
+      "Group": "dressup_item_group_105"
+    },
+    {
+      "Name": "lwb_cargo_3",
+      "Value": 106,
+      "Group": "dressup_item_group_106"
+    },
+    {
+      "Name": "lwb_jersey_1",
+      "Value": 107,
+      "Group": "dressup_item_group_107"
+    },
+    {
+      "Name": "lwb_jersey_2",
+      "Value": 108,
+      "Group": "dressup_item_group_108"
+    },
+    {
+      "Name": "lwb_jersey_3",
+      "Value": 109,
+      "Group": "dressup_item_group_109"
+    },
+    {
+      "Name": "lwb_jersey_4",
+      "Value": 110,
+      "Group": "dressup_item_group_110"
+    },
+    {
+      "Name": "lwb_tapered_1",
+      "Value": 111,
+      "Group": "dressup_item_group_111"
+    },
+    {
+      "Name": "lwb_culottes_1",
+      "Value": 112,
+      "Group": "dressup_item_group_112"
+    },
+    {
+      "Name": "lwb_culottes_2",
+      "Value": 113,
+      "Group": "dressup_item_group_113"
+    },
+    {
+      "Name": "lwb_shortpants_1",
+      "Value": 114,
+      "Group": "dressup_item_group_114"
+    },
+    {
+      "Name": "lwb_shortpants_2",
+      "Value": 115,
+      "Group": "dressup_item_group_115"
+    },
+    {
+      "Name": "lwb_skirt_1",
+      "Value": 116,
+      "Group": "dressup_item_group_116"
+    },
+    {
+      "Name": "lwb_wideslacks_1",
+      "Value": 117,
+      "Group": "dressup_item_group_117"
+    },
+    {
+      "Name": "lwb_jogger_1",
+      "Value": 118,
+      "Group": "dressup_item_group_118"
+    },
+    {
+      "Name": "lwb_shorttapered_1",
+      "Value": 119,
+      "Group": "dressup_item_group_119"
+    },
+    {
+      "Name": "lwb_half_1",
+      "Value": 120,
+      "Group": "dressup_item_group_120"
+    },
+    {
+      "Name": "lwb_skinny_x",
+      "Value": 121,
+      "Group": "dressup_item_group_918"
+    },
+    {
+      "Name": "lwb_skinny_y",
+      "Value": 122,
+      "Group": "dressup_item_group_919"
+    },
+    {
+      "Name": "lwb_wide_x",
+      "Value": 123,
+      "Group": "dressup_item_group_920"
+    },
+    {
+      "Name": "lwb_wide_y",
+      "Value": 124,
+      "Group": "dressup_item_group_921"
+    },
+    {
+      "Name": "drs_moutoncoat_1",
+      "Value": 201,
+      "Group": "dressup_item_group_201"
+    },
+    {
+      "Name": "drs_trenchcoat_1",
+      "Value": 202,
+      "Group": "dressup_item_group_202"
+    },
+    {
+      "Name": "drs_jumpsuit_1",
+      "Value": 203,
+      "Group": "dressup_item_group_203"
+    },
+    {
+      "Name": "drs_sweat_1",
+      "Value": 204,
+      "Group": "dressup_item_group_204"
+    },
+    {
+      "Name": "drs_sweat_2",
+      "Value": 205,
+      "Group": "dressup_item_group_205"
+    },
+    {
+      "Name": "drs_suspenders_1",
+      "Value": 206,
+      "Group": "dressup_item_group_206"
+    },
+    {
+      "Name": "drs_ju_1",
+      "Value": 207,
+      "Group": "dressup_item_group_207"
+    },
+    {
+      "Name": "drs_short_1",
+      "Value": 208,
+      "Group": "dressup_item_group_208"
+    },
+    {
+      "Name": "drs_salopette_1",
+      "Value": 209,
+      "Group": "dressup_item_group_209"
+    },
+    {
+      "Name": "drs_hlongsalopette_1",
+      "Value": 210,
+      "Group": "dressup_item_group_210"
+    },
+    {
+      "Name": "drs_coat_1",
+      "Value": 211,
+      "Group": "dressup_item_group_211"
+    },
+    {
+      "Name": "hdw_default_1",
+      "Value": 301,
+      "Group": "dressup_item_group_301"
+    },
+    {
+      "Name": "hdw_default_2",
+      "Value": 302,
+      "Group": "dressup_item_group_302"
+    },
+    {
+      "Name": "hdw_default_3",
+      "Value": 303,
+      "Group": "dressup_item_group_303"
+    },
+    {
+      "Name": "hdw_default_4",
+      "Value": 304,
+      "Group": "dressup_item_group_304"
+    },
+    {
+      "Name": "hdw_beret_1",
+      "Value": 305,
+      "Group": "dressup_item_group_305"
+    },
+    {
+      "Name": "hdw_beret_2",
+      "Value": 306,
+      "Group": "dressup_item_group_306"
+    },
+    {
+      "Name": "hdw_beret_3",
+      "Value": 307,
+      "Group": "dressup_item_group_307"
+    },
+    {
+      "Name": "hdw_hairband_1",
+      "Value": 308,
+      "Group": "dressup_item_group_308"
+    },
+    {
+      "Name": "hdw_headphone_1",
+      "Value": 309,
+      "Group": "dressup_item_group_309"
+    },
+    {
+      "Name": "hdw_knithat_1",
+      "Value": 310,
+      "Group": "dressup_item_group_310"
+    },
+    {
+      "Name": "hdw_knithat_2",
+      "Value": 311,
+      "Group": "dressup_item_group_311"
+    },
+    {
+      "Name": "hdw_knithat_3",
+      "Value": 312,
+      "Group": "dressup_item_group_312"
+    },
+    {
+      "Name": "hdw_knithat_4",
+      "Value": 313,
+      "Group": "dressup_item_group_313"
+    },
+    {
+      "Name": "hdw_knithat_5",
+      "Value": 314,
+      "Group": "dressup_item_group_314"
+    },
+    {
+      "Name": "hdw_knithatpom_1",
+      "Value": 315,
+      "Group": "dressup_item_group_315"
+    },
+    {
+      "Name": "hdw_cap_1",
+      "Value": 316,
+      "Group": "dressup_item_group_316"
+    },
+    {
+      "Name": "hdw_cap_2",
+      "Value": 317,
+      "Group": "dressup_item_group_317"
+    },
+    {
+      "Name": "hdw_cap_3",
+      "Value": 318,
+      "Group": "dressup_item_group_318"
+    },
+    {
+      "Name": "hdw_cap_4",
+      "Value": 319,
+      "Group": "dressup_item_group_319"
+    },
+    {
+      "Name": "hdw_cap_5",
+      "Value": 320,
+      "Group": "dressup_item_group_320"
+    },
+    {
+      "Name": "hdw_cap_6",
+      "Value": 321,
+      "Group": "dressup_item_group_321"
+    },
+    {
+      "Name": "hdw_cap_7",
+      "Value": 322,
+      "Group": "dressup_item_group_322"
+    },
+    {
+      "Name": "hdw_capfluffy_1",
+      "Value": 323,
+      "Group": "dressup_item_group_323"
+    },
+    {
+      "Name": "hdw_headband_1",
+      "Value": 324,
+      "Group": "dressup_item_group_324"
+    },
+    {
+      "Name": "hdw_headband_2",
+      "Value": 325,
+      "Group": "dressup_item_group_325"
+    },
+    {
+      "Name": "hdw_headband_3",
+      "Value": 326,
+      "Group": "dressup_item_group_326"
+    },
+    {
+      "Name": "hdw_headband_4",
+      "Value": 327,
+      "Group": "dressup_item_group_327"
+    },
+    {
+      "Name": "hdw_headbandm_1",
+      "Value": 328,
+      "Group": "dressup_item_group_328"
+    },
+    {
+      "Name": "hdw_hat_1",
+      "Value": 330,
+      "Group": "dressup_item_group_329"
+    },
+    {
+      "Name": "hdw_knithatear_1",
+      "Value": 331,
+      "Group": "dressup_item_group_330"
+    },
+    {
+      "Name": "hdw_knithatear_2",
+      "Value": 332,
+      "Group": "dressup_item_group_331"
+    },
+    {
+      "Name": "hdw_bf_1",
+      "Value": 333,
+      "Group": "dressup_item_group_332"
+    },
+    {
+      "Name": "hdw_bf_2",
+      "Value": 334,
+      "Group": "dressup_item_group_333"
+    },
+    {
+      "Name": "hdw_bf_3",
+      "Value": 335,
+      "Group": "dressup_item_group_334"
+    },
+    {
+      "Name": "hdw_default_x",
+      "Value": 336,
+      "Group": "dressup_item_group_910"
+    },
+    {
+      "Name": "hdw_default_y",
+      "Value": 337,
+      "Group": "dressup_item_group_911"
+    },
+    {
+      "Name": "eyw_square_1",
+      "Value": 401,
+      "Group": "dressup_item_group_401"
+    },
+    {
+      "Name": "eyw_round_1",
+      "Value": 402,
+      "Group": "dressup_item_group_402"
+    },
+    {
+      "Name": "eyw_wellington_1",
+      "Value": 403,
+      "Group": "dressup_item_group_403"
+    },
+    {
+      "Name": "eyw_sunglasses_1",
+      "Value": 404,
+      "Group": "dressup_item_group_404"
+    },
+    {
+      "Name": "eyw_bf_1",
+      "Value": 405,
+      "Group": "dressup_item_group_405"
+    },
+    {
+      "Name": "eyw_holo_x",
+      "Value": 406,
+      "Group": "dressup_item_group_912"
+    },
+    {
+      "Name": "eyw_holo_y",
+      "Value": 407,
+      "Group": "dressup_item_group_913"
+    },
+    {
+      "Name": "glv_leather_1",
+      "Value": 501,
+      "Group": "dressup_item_group_501"
+    },
+    {
+      "Name": "glv_knit_1",
+      "Value": 502,
+      "Group": "dressup_item_group_502"
+    },
+    {
+      "Name": "glv_knit_2",
+      "Value": 503,
+      "Group": "dressup_item_group_503"
+    },
+    {
+      "Name": "glv_knit_3",
+      "Value": 504,
+      "Group": "dressup_item_group_504"
+    },
+    {
+      "Name": "glv_ju_1",
+      "Value": 505,
+      "Group": "dressup_item_group_505"
+    },
+    {
+      "Name": "lgw_lawcrew_1",
+      "Value": 601,
+      "Group": "dressup_item_group_601"
+    },
+    {
+      "Name": "lgw_lawcrew_2",
+      "Value": 602,
+      "Group": "dressup_item_group_602"
+    },
+    {
+      "Name": "lgw_lawcrew_3",
+      "Value": 603,
+      "Group": "dressup_item_group_603"
+    },
+    {
+      "Name": "lgw_lawcrew_4",
+      "Value": 604,
+      "Group": "dressup_item_group_604"
+    },
+    {
+      "Name": "lgw_high_1",
+      "Value": 605,
+      "Group": "dressup_item_group_605"
+    },
+    {
+      "Name": "lgw_high_2",
+      "Value": 606,
+      "Group": "dressup_item_group_606"
+    },
+    {
+      "Name": "lgw_high_3",
+      "Value": 607,
+      "Group": "dressup_item_group_607"
+    },
+    {
+      "Name": "lgw_high_4",
+      "Value": 608,
+      "Group": "dressup_item_group_608"
+    },
+    {
+      "Name": "lgw_high_5",
+      "Value": 609,
+      "Group": "dressup_item_group_609"
+    },
+    {
+      "Name": "lgw_high_6",
+      "Value": 610,
+      "Group": "dressup_item_group_610"
+    },
+    {
+      "Name": "lgw_high_7",
+      "Value": 611,
+      "Group": "dressup_item_group_611"
+    },
+    {
+      "Name": "lgw_high_8",
+      "Value": 612,
+      "Group": "dressup_item_group_612"
+    },
+    {
+      "Name": "lgw_leggings_1",
+      "Value": 613,
+      "Group": "dressup_item_group_613"
+    },
+    {
+      "Name": "lgw_leggings_2",
+      "Value": 614,
+      "Group": "dressup_item_group_614"
+    },
+    {
+      "Name": "lgw_tights_1",
+      "Value": 615,
+      "Group": "dressup_item_group_615"
+    },
+    {
+      "Name": "lgw_tights_2",
+      "Value": 616,
+      "Group": "dressup_item_group_616"
+    },
+    {
+      "Name": "lgw_tights_3",
+      "Value": 617,
+      "Group": "dressup_item_group_617"
+    },
+    {
+      "Name": "lgw_tights_4",
+      "Value": 618,
+      "Group": "dressup_item_group_618"
+    },
+    {
+      "Name": "lgw_tights_5",
+      "Value": 619,
+      "Group": "dressup_item_group_619"
+    },
+    {
+      "Name": "lgw_tights_6",
+      "Value": 620,
+      "Group": "dressup_item_group_620"
+    },
+    {
+      "Name": "lgw_tights_7",
+      "Value": 621,
+      "Group": "dressup_item_group_621"
+    },
+    {
+      "Name": "lgw_thighhigh_1",
+      "Value": 622,
+      "Group": "dressup_item_group_622"
+    },
+    {
+      "Name": "lgw_thighhigh_2",
+      "Value": 623,
+      "Group": "dressup_item_group_623"
+    },
+    {
+      "Name": "lgw_thighhigh_3",
+      "Value": 624,
+      "Group": "dressup_item_group_624"
+    },
+    {
+      "Name": "lgw_thighhigh_4",
+      "Value": 625,
+      "Group": "dressup_item_group_625"
+    },
+    {
+      "Name": "lgw_thighhigh_5",
+      "Value": 626,
+      "Group": "dressup_item_group_626"
+    },
+    {
+      "Name": "lgw_thighhigh_6",
+      "Value": 627,
+      "Group": "dressup_item_group_627"
+    },
+    {
+      "Name": "lgw_ribbon_1",
+      "Value": 628,
+      "Group": "dressup_item_group_628"
+    },
+    {
+      "Name": "lgw_ribbon_2",
+      "Value": 629,
+      "Group": "dressup_item_group_629"
+    },
+    {
+      "Name": "lgw_ribbon_3",
+      "Value": 630,
+      "Group": "dressup_item_group_630"
+    },
+    {
+      "Name": "lgw_tightssocks_1",
+      "Value": 631,
+      "Group": "dressup_item_group_631"
+    },
+    {
+      "Name": "lgw_tightssocks_2",
+      "Value": 632,
+      "Group": "dressup_item_group_632"
+    },
+    {
+      "Name": "ftw_sneakers_1",
+      "Value": 701,
+      "Group": "dressup_item_group_701"
+    },
+    {
+      "Name": "ftw_sockssneakers_1",
+      "Value": 702,
+      "Group": "dressup_item_group_702"
+    },
+    {
+      "Name": "ftw_canvas_1",
+      "Value": 703,
+      "Group": "dressup_item_group_703"
+    },
+    {
+      "Name": "ftw_highcut_1",
+      "Value": 704,
+      "Group": "dressup_item_group_704"
+    },
+    {
+      "Name": "ftw_highcut_2",
+      "Value": 705,
+      "Group": "dressup_item_group_705"
+    },
+    {
+      "Name": "ftw_hightech_1",
+      "Value": 706,
+      "Group": "dressup_item_group_706"
+    },
+    {
+      "Name": "ftw_hightech2_1",
+      "Value": 707,
+      "Group": "dressup_item_group_707"
+    },
+    {
+      "Name": "ftw_opera_1",
+      "Value": 708,
+      "Group": "dressup_item_group_708"
+    },
+    {
+      "Name": "ftw_loafers_1",
+      "Value": 709,
+      "Group": "dressup_item_group_709"
+    },
+    {
+      "Name": "ftw_loafers_2",
+      "Value": 710,
+      "Group": "dressup_item_group_710"
+    },
+    {
+      "Name": "ftw_loafers_3",
+      "Value": 711,
+      "Group": "dressup_item_group_711"
+    },
+    {
+      "Name": "ftw_loafers_4",
+      "Value": 712,
+      "Group": "dressup_item_group_712"
+    },
+    {
+      "Name": "ftw_laceup_1",
+      "Value": 713,
+      "Group": "dressup_item_group_713"
+    },
+    {
+      "Name": "ftw_long_1",
+      "Value": 714,
+      "Group": "dressup_item_group_714"
+    },
+    {
+      "Name": "ftw_long_2",
+      "Value": 715,
+      "Group": "dressup_item_group_715"
+    },
+    {
+      "Name": "ftw_long_3",
+      "Value": 716,
+      "Group": "dressup_item_group_716"
+    },
+    {
+      "Name": "ftw_long_4",
+      "Value": 717,
+      "Group": "dressup_item_group_717"
+    },
+    {
+      "Name": "ftw_combat_1",
+      "Value": 718,
+      "Group": "dressup_item_group_718"
+    },
+    {
+      "Name": "ftw_sidegoa_1",
+      "Value": 719,
+      "Group": "dressup_item_group_719"
+    },
+    {
+      "Name": "ftw_mouton_1",
+      "Value": 720,
+      "Group": "dressup_item_group_720"
+    },
+    {
+      "Name": "ftw_ga_1",
+      "Value": 721,
+      "Group": "dressup_item_group_721"
+    },
+    {
+      "Name": "ftw_middle_1",
+      "Value": 722,
+      "Group": "dressup_item_group_722"
+    },
+    {
+      "Name": "ftw_middle_2",
+      "Value": 723,
+      "Group": "dressup_item_group_723"
+    },
+    {
+      "Name": "ftw_ju_1",
+      "Value": 724,
+      "Group": "dressup_item_group_724"
+    },
+    {
+      "Name": "ftw_ju_2",
+      "Value": 725,
+      "Group": "dressup_item_group_725"
+    },
+    {
+      "Name": "ftw_pumps_1",
+      "Value": 726,
+      "Group": "dressup_item_group_726"
+    },
+    {
+      "Name": "ftw_pumps_2",
+      "Value": 727,
+      "Group": "dressup_item_group_727"
+    },
+    {
+      "Name": "ftw_pumps_3",
+      "Value": 728,
+      "Group": "dressup_item_group_728"
+    },
+    {
+      "Name": "ftw_bf_1",
+      "Value": 729,
+      "Group": "dressup_item_group_729"
+    },
+    {
+      "Name": "ftw_sneakers_x",
+      "Value": 730,
+      "Group": "dressup_item_group_922"
+    },
+    {
+      "Name": "ftw_sneakers_y",
+      "Value": 731,
+      "Group": "dressup_item_group_923"
+    },
+    {
+      "Name": "ftw_sockssneakers_x",
+      "Value": 732,
+      "Group": "dressup_item_group_924"
+    },
+    {
+      "Name": "ftw_sockssneakers_y",
+      "Value": 733,
+      "Group": "dressup_item_group_925"
+    },
+    {
+      "Name": "bag_round_1",
+      "Value": 801,
+      "Group": "dressup_item_group_801"
+    },
+    {
+      "Name": "bag_round_2",
+      "Value": 802,
+      "Group": "dressup_item_group_802"
+    },
+    {
+      "Name": "bag_round_3",
+      "Value": 803,
+      "Group": "dressup_item_group_803"
+    },
+    {
+      "Name": "bag_round_4",
+      "Value": 804,
+      "Group": "dressup_item_group_804"
+    },
+    {
+      "Name": "bag_round_5",
+      "Value": 805,
+      "Group": "dressup_item_group_805"
+    },
+    {
+      "Name": "bag_square_1",
+      "Value": 806,
+      "Group": "dressup_item_group_806"
+    },
+    {
+      "Name": "bag_square_2",
+      "Value": 807,
+      "Group": "dressup_item_group_807"
+    },
+    {
+      "Name": "bag_square_3",
+      "Value": 808,
+      "Group": "dressup_item_group_808"
+    },
+    {
+      "Name": "bag_square_4",
+      "Value": 809,
+      "Group": "dressup_item_group_809"
+    },
+    {
+      "Name": "bag_square_5",
+      "Value": 810,
+      "Group": "dressup_item_group_810"
+    },
+    {
+      "Name": "bag_square_6",
+      "Value": 811,
+      "Group": "dressup_item_group_811"
+    },
+    {
+      "Name": "bag_square_7",
+      "Value": 812,
+      "Group": "dressup_item_group_812"
+    },
+    {
+      "Name": "bag_fluffy_1",
+      "Value": 813,
+      "Group": "dressup_item_group_813"
+    },
+    {
+      "Name": "bag_fluffy_2",
+      "Value": 814,
+      "Group": "dressup_item_group_814"
+    },
+    {
+      "Name": "bag_fluffy_3",
+      "Value": 815,
+      "Group": "dressup_item_group_815"
+    },
+    {
+      "Name": "bag_fluffy_4",
+      "Value": 816,
+      "Group": "dressup_item_group_816"
+    },
+    {
+      "Name": "bag_bfb_1",
+      "Value": 817,
+      "Group": "dressup_item_group_817"
+    },
+    {
+      "Name": "bag_bfb_2",
+      "Value": 818,
+      "Group": "dressup_item_group_818"
+    },
+    {
+      "Name": "bag_round_x",
+      "Value": 819,
+      "Group": "dressup_item_group_926"
+    },
+    {
+      "Name": "bag_round_y",
+      "Value": 820,
+      "Group": "dressup_item_group_927"
+    },
+    {
+      "Name": "acc_thorn_1",
+      "Value": 901,
+      "Group": "dressup_item_group_901"
+    },
+    {
+      "Name": "acc_flower_1",
+      "Value": 902,
+      "Group": "dressup_item_group_902"
+    },
+    {
+      "Name": "acc_round_1",
+      "Value": 903,
+      "Group": "dressup_item_group_903"
+    },
+    {
+      "Name": "acc_triangle_1",
+      "Value": 904,
+      "Group": "dressup_item_group_904"
+    },
+    {
+      "Name": "acc_ring_1",
+      "Value": 905,
+      "Group": "dressup_item_group_905"
+    }
+  ]
+}

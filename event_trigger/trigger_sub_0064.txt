@@ -1,0 +1,42 @@
+File: trigger_sub_0064.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub064_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_064_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_64", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub064_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_064_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_64", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_064_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub64_0001"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub064_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub064_001", "sub_064", "msg_Ev_sub_064_020_talk_06", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_64", "255"

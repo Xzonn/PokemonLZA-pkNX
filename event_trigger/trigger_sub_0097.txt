@@ -1,0 +1,42 @@
+File: trigger_sub_0097.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub097_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_097_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_97", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub097_1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_097_010"
+Command: 53 - "btl_sub_097"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_97", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub097_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub097_001", "sub_097", "msg_Ev_sub_097_001_talk_05", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_97", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub097_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub097_001", "sub_097", "msg_Ev_sub_097_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_97", "255"

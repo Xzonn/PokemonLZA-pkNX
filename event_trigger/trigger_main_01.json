@@ -1,0 +1,3380 @@
+{
+  "Table": [
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_ev001_3_main_010000_020"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10000"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_Ev_m01_0015"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0015"
+                    ]
+                  },
+                  {
+                    "Command": 28,
+                    "Param": [
+                      "15"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "SYS_FLAG_TRAVEL_BAG",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0020"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0030"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0040"
+                    ]
+                  },
+                  {
+                    "Command": 61,
+                    "Param": [
+                      "-770.49",
+                      "0.01",
+                      "-871.83",
+                      "36.79"
+                    ]
+                  },
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "t1",
+                      "msg_hud_simple_rival_main01_01",
+                      "TRUE",
+                      "chara_002_main_m_n"
+                    ]
+                  },
+                  {
+                    "Command": 47,
+                    "Param": [
+                      "hud_tips_001"
+                    ]
+                  },
+                  {
+                    "Command": 36,
+                    "Param": [
+                      "hud_tips_002"
+                    ]
+                  },
+                  {
+                    "Command": 91,
+                    "Param": [
+                      "main_scenario",
+                      "SYS_LOAD_M01_0040"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_ev001_3_stopper_010000_000"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010000_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_t1veil01_pclady"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_t1veil01_pclady",
+                      "main_01_01",
+                      "msg_main_010000_000_talk_28",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main_rival_m"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main_rival_m",
+                      "main_01_01",
+                      "msg_main_010000_000_talk_23",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_pokemon_yancham"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "SYS_FLAG_PRIORITY_UP_DUMMY",
+                      "FLASE"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_stopper_010100_000"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010100_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_Ev_main_010110_000_000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010100_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_stopper_010100_010"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010100_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_Ev_main_010110_000_000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010100_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_Ev_main_010120_000_000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010100_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_Ev_main_010130_000_000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010100_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_stopper_010100_020"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_Ev_main_010110_000_000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010100_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_Ev_main_010120_000_000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010100_000"
+                    ]
+                  },
+                  {
+                    "Command": 2
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1",
+                      "-757.14",
+                      "0.01",
+                      "-855.38",
+                      "0",
+                      "125.956"
+                    ]
+                  },
+                  {
+                    "Command": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_Ev_main_010130_000_000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010100_000"
+                    ]
+                  },
+                  {
+                    "Command": 2
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1",
+                      "-757.14",
+                      "0.01",
+                      "-855.38",
+                      "0",
+                      "125.956"
+                    ]
+                  },
+                  {
+                    "Command": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_stopper_010100_030"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010100_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_Ev_main_010110_000_000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010100_000"
+                    ]
+                  },
+                  {
+                    "Command": 2
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1",
+                      "-757.14",
+                      "0.01",
+                      "-855.38",
+                      "0",
+                      "125.956"
+                    ]
+                  },
+                  {
+                    "Command": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_Ev_main_010120_000_000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010100_000"
+                    ]
+                  },
+                  {
+                    "Command": 2
+                  },
+                  {
+                    "Command": 83,
+                    "Param": [
+                      "t1",
+                      "-757.14",
+                      "0.01",
+                      "-855.38",
+                      "0",
+                      "125.956"
+                    ]
+                  },
+                  {
+                    "Command": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_Ev_main_010130_000_000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010100_000"
+                    ]
+                  },
+                  {
+                    "Command": 2
+                  },
+                  {
+                    "Command": 83,
+                    "Param": [
+                      "t1",
+                      "-757.14",
+                      "0.01",
+                      "-855.38",
+                      "0",
+                      "125.956"
+                    ]
+                  },
+                  {
+                    "Command": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_stopper_010100_040"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_Ev_main_010120_000_000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010110_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_Ev_main_010130_000_000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010120_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_stopper_010100_050"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010100_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_Ev_main_010110_000_000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010100_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_main_hud_01"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_M1_HUD",
+                      "0"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "t1",
+                      "msg_hud_simple_rival_main01_05",
+                      "TRUE",
+                      "chara_002_main_m_n"
+                    ]
+                  },
+                  {
+                    "Command": 92,
+                    "Param": [
+                      "SYS_WORK_M1_HUD",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_main_hud_02"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_M1_HUD",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "t1",
+                      "msg_hud_simple_rival_main01_06",
+                      "TRUE",
+                      "chara_002_main_m_n"
+                    ]
+                  },
+                  {
+                    "Command": 92,
+                    "Param": [
+                      "SYS_WORK_M1_HUD",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_main_hud_03"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_M1_HUD",
+                      "2"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "t1",
+                      "msg_hud_simple_rival_main01_07",
+                      "TRUE",
+                      "chara_002_main_m_n"
+                    ]
+                  },
+                  {
+                    "Command": 92,
+                    "Param": [
+                      "SYS_WORK_M1_HUD",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_main_hud_02_stopper"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_M1_HUD",
+                      "2"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010100_HUD_2"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_main_hud_03_stopper"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_M1_HUD",
+                      "3"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010100_HUD_3"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_main_hud_04"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10300"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_M1_HUD",
+                      "10"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "t1",
+                      "msg_hud_simple_rival_main01_09",
+                      "TRUE",
+                      "chara_002_main_m_n"
+                    ]
+                  },
+                  {
+                    "Command": 92,
+                    "Param": [
+                      "SYS_WORK_M1_HUD",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_main_010200_100"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10100"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0050"
+                    ]
+                  },
+                  {
+                    "Command": 47,
+                    "Param": [
+                      "hud_tips_002"
+                    ]
+                  },
+                  {
+                    "Command": 83,
+                    "Param": [
+                      "t1",
+                      "-683.35",
+                      "0.01",
+                      "-836.25",
+                      "0",
+                      "28.6",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 91,
+                    "Param": [
+                      "main_scenario",
+                      "SYS_LOAD_M01_0050"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "initial_3_chicorita"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10200"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0060"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "initial_3_pokabu"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10200"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0061"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "initial_3_waninoko"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10200"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0062"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main_rival_m"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10200"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main_rival_m",
+                      "main_01_01",
+                      "msg_main_010200_000_talk_01",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_pokemon_yancham"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10200"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0063"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main01_0001"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10200"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main01_0001",
+                      "main_01_01",
+                      "msg_main_010200_000_talk_08",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main01_0002"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10200"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main01_0002",
+                      "main_01_01",
+                      "msg_main_010200_000_talk_09",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_m01_0060",
+          "0"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m01_0060",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_INITIAL_SELECT_POKEMON",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 10,
+                    "Param": [
+                      "test_encount_init_poke_0",
+                      "NONE",
+                      "NONE",
+                      "NONE",
+                      "MAPNAME_LUMIOSE"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0070"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "FLAG_POKELIST_ENABLE",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 23,
+                    "Param": [
+                      "btl_npc_main01_0001"
+                    ]
+                  },
+                  {
+                    "Command": 36,
+                    "Param": [
+                      "hud_tips_003"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_m01_0061",
+          "0"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m01_0060",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_INITIAL_SELECT_POKEMON",
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 10,
+                    "Param": [
+                      "test_encount_init_poke_1",
+                      "NONE",
+                      "NONE",
+                      "NONE",
+                      "MAPNAME_LUMIOSE"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0070"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "FLAG_POKELIST_ENABLE",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 23,
+                    "Param": [
+                      "btl_npc_main01_0001"
+                    ]
+                  },
+                  {
+                    "Command": 36,
+                    "Param": [
+                      "hud_tips_003"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_m01_0062",
+          "0"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m01_0060",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_INITIAL_SELECT_POKEMON",
+                      "2"
+                    ]
+                  },
+                  {
+                    "Command": 10,
+                    "Param": [
+                      "test_encount_init_poke_2",
+                      "NONE",
+                      "NONE",
+                      "NONE",
+                      "MAPNAME_LUMIOSE"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0070"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "FLAG_POKELIST_ENABLE",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 23,
+                    "Param": [
+                      "btl_npc_main01_0001"
+                    ]
+                  },
+                  {
+                    "Command": 36,
+                    "Param": [
+                      "hud_tips_003"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_main_010300_000"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10300"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0110"
+                    ]
+                  },
+                  {
+                    "Command": 23,
+                    "Param": [
+                      "btl_npc_main01_0003"
+                    ]
+                  },
+                  {
+                    "Command": 36,
+                    "Param": [
+                      "hud_tips_010"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_main_010400_000"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10350"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 2,
+                    "Param": [
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 46,
+                    "Param": [
+                      "EV_M01_0140"
+                    ]
+                  },
+                  {
+                    "Command": 64
+                  },
+                  {
+                    "Command": 13,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0140"
+                    ]
+                  },
+                  {
+                    "Command": 50,
+                    "Param": [
+                      "a0102_b01",
+                      "default"
+                    ]
+                  },
+                  {
+                    "Command": 13,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0150"
+                    ]
+                  },
+                  {
+                    "Command": 91,
+                    "Param": [
+                      "main_scenario",
+                      "SYS_LOAD_M01_0150"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_stopper_010300_000"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 8,
+                    "Param": [
+                      "10300",
+                      "10400"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010300_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_stopper_010300_010"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 8,
+                    "Param": [
+                      "10300",
+                      "10400"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010300_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_stopper_010350_010"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 8,
+                    "Param": [
+                      "10350",
+                      "10400"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010300_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_main_010500_000"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10400"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0160"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_stopper_010500_000"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10400"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010300_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_stopper_010500_010"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10400"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010300_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main_rival_m"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10400"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main_rival_m",
+                      "main_01_01",
+                      "msg_Ev_m01_0150_talk_04",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10500"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main_rival_m",
+                      "main_01_01",
+                      "msg_Ev_m01_0160_talk_05",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 2,
+        "Param": [
+          "t1_i001",
+          "EV_CMN_TRANSITION_IN"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10500"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "FLAG_ROYALE_TUTORIAL_NIGHT",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0170"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main_hotel_manager"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10600"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 25,
+                    "Param": [
+                      "ITEMID_202GOUSITUNOKAGI",
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_BAG_enable",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "SYS_FLAG_TRAVEL_BAG",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0180"
+                    ]
+                  },
+                  {
+                    "Command": 13
+                  },
+                  {
+                    "Command": 61,
+                    "Param": [
+                      "1.13",
+                      "0.01",
+                      "-4.12",
+                      "-178.71"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main_rival_m"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10600"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main_rival_m",
+                      "main_01_01",
+                      "msg_main_010600_000_talk_21",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 3,
+        "Param": [
+          "mj_t1_i001_ev1"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10700"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_Ev_m01_0190"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0190"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_m01_0190",
+          "0"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10700"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 83,
+                    "Param": [
+                      "t1_i001_4",
+                      "-12.2",
+                      "0.13",
+                      "7.4",
+                      "0.0",
+                      "180",
+                      "0.0"
+                    ]
+                  },
+                  {
+                    "Command": 46,
+                    "Param": [
+                      "EV_M01_0190_END"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m01_0190",
+                      "TRUE"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 3,
+        "Param": [
+          "mj_t1_i001_4_2"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10700"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0200"
+                    ]
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1_i001_2",
+                      "-0.90",
+                      "0.01",
+                      "5.15",
+                      "0",
+                      "180",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0210"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main_hotel_manager"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10700"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main_hotel_manager",
+                      "main_01_01",
+                      "msg_talk_010600_000_talk_03",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main_rival_m"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10700"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main_rival_m",
+                      "main_01_01",
+                      "msg_talk_010600_000_talk_02",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 3,
+        "Param": [
+          "mj_t1_i001_1"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10700"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010700_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 4,
+        "Param": [
+          "pos_t1_i001_2_bed_000"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10800"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0220"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_m01_0220",
+          "0"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m01_0220",
+                      "True"
+                    ]
+                  },
+                  {
+                    "Command": 16,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "SYS_FLAG_TRAVEL_BAG",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 13
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0221"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 2,
+        "Param": [
+          "t1_i001_4"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "11000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0222"
+                    ]
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1",
+                      "-654.426",
+                      "24.712",
+                      "-864.576",
+                      "0.0",
+                      "0",
+                      "0.0"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0225"
+                    ]
+                  },
+                  {
+                    "Command": 83,
+                    "Param": [
+                      "t1_i001",
+                      "0.48",
+                      "0",
+                      "7.30",
+                      "0",
+                      "176",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m01_0230"
+                    ]
+                  },
+                  {
+                    "Command": 28,
+                    "Param": [
+                      "9"
+                    ]
+                  },
+                  {
+                    "Command": 83,
+                    "Param": [
+                      "t1_i001_2",
+                      "-0.90",
+                      "0.01",
+                      "5.15",
+                      "0",
+                      "180",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m02_0010"
+                    ]
+                  },
+                  {
+                    "Command": 16,
+                    "Param": [
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 3,
+        "Param": [
+          "mj_t1_i001_2"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10800"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010900_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 3,
+        "Param": [
+          "mj_t1_i001_ev1"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10600"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010600_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 3,
+        "Param": [
+          "mj_t1_i001_1"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10600"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010600_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_stopper_010200_010"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10200"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010200_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_stopper_010200_020"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10200"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010200_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_stopper_010500_020"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 8,
+                    "Param": [
+                      "10500",
+                      "10900"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010500_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_stopper_010500_030"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 8,
+                    "Param": [
+                      "10500",
+                      "10900"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010500_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_stopper_010500_040"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 8,
+                    "Param": [
+                      "10500",
+                      "10900"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_010500_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 48,
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10400"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_Main01_Stopprogress_01"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 69
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Main01_Stopprogress_01",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main_rival_m",
+                      "main_01_01",
+                      "msg_Ev_m01_0150_talk_04",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 48,
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "10400"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 1,
+                    "Param": [
+                      "flag_Main01_Stopprogress_01"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main_rival_m",
+                      "main_01_01",
+                      "msg_Ev_m01_0150_talk_07",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

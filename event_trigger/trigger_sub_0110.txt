@@ -1,0 +1,53 @@
+File: trigger_sub_0110.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub110_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_110_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_110", "1"
+	Trigger:
+		Start:
+		Condition: 76
+		Params:
+			HEDORO_WALL_QUEST
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_110_010"
+Command: 65 - "sub_0110"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_110", "10"
+	Trigger:
+		Start:
+		Condition: 57
+		Params:
+			obj_quest_gimmick_hedoro_01_1
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub110_001", "sub_110", "msg_Ev_sub_110_000_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_110", "1"
+	Trigger:
+		Start:
+		Condition: 57
+		Params:
+			obj_quest_gimmick_hedoro_01
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub110_001", "sub_110", "msg_Ev_sub_110_002_talk_02", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_110", "10"
+			- Condition: selected_waza_condition - 2 - "WAZA_MIZUDEPPOU"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub110_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub110_001", "sub_110", "msg_Ev_sub_110_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_110", "10"

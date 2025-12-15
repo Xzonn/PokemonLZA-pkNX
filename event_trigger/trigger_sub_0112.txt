@@ -1,0 +1,356 @@
+File: trigger_sub_0112.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub112_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_112_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub112_002
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_112_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "10"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest112_01
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_1st", "TRUE"
+Command: 8 - "flag_Ev_sub_112_1st", "TRUE"
+Command: 22 - "Ev_sub_112_020"
+Command: 92 - "SYS_WORK_sub112_COUNT", "1"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub112_COUNT", "0"
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_1st", "TRUE"
+Command: 8 - "flag_Ev_sub_112_1st", "TRUE"
+Command: 22 - "Ev_sub_112_021"
+Command: 92 - "SYS_WORK_sub112_COUNT", "1"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub112_COUNT", "1"
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_1st", "TRUE"
+Command: 8 - "flag_Ev_sub_112_1st", "TRUE"
+Command: 22 - "Ev_sub_112_022"
+Command: 92 - "SYS_WORK_sub112_COUNT", "1"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub112_COUNT", "2"
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_1st", "TRUE"
+Command: 8 - "flag_Ev_sub_112_1st", "TRUE"
+Command: 22 - "Ev_sub_112_023"
+Command: 92 - "SYS_WORK_sub112_COUNT", "1"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub112_COUNT", "3"
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_1st", "TRUE"
+Command: 8 - "flag_Ev_sub_112_1st", "TRUE"
+Command: 25 - "ITEMID_GENKINOKOEDA", "1"
+Command: 22 - "Ev_sub_112_024"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 5 - "SYS_WORK_sub112_COUNT", "4"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest112_02
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_2nd", "TRUE"
+Command: 8 - "flag_Ev_sub_112_2nd", "TRUE"
+Command: 22 - "Ev_sub_112_020"
+Command: 92 - "SYS_WORK_sub112_COUNT", "1"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub112_COUNT", "0"
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_2nd", "TRUE"
+Command: 8 - "flag_Ev_sub_112_2nd", "TRUE"
+Command: 22 - "Ev_sub_112_021"
+Command: 92 - "SYS_WORK_sub112_COUNT", "1"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub112_COUNT", "1"
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_2nd", "TRUE"
+Command: 8 - "flag_Ev_sub_112_2nd", "TRUE"
+Command: 22 - "Ev_sub_112_022"
+Command: 92 - "SYS_WORK_sub112_COUNT", "1"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub112_COUNT", "2"
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_2nd", "TRUE"
+Command: 8 - "flag_Ev_sub_112_2nd", "TRUE"
+Command: 22 - "Ev_sub_112_023"
+Command: 92 - "SYS_WORK_sub112_COUNT", "1"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub112_COUNT", "3"
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_2nd", "TRUE"
+Command: 8 - "flag_Ev_sub_112_2nd", "TRUE"
+Command: 25 - "ITEMID_GENKINOKOEDA", "1"
+Command: 22 - "Ev_sub_112_024"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 5 - "SYS_WORK_sub112_COUNT", "4"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest112_03
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_3rd", "TRUE"
+Command: 8 - "flag_Ev_sub_112_3rd", "TRUE"
+Command: 22 - "Ev_sub_112_020"
+Command: 92 - "SYS_WORK_sub112_COUNT", "1"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub112_COUNT", "0"
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_3rd", "TRUE"
+Command: 8 - "flag_Ev_sub_112_3rd", "TRUE"
+Command: 22 - "Ev_sub_112_021"
+Command: 92 - "SYS_WORK_sub112_COUNT", "1"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub112_COUNT", "1"
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_3rd", "TRUE"
+Command: 8 - "flag_Ev_sub_112_3rd", "TRUE"
+Command: 22 - "Ev_sub_112_022"
+Command: 92 - "SYS_WORK_sub112_COUNT", "1"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub112_COUNT", "2"
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_3rd", "TRUE"
+Command: 8 - "flag_Ev_sub_112_3rd", "TRUE"
+Command: 22 - "Ev_sub_112_023"
+Command: 92 - "SYS_WORK_sub112_COUNT", "1"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub112_COUNT", "3"
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_3rd", "TRUE"
+Command: 8 - "flag_Ev_sub_112_3rd", "TRUE"
+Command: 25 - "ITEMID_GENKINOKOEDA", "1"
+Command: 22 - "Ev_sub_112_024"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 5 - "SYS_WORK_sub112_COUNT", "4"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest112_04
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_4st", "TRUE"
+Command: 8 - "flag_Ev_sub_112_4st", "TRUE"
+Command: 22 - "Ev_sub_112_020"
+Command: 92 - "SYS_WORK_sub112_COUNT", "1"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub112_COUNT", "0"
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_4st", "TRUE"
+Command: 8 - "flag_Ev_sub_112_4st", "TRUE"
+Command: 22 - "Ev_sub_112_021"
+Command: 92 - "SYS_WORK_sub112_COUNT", "1"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub112_COUNT", "1"
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_4st", "TRUE"
+Command: 8 - "flag_Ev_sub_112_4st", "TRUE"
+Command: 22 - "Ev_sub_112_022"
+Command: 92 - "SYS_WORK_sub112_COUNT", "1"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub112_COUNT", "2"
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_4st", "TRUE"
+Command: 8 - "flag_Ev_sub_112_4st", "TRUE"
+Command: 22 - "Ev_sub_112_023"
+Command: 92 - "SYS_WORK_sub112_COUNT", "1"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub112_COUNT", "3"
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_4st", "TRUE"
+Command: 8 - "flag_Ev_sub_112_4st", "TRUE"
+Command: 25 - "ITEMID_GENKINOKOEDA", "1"
+Command: 22 - "Ev_sub_112_024"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 5 - "SYS_WORK_sub112_COUNT", "4"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest112_05
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_5st", "TRUE"
+Command: 8 - "flag_Ev_sub_112_5st", "TRUE"
+Command: 22 - "Ev_sub_112_020"
+Command: 92 - "SYS_WORK_sub112_COUNT", "1"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub112_COUNT", "0"
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_5st", "TRUE"
+Command: 8 - "flag_Ev_sub_112_5st", "TRUE"
+Command: 22 - "Ev_sub_112_021"
+Command: 92 - "SYS_WORK_sub112_COUNT", "1"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub112_COUNT", "1"
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_5st", "TRUE"
+Command: 8 - "flag_Ev_sub_112_5st", "TRUE"
+Command: 22 - "Ev_sub_112_022"
+Command: 92 - "SYS_WORK_sub112_COUNT", "1"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub112_COUNT", "2"
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_5st", "TRUE"
+Command: 8 - "flag_Ev_sub_112_5st", "TRUE"
+Command: 22 - "Ev_sub_112_023"
+Command: 92 - "SYS_WORK_sub112_COUNT", "1"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub112_COUNT", "3"
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_sub112_5st", "TRUE"
+Command: 8 - "flag_Ev_sub_112_5st", "TRUE"
+Command: 25 - "ITEMID_GENKINOKOEDA", "1"
+Command: 22 - "Ev_sub_112_024"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+			- Condition: work_condition - 5 - "SYS_WORK_sub112_COUNT", "4"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub112_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_112_030"
+Command: 26 - "ITEMID_GENKINOKOEDA", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "30"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_112_030_boxfull"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_112_030
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_112_030", "TRUE"
+Command: 8 - "flag_Ev_sub_112_030_boxfull", "TRUE"
+Command: 9 - "SYS_WORK_QUEST_112", "255"
+Command: 10 - "sub_addpoke_fokko", "NONE", "NONE", "NONE", "MAPNAME_MagentaSector2"
+Command: 123 - "sub_0112"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_112_030
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_112_030_boxfull", "TRUE"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: flag_condition - 2 - "flag_Ev_sub_112_030_boxfull"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub112_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_112_030"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "40"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_112_030_boxfull"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub112_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub112_001", "sub_112", "msg_Ev_sub_112_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_112", "10", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub112_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub112_002", "sub_112", "msg_Ev_sub_112_011_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub112_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub112_001", "sub_112", "msg_Ev_sub_112_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_112", "255"

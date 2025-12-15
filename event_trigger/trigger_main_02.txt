@@ -1,0 +1,1348 @@
+File: trigger_main_02.bin
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t1_i001
+			EV_M02_0020_TRANSITION
+		Activators:
+		(Triggers: 1)
+			- Command: 80 - "BAG", "9010101"
+Command: 80 - "TOPS", "1010101", "1020101"
+Command: 22 - "Ev_m02_0020"
+Command: 46 - "EV_M02_0020_END"
+Command: 16 - "1"
+Command: 1 - "0"
+Command: 35 - "tips_2030"
+Command: 35 - "tips_2031"
+		Elements: 1
+			- Condition: phase_condition - 1 - "20100"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_rival_m
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_0030"
+		Elements: 1
+			- Condition: phase_condition - 1 - "20200"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_hotel_manager
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_hotel_manager", "main_02_01", "msg_main_020000_400_talk_08", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "20200"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m02_0030
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_rival_01_kusa"
+Command: 8 - "flag_Phase020200_pin", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "0"
+		(Triggers: 1)
+			- Command: 23 - "btl_rival_01_hono"
+Command: 8 - "flag_Phase020200_pin", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "1"
+		(Triggers: 1)
+			- Command: 23 - "btl_rival_01_mizu"
+Command: 8 - "flag_Phase020200_pin", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_INITIAL_SELECT_POKEMON", "2"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_main_020300_000
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_0050"
+Command: 61 - "-685.19", "0.01", "-908.56", "-54.05"
+Command: 87 - "2.938", "0.183"
+		Elements: 1
+			- Condition: phase_condition - 1 - "20300"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_main_020500_000
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_0070"
+		Elements: 1
+			- Condition: phase_condition - 1 - "20500"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_main_020500_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_0070"
+		Elements: 1
+			- Condition: phase_condition - 1 - "20500"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_main_020700_000
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_0090"
+Command: 61 - "-743.78", "0.01", "-904.13", "-31.85"
+Command: 87 - "16.035", "0.171"
+		Elements: 1
+			- Condition: phase_condition - 1 - "20700"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_t1veil01_pclady
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_0110"
+Command: 8 - "flag_Ev_m02_0110", "TRUE"
+Command: 61 - "-763.67", "0.13", "-884.12", "123.11"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21100"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_rival_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_rival_m", "main_02_01", "msg_Ev_m02_0100_02", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21100"
+		(Triggers: 1)
+			- Command: 3 - "npc_main_rival_m", "main_02_01", "msg_Ev_m02_0120_talk_06", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21150"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_main_021110_000
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_0120"
+Command: 61 - "-703.39", "0.01", "-929.47", "112.99"
+Command: 91 - "main_scenario", "SYS_LOAD_M02_0120"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21110"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_main_021150_000
+		Activators:
+		(Triggers: 1)
+			- Command: 25 - "ITEMID_MONSUTAABOORU", "10"
+Command: 22 - "Ev_m02_0130"
+Command: 61 - "-682.01", "0.01", "-938.14", "113.246"
+Command: 91 - "main_scenario", "SYS_LOAD_M02_0130"
+Command: 87 - "18", "0.5"
+Command: 36 - "hud_tips_004"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21150"
+	Trigger:
+		Start:
+		Condition: 82
+		Activators:
+		(Triggers: 1)
+			- Command: 47 - "hud_tips_004"
+Command: 22 - "Ev_m02_0133"
+Command: 106 - "id_spn_a0102_w01_v01_011_tutorial"
+Command: 22 - "Ev_sys_wait_spawner_empty", "spn_a0102_w01_v01_011_tutorial"
+Command: 86 - "t1_wild_a0102_w01_pokemon_spawner", "spn_a0102_w01_v01_011_tutorial"
+Command: 61 - "-682.01", "0.01", "-938.14", "113.246"
+Command: 36 - "hud_tips_004"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21151"
+	Trigger:
+		Start:
+		Condition: 45
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_0132"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21151", "21152"
+	Trigger:
+		Start:
+		Condition: 79
+		Activators:
+		(Triggers: 1)
+			- Command: 47 - "hud_tips_004"
+Command: 22 - "Ev_m02_0134"
+Command: 16 - "1"
+Command: 106 - "id_spn_a0102_w01_v01_011_tutorial"
+Command: 22 - "Ev_sys_wait_spawner_empty", "spn_a0102_w01_v01_001_tutorial"
+Command: 86 - "t1_wild_a0102_w01_pokemon_spawner", "spn_a0102_w01_v01_001_tutorial"
+Command: 61 - "-667.67", "0.01", "-943.72", "110.03"
+Command: 36 - "hud_tips_005"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21152"
+	Trigger:
+		Start:
+		Condition: 81
+		Activators:
+		(Triggers: 1)
+			- Command: 47 - "hud_tips_005"
+Command: 36 - "hud_tips_004"
+Command: 8 - "flag_Ev_m02_0136", "TRUE"
+Command: 22 - "Ev_m02_0136"
+Command: 8 - "flag_infinite_capture_chance", "FALSE"
+		Elements: 2
+			- Condition: phase_condition - 1 - "21153"
+			- Condition: flag_condition - 2 - "flag_Ev_m02_0136"
+		(Triggers: 1)
+			- Command: 47 - "hud_tips_005"
+Command: 36 - "hud_tips_004"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21153"
+	Trigger:
+		Start:
+		Condition: 79
+		Params:
+			spn_a0102_w01_v01_001_tutorial
+		Activators:
+		(Triggers: 1)
+			- Command: 47 - "hud_tips_005"
+Command: 47 - "hud_tips_004"
+Command: 25 - "ITEMID_MONSUTAABOORU", "10"
+Command: 22 - "Ev_m02_0138"
+Command: 16 - "1"
+Command: 61 - "-657.08", "0.01", "-947.80", "105.004"
+Command: 36 - "hud_tips_006"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21153"
+	Trigger:
+		Start:
+		Condition: 80
+		Activators:
+		(Triggers: 1)
+			- Command: 47 - "hud_tips_004"
+Command: 22 - "Ev_m02_0139"
+Command: 86 - "t1_wild_a0102_w01_pokemon_spawner", "spn_a0102_w01_v01_001_tutorial"
+Command: 36 - "hud_tips_005"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21153"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_rival_m
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_0131", "1"
+Command: 25 - "ITEMID_MONSUTAABOORU", "10"
+Command: 86 - "t1_wild_a0102_w01_pokemon_spawner", "spn_a0102_w01_v01_011_tutorial"
+		Elements: 2
+			- Condition: phase_condition - 8 - "21151", "21152"
+			- Condition: have_item_whole_condition - 6 - "ITEMID_MONSUTAABOORU", "0"
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_0131", "0"
+Command: 86 - "t1_wild_a0102_w01_pokemon_spawner", "spn_a0102_w01_v01_011_tutorial"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21151", "21152"
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_0135", "1"
+Command: 25 - "ITEMID_MONSUTAABOORU", "10"
+		Elements: 2
+			- Condition: phase_condition - 8 - "21153", "21155"
+			- Condition: have_item_whole_condition - 6 - "ITEMID_MONSUTAABOORU", "0"
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_0135", "0"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21153", "21155"
+		(Triggers: 1)
+			- Command: 3 - "npc_main_rival_m", "main_02_01", "msg_Ev_m02_0140_talk_07", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21160"
+	Trigger:
+		Start:
+		Condition: 54
+		Activators:
+		(Triggers: 1)
+			- Command: 47 - "hud_tips_005"
+Command: 22 - "Ev_sys_wildtutorial", "0"
+Command: 106 - "id_spn_a0102_w01_v01_001_tutorial"
+Command: 22 - "Ev_sys_wait_spawner_empty", "spn_a0102_w01_v01_001_tutorial"
+Command: 86 - "t1_wild_a0102_w01_pokemon_spawner", "spn_a0102_w01_v01_001_tutorial"
+Command: 61 - "-667.67", "0.01", "-943.72", "110.03"
+Command: 107 - No Args
+Command: 16 - No Args
+Command: 36 - "hud_tips_005"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21153"
+	Trigger:
+		Start:
+		Condition: 73
+		Activators:
+		(Triggers: 1)
+			- Command: 47 - "hud_tips_005"
+Command: 22 - "Ev_sys_wildtutorial", "1"
+Command: 106 - "id_spn_a0102_w01_v01_001_tutorial"
+Command: 22 - "Ev_sys_wait_spawner_empty", "spn_a0102_w01_v01_001_tutorial"
+Command: 86 - "t1_wild_a0102_w01_pokemon_spawner", "spn_a0102_w01_v01_001_tutorial"
+Command: 61 - "-667.67", "0.01", "-943.72", "110.03"
+Command: 107 - No Args
+Command: 16 - No Args
+Command: 36 - "hud_tips_005"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21153"
+	Trigger:
+		Start:
+		Condition: 68
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "HellDropEventBegin"
+Command: 21 - No Args
+Command: 22 - "HellDropEventEnd"
+Command: 86 - "t1_wild_a0102_w01_pokemon_spawner", "spn_a0102_w01_v01_011_tutorial"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21151"
+	Trigger:
+		Start:
+		Condition: 68
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "HellDropEventBegin"
+Command: 21 - No Args
+Command: 22 - "HellDropEventEnd"
+Command: 86 - "t1_wild_a0102_w01_pokemon_spawner", "spn_a0102_w01_v01_001_tutorial"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21152", "21155"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_main_021160_000
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_0140", "1"
+Command: 9 - "SYS_WORK_PHASE", "21200"
+Command: 8 - "flag_Ev_m02_0141", "TRUE"
+Command: 9 - "SYS_WORK_MAINQUEST_02_01", "130"
+Command: 61 - "-535.95", "0.01", "-978.51", "-175.25"
+		Elements: 2
+			- Condition: phase_condition - 1 - "21160"
+			- Condition: have_pokemon_encyclopedia_total_condition - 5 - "5"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_main_021160_000
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_0140", "0"
+Command: 61 - "-535.58", "0.16", "-975.20", "-177.46"
+		Elements: 2
+			- Condition: phase_condition - 1 - "21160"
+			- Condition: have_pokemon_encyclopedia_total_condition - 4 - "5"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_main_021160_000_2nd
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_0141", "1"
+Command: 8 - "flag_Ev_m02_0141", "TRUE"
+Command: 9 - "SYS_WORK_MAINQUEST_02_01", "130"
+Command: 61 - "-535.95", "0.01", "-978.51", "-175.25"
+		Elements: 2
+			- Condition: phase_condition - 1 - "21199"
+			- Condition: have_pokemon_encyclopedia_total_condition - 5 - "5"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_main_021160_000_2nd
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_0141", "0"
+Command: 61 - "-535.58", "0.16", "-975.20", "-177.46"
+		Elements: 2
+			- Condition: phase_condition - 1 - "21199"
+			- Condition: have_pokemon_encyclopedia_total_condition - 4 - "5"
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t1_i006_1
+			EV_CMN_TRANSITION_IN
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_1010"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21200"
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t1_i006_3
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_1030"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21400"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_i006_3_ev_m02_1040
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "FLAG_MOMIJI_ENABLE", "TRUE"
+Command: 68 - "1"
+Command: 22 - "Ev_m02_1040"
+Command: 28 - "18"
+Command: 36 - "hud_tips_007"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21500"
+	Trigger:
+		Start:
+		Condition: 56
+		Activators:
+		(Triggers: 1)
+			- Command: 47 - "hud_tips_007"
+Command: 13 - No Args
+Command: 22 - "Ev_m02_1045"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21600"
+	Trigger:
+		Start:
+		Condition: 3
+		Params:
+			mj_t1_i006_3_ev1
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_researcher", "main_02_01", "msg_Ev_m02_1040_talk_39", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21600"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_researcher
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_researcher", "main_02_01", "msg_Ev_m02_1040_talk_38", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21600"
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t1
+			EV_CMN_TRANSITION_IN
+		Activators:
+		(Triggers: 1)
+			- Command: 80 - "HEAD", "4010108", "4010109"
+Command: 22 - "Ev_m02_1050"
+Command: 61 - "-535.95", "0.01", "-979.14", "5.05"
+Command: 87 - "-61.381", "0.459"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21700"
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t1_i001
+			EV_CMN_TRANSITION_IN
+		Activators:
+		(Triggers: 1)
+			- Command: 9 - "SYS_WORK_ROYALE_MATCHING_INFO", "5"
+Command: 22 - "Ev_m02_2010"
+Command: 16 - "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "23000"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_rival_m
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_2020"
+		Elements: 1
+			- Condition: phase_condition - 1 - "23100"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_hotel_manager
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_hotel_manager", "main_02_01", "msg_main_025100_000_talk_13", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "23100"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m02_2020
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 28 - "20"
+Command: 8 - "flag_zaroyale_disable", "FALSE"
+Command: 8 - "flag_Ev_m02_2020", "TRUE"
+Command: 46 - "AREA_NIGHTTIME"
+Command: 42 - No Args
+Command: 22 - "RoyaleStartDemoPlay"
+Command: 22 - "Ev_m02_2030"
+Command: 61 - "-666.86", "0.01", "-882.05", "-142.67"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 48
+		Activators:
+		(Triggers: 1)
+			- Command: 69 - No Args
+Command: 22 - "Ev_m02_2040"
+		Elements: 1
+			- Condition: phase_condition - 1 - "23200"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_rival_m
+		Activators:
+		(Triggers: 1)
+			- Command: 9 - "SYS_WORK_ROYALE_MATCHING_INFO", "5"
+Command: 22 - "Ev_m02_2080"
+Command: 61 - "-776.54", "0.01", "-882.38", "-54.35"
+		Elements: 1
+			- Condition: phase_condition - 1 - "23600"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_rival_m
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_2041"
+Command: 16 - "1"
+		Elements: 1
+			- Condition: phase_condition - 8 - "23300", "23500"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_f
+		Activators:
+		(Triggers: 1)
+			- Command: 25 - "ITEMID_KIZUGUSURI", "1"
+Command: 22 - "Ev_m02_2042"
+Command: 13 - No Args
+		Elements: 2
+			- Condition: phase_condition - 8 - "23300", "24000"
+			- Condition: flag_condition - 2 - "flag_Ev_m02_2042"
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_2042"
+		Elements: 1
+			- Condition: phase_condition - 8 - "23300", "24000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_Ev_m02_2044
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_2044"
+Command: 61 - "-719.33", "0.02", "-845.39", "-143.68"
+Command: 87 - "22.78", "0.573"
+		Elements: 1
+			- Condition: flag_condition - 2 - "flag_Ev_m02_2042"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_friend_m
+		Activators:
+		(Triggers: 1)
+			- Command: 25 - "ITEMID_OBONNOMI", "1"
+Command: 22 - "Ev_m02_2043"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: phase_condition - 8 - "23300", "24000"
+			- Condition: flag_condition - 2 - "flag_Ev_m02_2043"
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_2043"
+		Elements: 1
+			- Condition: phase_condition - 8 - "23300", "24000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_Ev_m02_2045
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_2045"
+Command: 61 - "-705.05", "0.02", "-827.87", "38.61"
+Command: 87 - "0", "0.563"
+		Elements: 1
+			- Condition: flag_condition - 2 - "flag_Ev_m02_2043"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_rival_m
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_2090"
+Command: 8 - "flag_Ev_m02_2090", "TRUE"
+		Elements: 2
+			- Condition: phase_condition - 1 - "24000"
+			- Condition: flag_condition - 2 - "flag_Ev_m02_2090"
+		(Triggers: 1)
+			- Command: 3 - "npc_main_rival_m", "main_02_01", "msg_Ev_m02_2090_talk_09", "1"
+		Elements: 2
+			- Condition: phase_condition - 1 - "24000"
+			- Condition: flag_condition - 1 - "flag_Ev_m02_2090"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_trainer_rankZ_rankup
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m02_2090"
+		Elements: 2
+			- Condition: phase_condition - 1 - "24000"
+			- Condition: flag_condition - 1 - "flag_Ev_m02_2090"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m02_2090
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_trainer_rankZ_rankup"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_020200_000
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_020200_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "20200"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_020200_010
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_020200_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "20200"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_020300_000
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_020300_000", "2"
+		Elements: 1
+			- Condition: phase_condition - 8 - "20300", "21000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_020300_010
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_020300_000", "1"
+		Elements: 1
+			- Condition: phase_condition - 8 - "20300", "21000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021000_040
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_020300_000", "0"
+		Elements: 1
+			- Condition: phase_condition - 8 - "20300", "21000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_020400_000
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_020300_000", "2"
+		Elements: 1
+			- Condition: phase_condition - 1 - "20500"
+	Trigger:
+		Start:
+		Condition: 3
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_020300_000", "2"
+		Elements: 1
+			- Condition: phase_condition - 1 - "20500"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_020600_000
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_020600_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "20600", "20700"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_020600_010
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_020600_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "20600", "20700"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_020600_020
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_020600_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "20600", "20700"
+	Trigger:
+		Start:
+		Condition: 48
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021000_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21100"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021000_020
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021000_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21100"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021000_030
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021000_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21100"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_100
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021000_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21100"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_023100_000
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_023100_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "23100"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_023100_010
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_023100_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "23100"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_100
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_023100_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "23100"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_023200_000
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_023200_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "23200"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_023200_010
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_023200_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "23200"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_100
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_020xxx_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "23200", "23600"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_za_1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_020xxx_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "23200", "23600"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_za_3
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_020xxx_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "23200", "23600"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_za_4
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_020xxx_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "23200", "23600"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_za_5
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_020xxx_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "23200", "23600"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_za_7
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_020xxx_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "23200", "23600"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_za_8
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_020xxx_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "23200", "23600"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_za_9
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_020xxx_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "23200", "23600"
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_024000_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "24000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_za_10
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_020xxx_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "23200", "23600"
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_024000_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "24000"
+	Trigger:
+		Start:
+		Condition: 3
+		Params:
+			mj_t1_i006_1_ev1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021300_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "21300"
+	Trigger:
+		Start:
+		Condition: 55
+		Params:
+			ladder_setting_5
+			t1_streaming_gimmick_veil
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_020xxx_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "23200", "23600"
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_024000_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "24000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_000
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021110_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21110", "23000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_010
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021110_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21110", "23000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_011
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021110_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21110", "23000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_012
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021110_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21110", "23000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_020
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021110_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21110", "23000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_021
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021110_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21110", "23000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_022
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021110_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21110", "23000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_023
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021110_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21110", "23000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_024
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021110_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21110", "23000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_025
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021110_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21110", "23000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_026
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021110_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21110", "23000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_027
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021110_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21110", "23000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_030
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021110_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21110", "23000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_031
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021110_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21110", "23000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_032
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021110_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21110", "23000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_033
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021110_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21110", "23000"
+	Trigger:
+		Start:
+		Condition: 55
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_020xxx_010"
+		Elements: 1
+			- Condition: phase_condition - 8 - "23300", "24000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_035
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021110_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21110", "23000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_036
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021110_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21110", "23000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_040
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021110_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21110", "23000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_100
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021110_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21110", "23000"
+	Trigger:
+		Start:
+		Condition: 48
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021151_000"
+Command: 86 - "t1_wild_a0102_w01_pokemon_spawner", "spn_a0102_w01_v01_011_tutorial"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21151", "21152"
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021153_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21153", "21155"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021151_010
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021151_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21151", "21152"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021153_000
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021153_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21153", "21155"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021153_010
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_021153_000"
+		Elements: 1
+			- Condition: phase_condition - 8 - "21153", "21155"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_za_rankup_1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_024000_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "24000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_za_rankup_3
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_024000_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "24000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_za_rankup_4
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_024000_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "24000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_za_rankup_5
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_024000_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "24000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_za_rankup_7
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_024000_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "24000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_za_rankup_8
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_024000_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "24000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_za_rankup_9
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_024000_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "24000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_za_rankup_10
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_024000_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "24000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_za_rankup_11
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_024000_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "24000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_za_rankup_12
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_024000_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "24000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_za_rankup_13
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_024000_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "24000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_za_rankup_14
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_024000_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "24000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_za_rankup_15
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_024000_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "24000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_za_rankup_16
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_024000_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "24000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_stopper_021110_100
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_024000_000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "24000"

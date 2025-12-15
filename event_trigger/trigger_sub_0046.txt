@@ -1,0 +1,54 @@
+File: trigger_sub_0046.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub046_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_046_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_46", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub046_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_046_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_46", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_046_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 6 - "t1", "-51.15", "0.02", "-340.33", "0", "74.56", "0"
+Command: 22 - "Ev_sub_046_011"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_46", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub046_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_046_020"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_46", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_046_020
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub46_0001"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args

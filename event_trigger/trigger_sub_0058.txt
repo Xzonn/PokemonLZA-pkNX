@@ -1,0 +1,96 @@
+File: trigger_sub_0058.bin
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest058_stop
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_058_stop"
+Command: 22 - "Ev_sub_058_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_58", "1"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest058_stop
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_058_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_58", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_058_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 53 - "btl_sub_058"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_058_010
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 61 - "-165.28", "0.12", "-828.46", "-42.73"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub058_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub058_001", "sub_058", "msg_Ev_sub_058_000_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_58", "0"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest058_stop
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_058_stop"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_58", "1", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub058_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub058_001", "sub_058", "msg_Ev_sub_058_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_58", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub058_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub058_001", "sub_058", "msg_Ev_sub_058_255_talk_01", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_58", "255"
+			- Condition: work_condition - 8 - "SYS_WORK_sub058_COUNT", "0", "4"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub058_001", "sub_058", "msg_Ev_sub_058_255_talk_02", "1"
+Command: 8 - "flag_Ev_sub_058_255_02", "TRUE"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_58", "255"
+			- Condition: work_condition - 8 - "SYS_WORK_sub058_COUNT", "5", "49"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub058_001", "sub_058", "msg_Ev_sub_058_255_talk_03", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_58", "255"
+			- Condition: work_condition - 5 - "SYS_WORK_sub058_COUNT", "50"

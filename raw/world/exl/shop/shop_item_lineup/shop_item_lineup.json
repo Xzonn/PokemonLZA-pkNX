@@ -1,0 +1,2432 @@
+{
+  "Table": [
+    {
+      "Name": "a01_friendlyshop_01_lineup1",
+      "Inventory": [
+        {
+          "Item": 4,
+          "DisplayIndex": 1,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 3,
+          "DisplayIndex": 2,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "30600"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2,
+          "DisplayIndex": 3,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "50000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 17,
+          "DisplayIndex": 4,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 26,
+          "DisplayIndex": 5,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 25,
+          "DisplayIndex": 6,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "40000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 24,
+          "DisplayIndex": 7,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "50000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 23,
+          "DisplayIndex": 8,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "60000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 28,
+          "DisplayIndex": 9,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 18,
+          "DisplayIndex": 10,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 22,
+          "DisplayIndex": 11,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 19,
+          "DisplayIndex": 12,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 20,
+          "DisplayIndex": 13,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 21,
+          "DisplayIndex": 14,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 27,
+          "DisplayIndex": 15,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "50000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 45,
+          "DisplayIndex": 16,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "70000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 46,
+          "DisplayIndex": 17,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "70000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 47,
+          "DisplayIndex": 18,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "70000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 48,
+          "DisplayIndex": 21,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "70000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 49,
+          "DisplayIndex": 19,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "70000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 52,
+          "DisplayIndex": 20,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "70000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "a02_stoneshop_01_lineup1",
+      "Inventory": [
+        {
+          "Item": 82,
+          "DisplayIndex": 1,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 83,
+          "DisplayIndex": 2,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 84,
+          "DisplayIndex": 3,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 85,
+          "DisplayIndex": 4,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 849,
+          "DisplayIndex": 10,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "flag_condition",
+                      "Comparison": 1,
+                      "Arguments": [
+                        "SYS_FLAG_GAME_CLEAR"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 80,
+          "DisplayIndex": 5,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "flag_condition",
+                      "Comparison": 1,
+                      "Arguments": [
+                        "SYS_FLAG_GAME_CLEAR"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 81,
+          "DisplayIndex": 6,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "flag_condition",
+                      "Comparison": 1,
+                      "Arguments": [
+                        "SYS_FLAG_GAME_CLEAR"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 107,
+          "DisplayIndex": 7,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "flag_condition",
+                      "Comparison": 1,
+                      "Arguments": [
+                        "SYS_FLAG_GAME_CLEAR"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 108,
+          "DisplayIndex": 8,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "flag_condition",
+                      "Comparison": 1,
+                      "Arguments": [
+                        "SYS_FLAG_GAME_CLEAR"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 109,
+          "DisplayIndex": 9,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "flag_condition",
+                      "Comparison": 1,
+                      "Arguments": [
+                        "SYS_FLAG_GAME_CLEAR"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 656,
+          "DisplayIndex": 14,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "40100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 665,
+          "DisplayIndex": 15,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "40100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 670,
+          "DisplayIndex": 17,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "40100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 674,
+          "DisplayIndex": 16,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "40100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 675,
+          "DisplayIndex": 20,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "40100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 683,
+          "DisplayIndex": 18,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "40100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 761,
+          "DisplayIndex": 19,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "40100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 660,
+          "DisplayIndex": 21,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "40100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 678,
+          "DisplayIndex": 22,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "40100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 661,
+          "DisplayIndex": 23,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "40100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2563,
+          "DisplayIndex": 24,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "flag_condition",
+                      "Comparison": 1,
+                      "Arguments": [
+                        "SYS_FLAG_GAME_CLEAR"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Table": [
+                    {
+                      "Condition": "work_condition",
+                      "Comparison": 2,
+                      "Arguments": [
+                        "SYS_WORK_INITIAL_SELECT_POKEMON",
+                        "0"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2564,
+          "DisplayIndex": 26,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "flag_condition",
+                      "Comparison": 1,
+                      "Arguments": [
+                        "SYS_FLAG_GAME_CLEAR"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Table": [
+                    {
+                      "Condition": "work_condition",
+                      "Comparison": 2,
+                      "Arguments": [
+                        "SYS_WORK_INITIAL_SELECT_POKEMON",
+                        "2"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2569,
+          "DisplayIndex": 25,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "flag_condition",
+                      "Comparison": 1,
+                      "Arguments": [
+                        "SYS_FLAG_GAME_CLEAR"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Table": [
+                    {
+                      "Condition": "work_condition",
+                      "Comparison": 2,
+                      "Arguments": [
+                        "SYS_WORK_INITIAL_SELECT_POKEMON",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 710,
+          "DisplayIndex": 11,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 711,
+          "DisplayIndex": 12,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 103,
+          "DisplayIndex": 13,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "a04_ballshop_01_lineup1",
+      "Inventory": [
+        {
+          "Item": 15,
+          "DisplayIndex": 7,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 7,
+          "DisplayIndex": 4,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 10,
+          "DisplayIndex": 6,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 12,
+          "DisplayIndex": 10,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 14,
+          "DisplayIndex": 1,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 6,
+          "DisplayIndex": 2,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 8,
+          "DisplayIndex": 3,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 13,
+          "DisplayIndex": 5,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 9,
+          "DisplayIndex": 8,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 11,
+          "DisplayIndex": 9,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "megashop_01_lineup1",
+      "Inventory": [
+        {
+          "Item": 1125,
+          "DisplayIndex": 1,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 1126,
+          "DisplayIndex": 2,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "flag_condition",
+                      "Comparison": 1,
+                      "Arguments": [
+                        "SYS_FLAG_GAME_CLEAR"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 1127,
+          "DisplayIndex": 3,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "flag_condition",
+                      "Comparison": 1,
+                      "Arguments": [
+                        "SYS_FLAG_GAME_CLEAR"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 294,
+          "DisplayIndex": 4,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "flag_condition",
+                      "Comparison": 1,
+                      "Arguments": [
+                        "SYS_FLAG_GAME_CLEAR"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 289,
+          "DisplayIndex": 5,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "flag_condition",
+                      "Comparison": 1,
+                      "Arguments": [
+                        "SYS_FLAG_GAME_CLEAR"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 290,
+          "DisplayIndex": 6,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "flag_condition",
+                      "Comparison": 1,
+                      "Arguments": [
+                        "SYS_FLAG_GAME_CLEAR"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 291,
+          "DisplayIndex": 7,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "flag_condition",
+                      "Comparison": 1,
+                      "Arguments": [
+                        "SYS_FLAG_GAME_CLEAR"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 292,
+          "DisplayIndex": 8,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "flag_condition",
+                      "Comparison": 1,
+                      "Arguments": [
+                        "SYS_FLAG_GAME_CLEAR"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 293,
+          "DisplayIndex": 9,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "flag_condition",
+                      "Comparison": 1,
+                      "Arguments": [
+                        "SYS_FLAG_GAME_CLEAR"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 666,
+          "DisplayIndex": 12,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 682,
+          "DisplayIndex": 11,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 754,
+          "DisplayIndex": 15,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 757,
+          "DisplayIndex": 13,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 759,
+          "DisplayIndex": 16,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 762,
+          "DisplayIndex": 10,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 768,
+          "DisplayIndex": 14,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 671,
+          "DisplayIndex": 23,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "50000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 672,
+          "DisplayIndex": 20,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 673,
+          "DisplayIndex": 18,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 676,
+          "DisplayIndex": 17,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 680,
+          "DisplayIndex": 19,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 763,
+          "DisplayIndex": 22,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "50000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 657,
+          "DisplayIndex": 26,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "70000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 756,
+          "DisplayIndex": 27,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "70000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2559,
+          "DisplayIndex": 29,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "80000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2565,
+          "DisplayIndex": 28,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "70000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2571,
+          "DisplayIndex": 25,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "70000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2572,
+          "DisplayIndex": 31,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "80000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2573,
+          "DisplayIndex": 21,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "50000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2578,
+          "DisplayIndex": 32,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "90000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2580,
+          "DisplayIndex": 33,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "90000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2582,
+          "DisplayIndex": 30,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "80000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2587,
+          "DisplayIndex": 24,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "60000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 667,
+          "DisplayIndex": 38,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "60000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 679,
+          "DisplayIndex": 34,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 758,
+          "DisplayIndex": 40,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "80000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 769,
+          "DisplayIndex": 39,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "80000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2570,
+          "DisplayIndex": 36,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "50000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2574,
+          "DisplayIndex": 37,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "phase_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "60000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2585,
+          "DisplayIndex": 35,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "force_condition",
+                      "Comparison": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "screwshop_01_lineup1",
+      "Inventory": [
+        {
+          "Item": 2620,
+          "DisplayIndex": 1,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 4,
+                      "Arguments": [
+                        "ITEMID_AKANOKANARYINUI1",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2621,
+          "DisplayIndex": 2,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 4,
+                      "Arguments": [
+                        "ITEMID_AKANOKANARYINUI2",
+                        "1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "ITEMID_AKANOKANARYINUI1",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2622,
+          "DisplayIndex": 3,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "ITEMID_AKANOKANARYINUI1",
+                        "1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "ITEMID_AKANOKANARYINUI2",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2623,
+          "DisplayIndex": 4,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 4,
+                      "Arguments": [
+                        "ITEMID_KINNOKANARYINUI1",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2624,
+          "DisplayIndex": 5,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 4,
+                      "Arguments": [
+                        "ITEMID_KINNOKANARYINUI2",
+                        "1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "ITEMID_KINNOKANARYINUI1",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2625,
+          "DisplayIndex": 6,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "ITEMID_KINNOKANARYINUI1",
+                        "1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "ITEMID_KINNOKANARYINUI2",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2626,
+          "DisplayIndex": 7,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 4,
+                      "Arguments": [
+                        "ITEMID_PINKUNOKANARYINUI1",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2627,
+          "DisplayIndex": 8,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 4,
+                      "Arguments": [
+                        "ITEMID_PINKUNOKANARYINUI2",
+                        "1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "ITEMID_PINKUNOKANARYINUI1",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2628,
+          "DisplayIndex": 9,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "ITEMID_PINKUNOKANARYINUI1",
+                        "1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "ITEMID_PINKUNOKANARYINUI2",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2629,
+          "DisplayIndex": 10,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 4,
+                      "Arguments": [
+                        "ITEMID_MIDORINOKANARYINUI1",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2630,
+          "DisplayIndex": 11,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 4,
+                      "Arguments": [
+                        "ITEMID_MIDORINOKANARYINUI2",
+                        "1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "ITEMID_MIDORINOKANARYINUI1",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2631,
+          "DisplayIndex": 12,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "ITEMID_MIDORINOKANARYINUI1",
+                        "1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "ITEMID_MIDORINOKANARYINUI2",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2632,
+          "DisplayIndex": 13,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 4,
+                      "Arguments": [
+                        "ITEMID_AONOKANARYINUI1",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2633,
+          "DisplayIndex": 14,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 4,
+                      "Arguments": [
+                        "ITEMID_AONOKANARYINUI2",
+                        "1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "ITEMID_AONOKANARYINUI1",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Item": 2634,
+          "DisplayIndex": 15,
+          "Conditions": [
+            {
+              "Table": [
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "ITEMID_AONOKANARYINUI1",
+                        "1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Table": [
+                    {
+                      "Condition": "have_item_whole_condition",
+                      "Comparison": 5,
+                      "Arguments": [
+                        "ITEMID_AONOKANARYINUI2",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

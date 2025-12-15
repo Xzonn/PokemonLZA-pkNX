@@ -1,0 +1,5307 @@
+{
+  "Table": [
+    {
+      "Start": {
+        "Condition": 2,
+        "Param": [
+          "t1_i001_4"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "90020"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_0020"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "FLAG_LAST_BATTLE_NIGHT",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1",
+                      "-654.426",
+                      "24.712",
+                      "-864.576",
+                      "0.0",
+                      "0",
+                      "0.0"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_0030"
+                    ]
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1_i001",
+                      "1.04",
+                      "0.01",
+                      "-9.20",
+                      "0",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1",
+                      "-660.15",
+                      "0.01",
+                      "-872.65",
+                      "0.0",
+                      "-144.75",
+                      "0.0"
+                    ]
+                  },
+                  {
+                    "Command": 46,
+                    "Param": [
+                      "EV_M09_0030_END"
+                    ]
+                  },
+                  {
+                    "Command": 91,
+                    "Param": [
+                      "main_scenario",
+                      "SYS_LOAD_M09_0030"
+                    ]
+                  },
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "main_hud",
+                      "msg_main_090040_hud_01",
+                      "FALSE",
+                      "chara_019_c_n"
+                    ]
+                  },
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "main_hud",
+                      "msg_main_090040_hud_02",
+                      "FALSE",
+                      "chara_019_c_n"
+                    ]
+                  },
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "main_hud",
+                      "msg_main_090040_hud_03",
+                      "TRUE",
+                      "chara_019_c_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_Ev_m09_0040"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "90040"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_ROYALE_MATCHING_INFO",
+                      "90"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_0040"
+                    ]
+                  },
+                  {
+                    "Command": 61,
+                    "Param": [
+                      "-494.78",
+                      "0.01",
+                      "-579.66",
+                      "-85.99"
+                    ]
+                  },
+                  {
+                    "Command": 87,
+                    "Param": [
+                      "44.081",
+                      "0.421"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main_rival_m"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "91000"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_INITIAL_SELECT_POKEMON",
+                      "0"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_1000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "91000"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_INITIAL_SELECT_POKEMON",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_1000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "91000"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_INITIAL_SELECT_POKEMON",
+                      "2"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_1000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_m09_1000",
+          "0"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "91000"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_INITIAL_SELECT_POKEMON",
+                      "0"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 27,
+                    "Param": [
+                      "rank_up_btl",
+                      "btl_rival_03_kusa"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "91000"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_INITIAL_SELECT_POKEMON",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 27,
+                    "Param": [
+                      "rank_up_btl",
+                      "btl_rival_03_hono"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "91000"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_INITIAL_SELECT_POKEMON",
+                      "2"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 27,
+                    "Param": [
+                      "rank_up_btl",
+                      "btl_rival_03_mizu"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_m09_1000",
+          "1"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "91000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 61,
+                    "Param": [
+                      "-494.78",
+                      "0.01",
+                      "-579.66",
+                      "-85.99"
+                    ]
+                  },
+                  {
+                    "Command": 87,
+                    "Param": [
+                      "44.081",
+                      "0.421"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main_friend_m"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "91000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main_friend_m",
+                      "main_09_01",
+                      "msg_Ev_m09_1000_talk_12",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main_friend_f"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "91000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main_friend_f",
+                      "main_09_01",
+                      "msg_Ev_m09_1000_talk_11",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main_secretary"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "91000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main_secretary",
+                      "main_09_01",
+                      "msg_Ev_m09_1000_talk_10",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_pokemon_floette"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "91000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_pokemon_floette",
+                      "main_09_01",
+                      "msg_Ev_m09_1000_talk_13",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main_nu_boss_f"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 8,
+                    "Param": [
+                      "90020",
+                      "91050"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main_nu_boss_f",
+                      "main_09_01",
+                      "msg_Ev_m09_0020_talk_10",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main_secretary"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "91050"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 1,
+                    "Param": [
+                      "flag_M9_RivalWIN"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_M9_RivalLOSE"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_1050",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_1100"
+                    ]
+                  },
+                  {
+                    "Command": 28,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 16,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1_last_battle",
+                      "-477.0462",
+                      "15.62009",
+                      "-634.2971",
+                      "0",
+                      "0",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_1130"
+                    ]
+                  },
+                  {
+                    "Command": 91,
+                    "Param": [
+                      "main_scenario",
+                      "SYS_LOAD_M09_1130"
+                    ]
+                  },
+                  {
+                    "Command": 61,
+                    "Param": [
+                      "-478.13",
+                      "15.30",
+                      "-633.83",
+                      "0.01"
+                    ]
+                  },
+                  {
+                    "Command": 87,
+                    "Param": [
+                      "2.008",
+                      "0.174"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "91050"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_M9_RivalWIN"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 1,
+                    "Param": [
+                      "flag_M9_RivalLOSE"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_1050",
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_1100"
+                    ]
+                  },
+                  {
+                    "Command": 28,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 16,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1_last_battle",
+                      "-477.0462",
+                      "15.62009",
+                      "-634.2971",
+                      "0",
+                      "0",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_1130"
+                    ]
+                  },
+                  {
+                    "Command": 91,
+                    "Param": [
+                      "main_scenario",
+                      "SYS_LOAD_M09_1130"
+                    ]
+                  },
+                  {
+                    "Command": 61,
+                    "Param": [
+                      "-478.13",
+                      "15.30",
+                      "-633.83",
+                      "0.01"
+                    ]
+                  },
+                  {
+                    "Command": 87,
+                    "Param": [
+                      "2.008",
+                      "0.174"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_Ev_m09_1135"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "91135"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_1135"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "FLAG_FULL_DASH_ENABLE",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "FLAG_ROLLING_ENABLE",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 53,
+                    "Param": [
+                      "btl_chapter9_01"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_92000_hud_010"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92000"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_M9_HUDMessage_02"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_M9_HUDMessage_02",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "main_hud",
+                      "msg_main_092000_hud_01",
+                      "FALSE",
+                      "chara_003_main_n"
+                    ]
+                  },
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "main_hud",
+                      "msg_main_092000_hud_02",
+                      "TRUE",
+                      "chara_004_main_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_Ev_m09_2000"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_2000"
+                    ]
+                  },
+                  {
+                    "Command": 53,
+                    "Param": [
+                      "btl_chapter9_02"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main_friend_m"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main_friend_m",
+                      "main_09_01",
+                      "msg_Ev_m09_1140_talk_43",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main_friend_f"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main_friend_f",
+                      "main_09_01",
+                      "msg_Ev_m09_1140_talk_42",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main_secretary"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main_secretary",
+                      "main_09_01",
+                      "msg_Ev_m09_1140_talk_41",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_Ev_m09_2020"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92020"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2020",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_2020"
+                    ]
+                  },
+                  {
+                    "Command": 61,
+                    "Param": [
+                      "-617.22",
+                      "0.11",
+                      "-548.88",
+                      "-45.27"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_hudMessage_01_siro"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92020"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_M9_siroHUD"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_M9_siroHUD",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "t1_last_battle",
+                      "msg_t1_last_battle_21",
+                      "TRUE",
+                      "chara_007_ju_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_92100_hud_010"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92100"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_M9_HUDMessage_03"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_M9_HUDMessage_03",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "main_hud",
+                      "msg_main_092100_hud_01",
+                      "FALSE",
+                      "chara_003_main_n"
+                    ]
+                  },
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "main_hud",
+                      "msg_main_092100_hud_02",
+                      "TRUE",
+                      "chara_004_main_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_Ev_m09_2100"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92100"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_2100"
+                    ]
+                  },
+                  {
+                    "Command": 53,
+                    "Param": [
+                      "btl_chapter9_03"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_Ev_m09_2150"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92150"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_2150"
+                    ]
+                  },
+                  {
+                    "Command": 61,
+                    "Param": [
+                      "-589.48",
+                      "0.28",
+                      "-432.38",
+                      "-59.76"
+                    ]
+                  },
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "main_hud",
+                      "msg_main_092200_hud_01",
+                      "FALSE",
+                      "chara_008_ju_n"
+                    ]
+                  },
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "main_hud",
+                      "msg_main_092200_hud_02",
+                      "TRUE",
+                      "chara_007_ju_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main_ga_boss"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92150"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main_ga_boss",
+                      "main_09_01",
+                      "msg_Ev_m09_2110_talk_10",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main_ga_leader"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92150"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main_ga_leader",
+                      "main_09_01",
+                      "msg_Ev_m09_2110_talk_11",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main09_ga_member_01"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92150"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main09_ga_member_01",
+                      "main_09_01",
+                      "msg_Ev_m09_2110_talk_12",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main09_ga_member_02"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92150"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main09_ga_member_02",
+                      "main_09_01",
+                      "msg_Ev_m09_2110_talk_13",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main09_ga_member_03"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92150"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main09_ga_member_03",
+                      "main_09_01",
+                      "msg_Ev_m09_2110_talk_14",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main09_ga_member_05"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92150"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main09_ga_member_05",
+                      "main_09_01",
+                      "msg_Ev_m09_2110_talk_15",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 1,
+        "Param": [
+          "npc_main09_ga_member_04"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92150"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 3,
+                    "Param": [
+                      "npc_main09_ga_member_04",
+                      "main_09_01",
+                      "msg_Ev_m09_2110_talk_16",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_hudMessage_01_taragon"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "0"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "10"
+                    ]
+                  },
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "t1_last_battle",
+                      "msg_t1_last_battle_06",
+                      "TRUE",
+                      "chara_012_ga_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_hudMessage_02_taragon"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 8,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "0",
+                      "10"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "20"
+                    ]
+                  },
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "t1_last_battle",
+                      "msg_t1_last_battle_14",
+                      "TRUE",
+                      "chara_012_ga_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_hudMessage_03_taragon"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 8,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "0",
+                      "20"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "30"
+                    ]
+                  },
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "t1_last_battle",
+                      "msg_t1_last_battle_01",
+                      "TRUE",
+                      "chara_012_ga_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_hudMessage_04_taragon"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 8,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "0",
+                      "30"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "40"
+                    ]
+                  },
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "t1_last_battle",
+                      "msg_t1_last_battle_02",
+                      "TRUE",
+                      "chara_012_ga_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_hudMessage_05_taragon"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 8,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "0",
+                      "40"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "50"
+                    ]
+                  },
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "t1_last_battle",
+                      "msg_t1_last_battle_03",
+                      "TRUE",
+                      "chara_012_ga_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_hudMessage_06_taragon"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 8,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "0",
+                      "50"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "60"
+                    ]
+                  },
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "t1_last_battle",
+                      "msg_t1_last_battle_04",
+                      "TRUE",
+                      "chara_012_ga_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_hudMessage_07_taragon"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 8,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "0",
+                      "60"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "70"
+                    ]
+                  },
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "t1_last_battle",
+                      "msg_t1_last_battle_07",
+                      "TRUE",
+                      "chara_012_ga_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_hudMessage_08_taragon"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_M9_tragonHUD_01"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_M9_tragonHUD_01",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "t1_last_battle",
+                      "msg_t1_last_battle_08",
+                      "TRUE",
+                      "chara_012_ga_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_hudMessage_09_taragon"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_M9_tragonHUD_02"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_M9_tragonHUD_02",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "t1_last_battle",
+                      "msg_t1_last_battle_09",
+                      "TRUE",
+                      "chara_012_ga_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_hudMessage_10_taragon"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 8,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "0",
+                      "70"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "80"
+                    ]
+                  },
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "t1_last_battle",
+                      "msg_t1_last_battle_10",
+                      "TRUE",
+                      "chara_012_ga_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_hudMessage_11_taragon"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 8,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "0",
+                      "80"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "90"
+                    ]
+                  },
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "t1_last_battle",
+                      "msg_t1_last_battle_11",
+                      "TRUE",
+                      "chara_012_ga_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_hudMessage_12_taragon"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 8,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "0",
+                      "90"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "100"
+                    ]
+                  },
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "t1_last_battle",
+                      "msg_t1_last_battle_12",
+                      "TRUE",
+                      "chara_012_ga_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_hudMessage_13_taragon"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 8,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "0",
+                      "100"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "110"
+                    ]
+                  },
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "t1_last_battle",
+                      "msg_t1_last_battle_05",
+                      "TRUE",
+                      "chara_012_ga_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_hudMessage_14_taragon"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 8,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "0",
+                      "110"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "120"
+                    ]
+                  },
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "t1_last_battle",
+                      "msg_t1_last_battle_13",
+                      "TRUE",
+                      "chara_012_ga_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_Ev_m09_2200"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92200"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_2200"
+                    ]
+                  },
+                  {
+                    "Command": 53,
+                    "Param": [
+                      "btl_chapter9_04"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_92300_hud_010"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92300"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "flag_condition",
+                    "Op": 2,
+                    "Param": [
+                      "flag_M9_HUDMessage_04"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_M9_HUDMessage_04",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "main_hud",
+                      "msg_main_092300_hud_03",
+                      "FALSE",
+                      "chara_003_main_n"
+                    ]
+                  },
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "main_hud",
+                      "msg_main_092300_hud_04",
+                      "TRUE",
+                      "chara_004_main_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_Ev_m09_2300"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92300"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_2300"
+                    ]
+                  },
+                  {
+                    "Command": 53,
+                    "Param": [
+                      "btl_chapter9_05"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_Ev_m09_2315"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92315"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_co_ladder_off",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_2315"
+                    ]
+                  },
+                  {
+                    "Command": 61,
+                    "Param": [
+                      "-493.54",
+                      "0.01",
+                      "-353.25",
+                      "94.66"
+                    ]
+                  },
+                  {
+                    "Command": 87,
+                    "Param": [
+                      "23.065",
+                      "0.5"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_Ev_m09_2320"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92320"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_co_ladder",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_2320"
+                    ]
+                  },
+                  {
+                    "Command": 13
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_m09_2315"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_co_ladder",
+                      "TRUE"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_Ev_m09_2315_2nd"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92400"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_2330"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_PHASE",
+                      "92401"
+                    ]
+                  },
+                  {
+                    "Command": 13
+                  },
+                  {
+                    "Command": 61,
+                    "Param": [
+                      "-493.54",
+                      "0.01",
+                      "-353.25",
+                      "94.66"
+                    ]
+                  },
+                  {
+                    "Command": 87,
+                    "Param": [
+                      "23.065",
+                      "0.5"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_Ev_m09_2315_3nd"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92400"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_2330"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_PHASE",
+                      "92401"
+                    ]
+                  },
+                  {
+                    "Command": 13
+                  },
+                  {
+                    "Command": 61,
+                    "Param": [
+                      "-493.54",
+                      "0.01",
+                      "-353.25",
+                      "94.66"
+                    ]
+                  },
+                  {
+                    "Command": 87,
+                    "Param": [
+                      "23.065",
+                      "0.5"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_Ev_m09_2320"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92401"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_co_ladder",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_2335"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_PHASE",
+                      "92402"
+                    ]
+                  },
+                  {
+                    "Command": 13
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_Ev_m09_2315_2nd"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92402"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_2340"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_PHASE",
+                      "92403"
+                    ]
+                  },
+                  {
+                    "Command": 13
+                  },
+                  {
+                    "Command": 61,
+                    "Param": [
+                      "-493.54",
+                      "0.01",
+                      "-353.25",
+                      "94.66"
+                    ]
+                  },
+                  {
+                    "Command": 87,
+                    "Param": [
+                      "23.065",
+                      "0.5"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_Ev_m09_2315_3nd"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92402"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_2330"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_PHASE",
+                      "92403"
+                    ]
+                  },
+                  {
+                    "Command": 13
+                  },
+                  {
+                    "Command": 61,
+                    "Param": [
+                      "-493.54",
+                      "0.01",
+                      "-353.25",
+                      "94.66"
+                    ]
+                  },
+                  {
+                    "Command": 87,
+                    "Param": [
+                      "23.065",
+                      "0.5"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_Ev_m09_2320"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92403"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_co_ladder",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_2345"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_PHASE",
+                      "92404"
+                    ]
+                  },
+                  {
+                    "Command": 13
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_Ev_m09_2315_2nd"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92404"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_2350"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_PHASE",
+                      "92405"
+                    ]
+                  },
+                  {
+                    "Command": 13
+                  },
+                  {
+                    "Command": 61,
+                    "Param": [
+                      "-493.54",
+                      "0.01",
+                      "-353.25",
+                      "94.66"
+                    ]
+                  },
+                  {
+                    "Command": 87,
+                    "Param": [
+                      "23.065",
+                      "0.5"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_Ev_m09_2315_3nd"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92404"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_2330"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_PHASE",
+                      "92405"
+                    ]
+                  },
+                  {
+                    "Command": 13
+                  },
+                  {
+                    "Command": 61,
+                    "Param": [
+                      "-493.54",
+                      "0.01",
+                      "-353.25",
+                      "94.66"
+                    ]
+                  },
+                  {
+                    "Command": 87,
+                    "Param": [
+                      "23.065",
+                      "0.5"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_Ev_m09_2320"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92405"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_co_ladder",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_2355"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_PHASE",
+                      "92406"
+                    ]
+                  },
+                  {
+                    "Command": 13
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_Ev_m09_2335"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 5,
+                    "Param": [
+                      "92406"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_092406_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_hudMessage_01_rival"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_M9_RIVAL_HUD",
+                      "0"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "player_sex_condition",
+                    "Op": 1,
+                    "Param": [
+                      "0"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_M9_RIVAL_HUD",
+                      "10"
+                    ]
+                  },
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "t1_last_battle",
+                      "msg_t1_last_battle_22_m",
+                      "TRUE",
+                      "chara_002_main_f_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_M9_RIVAL_HUD",
+                      "0"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "player_sex_condition",
+                    "Op": 1,
+                    "Param": [
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_M9_RIVAL_HUD",
+                      "10"
+                    ]
+                  },
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "t1_last_battle",
+                      "msg_t1_last_battle_22_f",
+                      "TRUE",
+                      "chara_002_main_m_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_hudMessage_02_rival"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_M9_RIVAL_HUD",
+                      "10"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "player_sex_condition",
+                    "Op": 1,
+                    "Param": [
+                      "0"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_M9_RIVAL_HUD",
+                      "20"
+                    ]
+                  },
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "t1_last_battle",
+                      "msg_t1_last_battle_23_m",
+                      "TRUE",
+                      "chara_002_main_f_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_M9_RIVAL_HUD",
+                      "10"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "player_sex_condition",
+                    "Op": 1,
+                    "Param": [
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_M9_RIVAL_HUD",
+                      "20"
+                    ]
+                  },
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "t1_last_battle",
+                      "msg_t1_last_battle_23_f",
+                      "TRUE",
+                      "chara_002_main_m_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_hudMessage_03_rival"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_M9_RIVAL_HUD",
+                      "20"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "player_sex_condition",
+                    "Op": 1,
+                    "Param": [
+                      "0"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_M9_RIVAL_HUD",
+                      "30"
+                    ]
+                  },
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "t1_last_battle",
+                      "msg_t1_last_battle_24_m",
+                      "TRUE",
+                      "chara_002_main_f_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_M9_RIVAL_HUD",
+                      "20"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "player_sex_condition",
+                    "Op": 1,
+                    "Param": [
+                      "1",
+                      " "
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_M9_RIVAL_HUD",
+                      "30"
+                    ]
+                  },
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "t1_last_battle",
+                      "msg_t1_last_battle_24_f",
+                      "TRUE",
+                      "chara_002_main_m_n"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_Ev_m09_2400"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 8,
+                    "Param": [
+                      "92400",
+                      "92406"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_2400"
+                    ]
+                  },
+                  {
+                    "Command": 53,
+                    "Param": [
+                      "btl_chapter9_06"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_last_battle_Ev_m09_3000"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "93000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_3000"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_3100"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "FLAG_FULL_DASH_ENABLE",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "FLAG_ROLLING_ENABLE",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_TOWER_CONDITION",
+                      "10"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_replace_crystals_enable",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_phase093000_zygarde_final_point",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 16,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 13,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 88,
+                    "Param": [
+                      "btl_1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_lb_stopper_92020_010"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92020"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_092020_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 5,
+        "Param": [
+          "pos_t1_lb_stopper_92100_010"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92100"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_stopper_092100_000"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_sys_tryagain_climax",
+          "0"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "91135"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 16,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 107
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "FLAG_FULL_DASH_ENABLE",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "FLAG_ROLLING_ENABLE",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1_last_battle",
+                      "-479.13",
+                      "15.31",
+                      "-633.21",
+                      "0.0",
+                      "-0.70",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 46,
+                    "Param": [
+                      "SYS_UNLOCK_GAMEOVER_M09"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92000"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 16,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 107
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1_last_battle",
+                      "-571.30",
+                      "0.01",
+                      "-654.69",
+                      "0.0",
+                      "-4.740",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 46,
+                    "Param": [
+                      "SYS_UNLOCK_GAMEOVER_M09"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92020"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 16,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 107
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1_last_battle",
+                      "-590.09",
+                      "0.11",
+                      "-589.32",
+                      "0.0",
+                      "-48.21",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 46,
+                    "Param": [
+                      "SYS_UNLOCK_GAMEOVER_M09"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92100"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 16,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 107
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1_last_battle",
+                      "-660.24",
+                      "6.16",
+                      "-464.08",
+                      "0.0",
+                      "20.017",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 46,
+                    "Param": [
+                      "SYS_UNLOCK_GAMEOVER_M09"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92150"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 16,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 107
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1_last_battle",
+                      "-568.45",
+                      "6.25",
+                      "-446.04",
+                      "0.0",
+                      "-62.23",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 46,
+                    "Param": [
+                      "SYS_UNLOCK_GAMEOVER_M09"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92200"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 16,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 107
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1_last_battle",
+                      "-635.48",
+                      "4.29",
+                      "-405.40",
+                      "0.0",
+                      "-71.256",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 46,
+                    "Param": [
+                      "SYS_UNLOCK_GAMEOVER_M09"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92300"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 16,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 107
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1_last_battle",
+                      "-642.73",
+                      "6.13",
+                      "-348.48",
+                      "0.0",
+                      "140.17",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 46,
+                    "Param": [
+                      "SYS_UNLOCK_GAMEOVER_M09"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 1,
+                    "Param": [
+                      "92315"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 16,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 107
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1_last_battle",
+                      "-511.75",
+                      "0.01",
+                      "-354.04",
+                      "0.0",
+                      "90.20",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 46,
+                    "Param": [
+                      "SYS_UNLOCK_GAMEOVER_M09"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 8,
+                    "Param": [
+                      "92400",
+                      "92406"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 16,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 107
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1_last_battle",
+                      "-350.881",
+                      "17.72",
+                      "-385.9146",
+                      "0.0",
+                      "125.369",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 46,
+                    "Param": [
+                      "SYS_UNLOCK_GAMEOVER_M09"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_sys_tryagain_climax",
+          "1"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "phase_condition",
+                    "Op": 8,
+                    "Param": [
+                      "91135",
+                      "92406"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 16,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 107
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_1050",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_1100",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_1130",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_1135",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_1140",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2000",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2010",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2020",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2100",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2110",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2150",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2200",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2210",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2300",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2310",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2315",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2320",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2330",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2335",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2340",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2345",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2350",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2355",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2400",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2410",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "SYS_FLAG_PRISM_TOWER_PHASE",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_replace_t1_last_yukari",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_co_ladder",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_co_ladder_off",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_M9_HUDMessage_01",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_M9_HUDMessage_02",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_M9_HUDMessage_03",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_M9_HUDMessage_04",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_M9_HUDMessage_05",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_M9_siroHUD",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_M9_tragonHUD_01",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_M9_tragonHUD_02",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_M9_RIVAL_HUD",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_PHASE",
+                      "91050"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_MAINQUEST_09_01",
+                      "25"
+                    ]
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1",
+                      "-499.41",
+                      "0.01",
+                      "-584.02",
+                      "0.0",
+                      "-3.771",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 46,
+                    "Param": [
+                      "SYS_EXC07_GAMEOVER_OFF"
+                    ]
+                  },
+                  {
+                    "Command": 46,
+                    "Param": [
+                      "SYS_GAMEOVER_RESET"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_MAINQUEST_09_02",
+                      "0"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_sys_tryagain_tower",
+          "1"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_TOWER_CONDITION",
+                      "10"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 16,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 107
+                  },
+                  {
+                    "Command": 88,
+                    "Param": [
+                      "btl_1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_TOWER_CONDITION",
+                      "20"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 16,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 107
+                  },
+                  {
+                    "Command": 88,
+                    "Param": [
+                      "btl_2"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "SYS_WORK_TOWER_CONDITION",
+                      "30"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 16,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 107
+                  },
+                  {
+                    "Command": 88,
+                    "Param": [
+                      "btl_3"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_sys_tryagain_tower",
+          "2"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_3000",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_3100",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "FLAG_FULL_DASH_ENABLE",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 16,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 107
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_PHASE",
+                      "93000"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_TOWER_CONDITION",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1_last_battle",
+                      "-390.48",
+                      "34.79",
+                      "-416.27",
+                      "0.0",
+                      "153.19",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 46,
+                    "Param": [
+                      "SYS_UNLOCK_GAMEOVER_M09"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 10,
+        "Param": [
+          "Ev_sys_tryagain_tower",
+          "3"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 16,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 107
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_1050",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_1100",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_1130",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_1135",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_1140",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2000",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2010",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2020",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2100",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2110",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2150",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2200",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2210",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2300",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2310",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2315",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2320",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2330",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2335",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2340",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2345",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2350",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2355",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2400",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_2410",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_3000",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_3100",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "SYS_FLAG_PRISM_TOWER_PHASE",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_co_ladder",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_co_ladder_off",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_replace_t1_last_yukari",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_phase093000_zygarde_final_point",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_M9_HUDMessage_01",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_M9_HUDMessage_02",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_M9_HUDMessage_03",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_M9_HUDMessage_04",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_M9_HUDMessage_05",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_M9_siroHUD",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_M9_tragonHUD_01",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_M9_tragonHUD_02",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_M9_RIVAL_HUD",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_M9_HUD",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_PHASE",
+                      "91050"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_TOWER_CONDITION",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_MAINQUEST_09_01",
+                      "25"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_MAINQUEST_09_02",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1",
+                      "-499.41",
+                      "0.01",
+                      "-584.02",
+                      "0.0",
+                      "-3.771",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 46,
+                    "Param": [
+                      "SYS_EXC07_GAMEOVER_OFF"
+                    ]
+                  },
+                  {
+                    "Command": 46,
+                    "Param": [
+                      "SYS_GAMEOVER_RESET"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,5110 @@
+{
+  "Table": [
+    {
+      "Type": "common",
+      "Field11": "global",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_M01_0000_LOSE",
+      "Field15": "-1",
+      "Field16": "True",
+      "Field17": "False",
+      "Field18": "False",
+      "Field19": [
+        {
+          "Type": "trainer_common",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_main01_0001",
+      "TrainerBattleID": "Ev_m01_0070",
+      "NPCAssetID": "npc_main01_0001",
+      "Field12": "bae_Ev_m01_0070",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_M01_0070_LOSE",
+      "Field18": "True",
+      "Field19": [
+        {
+          "Type": "tr_main01_0001",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_main01_0003",
+      "TrainerBattleID": "Ev_m01_0110",
+      "NPCAssetID": "npc_main01_0003",
+      "Field12": "bae_Ev_m01_0110",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_M01_0110_LOSE",
+      "Field18": "True",
+      "Field19": [
+        {
+          "Type": "tr_main01_0003",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_trainer_rankZ_rankup",
+      "TrainerBattleID": "Ev_m02_2090",
+      "NPCAssetID": "npc_trainer_rankZ_rankup",
+      "Field12": "bae_Ev_m02_2090",
+      "Field13": 15,
+      "TrainerLoseText": "TRID_EV_M02_2090_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_rankZ_rankup",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_trainer_rankY_rankup",
+      "TrainerBattleID": "Ev_m03_0500",
+      "NPCAssetID": "npc_trainer_rankY_rankup",
+      "Field12": "bae_Ev_m03_0500",
+      "Field13": 15,
+      "TrainerLoseText": "TRID_EV_M03_0500_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_rankY_rankup",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_trainer_rankX_rankup",
+      "TrainerBattleID": "Ev_m03_1500",
+      "NPCAssetID": "npc_trainer_rankX_rankup",
+      "Field12": "bae_Ev_m03_1500",
+      "Field13": 15,
+      "TrainerLoseText": "TRID_EV_M03_1500_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_rankX_rankup",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_trainer_rankW_rankup",
+      "TrainerBattleID": "Ev_m03_2500",
+      "NPCAssetID": "npc_trainer_rankW_rankup",
+      "Field12": "bae_Ev_m03_2500",
+      "Field13": 15,
+      "TrainerLoseText": "TRID_EV_M03_2500_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_rankW_rankup",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "npc_trainer_rankV_rankup",
+      "TrainerBattleID": "trainer_0001",
+      "NPCAssetID": "npc_trainer_rankV_rankup",
+      "Field12": "bta_a0101_b02_01",
+      "Field13": 15,
+      "TrainerLoseText": "TRID_TRAINER_0001_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_rankV_rankup",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_tr_battlegirl_f_00",
+      "TrainerBattleID": "Ev_m05_1100",
+      "NPCAssetID": "npc_main05_0001",
+      "Field12": "bae_Ev_m05_3000",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_M05_1100_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_battlegirl",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_ju_leader_02",
+      "TrainerBattleID": "Ev_m05_3000",
+      "NPCAssetID": "npc_main_ju_boss",
+      "Field12": "bae_Ev_m05_3000",
+      "Field13": 18,
+      "TrainerLoseText": "TRID_EV_M05_3000_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_ju_boss",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_rival_01_kusa",
+      "TrainerBattleID": "Ev_m02_0030_kusa",
+      "NPCAssetID": "npc_main_rival_m",
+      "Field12": "bae_Ev_m02_0030",
+      "Field13": 14,
+      "TrainerLoseText": "TRID_EV_M02_0030_KUSA_LOSE",
+      "Field18": "True",
+      "Field19": [
+        {
+          "Type": "tr_rival_01",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_rival_01_hono",
+      "TrainerBattleID": "Ev_m02_0030_hono",
+      "NPCAssetID": "npc_main_rival_m",
+      "Field12": "bae_Ev_m02_0030",
+      "Field13": 14,
+      "TrainerLoseText": "TRID_EV_M02_0030_HONO_LOSE",
+      "Field18": "True",
+      "Field19": [
+        {
+          "Type": "tr_rival_01",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_rival_01_mizu",
+      "TrainerBattleID": "Ev_m02_0030_mizu",
+      "NPCAssetID": "npc_main_rival_m",
+      "Field12": "bae_Ev_m02_0030",
+      "Field13": 14,
+      "TrainerLoseText": "TRID_EV_M02_0030_MIZU_LOSE",
+      "Field18": "True",
+      "Field19": [
+        {
+          "Type": "tr_rival_01",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_rival_02_kusa",
+      "TrainerBattleID": "Ev_m04_0030_kusa",
+      "NPCAssetID": "npc_main_rival_m",
+      "Field12": "bae_Ev_m02_0030",
+      "Field13": 15,
+      "TrainerLoseText": "TRID_EV_M04_0030_KUSA_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_rival_01",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_rival_02_hono",
+      "TrainerBattleID": "Ev_m04_0030_hono",
+      "NPCAssetID": "npc_main_rival_m",
+      "Field12": "bae_Ev_m02_0030",
+      "Field13": 15,
+      "TrainerLoseText": "TRID_EV_M04_0030_HONO_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_rival_01",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_rival_02_mizu",
+      "TrainerBattleID": "Ev_m04_0030_mizu",
+      "NPCAssetID": "npc_main_rival_m",
+      "Field12": "bae_Ev_m02_0030",
+      "Field13": 15,
+      "TrainerLoseText": "TRID_EV_M04_0030_MIZU_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_rival_01",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_rival_03_kusa",
+      "TrainerBattleID": "Ev_m09_1000_kusa",
+      "NPCAssetID": "npc_main_rival_m",
+      "Field12": "bae_Ev_m09_1000",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_EV_M09_1000_KUSA_LOSE",
+      "Field15": "100",
+      "Field18": "True",
+      "Field19": [
+        {
+          "Type": "tr_rival_02",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_rival_03_hono",
+      "TrainerBattleID": "Ev_m09_1000_hono",
+      "NPCAssetID": "npc_main_rival_m",
+      "Field12": "bae_Ev_m09_1000",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_EV_M09_1000_HONO_LOSE",
+      "Field15": "100",
+      "Field18": "True",
+      "Field19": [
+        {
+          "Type": "tr_rival_02",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_rival_03_mizu",
+      "TrainerBattleID": "Ev_m09_1000_mizu",
+      "NPCAssetID": "npc_main_rival_m",
+      "Field12": "bae_Ev_m09_1000",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_EV_M09_1000_MIZU_LOSE",
+      "Field15": "100",
+      "Field18": "True",
+      "Field19": [
+        {
+          "Type": "tr_rival_02",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_rival_10_kusa",
+      "TrainerBattleID": "Ev_m10_2000_kusa",
+      "NPCAssetID": "npc_main_rival_m",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_EV_M10_2000_KUSA_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_rival_01",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_rival_10_hono",
+      "TrainerBattleID": "Ev_m10_2000_hono",
+      "NPCAssetID": "npc_main_rival_m",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_EV_M10_2000_HONO_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_rival_01",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_rival_10_mizu",
+      "TrainerBattleID": "Ev_m10_2000_mizu",
+      "NPCAssetID": "npc_main_rival_m",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_EV_M10_2000_MIZU_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_rival_01",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "npc_main_friend_f",
+      "TrainerBattleID": "trainer_0001",
+      "NPCAssetID": "npc_main_friend_f",
+      "Field13": 14,
+      "TrainerLoseText": "TRID_TRAINER_0001_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_main_friend_f",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_friend_f_01",
+      "TrainerBattleID": "Ev_m03_2300",
+      "NPCAssetID": "npc_main_friend_f",
+      "Field12": "bae_Ev_m03_2300",
+      "Field13": 14,
+      "TrainerLoseText": "TRID_EV_M03_2300_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_main_friend_f",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_friend_f_02",
+      "TrainerBattleID": "Ev_m07_0023",
+      "NPCAssetID": "npc_main_friend_f",
+      "Field12": "bae_Ev_m07_0023",
+      "Field13": 14,
+      "TrainerLoseText": "TRID_EV_M07_0023_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_main_friend_f",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_friend_m",
+      "TrainerBattleID": "Ev_m04_3620",
+      "NPCAssetID": "npc_main_friend_m",
+      "Field12": "bae_Ev_m02_0030",
+      "Field13": 14,
+      "TrainerLoseText": "TRID_EV_M04_3620_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_friend_m",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_friend_m_02",
+      "TrainerBattleID": "Ev_m03_1300",
+      "NPCAssetID": "npc_main_friend_m",
+      "Field12": "bae_Ev_m02_0030",
+      "Field13": 14,
+      "TrainerLoseText": "TRID_EV_M03_1300_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_friend_m",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_friend_m_03",
+      "TrainerBattleID": "Ev_m07_0026",
+      "NPCAssetID": "npc_main_friend_m",
+      "Field12": "bae_Ev_m07_0023",
+      "Field13": 14,
+      "TrainerLoseText": "TRID_EV_M07_0026_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_friend_m",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_ga_boss",
+      "TrainerBattleID": "Ev_m04_5040",
+      "NPCAssetID": "npc_main_ga_boss",
+      "Field12": "bae_Ev_m04_5040",
+      "Field13": 18,
+      "TrainerLoseText": "TRID_EV_M04_5040_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_ga_boss",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_tr_battlegirl_f_01",
+      "TrainerBattleID": "Ev_m03_0090",
+      "NPCAssetID": "npc_main05_0001",
+      "Field12": "bae_Ev_m03_0090",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_M03_0090_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_battlegirl",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_detective_01",
+      "TrainerBattleID": "Ev_m03_0125",
+      "NPCAssetID": "npc_main_detective",
+      "Field12": "bae_Ev_m03_0125",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_M03_0125_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_detective",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_ga_member",
+      "TrainerBattleID": "Ev_m04_2000",
+      "NPCAssetID": "npc_main04_0001",
+      "Field12": "bae_Ev_m04_2000",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_M04_2000_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_ga_member",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_ga_leader_02",
+      "TrainerBattleID": "Ev_m04_5010",
+      "NPCAssetID": "npc_main_ga_leader",
+      "Field12": "bae_Ev_m04_5040",
+      "Field13": 16,
+      "TrainerLoseText": "TRID_EV_M04_5010_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_ga_leader_02",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_secretary",
+      "TrainerBattleID": "Ev_m04_0070",
+      "NPCAssetID": "npc_main_secretary",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 16,
+      "TrainerLoseText": "TRID_EV_M04_0070_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_secretary",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_t1rose_0002",
+      "TrainerBattleID": "Ev_m04_4200",
+      "NPCAssetID": "npc_main04_0004",
+      "Field12": "bae_Ev_m04_4200",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_M04_4200_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_t1rose_0002",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_ju_leader",
+      "TrainerBattleID": "Ev_m05_2610",
+      "NPCAssetID": "npc_main_ju_leader",
+      "Field12": "bae_Ev_m05_2610",
+      "Field13": 16,
+      "TrainerLoseText": "TRID_EV_M05_2610_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_ju_leader",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_ga_boss_03",
+      "TrainerBattleID": "Ev_m05_1500",
+      "NPCAssetID": "npc_main_ga_boss",
+      "Field12": "bae_Ev_m04_5040",
+      "Field13": 16,
+      "TrainerLoseText": "TRID_EV_M05_1500_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_ga_boss_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_ju_leader_2",
+      "TrainerBattleID": "Ev_m06_2510",
+      "NPCAssetID": "npc_main_ju_leader",
+      "Field12": "bae_Ev_m06_2510",
+      "Field13": 16,
+      "TrainerLoseText": "TRID_EV_M06_2510_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_ju_leader",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_co_leader",
+      "TrainerBattleID": "Ev_m06_1100",
+      "NPCAssetID": "npc_main_co_leader",
+      "Field12": "bae_Ev_m06_1000",
+      "Field13": 16,
+      "TrainerLoseText": "TRID_EV_M06_1100_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_co_leader",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_co_boss",
+      "TrainerBattleID": "Ev_m06_4000",
+      "NPCAssetID": "npc_main_co_boss",
+      "Field12": "bae_Ev_m06_4000",
+      "Field13": 18,
+      "TrainerLoseText": "TRID_EV_M06_4000_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_co_boss",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_co_member_m",
+      "TrainerBattleID": "Ev_m06_1000",
+      "NPCAssetID": "npc_co_member_m_00",
+      "Field12": "bae_Ev_m06_1000",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_M06_1000_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_co_member",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_pa_member_01",
+      "TrainerBattleID": "Ev_m06_2955_01",
+      "NPCAssetID": "npc_main06_0003",
+      "Field12": "bae_Ev_m06_2955",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_M06_2955_01_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_pa_member",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_pa_member_02",
+      "TrainerBattleID": "Ev_m06_2955_02",
+      "NPCAssetID": "npc_main06_0004",
+      "Field12": "bae_Ev_m06_2955",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_M06_2955_02_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_pa_member",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_npc_main06_0001",
+      "TrainerBattleID": "Ev_m06_2970",
+      "NPCAssetID": "npc_main06_0006",
+      "Field07": "Ev_m06_multi",
+      "Field08": "multi_npc_main_co_boss",
+      "Field12": "bae_Ev_m06_2970",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_M06_2970_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_Ev_m06_2970",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_npc_main07_0001",
+      "TrainerBattleID": "Ev_m07_1100",
+      "NPCAssetID": "npc_main07_0001",
+      "Field12": "bae_Ev_m07_1100",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_M07_1100_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_sleeves",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_pa_boss_02",
+      "TrainerBattleID": "Ev_m07_5510",
+      "NPCAssetID": "npc_main_pa_boss",
+      "Field12": "bae_Ev_m07_5100",
+      "Field13": 18,
+      "TrainerLoseText": "TRID_EV_M07_5510_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_pa_boss",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_ga_boss_02",
+      "TrainerBattleID": "Ev_m07_5100",
+      "NPCAssetID": "npc_main_ga_boss",
+      "Field12": "bae_Ev_m07_5100",
+      "Field13": 18,
+      "TrainerLoseText": "TRID_EV_M07_5100_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_ga_boss_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_ju_boss_02",
+      "TrainerBattleID": "Ev_m07_5200",
+      "NPCAssetID": "npc_main_ju_boss",
+      "Field12": "bae_Ev_m07_5100",
+      "Field13": 18,
+      "TrainerLoseText": "TRID_EV_M07_5200_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_ju_boss_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_co_boss_02",
+      "TrainerBattleID": "Ev_m07_5300",
+      "NPCAssetID": "npc_main_co_boss",
+      "Field12": "bae_Ev_m07_5100",
+      "Field13": 18,
+      "TrainerLoseText": "TRID_EV_M07_5300_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_co_boss_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_npc_main07_0002",
+      "TrainerBattleID": "Ev_m07_4810",
+      "NPCAssetID": "npc_main07_0002",
+      "Field12": "bae_Ev_m02_0030",
+      "Field13": 16,
+      "TrainerLoseText": "TRID_EV_M07_4810_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_pa_member",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_npc_main07_0003",
+      "TrainerBattleID": "Ev_m07_4820",
+      "NPCAssetID": "npc_main07_0003",
+      "Field12": "bae_Ev_m02_0030",
+      "Field13": 16,
+      "TrainerLoseText": "TRID_EV_M07_4820_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_pa_member",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_pa_leader_03",
+      "TrainerBattleID": "Ev_m07_4830",
+      "NPCAssetID": "npc_main_pa_leader",
+      "Field12": "bae_Ev_m02_0030",
+      "Field13": 16,
+      "TrainerLoseText": "TRID_EV_M07_4830_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_pa_leader_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_co_leader_2",
+      "TrainerBattleID": "Ev_m08_3500",
+      "NPCAssetID": "npc_main_co_leader",
+      "Field12": "bae_Ev_m08_3500",
+      "Field13": 16,
+      "TrainerLoseText": "TRID_EV_M08_3500_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_co_leader",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_nu_boss_f",
+      "TrainerBattleID": "Ev_m08_4310",
+      "NPCAssetID": "npc_main_nu_boss_f",
+      "Field12": "bae_Ev_m08_4310",
+      "Field13": 16,
+      "TrainerLoseText": "TRID_EV_M08_4310_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_nu_boss_f",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_nu_boss_m",
+      "TrainerBattleID": "Ev_m08_7000",
+      "NPCAssetID": "npc_main_nu_boss_m",
+      "Field12": "bae_Ev_m08_7000",
+      "Field13": 18,
+      "TrainerLoseText": "TRID_EV_M08_7000_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_nu_boss_m",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_detective_02",
+      "TrainerBattleID": "Ev_m08_4010",
+      "NPCAssetID": "npc_main_detective",
+      "Field12": "bae_Ev_m03_0125",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_M08_4010_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_detective",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_main_f",
+      "TrainerBattleID": "Ev_m10_9710",
+      "NPCAssetID": "npc_main_f",
+      "Field12": "bae_Ev_m02_0030",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_M10_9710_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_f",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "test_npc_trainer_rankZ_rankup",
+      "TrainerBattleID": "Ev_m02_2090",
+      "NPCAssetID": "npc_trainer_rankZ_rankup",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 15,
+      "TrainerLoseText": "TRID_EV_M02_2090_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_rankZ_rankup",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "test_npc_trainer_rankY_rankup",
+      "TrainerBattleID": "Ev_m03_0500",
+      "NPCAssetID": "npc_trainer_rankY_rankup",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 15,
+      "TrainerLoseText": "TRID_EV_M03_0500_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_rankY_rankup",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "test_npc_trainer_rankX_rankup",
+      "TrainerBattleID": "Ev_m03_1500",
+      "NPCAssetID": "npc_trainer_rankX_rankup",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 15,
+      "TrainerLoseText": "TRID_EV_M03_1500_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_rankX_rankup",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "test_npc_main07_0002",
+      "TrainerBattleID": "Ev_m07_4810",
+      "NPCAssetID": "npc_main07_0002",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 16,
+      "TrainerLoseText": "TRID_EV_M07_4810_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_pa_member",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "test_npc_main07_0003",
+      "TrainerBattleID": "Ev_m07_4820",
+      "NPCAssetID": "npc_main07_0003",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 16,
+      "TrainerLoseText": "TRID_EV_M07_4820_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_pa_member",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "test_pa_leader_03",
+      "TrainerBattleID": "Ev_m07_4830",
+      "NPCAssetID": "npc_main_pa_leader",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 16,
+      "TrainerLoseText": "TRID_EV_M07_4830_LOSE",
+      "Field15": "100",
+      "Field19": [
+        {
+          "Type": "tr_pa_leader_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_rest1_1",
+      "TrainerBattleID": "Ev_sys_rest1_01",
+      "NPCAssetID": "rest_trainer1_01",
+      "Field12": "bae_Ev_sys_rest1_start",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SYS_REST1_01_LOSE",
+      "Field15": "100",
+      "Field17": "True",
+      "Field19": [
+        {
+          "Type": "tr_garson",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_rest1_2",
+      "TrainerBattleID": "Ev_sys_rest1_02",
+      "NPCAssetID": "rest_trainer1_02",
+      "Field12": "bae_Ev_sys_rest1_start",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SYS_REST1_02_LOSE",
+      "Field17": "True",
+      "Field19": [
+        {
+          "Type": "tr_garson",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_rest1_3",
+      "TrainerBattleID": "Ev_sys_rest1_03",
+      "NPCAssetID": "rest_trainer1_03",
+      "Field12": "bae_Ev_sys_rest1_start",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SYS_REST1_03_LOSE",
+      "Field17": "True",
+      "Field19": [
+        {
+          "Type": "tr_garson",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_rest2_1",
+      "TrainerBattleID": "Ev_sys_rest2_01",
+      "NPCAssetID": "rest_trainer2_01",
+      "Field12": "bae_Ev_sys_rest2_start",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SYS_REST2_01_LOSE",
+      "Field15": "100",
+      "Field17": "True",
+      "Field19": [
+        {
+          "Type": "tr_garson",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_rest2_2",
+      "TrainerBattleID": "Ev_sys_rest2_02",
+      "NPCAssetID": "rest_trainer2_02",
+      "Field12": "bae_Ev_sys_rest2_start",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SYS_REST2_02_LOSE",
+      "Field17": "True",
+      "Field19": [
+        {
+          "Type": "tr_garson",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_rest2_3",
+      "TrainerBattleID": "Ev_sys_rest2_03",
+      "NPCAssetID": "rest_trainer2_03",
+      "Field12": "bae_Ev_sys_rest2_start",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SYS_REST2_03_LOSE",
+      "Field17": "True",
+      "Field19": [
+        {
+          "Type": "tr_garson",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_rest2_4",
+      "TrainerBattleID": "Ev_sys_rest2_04",
+      "NPCAssetID": "rest_trainer2_04",
+      "Field12": "bae_Ev_sys_rest2_start",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SYS_REST2_04_LOSE",
+      "Field17": "True",
+      "Field19": [
+        {
+          "Type": "tr_garson",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_rest2_5",
+      "TrainerBattleID": "Ev_sys_rest2_05",
+      "NPCAssetID": "rest_trainer2_05",
+      "Field12": "bae_Ev_sys_rest2_start",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SYS_REST2_05_LOSE",
+      "Field17": "True",
+      "Field19": [
+        {
+          "Type": "tr_garson",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_rest3_1",
+      "TrainerBattleID": "Ev_sys_rest3_01",
+      "NPCAssetID": "rest_trainer3_01",
+      "Field12": "bae_Ev_sys_rest3_start",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SYS_REST3_01_LOSE",
+      "Field15": "100",
+      "Field17": "True",
+      "Field19": [
+        {
+          "Type": "tr_garson",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_rest3_2",
+      "TrainerBattleID": "Ev_sys_rest3_02",
+      "NPCAssetID": "rest_trainer3_02",
+      "Field12": "bae_Ev_sys_rest3_start",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SYS_REST3_02_LOSE",
+      "Field17": "True",
+      "Field19": [
+        {
+          "Type": "tr_garson",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_rest3_3",
+      "TrainerBattleID": "Ev_sys_rest3_03",
+      "NPCAssetID": "rest_trainer3_03",
+      "Field12": "bae_Ev_sys_rest3_start",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SYS_REST3_03_LOSE",
+      "Field17": "True",
+      "Field19": [
+        {
+          "Type": "tr_garson",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_rest3_4",
+      "TrainerBattleID": "Ev_sys_rest3_04",
+      "NPCAssetID": "rest_trainer3_04",
+      "Field12": "bae_Ev_sys_rest3_start",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SYS_REST3_04_LOSE",
+      "Field17": "True",
+      "Field19": [
+        {
+          "Type": "tr_garson",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_rest3_5",
+      "TrainerBattleID": "Ev_sys_rest3_05",
+      "NPCAssetID": "rest_trainer3_05",
+      "Field12": "bae_Ev_sys_rest3_start",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SYS_REST3_05_LOSE",
+      "Field17": "True",
+      "Field19": [
+        {
+          "Type": "tr_garson",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_rest3_6",
+      "TrainerBattleID": "Ev_sys_rest3_06",
+      "NPCAssetID": "rest_trainer3_06",
+      "Field12": "bae_Ev_sys_rest3_start",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SYS_REST3_06_LOSE",
+      "Field17": "True",
+      "Field19": [
+        {
+          "Type": "tr_garson",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_rest3_7",
+      "TrainerBattleID": "Ev_sys_rest3_07",
+      "NPCAssetID": "rest_trainer3_07",
+      "Field12": "bae_Ev_sys_rest3_start",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SYS_REST3_07_LOSE",
+      "Field17": "True",
+      "Field19": [
+        {
+          "Type": "tr_garson",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_rest3_8",
+      "TrainerBattleID": "Ev_sys_rest3_08",
+      "NPCAssetID": "rest_trainer3_08",
+      "Field12": "bae_Ev_sys_rest3_start",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SYS_REST3_08_LOSE",
+      "Field17": "True",
+      "Field19": [
+        {
+          "Type": "tr_garson",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_rest3_9",
+      "TrainerBattleID": "Ev_sys_rest3_09",
+      "NPCAssetID": "rest_trainer3_09",
+      "Field12": "bae_Ev_sys_rest3_start",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SYS_REST3_09_LOSE",
+      "Field17": "True",
+      "Field19": [
+        {
+          "Type": "tr_garson",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btr_rest3_10",
+      "TrainerBattleID": "Ev_sys_rest3_10",
+      "NPCAssetID": "rest_trainer3_10",
+      "Field12": "bae_Ev_sys_rest3_start",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SYS_REST3_10_LOSE",
+      "Field17": "True",
+      "Field19": [
+        {
+          "Type": "tr_garson",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_rival_02_kusa",
+      "TrainerBattleID": "za_inf_strong_01_kusa",
+      "NPCAssetID": "npc_main_rival_m",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_STRONG_01_KUSA_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_rival_01",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_rival_02_hono",
+      "TrainerBattleID": "za_inf_strong_01_hono",
+      "NPCAssetID": "npc_main_rival_m",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_STRONG_01_HONO_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_rival_01",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_rival_02_mizu",
+      "TrainerBattleID": "za_inf_strong_01_mizu",
+      "NPCAssetID": "npc_main_rival_m",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_STRONG_01_MIZU_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_rival_01",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_detective_01",
+      "TrainerBattleID": "za_inf_02",
+      "NPCAssetID": "npc_main_detective",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_002_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_detective",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_detective_02",
+      "TrainerBattleID": "za_inf_strong_02",
+      "NPCAssetID": "npc_main_detective",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_002_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_detective",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_friend_m_01",
+      "TrainerBattleID": "za_inf_03",
+      "NPCAssetID": "npc_main_friend_m",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 14,
+      "TrainerLoseText": "TRID_ZA_INF_003_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_friend_m",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_friend_m_02",
+      "TrainerBattleID": "za_inf_strong_03",
+      "NPCAssetID": "npc_main_friend_m",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 14,
+      "TrainerLoseText": "TRID_ZA_INF_003_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_friend_m",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_friend_f_01",
+      "TrainerBattleID": "za_inf_04",
+      "NPCAssetID": "npc_main_friend_f",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_004_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_main_friend_f",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_friend_f_02",
+      "TrainerBattleID": "za_inf_strong_04",
+      "NPCAssetID": "npc_main_friend_f",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_004_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_main_friend_f",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_secretary_01",
+      "TrainerBattleID": "za_inf_05",
+      "NPCAssetID": "npc_main_secretary",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_005_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_secretary_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_secretary_02",
+      "TrainerBattleID": "za_inf_strong_05",
+      "NPCAssetID": "npc_main_secretary",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_005_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_secretary_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_ga_boss_01",
+      "TrainerBattleID": "za_inf_06",
+      "NPCAssetID": "npc_main_ga_boss",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_006_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_ga_boss_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_ga_boss_02",
+      "TrainerBattleID": "za_inf_strong_06",
+      "NPCAssetID": "npc_main_ga_boss",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_006_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_ga_boss_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_ga_leader_01",
+      "TrainerBattleID": "za_inf_07",
+      "NPCAssetID": "npc_main_ga_leader",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_007_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_ga_leader_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_ga_leader_02",
+      "TrainerBattleID": "za_inf_strong_07",
+      "NPCAssetID": "npc_main_ga_leader",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_007_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_ga_leader_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_ju_boss_01",
+      "TrainerBattleID": "za_inf_08",
+      "NPCAssetID": "npc_main_ju_boss",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_008_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_ju_boss_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_ju_boss_02",
+      "TrainerBattleID": "za_inf_strong_08",
+      "NPCAssetID": "npc_main_ju_boss",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_008_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_ju_boss_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_ju_leader_01",
+      "TrainerBattleID": "za_inf_09",
+      "NPCAssetID": "npc_main_ju_leader",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_009_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_ju_leader_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_ju_leader_02",
+      "TrainerBattleID": "za_inf_strong_09",
+      "NPCAssetID": "npc_main_ju_leader",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_009_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_ju_leader_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_co_boss_01",
+      "TrainerBattleID": "za_inf_10",
+      "NPCAssetID": "npc_main_co_boss",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_co_boss_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_co_boss_02",
+      "TrainerBattleID": "za_inf_strong_10",
+      "NPCAssetID": "npc_main_co_boss",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_co_boss_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_co_leader_01",
+      "TrainerBattleID": "za_inf_11",
+      "NPCAssetID": "npc_main_co_leader",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_011_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_co_leader_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_co_leader_02",
+      "TrainerBattleID": "za_inf_strong_11",
+      "NPCAssetID": "npc_main_co_leader",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_011_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_co_leader_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_pa_boss_01",
+      "TrainerBattleID": "za_inf_12",
+      "NPCAssetID": "npc_main_pa_boss",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_012_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_pa_boss_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_pa_boss_02",
+      "TrainerBattleID": "za_inf_strong_12",
+      "NPCAssetID": "npc_main_pa_boss",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_012_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_pa_boss_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_pa_leader_01",
+      "TrainerBattleID": "za_inf_13",
+      "NPCAssetID": "npc_main_pa_leader",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_013_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_pa_leader_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_pa_leader_02",
+      "TrainerBattleID": "za_inf_strong_13",
+      "NPCAssetID": "npc_main_pa_leader",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_013_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_pa_leader_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_nu_boss_m_01",
+      "TrainerBattleID": "za_inf_14",
+      "NPCAssetID": "npc_main_nu_boss_m",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_014_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_nu_boss_m_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_nu_boss_m_02",
+      "TrainerBattleID": "za_inf_strong_14",
+      "NPCAssetID": "npc_main_nu_boss_m",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_014_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_nu_boss_m_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_nu_boss_f_01",
+      "TrainerBattleID": "za_inf_15",
+      "NPCAssetID": "npc_main_nu_boss_f",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_015_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_nu_boss_f_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_nu_boss_f_02",
+      "TrainerBattleID": "za_inf_strong_15",
+      "NPCAssetID": "npc_main_nu_boss_f",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_015_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_nu_boss_f_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_rank_z_01",
+      "TrainerBattleID": "za_inf_16",
+      "NPCAssetID": "npc_trainer_rankZ_rankup",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_016_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_driver",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_rank_z_02",
+      "TrainerBattleID": "za_inf_strong_16",
+      "NPCAssetID": "npc_trainer_rankZ_rankup",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_016_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_driver",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_rank_y_01",
+      "TrainerBattleID": "za_inf_17",
+      "NPCAssetID": "npc_trainer_rankY_rankup",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_017_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_businessman",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_rank_y_02",
+      "TrainerBattleID": "za_inf_strong_17",
+      "NPCAssetID": "npc_trainer_rankY_rankup",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_017_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_businessman",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_rank_x_01",
+      "TrainerBattleID": "za_inf_18",
+      "NPCAssetID": "npc_trainer_rankX_rankup",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_018_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_schoolkids",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_rank_x_02",
+      "TrainerBattleID": "za_inf_strong_18",
+      "NPCAssetID": "npc_trainer_rankX_rankup",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_018_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_schoolkids",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_rank_w_01",
+      "TrainerBattleID": "za_inf_19",
+      "NPCAssetID": "npc_trainer_rankW_rankup",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_019_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_waiter",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_rank_w_02",
+      "TrainerBattleID": "za_inf_strong_19",
+      "NPCAssetID": "npc_trainer_rankW_rankup",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_019_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_waiter",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_battleg_01",
+      "TrainerBattleID": "za_inf_20",
+      "NPCAssetID": "npc_main05_0001",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_020_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_battlegirl",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_battleg_02",
+      "TrainerBattleID": "za_inf_strong_20",
+      "NPCAssetID": "npc_main05_0001",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_020_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_battlegirl",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_mania_01",
+      "TrainerBattleID": "za_inf_21",
+      "NPCAssetID": "npc_main04_0004",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_021_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_ga_member",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_mania_02",
+      "TrainerBattleID": "za_inf_strong_21",
+      "NPCAssetID": "npc_main04_0004",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_021_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_ga_member",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_asami_01",
+      "TrainerBattleID": "za_inf_22",
+      "NPCAssetID": "npc_main07_0001",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_022_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_sleeves",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_asami_02",
+      "TrainerBattleID": "za_inf_strong_22",
+      "NPCAssetID": "npc_main07_0001",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_023_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_sleeves",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_anri_01",
+      "TrainerBattleID": "za_inf_strong_23",
+      "NPCAssetID": "npc_main01_0001",
+      "Field12": "bae_Ev_m04_0070",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_024_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_main01_0001_2",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub04_0001",
+      "TrainerBattleID": "Ev_sub_004_010",
+      "NPCAssetID": "npc_sub004_001",
+      "Field12": "bae_Ev_sub_004_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_004_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_boy",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub05_0001",
+      "TrainerBattleID": "Ev_sub_005_010",
+      "NPCAssetID": "npc_sub005_001",
+      "Field12": "bae_Ev_sub_005_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_005_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_sleeves",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub07_0001",
+      "TrainerBattleID": "Ev_sub_007_010",
+      "NPCAssetID": "npc_sub007_001",
+      "Field12": "bae_Ev_sub_007_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_007_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_schoolkids",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub08_0001",
+      "TrainerBattleID": "Ev_sub_008_010",
+      "NPCAssetID": "npc_sub008_001",
+      "Field12": "bae_Ev_sub_008_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_008_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_police",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub09_0001",
+      "TrainerBattleID": "Ev_sub_009_020",
+      "NPCAssetID": "npc_sub009_001",
+      "Field12": "bae_Ev_sub_009_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_009_020_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_ol",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub10_0001",
+      "TrainerBattleID": "Ev_sub_010_010",
+      "NPCAssetID": "npc_sub010_001",
+      "Field12": "bae_Ev_sub_010_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_010_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_girl",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub10_0002",
+      "TrainerBattleID": "Ev_sub_010_030",
+      "NPCAssetID": "npc_sub010_002",
+      "Field12": "bae_Ev_sub_010_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_010_030_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_girl",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub17_0001",
+      "TrainerBattleID": "Ev_sub_017_001",
+      "NPCAssetID": "npc_sub017_001",
+      "Field12": "bae_Ev_sub_017_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_017_020_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_police_sub17",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub19_0001",
+      "TrainerBattleID": "Ev_sub_019_010",
+      "NPCAssetID": "npc_sub019_001",
+      "Field12": "bae_Ev_sub_019_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_019_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_jogger",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub19_0002",
+      "TrainerBattleID": "Ev_sub_019_020",
+      "NPCAssetID": "npc_sub019_002",
+      "Field12": "bae_Ev_sub_019_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_019_020_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_jogger",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub20_0001",
+      "TrainerBattleID": "Ev_sub_020_010",
+      "NPCAssetID": "npc_sub020_001",
+      "Field12": "bae_Ev_sub_020_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_020_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_tourist",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub21_0001",
+      "TrainerBattleID": "Ev_sub_021_010",
+      "NPCAssetID": "npc_sub021_001",
+      "Field12": "bae_Ev_sub_021_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_021_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_hope",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub22_0001",
+      "TrainerBattleID": "Ev_sub_022_010",
+      "NPCAssetID": "npc_sub022_001",
+      "Field12": "bae_Ev_sub_022_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_022_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_waitress",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub25_0001",
+      "TrainerBattleID": "Ev_sub_025_010",
+      "NPCAssetID": "npc_sub025_001",
+      "Field12": "bae_Ev_sub_025_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_025_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_co_member",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub25_0002",
+      "TrainerBattleID": "Ev_sub_025_030",
+      "NPCAssetID": "npc_sub025_002",
+      "Field12": "bae_Ev_sub_025_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_025_030_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_co_member",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub34_0001",
+      "TrainerBattleID": "Ev_sub_034_010",
+      "NPCAssetID": "npc_sub034_001",
+      "Field12": "bae_Ev_sub_034_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_034_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_police",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub35_0001",
+      "TrainerBattleID": "Ev_sub_035_010",
+      "NPCAssetID": "npc_sub035_001",
+      "Field12": "bae_Ev_sub_035_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_035_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_delivery",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub36_0001",
+      "TrainerBattleID": "Ev_sub_036_010",
+      "NPCAssetID": "npc_sub036_001",
+      "Field12": "bae_Ev_sub_036_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_036_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_ga_member",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub37_0001",
+      "TrainerBattleID": "Ev_sub_037_010",
+      "NPCAssetID": "npc_sub037_001",
+      "Field12": "bae_Ev_sub_037_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_037_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_businessman",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub38_0001",
+      "TrainerBattleID": "Ev_sub_038_010",
+      "NPCAssetID": "npc_sub038_001",
+      "Field12": "bae_Ev_sub_038_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_038_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_battlegirl",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub39_0001",
+      "TrainerBattleID": "Ev_sub_039_010",
+      "NPCAssetID": "npc_sub039_001",
+      "Field12": "bae_Ev_sub_039_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_039_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_backpacker",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub40_0001",
+      "TrainerBattleID": "Ev_sub_040_010",
+      "NPCAssetID": "npc_sub040_001",
+      "Field12": "bae_Ev_sub_040_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_040_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_delivery",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub41_0001",
+      "TrainerBattleID": "Ev_sub_041_010",
+      "NPCAssetID": "npc_sub041_001",
+      "Field12": "bae_Ev_sub_041_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_041_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_artist",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub42_0001",
+      "TrainerBattleID": "Ev_sub_042_010",
+      "NPCAssetID": "npc_sub042_001",
+      "Field12": "bae_Ev_sub_042_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_042_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_waitress",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub46_0001",
+      "TrainerBattleID": "Ev_sub_046_010",
+      "NPCAssetID": "npc_sub046_001",
+      "Field12": "bae_Ev_sub_046_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_046_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_driver",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub47_0001",
+      "TrainerBattleID": "Ev_sub_047_010",
+      "NPCAssetID": "npc_sub047_001",
+      "Field12": "bae_Ev_sub_037_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_047_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_elite",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub48_0001",
+      "TrainerBattleID": "Ev_sub_048_010",
+      "NPCAssetID": "npc_sub048_001",
+      "Field12": "bae_Ev_sub_048_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_048_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_elite",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub49_0001",
+      "TrainerBattleID": "Ev_sub_049_010",
+      "NPCAssetID": "npc_sub049_001",
+      "Field12": "bae_Ev_sub_034_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_049_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_schoolkids",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub50_0001",
+      "TrainerBattleID": "Ev_sub_050_010",
+      "NPCAssetID": "npc_sub050_001",
+      "Field12": "bae_Ev_sub_050_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_050_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_model",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub53_0001",
+      "TrainerBattleID": "Ev_sub_053_010",
+      "NPCAssetID": "npc_sub053_001",
+      "Field12": "bae_Ev_sub_053_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_053_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_operator",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub54_0001",
+      "TrainerBattleID": "Ev_sub_054_010",
+      "NPCAssetID": "npc_sub054_001",
+      "Field12": "bae_Ev_sub_054_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_054_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_co_member",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub60_0001",
+      "TrainerBattleID": "Ev_sub_060_020",
+      "NPCAssetID": "npc_sub060_001",
+      "Field12": "bae_Ev_sub_060_020",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_060_020_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_tourist",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub61_0001",
+      "TrainerBattleID": "Ev_sub_061_010",
+      "NPCAssetID": "npc_sub061_001",
+      "Field12": "bae_Ev_sys_rest4_start",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_061_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_sub061_e4_f",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub61_0002",
+      "TrainerBattleID": "Ev_sub_061_110",
+      "NPCAssetID": "npc_sub061_002",
+      "Field12": "bae_Ev_sys_rest1_start",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_061_110_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_sub061_e4_m",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub61_0003",
+      "TrainerBattleID": "Ev_sub_061_210",
+      "NPCAssetID": "npc_sub061_003",
+      "Field12": "bae_Ev_sys_rest2_start",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_061_210_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_sub061_e4_m",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub61_0004",
+      "TrainerBattleID": "Ev_sub_061_310",
+      "NPCAssetID": "npc_sub061_004",
+      "Field12": "bae_Ev_sys_rest3_start",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_061_310_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_sub061_e4_f",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub61_0005",
+      "TrainerBattleID": "Ev_sub_061_410",
+      "NPCAssetID": "npc_sub061_005",
+      "Field12": "bae_Ev_sub_060_410",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_061_410_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_sub061_champion",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub62_0001",
+      "TrainerBattleID": "Ev_sub_062_010",
+      "NPCAssetID": "npc_sub062_001",
+      "Field12": "bae_Ev_sub_010_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_062_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_pa_member",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub63_0001",
+      "TrainerBattleID": "Ev_sub_063_010",
+      "NPCAssetID": "npc_sub063_001",
+      "Field12": "bae_Ev_sub_063_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_063_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_elite",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub64_0001",
+      "TrainerBattleID": "Ev_sub_064_010",
+      "NPCAssetID": "npc_sub064_001",
+      "Field12": "bae_Ev_sub_040_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_064_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_elite",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub65_0001",
+      "TrainerBattleID": "Ev_sub_065_010",
+      "NPCAssetID": "npc_sub065_001",
+      "Field12": "bae_Ev_sub_065_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_065_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_tourist",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub66_0001",
+      "TrainerBattleID": "Ev_sub_066_010",
+      "NPCAssetID": "npc_sub066_001",
+      "Field12": "bae_Ev_sub_066_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_066_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_ju_member",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub67_0001",
+      "TrainerBattleID": "Ev_sub_067_010",
+      "NPCAssetID": "npc_sub067_001",
+      "Field12": "bae_Ev_sub_067_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_067_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_co_member",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub68_0001",
+      "TrainerBattleID": "Ev_sub_068_010",
+      "NPCAssetID": "npc_sub068_001",
+      "Field12": "bae_Ev_sub_068_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_068_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_schoolkids",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub69_0001",
+      "TrainerBattleID": "Ev_sub_069_010",
+      "NPCAssetID": "npc_sub069_001",
+      "Field12": "bae_Ev_sub_069_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_069_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_pcfront",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub70_0001",
+      "TrainerBattleID": "Ev_sub_070_010",
+      "NPCAssetID": "npc_sub070_001",
+      "Field12": "bae_Ev_sub_070_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_070_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_occult",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub71_0001",
+      "TrainerBattleID": "Ev_sub_071_010",
+      "NPCAssetID": "npc_sub071_001",
+      "Field12": "bae_Ev_sub_041_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_071_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_schoolkids",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub72_0001",
+      "TrainerBattleID": "Ev_sub_072_010",
+      "NPCAssetID": "npc_sub072_001",
+      "Field12": "bae_Ev_sub_072_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_072_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_tourist",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub73_0001",
+      "TrainerBattleID": "Ev_sub_073_010",
+      "NPCAssetID": "npc_sub073_001",
+      "Field12": "bae_Ev_sub_073_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_073_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_veteran",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub85_0001",
+      "TrainerBattleID": "Ev_sub_085_010",
+      "NPCAssetID": "npc_sub085_001",
+      "Field12": "bae_Ev_sub_085_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_085_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_artist",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub86_0001",
+      "TrainerBattleID": "Ev_sub_086_010",
+      "NPCAssetID": "npc_sub085_001",
+      "Field12": "bae_Ev_sub_085_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_086_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_artist",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub87_0001",
+      "TrainerBattleID": "Ev_sub_087_010",
+      "NPCAssetID": "npc_sub085_001",
+      "Field12": "bae_Ev_sub_085_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_087_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_artist",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_za_inf_pa_boss_sub088",
+      "TrainerBattleID": "za_inf_strong_12",
+      "NPCAssetID": "npc_main_pa_boss",
+      "Field12": "bae_Ev_m07_5100",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_012_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_pa_boss_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub103_0001",
+      "TrainerBattleID": "Ev_sub_103_010",
+      "NPCAssetID": "npc_sub103_003",
+      "Field07": "Ev_sub_103_multi",
+      "Field08": "multi_npc_sub103_001",
+      "Field12": "bae_Ev_sub_103_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_103_010_LOSE",
+      "Field19": [
+        {
+          "Type": "btl_npc_sub103_0001",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub106_0001",
+      "TrainerBattleID": "Ev_sub_106_010",
+      "NPCAssetID": "npc_sub106_002",
+      "Field12": "bae_Ev_sub_106_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_106_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_schoolkids",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub114_0001",
+      "TrainerBattleID": "Ev_sub_114_010",
+      "NPCAssetID": "npc_main05_0001",
+      "Field12": "bae_Ev_m05_3000",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_114_010_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_battlegirl",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub117_0001",
+      "TrainerBattleID": "za_inf_09",
+      "NPCAssetID": "npc_main_ju_leader",
+      "Field12": "bae_Ev_m05_3000",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_009_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_ju_leader_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub117_0002",
+      "TrainerBattleID": "za_inf_strong_09",
+      "NPCAssetID": "npc_main_ju_leader",
+      "Field12": "bae_Ev_m05_3000",
+      "Field13": 20,
+      "TrainerLoseText": "TRID_ZA_INF_009_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_ju_leader_logo_nothing",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "btl_npc_sub121_0001",
+      "TrainerBattleID": "Ev_sub_003_001",
+      "NPCAssetID": "npc_sub121_001",
+      "Field12": "bae_Ev_sub_005_010",
+      "Field13": 12,
+      "TrainerLoseText": "TRID_EV_SUB_003_001_LOSE",
+      "Field19": [
+        {
+          "Type": "tr_sub03_0001",
+          "ActivationConditionArray": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

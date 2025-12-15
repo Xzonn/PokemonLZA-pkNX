@@ -1,0 +1,22 @@
+File: trigger_sub_0069.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_t1veil01_pclady
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_069_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_69", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			PokemonCenterEvent
+			8
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub69_0001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_69", "10"

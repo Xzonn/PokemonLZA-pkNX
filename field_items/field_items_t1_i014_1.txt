@@ -1,0 +1,2 @@
+Spawner	Item ID	Item Name	X	Y	Z
+itb_t1_i014_1_01	0047	防御增强剂	3.3289044	-0.86912775	-1.0065852

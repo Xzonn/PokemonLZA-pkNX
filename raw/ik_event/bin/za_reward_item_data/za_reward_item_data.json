@@ -1,0 +1,208 @@
+{
+  "Table": [
+    {
+      "ID": "reward_table_01",
+      "MinWinStreak": 1,
+      "MaxWinStreak": 101,
+      "Field03": 0,
+      "RewardItem": [
+        {
+          "ItemID": "ITEMID_MAKKUSUAPPU",
+          "Quantity": 5,
+          "Weight": 100
+        },
+        {
+          "ItemID": "ITEMID_TAURIN",
+          "Quantity": 5,
+          "Weight": 100
+        },
+        {
+          "ItemID": "ITEMID_BUROMUHEKISIN",
+          "Quantity": 5,
+          "Weight": 100
+        },
+        {
+          "ItemID": "ITEMID_INDOMETASIN",
+          "Quantity": 5,
+          "Weight": 100
+        },
+        {
+          "ItemID": "ITEMID_RIZOTIUMU",
+          "Quantity": 5,
+          "Weight": 100
+        },
+        {
+          "ItemID": "ITEMID_KITOSAN",
+          "Quantity": 5,
+          "Weight": 100
+        },
+        {
+          "ItemID": "ITEMID_DEKAIKINNOTAMA",
+          "Quantity": 1,
+          "Weight": 200
+        },
+        {
+          "ItemID": "ITEMID_MASUTAABOORU",
+          "Quantity": 1,
+          "Weight": 20
+        },
+        {
+          "ItemID": "ITEMID_SUPIIDOBOORU",
+          "Quantity": 1,
+          "Weight": 40
+        },
+        {
+          "ItemID": "ITEMID_REBERUBOORU",
+          "Quantity": 1,
+          "Weight": 40
+        },
+        {
+          "ItemID": "ITEMID_RUAABOORU",
+          "Quantity": 1,
+          "Weight": 40
+        },
+        {
+          "ItemID": "ITEMID_HEBIIBOORU",
+          "Quantity": 1,
+          "Weight": 40
+        },
+        {
+          "ItemID": "ITEMID_RABURABUBOORU",
+          "Quantity": 1,
+          "Weight": 40
+        },
+        {
+          "ItemID": "ITEMID_HURENDOBOORU",
+          "Quantity": 1,
+          "Weight": 40
+        },
+        {
+          "ItemID": "ITEMID_MUUNBOORU",
+          "Quantity": 1,
+          "Weight": 40
+        },
+        {
+          "ItemID": "ITEMID_METARUKOOTO",
+          "Quantity": 1,
+          "Weight": 50
+        },
+        {
+          "ItemID": "ITEMID_HOIPPUPOPPU",
+          "Quantity": 1,
+          "Weight": 50
+        },
+        {
+          "ItemID": "ITEMID_NIOIBUKURO",
+          "Quantity": 1,
+          "Weight": 50
+        },
+        {
+          "ItemID": "ITEMID_OUZYANOSIRUSI",
+          "Quantity": 1,
+          "Weight": 50
+        },
+        {
+          "ItemID": "ITEMID_GINNOOUKAN",
+          "Quantity": 3,
+          "Weight": 100
+        },
+        {
+          "ItemID": "ITEMID_KINNOOUKAN",
+          "Quantity": 1,
+          "Weight": 50
+        }
+      ]
+    },
+    {
+      "ID": "candy_table_01",
+      "MinWinStreak": 1,
+      "MaxWinStreak": 10,
+      "Field03": 0,
+      "RewardItem": [
+        {
+          "ItemID": "ITEMID_KEIKENTIAME_3",
+          "Quantity": 10,
+          "Weight": 100
+        }
+      ]
+    },
+    {
+      "ID": "candy_table_02",
+      "MinWinStreak": 11,
+      "MaxWinStreak": 20,
+      "Field03": 0,
+      "RewardItem": [
+        {
+          "ItemID": "ITEMID_KEIKENTIAME_3",
+          "Quantity": 15,
+          "Weight": 100
+        }
+      ]
+    },
+    {
+      "ID": "candy_table_03",
+      "MinWinStreak": 21,
+      "MaxWinStreak": 40,
+      "Field03": 0,
+      "RewardItem": [
+        {
+          "ItemID": "ITEMID_KEIKENTIAME_4",
+          "Quantity": 6,
+          "Weight": 100
+        }
+      ]
+    },
+    {
+      "ID": "candy_table_04",
+      "MinWinStreak": 41,
+      "MaxWinStreak": 60,
+      "Field03": 0,
+      "RewardItem": [
+        {
+          "ItemID": "ITEMID_KEIKENTIAME_4",
+          "Quantity": 7,
+          "Weight": 100
+        }
+      ]
+    },
+    {
+      "ID": "candy_table_05",
+      "MinWinStreak": 61,
+      "MaxWinStreak": 80,
+      "Field03": 0,
+      "RewardItem": [
+        {
+          "ItemID": "ITEMID_KEIKENTIAME_4",
+          "Quantity": 8,
+          "Weight": 100
+        }
+      ]
+    },
+    {
+      "ID": "candy_table_06",
+      "MinWinStreak": 81,
+      "MaxWinStreak": 100,
+      "Field03": 0,
+      "RewardItem": [
+        {
+          "ItemID": "ITEMID_KEIKENTIAME_4",
+          "Quantity": 9,
+          "Weight": 100
+        }
+      ]
+    },
+    {
+      "ID": "candy_table_07",
+      "MinWinStreak": 101,
+      "MaxWinStreak": 101,
+      "Field03": 0,
+      "RewardItem": [
+        {
+          "ItemID": "ITEMID_KEIKENTIAME_4",
+          "Quantity": 10,
+          "Weight": 100
+        }
+      ]
+    }
+  ]
+}

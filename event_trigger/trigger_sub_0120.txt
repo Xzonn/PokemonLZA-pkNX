@@ -1,0 +1,46 @@
+File: trigger_sub_0120.bin
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest120_01
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_t2_3F_Light", "TRUE"
+Command: 22 - "Ev_sub_120_001"
+Command: 8 - "flag_Ev_sub_120_001_first", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_120", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_120_001
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_120_001", "TRUE"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_120_001
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 61 - "410.48", "2.41", "14", "0"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest120_02
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_120_010"
+Command: 53 - "btl_sub_120"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_120", "10"

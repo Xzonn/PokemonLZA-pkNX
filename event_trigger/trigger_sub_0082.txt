@@ -1,0 +1,26 @@
+File: trigger_sub_0082.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_t1_i004b_0001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_082_001"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_82", "1", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_082_001
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 16 - "1"
+Command: 8 - "flag_Rest_Battle", "TRUE"
+Command: 22 - "Ev_sys_rest2_court", "0"
+Command: 8 - "flag_Ev_sub_082_001", "TRUE"
+Command: 23 - "btr_rest2_1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_82", "1", "10"

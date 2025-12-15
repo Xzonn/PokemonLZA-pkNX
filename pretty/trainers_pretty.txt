@@ -1,0 +1,4527 @@
+===
+宝可梦训练家 ー (00_test_data)
+Prize Money: $480
+===
+- 皮卡丘 (Lv. 10) (Nature: 勤奋) (Ball: Poke) (Moves: 叫声 / 电击 / 电光一闪 / 电磁波) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 安黎 (Ev_m01_0070)
+Prize Money: $192
+===
+- 顽皮熊猫 (Lv. 4) (Nature: 慢吞吞) (Ball: Poke) (Moves: 撞击) (IVs: 0/0/0/0/0/0)
+
+===
+女服务生 布妮吉特 (Ev_m01_0110)
+Prize Money: $192
+===
+- 皮宝宝 (Lv. 4) (Nature: 内敛) (Ball: Poke) (Moves: 撞击) (IVs: 0/0/0/0/0/0)
+- 掘掘兔 (Lv. 4) (Nature: 内敛) (Ball: Poke) (Moves: 撞击 / 瞪眼) (IVs: 0/0/0/0/0/0)
+
+===
+超Z队 塔霓/盖伊 (Ev_m02_0030_hono)
+Prize Money: $280
+===
+- 菊草叶 (Lv. 5) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 摇尾巴) (IVs: 0/0/0/0/0/0)
+- 小锯鳄 (Lv. 5) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 瞪眼) (IVs: 0/0/0/0/0/0)
+
+===
+超Z队 塔霓/盖伊 (Ev_m02_0030_kusa)
+Prize Money: $280
+===
+- 小锯鳄 (Lv. 5) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 瞪眼) (IVs: 0/0/0/0/0/0)
+- 暖暖猪 (Lv. 5) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 摇尾巴) (IVs: 0/0/0/0/0/0)
+
+===
+超Z队 塔霓/盖伊 (Ev_m02_0030_mizu)
+Prize Money: $280
+===
+- 暖暖猪 (Lv. 5) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 摇尾巴) (IVs: 0/0/0/0/0/0)
+- 菊草叶 (Lv. 5) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 摇尾巴) (IVs: 0/0/0/0/0/0)
+
+===
+司机 札克 (Ev_m02_2090)
+Prize Money: $540
+===
+- 呆呆兽 (Lv. 8) (Nature: 爽朗) (Ball: Great) (Moves: 水枪 / 叫声 / 撞击 / 念力) (IVs: 0/0/0/0/0/0)
+- 波波 (Lv. 9) (Nature: 勤奋) (Ball: Great) (Moves: 撞击 / 叫声 / 起风) (IVs: 0/0/0/0/0/0)
+- 皮卡丘 (Lv. 9) (Nature: 勤奋) (Ball: Great) (Moves: 电光一闪 / 叫声 / 电磁波 / 电击) (IVs: 0/0/0/0/0/0)
+
+===
+正义社 小种 (Ev_m03_0090)
+Prize Money: $528
+===
+- 腕力 (Lv. 10) (Nature: 勤奋) (Ball: Poke) (Moves: 瞪眼 / 碎岩 / 聚气) (IVs: 0/0/0/0/0/0)
+- 玛沙那 (Lv. 11) (Nature: 勤奋) (Ball: Poke) (Moves: 念力 / 自我激励) (IVs: 0/0/0/0/0/0)
+
+===
+侦探 玛琪艾儿 (Ev_m03_0125)
+Prize Money: $900
+===
+- 咩利羊 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 电击 / 叫声 / 电磁波) (IVs: 0/0/0/0/0/0)
+
+===
+ＯＬ 伊冯 (Ev_m03_0500)
+Prize Money: $960
+===
+- 粉香香 (Lv. 15) (Nature: 勤奋) (Ball: Great) (Moves: 妖精之风 / 假哭 / 魅惑之声) (IVs: 0/0/0/0/0/0)
+- 绵绵泡芙 (Lv. 15) (Nature: 勤奋) (Ball: Great) (Moves: 撞击 / 撒娇 / 妖精之风 / 假哭) (IVs: 0/0/0/0/0/0)
+- 彩粉蝶-6 (Lv. 16) (Nature: 勤奋) (Ball: Great) (Moves: 光墙 / 纠缠不休 / 起风 / 吸取之吻) (IVs: 0/0/0/0/0/0)
+
+===
+超Z队 琵鲁 (Ev_m03_1300)
+Prize Money: $952
+===
+- 圆丝蛛 (Lv. 16) (Nature: 勤奋) (Ball: Premier) (Moves: 吸取 / 纠缠不休 / 影子偷袭 / 十字剪) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 16) (Nature: 勤奋) (Ball: Premier) (Moves: 撞击 / 瞪眼 / 影子偷袭 / 猛撞) (IVs: 0/0/0/0/0/0)
+- 滑滑小子 (Lv. 17) (Nature: 勤奋) (Ball: Premier) (Moves: 撞击 / 头锤 / 增强拳 / 岩石封锁) (IVs: 0/0/0/0/0/0)
+
+===
+学童 夏比 (Ev_m03_1500)
+Prize Money: $1,260
+===
+- 百足蜈蚣 (Lv. 20) (Nature: 勤奋) (Ball: Great) (Moves: 撒菱 (+) / 滚动 / 刺耳声 / 飞弹针) (IVs: 0/0/0/0/0/0)
+- 毒蔷薇 (Lv. 20) (Nature: 勤奋) (Ball: Great) (Moves: 撒菱 (+) / 催眠粉 / 飞叶快刀 / 魔法叶) (IVs: 0/0/0/0/0/0)
+- 勇基拉 (Lv. 21) (Nature: 勤奋) (Ball: Great) (Moves: 幻象光线 / 反射壁 / 暗影球 (+) / 念力) (IVs: 0/0/0/0/0/0)
+- 多丽米亚 (Lv. 21) (Nature: 勤奋) (Ball: Great) (Moves: 火焰牙 (+) / 雷电牙 (+) / 猛撞 / 咬住) (IVs: 0/0/0/0/0/0)
+
+===
+超Z队 玳萝 (Ev_m03_2300)
+Prize Money: $1,288
+===
+- 铁臂枪虾 (Lv. 22) (Nature: 勤奋) (Ball: Dive) (Moves: 泥巴射击 / 水流喷射 / 泡沫光线 / 水枪) (IVs: 0/0/0/0/0/0)
+- 迷你冰 (Lv. 22) (Nature: 勤奋) (Ball: Dive) (Moves: 撞击 / 挑衅 / 冰冻之风 / 变硬) (IVs: 0/0/0/0/0/0)
+- 海星星 (Lv. 23) (Nature: 勤奋) (Ball: Dive) (Moves: 奇异之光 / 水枪 / 变硬 / 泡沫光线) (IVs: 0/0/0/0/0/0)
+
+===
+服务生 凛太郎 (Ev_m03_2500)
+Prize Money: $1,440
+===
+- 花椰猿 (Lv. 24) (Nature: 勤奋) (Ball: Friend) (Moves: 守住 (+) / 藤鞭 / 咬住 / 魔法叶) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 冷水猿 (Lv. 24) (Nature: 勤奋) (Ball: Friend) (Moves: 守住 (+) / 咬住 / 泡沫光线 / 水枪) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 爆香猿 (Lv. 24) (Nature: 勤奋) (Ball: Friend) (Moves: 守住 (+) / 咬住 / 火花 / 火焰轮) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 塔霓/盖伊 (Ev_m04_0030_hono)
+Prize Money: $1,560
+===
+- 月桂叶 (Lv. 25) (Nature: 勤奋) (Ball: Poke) (Moves: 终极吸取 / 寄生种子 / 泰山压顶 / 魅惑之声) (IVs: 0/0/0/0/0/0)
+- 蓝鳄 (Lv. 25) (Nature: 勤奋) (Ball: Poke) (Moves: 水流喷射 / 撞击 / 劈开 / 咬住) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 26) (Held Item: 雷电兽进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 雷电牙 / 电光 / 咬住 / 火焰牙) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 塔霓/盖伊 (Ev_m04_0030_kusa)
+Prize Money: $1,560
+===
+- 蓝鳄 (Lv. 25) (Nature: 勤奋) (Ball: Poke) (Moves: 水流喷射 / 撞击 / 劈开 / 咬住) (IVs: 0/0/0/0/0/0)
+- 炒炒猪 (Lv. 25) (Nature: 勤奋) (Ball: Poke) (Moves: 增强拳 / 滚动 / 火焰轮 / 撞击) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 26) (Held Item: 雷电兽进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 雷电牙 / 咬住 / 电光 / 火焰牙) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 塔霓/盖伊 (Ev_m04_0030_mizu)
+Prize Money: $1,560
+===
+- 炒炒猪 (Lv. 25) (Nature: 勤奋) (Ball: Poke) (Moves: 增强拳 / 滚动 / 火焰轮 / 撞击) (IVs: 0/0/0/0/0/0)
+- 月桂叶 (Lv. 25) (Nature: 勤奋) (Ball: Poke) (Moves: 终极吸取 / 寄生种子 / 泰山压顶 / 魅惑之声) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 26) (Held Item: 雷电兽进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 雷电牙 / 咬住 / 电光 / 火焰牙) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+阔星公司 马斯卡托 (Ev_m04_0070)
+Prize Money: $2,048
+===
+- 黑鲁加 (Lv. 30) (Nature: 勤奋) (Ball: Ultra) (Moves: 火焰牙 / 火焰旋涡 (+) / 咬住 / 吼叫) (IVs: 0/0/0/0/0/0)
+- 巨牙鲨 (Lv. 30) (Nature: 勤奋) (Ball: Ultra) (Moves: 潮旋 (+) / 水流喷射 / 暗袭要害 / 劈开) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 卷卷耳 (Lv. 30) (Nature: 勤奋) (Ball: Ultra) (Moves: 撒娇 / 电光一闪 / 吸取之吻 / 狂舞挥打) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 老翁龙 (Lv. 32) (Held Item: 老翁龙进化石) (Nature: 勤奋) (Ball: Ultra) (Moves: 神秘守护 / 冰冻之风 / 龙卷风 / 大蛇瞪眼) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+来电伍 种罗 (Ev_m04_2000)
+Prize Money: $1,536
+===
+- 麻麻小鱼 (Lv. 32) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 电磁波 / 电光) (IVs: 0/0/0/0/0/0)
+- 呆火驼 (Lv. 32) (Nature: 勤奋) (Ball: Poke) (Moves: 咒术 / 猛撞 / 火焰旋涡 (+) / 大地之力) (IVs: 0/0/0/0/0/0)
+
+===
+超Z队 琵鲁 (Ev_m04_3620)
+Prize Money: $1,848
+===
+- 阿利多斯 (Lv. 33) (Nature: 勤奋) (Ball: Premier) (Moves: 毒击 / 飞弹针 / 黏黏网 / 影子偷袭) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 33) (Nature: 勤奋) (Ball: Premier) (Moves: 暗影爪 / 暗袭要害 / 奇异之光 / 猛撞) (IVs: 0/0/0/0/0/0)
+- 滑滑小子 (Lv. 33) (Nature: 勤奋) (Ball: Premier) (Moves: 劈瓦 / 岩石封锁 / 增强拳 / 头锤) (IVs: 0/0/0/0/0/0)
+
+===
+来电伍 玛迷 (Ev_m04_4200)
+Prize Money: $1,680
+===
+- 伞电蜥 (Lv. 34) (Nature: 勤奋) (Ball: Quick) (Moves: 抛物面充电 / 广域破坏 / 重踏 / 高速星星) (IVs: 0/0/0/0/0/0)
+- 电飞鼠 (Lv. 34) (Nature: 勤奋) (Ball: Quick) (Moves: 电光 / 翅膀攻击 / 充电 / 蹭蹭脸颊) (IVs: 0/0/0/0/0/0)
+- 雷丘 (Lv. 35) (Nature: 勤奋) (Ball: Quick) (Moves: 十万伏特 / 电光一闪 / 劈瓦 / 电光) (IVs: 0/0/0/0/0/0)
+
+===
+来电伍 塔拉刚 (Ev_m04_5010)
+Prize Money: $2,368
+===
+- 河马兽 (Lv. 36) (Nature: 勤奋) (Ball: Repeat) (Moves: 重磅冲撞 / 瞬间失忆 / 咬碎 / 隐形岩 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 掘地兔 (Lv. 36) (Nature: 勤奋) (Ball: Repeat) (Moves: 剑舞 (+) / 猛撞 / 弹跳 / 重踏) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 龙头地鼠 (Lv. 37) (Held Item: 龙头地鼠进化石) (Nature: 勤奋) (Ball: Repeat) (Moves: 剑舞 / 挖洞 / 岩崩 / 十字剪) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+来电伍 卡娜莉 (Ev_m04_5040)
+Prize Money: $2,808
+===
+- 光电伞蜥 (Lv. 37) (Nature: 勤奋) (Ball: Quick) (Moves: 高速星星 / 抛物面充电 / 伏特替换 / 重踏) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 电龙 (Lv. 38) (Nature: 勤奋) (Ball: Quick) (Moves: 棉花防守 / 放电 (+) / 力量宝石 / 龙之波动 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 泥巴鱼 (Lv. 38) (Nature: 勤奋) (Ball: Quick) (Moves: 放电 / 电光 / 充电 / 泥巴射击) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 麻麻鳗鱼王 (Lv. 39) (Held Item: 麻麻鳗鱼王进化石) (Nature: 勤奋) (Ball: Quick) (Moves: 放电 / 咬碎 / 伏特替换 (+) / 怪异电波) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+超Z队 琵鲁 (Ev_m04_boss_0071_multi)
+Prize Money: $1,680
+===
+- 阿利多斯 (Lv. 29) (Nature: 勤奋) (Ball: Premier) (Moves: 影子偷袭 / 吸取 / 飞弹针 / 十字剪) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 29) (Nature: 勤奋) (Ball: Premier) (Moves: 反射壁 / 拍落 / 暗影爪 / 幻象光线) (IVs: 0/0/0/0/0/0)
+- 滑滑小子 (Lv. 30) (Nature: 勤奋) (Ball: Premier) (Moves: 撞击 / 头锤 / 增强拳) (IVs: 0/0/0/0/0/0)
+
+===
+超Z队 塔霓/盖伊 (Ev_m04_boss_0080_multi_hono)
+Prize Money: $1,800
+===
+- 月桂叶 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 泰山压顶 / 魅惑之声 / 飞叶快刀 / 终极吸取) (IVs: 0/0/0/0/0/0)
+- 蓝鳄 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 水流喷射 / 劈开 / 广域破坏 / 咬住) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 雷电牙 / 电光 / 大声咆哮 / 火焰牙) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 塔霓/盖伊 (Ev_m04_boss_0080_multi_kusa)
+Prize Money: $1,800
+===
+- 蓝鳄 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 水流喷射 / 劈开 / 广域破坏 / 咬住) (IVs: 0/0/0/0/0/0)
+- 炒炒猪 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 增强拳 / 火焰轮 / 滚动 / 撞击) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 雷电牙 / 大声咆哮 / 电光 / 火焰牙) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 塔霓/盖伊 (Ev_m04_boss_0080_multi_mizu)
+Prize Money: $1,800
+===
+- 炒炒猪 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 增强拳 / 火焰轮 / 滚动 / 撞击) (IVs: 0/0/0/0/0/0)
+- 月桂叶 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 泰山压顶 / 魅惑之声 / 飞叶快刀 / 终极吸取) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 雷电牙 / 大声咆哮 / 电光 / 火焰牙) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 玳萝 (Ev_m04_boss_0323_multi)
+Prize Money: $1,680
+===
+- 铁臂枪虾 (Lv. 29) (Nature: 勤奋) (Ball: Dive) (Moves: 水之波动 / 水枪 / 水流喷射) (IVs: 0/0/0/0/0/0)
+- 迷你冰 (Lv. 29) (Nature: 勤奋) (Ball: Dive) (Moves: 冰柱坠击 / 变硬 / 撞击) (IVs: 0/0/0/0/0/0)
+- 海星星 (Lv. 30) (Nature: 勤奋) (Ball: Dive) (Moves: 幻象光线 / 水枪 / 水流喷射 / 神秘守护) (IVs: 0/0/0/0/0/0)
+
+===
+超Z队 塔霓/盖伊 (Ev_m04_multi_hono)
+Prize Money: $1,560
+===
+- 月桂叶 (Lv. 25) (Nature: 勤奋) (Ball: Poke) (Moves: 终极吸取 / 飞叶快刀 / 泰山压顶 / 魅惑之声) (IVs: 0/0/0/0/0/0)
+- 蓝鳄 (Lv. 25) (Nature: 勤奋) (Ball: Poke) (Moves: 水流喷射 / 撞击 / 劈开 / 咬住) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 26) (Held Item: 雷电兽进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 雷电牙 / 电光 / 咬住 / 火焰牙) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 塔霓/盖伊 (Ev_m04_multi_kusa)
+Prize Money: $1,560
+===
+- 蓝鳄 (Lv. 25) (Nature: 勤奋) (Ball: Poke) (Moves: 水流喷射 / 撞击 / 劈开 / 咬住) (IVs: 0/0/0/0/0/0)
+- 炒炒猪 (Lv. 25) (Nature: 勤奋) (Ball: Poke) (Moves: 增强拳 / 滚动 / 火焰轮 / 撞击) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 26) (Held Item: 雷电兽进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 雷电牙 / 咬住 / 电光 / 火焰牙) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 塔霓/盖伊 (Ev_m04_multi_mizu)
+Prize Money: $1,560
+===
+- 炒炒猪 (Lv. 25) (Nature: 勤奋) (Ball: Poke) (Moves: 增强拳 / 滚动 / 火焰轮 / 撞击) (IVs: 0/0/0/0/0/0)
+- 月桂叶 (Lv. 25) (Nature: 勤奋) (Ball: Poke) (Moves: 终极吸取 / 飞叶快刀 / 泰山压顶 / 魅惑之声) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 26) (Held Item: 雷电兽进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 雷电牙 / 咬住 / 电光 / 火焰牙) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+正义社 小种 (Ev_m05_1100)
+Prize Money: $2,064
+===
+- 豪力 (Lv. 43) (Nature: 勤奋) (Ball: Poke) (Moves: 健美 / 重踏 / 拍落 / 子弹拳) (IVs: 0/0/0/0/0/0)
+- 恰雷姆 (Lv. 43) (Nature: 勤奋) (Ball: Poke) (Moves: 幻象光线 / 火焰拳 / 冰冻拳 / 雷电拳) (IVs: 0/0/0/0/0/0)
+
+===
+来电伍 卡娜莉 (Ev_m05_1500)
+Prize Money: $3,168
+===
+- 光电伞蜥 (Lv. 42) (Nature: 勤奋) (Ball: Quick) (Moves: 电磁波 / 抛物面充电 / 十万伏特 / 重踏) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 电龙 (Lv. 43) (Nature: 勤奋) (Ball: Quick) (Moves: 魔法闪耀 (+) / 放电 (+) / 力量宝石 / 冰冻拳 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 泥巴鱼 (Lv. 43) (Nature: 勤奋) (Ball: Quick) (Moves: 放电 / 电击 / 隐形岩 (+) / 泥巴射击) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 麻麻鳗鱼王 (Lv. 44) (Held Item: 麻麻鳗鱼王进化石) (Nature: 勤奋) (Ball: Quick) (Moves: 放电 / 火焰拳 (+) / 伏特替换 (+) / 终极吸取 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+正义社 沐净 (Ev_m05_2610)
+Prize Money: $2,880
+===
+- 诅咒娃娃 (Lv. 43) (Nature: 勤奋) (Ball: Nest) (Moves: 影子偷袭 / 暗影爪 / 拍落 / 回复封锁 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 南瓜怪人-1 (Lv. 44) (Nature: 勤奋) (Ball: Nest) (Moves: 万圣夜 / 暗影爪 (+) / 种子机关枪 / 狂舞挥打) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 水晶灯火灵 (Lv. 45) (Held Item: 水晶灯火灵进化石) (Nature: 勤奋) (Ball: Nest) (Moves: 喷射火焰 / 火焰旋涡 / 暗影球 / 守住 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+正义社 皙白 (Ev_m05_3000)
+Prize Money: $3,384
+===
+- 赫拉克罗斯 (Lv. 45) (Nature: 勤奋) (Ball: Ultra) (Moves: 岩石爆击 / 飞弹针 / 燕返 / 劈瓦) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 恰雷姆 (Lv. 46) (Nature: 勤奋) (Ball: Ultra) (Moves: 意念头锤 / 碎岩 / 守住 (+) / 冰冻拳) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 怪力 (Lv. 46) (Nature: 勤奋) (Ball: Ultra) (Moves: 重踏 / 劈瓦 / 狂舞挥打 / 健美) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 列阵兵 (Lv. 47) (Held Item: 列阵兵进化石) (Nature: 勤奋) (Ball: Ultra) (Moves: 铁头 / 劈瓦 / 岩崩 (+) / 背水一战) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+超Z队 塔霓/盖伊 (Ev_m05_boss_0015_multi_hono)
+Prize Money: $2,220
+===
+- 大竺葵 (Lv. 36) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 魅惑之声 / 飞叶快刀 / 终极吸取) (IVs: 0/0/0/0/0/0)
+- 大力鳄 (Lv. 36) (Nature: 勤奋) (Ball: Poke) (Moves: 水流喷射 / 劈开 / 广域破坏 / 咬碎) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 37) (Nature: 勤奋) (Ball: Poke) (Moves: 雷电牙 / 大声咆哮 / 放电 (+) / 火焰牙) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 塔霓/盖伊 (Ev_m05_boss_0015_multi_kusa)
+Prize Money: $2,220
+===
+- 大力鳄 (Lv. 36) (Nature: 勤奋) (Ball: Poke) (Moves: 水流喷射 / 劈开 / 广域破坏 / 咬碎) (IVs: 0/0/0/0/0/0)
+- 炎武王 (Lv. 36) (Nature: 勤奋) (Ball: Poke) (Moves: 增强拳 / 高温重压 / 滚动 / 撞击) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 37) (Nature: 勤奋) (Ball: Poke) (Moves: 雷电牙 / 大声咆哮 / 放电 (+) / 火焰牙) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 塔霓/盖伊 (Ev_m05_boss_0015_multi_mizu)
+Prize Money: $2,220
+===
+- 炎武王 (Lv. 36) (Nature: 勤奋) (Ball: Poke) (Moves: 增强拳 / 高温重压 / 滚动 / 撞击) (IVs: 0/0/0/0/0/0)
+- 大竺葵 (Lv. 36) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 魅惑之声 / 飞叶快刀 / 终极吸取) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 37) (Nature: 勤奋) (Ball: Poke) (Moves: 雷电牙 / 大声咆哮 / 放电 (+) / 火焰牙) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 琵鲁 (Ev_m05_boss_0354_multi)
+Prize Money: $2,072
+===
+- 阿利多斯 (Lv. 36) (Nature: 勤奋) (Ball: Premier) (Moves: 影子偷袭 / 毒击 / 十字剪 / 精神强念) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 36) (Nature: 勤奋) (Ball: Premier) (Moves: 影子偷袭 / 神秘守护 (+) / 暗影爪 / 暗袭要害) (IVs: 0/0/0/0/0/0)
+- 滑滑小子 (Lv. 37) (Nature: 勤奋) (Ball: Premier) (Moves: 劈瓦 / 自我激励 / 增强拳 / 恶之波动) (IVs: 0/0/0/0/0/0)
+
+===
+超Z队 玳萝 (Ev_m05_boss_0701_multi)
+Prize Money: $2,072
+===
+- 铁臂枪虾 (Lv. 36) (Nature: 勤奋) (Ball: Dive) (Moves: 波导弹 / 水之波动 / 水枪 / 水流喷射) (IVs: 0/0/0/0/0/0)
+- 多多冰 (Lv. 36) (Nature: 勤奋) (Ball: Dive) (Moves: 冰冻光束 / 冰柱坠击 / 撞击 / 加农光炮 (+)) (IVs: 0/0/0/0/0/0)
+- 海星星 (Lv. 37) (Nature: 勤奋) (Ball: Dive) (Moves: 幻象光线 / 反射壁 (+) / 水流喷射 / 力量宝石) (IVs: 0/0/0/0/0/0)
+
+===
+锈蚀组 手下 (Ev_m06_1000)
+Prize Money: $2,112
+===
+- 灰尘山 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 玉石俱碎 / 污泥炸弹 / 金属爪 / 污泥波) (IVs: 0/0/0/0/0/0)
+- 可多拉 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 猛撞 / 金属音 / 铁头 / 岩崩) (IVs: 0/0/0/0/0/0)
+
+===
+锈蚀组 吉普索 (Ev_m06_1100)
+Prize Money: $3,008
+===
+- 大钢蛇 (Lv. 46) (Nature: 勤奋) (Ball: Heavy) (Moves: 重磅冲撞 / 隐形岩 / 咬碎 / 岩崩) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 巨钳螳螂 (Lv. 46) (Nature: 勤奋) (Ball: Heavy) (Moves: 空气之刃 / 剑舞 / 十字剪 / 子弹拳) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 盔甲鸟 (Lv. 47) (Held Item: 盔甲鸟进化石) (Nature: 勤奋) (Ball: Heavy) (Moves: 直冲钻 / 暗袭要害 / 钢翼 / 空气之刃 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+正义社 沐净 (Ev_m06_2510)
+Prize Money: $3,008
+===
+- 诅咒娃娃 (Lv. 45) (Nature: 勤奋) (Ball: Nest) (Moves: 潜灵奇袭 / 暗影爪 / 拍落 / 回复封锁) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 南瓜怪人-1 (Lv. 46) (Nature: 勤奋) (Ball: Nest) (Moves: 万圣夜 / 暗影爪 (+) / 种子机关枪 / 狂舞挥打) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 耿鬼 (Lv. 46) (Nature: 勤奋) (Ball: Nest) (Moves: 暗影球 / 冰冻之风 / 恶之波动 / 催眠术) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 水晶灯火灵 (Lv. 47) (Held Item: 水晶灯火灵进化石) (Nature: 勤奋) (Ball: Nest) (Moves: 喷射火焰 / 冥想 (+) / 精神强念 (+) / 暗影球) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+ＭＳＢＣ 轩尧 (Ev_m06_2955_01)
+Prize Money: $3,196
+===
+- 尖牙陆鲨 (Lv. 47) (Nature: 勤奋) (Ball: Luxury) (Moves: 挖洞 / 龙爪 / 劈开 / 守住 (+)) (IVs: 0/0/0/0/0/0)
+- 黏美儿 (Lv. 47) (Nature: 勤奋) (Ball: Luxury) (Moves: 溶化 / 龙之波动 / 水之波动 / 泥巴射击) (IVs: 0/0/0/0/0/0)
+
+===
+ＭＳＢＣ 美美 (Ev_m06_2955_02)
+Prize Money: $3,264
+===
+- 芳香精 (Lv. 48) (Nature: 勤奋) (Ball: Luxury) (Moves: 精神强念 / 月亮之力 / 魔法闪耀 / 撒娇) (IVs: 0/0/0/0/0/0)
+- 胖甜妮 (Lv. 48) (Nature: 勤奋) (Ball: Luxury) (Moves: 黏黏网 / 嬉闹 / 能量球 / 吸取之吻) (IVs: 0/0/0/0/0/0)
+
+===
+密阿雷守护协会 代表 (Ev_m06_2970)
+Prize Money: $2,352
+===
+- 凯罗斯 (Lv. 48) (Nature: 勤奋) (Ball: Poke) (Moves: 猛扑 / 十字剪 / 猛撞 / 狂舞挥打) (IVs: 0/0/0/0/0/0)
+- 大岩蛇 (Lv. 48) (Nature: 勤奋) (Ball: Poke) (Moves: 挖洞 / 流沙深渊 / 广域破坏 / 岩崩) (IVs: 0/0/0/0/0/0)
+- 冰鬼护 (Lv. 49) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 冰柱坠击 / 冰冻牙 / 头锤) (IVs: 0/0/0/0/0/0)
+
+===
+锈蚀组 乌羽 (Ev_m06_4000)
+Prize Money: $3,744
+===
+- 阿柏怪 (Lv. 50) (Nature: 勤奋) (Ball: Dusk) (Moves: 毒击 / 火焰牙 (+) / 剧毒 / 汲取) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 暴鲤龙 (Lv. 51) (Nature: 勤奋) (Ball: Dusk) (Moves: 咬碎 / 攀瀑 / 龙之俯冲 / 弹跳) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 罗丝雷朵 (Lv. 51) (Nature: 勤奋) (Ball: Dusk) (Moves: 终极吸取 / 光合作用 / 污泥炸弹 (+) / 暗影球 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 蜈蚣王 (Lv. 52) (Held Item: 蜈蚣王进化石) (Nature: 勤奋) (Ball: Dusk) (Moves: 垃圾射击 (+) / 守住 / 十字剪 / 地震 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+超Z队 琵鲁 (Ev_m06_boss_0181_multi)
+Prize Money: $2,464
+===
+- 阿利多斯 (Lv. 43) (Nature: 勤奋) (Ball: Premier) (Moves: 猛扑 / 挖洞 (+) / 毒击 / 影子偷袭) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 43) (Nature: 勤奋) (Ball: Premier) (Moves: 力量宝石 / 暗影爪 / 神秘守护 (+) / 暗袭要害) (IVs: 0/0/0/0/0/0)
+- 头巾混混 (Lv. 44) (Nature: 勤奋) (Ball: Premier) (Moves: 劈瓦 / 头锤 / 增强拳 / 咬碎) (IVs: 0/0/0/0/0/0)
+
+===
+超Z队 塔霓/盖伊 (Ev_m06_boss_0303_multi_hono)
+Prize Money: $2,640
+===
+- 大竺葵 (Lv. 43) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 魅惑之声 / 飞叶快刀 / 终极吸取) (IVs: 0/0/0/0/0/0)
+- 大力鳄 (Lv. 43) (Nature: 勤奋) (Ball: Poke) (Moves: 水流喷射 / 劈开 / 广域破坏 / 咬碎) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 雷电牙 / 大声咆哮 / 放电 (+) / 火焰牙) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 塔霓/盖伊 (Ev_m06_boss_0303_multi_kusa)
+Prize Money: $2,640
+===
+- 大力鳄 (Lv. 43) (Nature: 勤奋) (Ball: Poke) (Moves: 水流喷射 / 劈开 / 广域破坏 / 咬碎) (IVs: 0/0/0/0/0/0)
+- 炎武王 (Lv. 43) (Nature: 勤奋) (Ball: Poke) (Moves: 增强拳 / 高温重压 / 滚动 / 撞击) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 雷电牙 / 大声咆哮 / 放电 (+) / 火焰牙) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 塔霓/盖伊 (Ev_m06_boss_0303_multi_mizu)
+Prize Money: $2,640
+===
+- 炎武王 (Lv. 43) (Nature: 勤奋) (Ball: Poke) (Moves: 增强拳 / 高温重压 / 滚动 / 撞击) (IVs: 0/0/0/0/0/0)
+- 大竺葵 (Lv. 43) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 魅惑之声 / 飞叶快刀 / 终极吸取) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 雷电牙 / 大声咆哮 / 放电 (+) / 火焰牙) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 玳萝 (Ev_m06_boss_0689_multi)
+Prize Money: $2,464
+===
+- 钢炮臂虾 (Lv. 43) (Nature: 勤奋) (Ball: Dive) (Moves: 恶之波动 / 波导弹 / 水之波动 / 冰冻光束 (+)) (IVs: 0/0/0/0/0/0)
+- 多多冰 (Lv. 43) (Nature: 勤奋) (Ball: Dive) (Moves: 冰冻光束 / 冰柱坠击 / 撞击 / 加农光炮 (+)) (IVs: 0/0/0/0/0/0)
+- 海星星 (Lv. 44) (Nature: 勤奋) (Ball: Dive) (Moves: 反射壁 (+) / 精神强念 / 水流喷射 / 力量宝石) (IVs: 0/0/0/0/0/0)
+
+===
+锈蚀组 乌羽 (Ev_m06_multi)
+Prize Money: $3,744
+===
+- 蜈蚣王 (Lv. 52) (Nature: 勤奋) (Ball: Dusk) (Moves: 铁尾 / 十字剪 / 毒击 / 飞弹针) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 阿柏怪 (Lv. 50) (Nature: 勤奋) (Ball: Dusk) (Moves: 汲取 / 刺耳声 / 大蛇瞪眼 / 咬住) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 暴鲤龙 (Lv. 51) (Nature: 勤奋) (Ball: Dusk) (Moves: 咬碎 / 攀瀑 / 龙之俯冲 / 弹跳) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 罗丝雷朵 (Lv. 51) (Nature: 勤奋) (Ball: Dusk) (Moves: 终极吸取 / 魔法叶 / 污泥炸弹 (+) / 催眠粉) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 玳萝 (Ev_m07_0023)
+Prize Money: $2,688
+===
+- 钢炮臂虾 (Lv. 46) (Nature: 勤奋) (Ball: Dive) (Moves: 恶之波动 / 波导弹 / 水之波动 / 泥巴射击) (IVs: 0/0/0/0/0/0)
+- 多多冰 (Lv. 46) (Nature: 勤奋) (Ball: Dive) (Moves: 冰冻光束 / 冰冻之风 / 加农光炮 (+) / 冰柱坠击 (+)) (IVs: 0/0/0/0/0/0)
+- 电飞鼠 (Lv. 47) (Nature: 勤奋) (Ball: Dive) (Moves: 伏特替换 / 空气之刃 / 电光 (+) / 电光一闪) (IVs: 0/0/0/0/0/0)
+- 海星星 (Lv. 48) (Nature: 勤奋) (Ball: Dive) (Moves: 精神强念 / 力量宝石 / 冲浪 / 高速星星) (IVs: 0/0/0/0/0/0)
+
+===
+超Z队 琵鲁 (Ev_m07_0026)
+Prize Money: $2,800
+===
+- 阿利多斯 (Lv. 48) (Nature: 勤奋) (Ball: Premier) (Moves: 超级角击 / 毒击 / 黏黏网 / 汲取) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 48) (Nature: 勤奋) (Ball: Premier) (Moves: 暗影爪 / 意念头锤 / 奇异之光 / 力量宝石) (IVs: 0/0/0/0/0/0)
+- 流氓鳄 (Lv. 49) (Nature: 勤奋) (Ball: Premier) (Moves: 咬碎 / 铁尾 / 地震 / 流沙深渊) (IVs: 0/0/0/0/0/0)
+- 头巾混混 (Lv. 50) (Held Item: 头巾混混进化石) (Nature: 勤奋) (Ball: Premier) (Moves: 铁尾 / 冰冻拳 (+) / 增强拳 / 咬碎) (IVs: 0/0/0/0/0/0)
+
+===
+长袖和服少女 亚莎美 (Ev_m07_1100)
+Prize Money: $200
+===
+- 花洁夫人-3 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 魔法叶 / 吸取之吻 / 能量球 / 妖精之风) (IVs: 0/0/0/0/0/0)
+
+===
+ＭＳＢＣ 可可特 (Ev_m07_4810)
+Prize Money: $3,536
+===
+- 大嘴娃 (Lv. 52) (Nature: 勤奋) (Ball: Luxury) (Moves: 挑衅 / 铁头 / 咬碎 / 吸取之吻) (IVs: 0/0/0/0/0/0)
+- 钥圈儿 (Lv. 52) (Nature: 勤奋) (Ball: Luxury) (Moves: 魔法闪耀 / 嬉闹 / 加农光炮 / 金属音) (IVs: 0/0/0/0/0/0)
+
+===
+ＭＳＢＣ 西诺瓦 (Ev_m07_4820)
+Prize Money: $3,536
+===
+- 哈克龙 (Lv. 52) (Nature: 勤奋) (Ball: Luxury) (Moves: 电磁波 / 龙之俯冲 / 狂舞挥打 / 广域破坏) (IVs: 0/0/0/0/0/0)
+- 甲壳龙 (Lv. 52) (Nature: 勤奋) (Ball: Luxury) (Moves: 聚气 / 意念头锤 / 龙爪 / 咬碎) (IVs: 0/0/0/0/0/0)
+
+===
+ＭＳＢＣ 春紫 (Ev_m07_4830)
+Prize Money: $3,456
+===
+- 音波龙 (Lv. 53) (Nature: 勤奋) (Ball: Great) (Moves: 暴风 / 愤怒门牙 / 龙之波动 / 空气之刃) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 怪颚龙 (Lv. 53) (Nature: 勤奋) (Ball: Great) (Moves: 地震 / 广域破坏 / 岩崩 / 咬碎) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 烈咬陆鲨 (Lv. 53) (Nature: 勤奋) (Ball: Great) (Moves: 地震 (+) / 剑舞 (+) / 龙爪 / 铁头 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 毒藻龙 (Lv. 54) (Held Item: 毒藻龙进化石) (Nature: 勤奋) (Ball: Great) (Moves: 污泥炸弹 / 龙之波动 / 水炮 / 守住 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+来电伍 卡娜莉 (Ev_m07_5100)
+Prize Money: $3,960
+===
+- 光电伞蜥 (Lv. 53) (Nature: 勤奋) (Ball: Quick) (Moves: 电磁波 / 抛物面充电 / 十万伏特 / 重踏) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 电龙 (Lv. 54) (Nature: 勤奋) (Ball: Quick) (Moves: 魔法闪耀 (+) / 打雷 / 力量宝石 / 冰冻拳 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 泥巴鱼 (Lv. 54) (Nature: 勤奋) (Ball: Quick) (Moves: 放电 / 电击 / 隐形岩 (+) / 泥巴射击) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 麻麻鳗鱼王 (Lv. 55) (Held Item: 麻麻鳗鱼王进化石) (Nature: 勤奋) (Ball: Quick) (Moves: 水流裂破 / 十万伏特 / 电磁炮 / 终极吸取 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+正义社 皙白 (Ev_m07_5200)
+Prize Money: $3,960
+===
+- 赫拉克罗斯 (Lv. 53) (Nature: 勤奋) (Ball: Ultra) (Moves: 岩石爆击 / 超级角击 / 燕返 / 劈瓦) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 恰雷姆 (Lv. 54) (Nature: 勤奋) (Ball: Ultra) (Moves: 意念头锤 / 碎岩 / 守住 (+) / 冰冻拳) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 怪力 (Lv. 54) (Nature: 勤奋) (Ball: Ultra) (Moves: 重踏 / 劈瓦 / 狂舞挥打 / 健美) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 列阵兵 (Lv. 55) (Held Item: 列阵兵进化石) (Nature: 勤奋) (Ball: Ultra) (Moves: 铁头 / 近身战 / 岩崩 (+) / 背水一战) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+锈蚀组 乌羽 (Ev_m07_5300)
+Prize Money: $4,032
+===
+- 阿柏怪 (Lv. 54) (Nature: 勤奋) (Ball: Dusk) (Moves: 毒击 / 火焰牙 (+) / 剧毒 / 汲取) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 暴鲤龙 (Lv. 55) (Nature: 勤奋) (Ball: Dusk) (Moves: 咬碎 / 攀瀑 / 龙之俯冲 / 弹跳) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 罗丝雷朵 (Lv. 55) (Nature: 勤奋) (Ball: Dusk) (Moves: 终极吸取 / 光合作用 / 污泥炸弹 (+) / 暗影球 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 蜈蚣王 (Lv. 56) (Held Item: 蜈蚣王进化石) (Nature: 勤奋) (Ball: Dusk) (Moves: 垃圾射击 (+) / 守住 / 十字剪 / 地震 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+ＭＳＢＣ 由紫 (Ev_m07_5510)
+Prize Money: $4,248
+===
+- 小碎钻 (Lv. 57) (Nature: 勤奋) (Ball: Luxury) (Moves: 隐形岩 / 尖石攻击 / 月亮之力 / 加农光炮) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 大嘴娃 (Lv. 58) (Nature: 勤奋) (Ball: Luxury) (Moves: 嬉闹 / 铁头 / 咬碎 / 火焰牙 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 冰雪巨龙 (Lv. 58) (Nature: 勤奋) (Ball: Luxury) (Moves: 暴风雪 / 冷冻干燥 / 岩石爆击 / 守住 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 沙奈朵 (Lv. 58) (Nature: 勤奋) (Ball: Luxury) (Moves: 月亮之力 / 魔法火焰 / 精神强念 / 冥想) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 皮可西 (Lv. 59) (Held Item: 皮可西进化石) (Nature: 勤奋) (Ball: Luxury) (Moves: 空气之刃 / 月亮之力 / 魔法火焰 / 守住 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+超Z队 塔霓/盖伊 (Ev_m07_boss_0003_multi_hono)
+Prize Money: $3,000
+===
+- 大竺葵 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 魅惑之声 / 飞叶快刀 / 终极吸取) (IVs: 0/0/0/0/0/0)
+- 大力鳄 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 水流喷射 / 劈开 / 广域破坏 / 咬碎) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 雷电牙 / 大声咆哮 / 放电 (+) / 火焰牙) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 塔霓/盖伊 (Ev_m07_boss_0003_multi_kusa)
+Prize Money: $3,000
+===
+- 大力鳄 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 水流喷射 / 劈开 / 广域破坏 / 咬碎) (IVs: 0/0/0/0/0/0)
+- 炎武王 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 增强拳 / 高温重压 / 滚动 / 撞击) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 雷电牙 / 大声咆哮 / 放电 (+) / 火焰牙) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 塔霓/盖伊 (Ev_m07_boss_0003_multi_mizu)
+Prize Money: $3,000
+===
+- 炎武王 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 增强拳 / 高温重压 / 滚动 / 撞击) (IVs: 0/0/0/0/0/0)
+- 大竺葵 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 魅惑之声 / 飞叶快刀 / 终极吸取) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 雷电牙 / 大声咆哮 / 放电 (+) / 火焰牙) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 玳萝 (Ev_m07_boss_0334_multi)
+Prize Money: $2,688
+===
+- 钢炮臂虾 (Lv. 46) (Nature: 勤奋) (Ball: Dive) (Moves: 恶之波动 / 波导弹 / 水之波动 / 冰冻光束 (+)) (IVs: 0/0/0/0/0/0)
+- 多多冰 (Lv. 46) (Nature: 勤奋) (Ball: Dive) (Moves: 加农光炮 (+) / 撞击 / 冰柱坠击 / 冰冻光束) (IVs: 0/0/0/0/0/0)
+- 电飞鼠 (Lv. 47) (Nature: 勤奋) (Ball: Dive) (Moves: 伏特替换 / 空气之刃 / 电光 / 电光一闪) (IVs: 0/0/0/0/0/0)
+- 海星星 (Lv. 48) (Nature: 勤奋) (Ball: Dive) (Moves: 光墙 / 冲浪 / 精神强念 / 力量宝石) (IVs: 0/0/0/0/0/0)
+
+===
+超Z队 琵鲁 (Ev_m07_boss_0478_multi)
+Prize Money: $2,800
+===
+- 阿利多斯 (Lv. 48) (Nature: 勤奋) (Ball: Premier) (Moves: 超级角击 / 影子偷袭 / 毒击 / 挖洞 (+)) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 48) (Nature: 勤奋) (Ball: Premier) (Moves: 意念头锤 / 暗影爪 / 神秘守护 (+) / 暗袭要害) (IVs: 0/0/0/0/0/0)
+- 流氓鳄 (Lv. 49) (Nature: 勤奋) (Ball: Premier) (Moves: 咬碎 / 铁尾 / 地震 / 铁头 (+)) (IVs: 0/0/0/0/0/0)
+- 头巾混混 (Lv. 50) (Nature: 勤奋) (Ball: Premier) (Moves: 劈瓦 / 意念头锤 (+) / 铁尾 / 咬碎) (IVs: 0/0/0/0/0/0)
+
+===
+锈蚀组 吉普索 (Ev_m08_3500)
+Prize Money: $3,648
+===
+- 大钢蛇 (Lv. 56) (Nature: 勤奋) (Ball: Heavy) (Moves: 尖石攻击 / 重磅冲撞 / 隐形岩 / 广域破坏) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 巨钳螳螂 (Lv. 56) (Nature: 勤奋) (Ball: Heavy) (Moves: 守住 (+) / 铁头 / 十字剪 / 空气之刃) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 波士可多拉 (Lv. 56) (Nature: 勤奋) (Ball: Heavy) (Moves: 铁尾 / 岩崩 / 地震 (+) / 冰冻拳 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 盔甲鸟 (Lv. 57) (Held Item: 盔甲鸟进化石) (Nature: 勤奋) (Ball: Heavy) (Moves: 直冲钻 / 暗袭要害 / 钢翼 / 守住 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+侦探 玛琪艾儿 (Ev_m08_4010)
+Prize Money: $3,480
+===
+- 电龙 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 打雷 / 力量宝石 / 龙之波动 (+) / 光墙) (IVs: 0/0/0/0/0/0)
+- 大嘴娃 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 嬉闹 / 爆裂拳 / 咬碎 / 铁头) (IVs: 0/0/0/0/0/0)
+- 长耳兔 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 火焰拳 (+) / 冰冻拳 (+) / 雷电拳 (+) / 增强拳) (IVs: 0/0/0/0/0/0)
+- 路卡利欧 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 波导弹 / 加农光炮 (+) / 精神强念 (+) / 冥想 (+)) (IVs: 0/0/0/0/0/0)
+- 乌贼王 (♂) (Lv. 58) (Held Item: 乌贼王进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 毒击 (+) / 暗袭要害 / 精神利刃 / 劈开) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+新闪焰队 古丽兹 (Ev_m08_4310)
+Prize Money: $3,904
+===
+- 烈箭鹰 (Lv. 59) (Nature: 勤奋) (Ball: Quick) (Moves: 闪焰冲锋 / 钢翼 / 电光一闪 / 急速折返 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 喷火驼 (Lv. 59) (Nature: 勤奋) (Ball: Quick) (Moves: 地震 / 喷烟 / 岩崩 / 守住 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 化石翼龙 (Lv. 60) (Nature: 勤奋) (Ball: Quick) (Moves: 尖石攻击 / 铁头 / 咬碎 / 雷电牙 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 巨金怪 (Lv. 60) (Nature: 勤奋) (Ball: Quick) (Moves: 子弹拳 / 精神利刃 / 狂舞挥打 / 冰冻拳 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 火炎狮 (♂) (Lv. 61) (Held Item: 火炎狮进化石) (Nature: 勤奋) (Ball: Quick) (Moves: 喷射火焰 / 大地之力 / 巨声 / 大声咆哮) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+新闪焰队 古历 (Ev_m08_7000)
+Prize Money: $4,536
+===
+- 霸道熊猫 (Lv. 61) (Nature: 勤奋) (Ball: Timer) (Moves: 劈瓦 / 咬碎 / 子弹拳 / 守住 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 乌贼王 (Lv. 61) (Nature: 勤奋) (Ball: Timer) (Moves: 催眠术 / 精神冲击 / 暗袭要害 / 水流裂破 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 火炎狮 (♀) (Lv. 61) (Nature: 勤奋) (Ball: Timer) (Moves: 过热 / 大地之力 / 大声咆哮 / 巨声) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 班基拉斯 (Lv. 62) (Nature: 勤奋) (Ball: Timer) (Moves: 尖石攻击 / 冰冻拳 (+) / 咬碎 / 地震) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 暴飞龙 (Lv. 62) (Nature: 勤奋) (Ball: Timer) (Moves: 燕返 (+) / 地震 (+) / 火焰牙 (+) / 流星群 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 喷火龙 (Lv. 63) (Held Item: 喷火龙进化石Ｘ) (Nature: 勤奋) (Ball: Timer) (Moves: 闪焰冲锋 / 空气之刃 / 龙之俯冲 / 守住 (+)) (IVs: 30/30/30/30/30/30) (EVs: 252 HP)
+
+===
+超Z队 玳萝 (Ev_m08_boss_0121_multi)
+Prize Money: $3,080
+===
+- 宝石海星 (Lv. 55) (Nature: 勤奋) (Ball: Dive) (Moves: 冰冻光束 (+) / 冲浪 / 精神强念 / 力量宝石) (IVs: 0/0/0/0/0/0)
+- 钢炮臂虾 (Lv. 54) (Nature: 勤奋) (Ball: Dive) (Moves: 龙之波动 / 恶之波动 / 波导弹 / 冰冻光束 (+)) (IVs: 0/0/0/0/0/0)
+- 电飞鼠 (Lv. 54) (Nature: 勤奋) (Ball: Dive) (Moves: 伏特替换 / 空气之刃 / 电光 / 电光一闪) (IVs: 0/0/0/0/0/0)
+- 双倍多多冰 (Lv. 54) (Nature: 勤奋) (Ball: Dive) (Moves: 冰冻光束 / 冷冻干燥 / 加农光炮 (+) / 冰柱坠击) (IVs: 0/0/0/0/0/0)
+
+===
+超Z队 塔霓/盖伊 (Ev_m08_boss_0149_multi_hono)
+Prize Money: $3,360
+===
+- 大竺葵 (Lv. 55) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 魅惑之声 / 飞叶快刀 / 终极吸取) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 55) (Nature: 勤奋) (Ball: Poke) (Moves: 雷电牙 / 大声咆哮 / 放电 (+) / 火焰牙) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 超能妙喵 (Lv. 55) (Nature: 勤奋) (Ball: Poke) (Moves: 能量球 (+) / 精神冲击 / 精神强念 / 十万伏特 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 大力鳄 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 水流喷射 / 劈开 / 广域破坏 / 咬碎) (IVs: 0/0/0/0/0/0)
+
+===
+超Z队 塔霓/盖伊 (Ev_m08_boss_0149_multi_kusa)
+Prize Money: $3,360
+===
+- 大力鳄 (Lv. 55) (Nature: 勤奋) (Ball: Poke) (Moves: 水流喷射 / 劈开 / 广域破坏 / 咬碎) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 55) (Nature: 勤奋) (Ball: Poke) (Moves: 雷电牙 / 大声咆哮 / 放电 (+) / 火焰牙) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 超能妙喵 (Lv. 55) (Nature: 勤奋) (Ball: Poke) (Moves: 能量球 (+) / 精神冲击 / 精神强念 / 十万伏特 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 炎武王 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 增强拳 / 高温重压 / 滚动 / 撞击) (IVs: 0/0/0/0/0/0)
+
+===
+超Z队 塔霓/盖伊 (Ev_m08_boss_0149_multi_mizu)
+Prize Money: $3,360
+===
+- 炎武王 (Lv. 55) (Nature: 勤奋) (Ball: Poke) (Moves: 增强拳 / 高温重压 / 滚动 / 撞击) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 55) (Nature: 勤奋) (Ball: Poke) (Moves: 雷电牙 / 大声咆哮 / 放电 (+) / 火焰牙) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 超能妙喵 (Lv. 55) (Nature: 勤奋) (Ball: Poke) (Moves: 能量球 (+) / 精神冲击 / 精神强念 / 十万伏特 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 大竺葵 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 魅惑之声 / 飞叶快刀 / 终极吸取) (IVs: 0/0/0/0/0/0)
+
+===
+超Z队 琵鲁 (Ev_m08_boss_0248_multi)
+Prize Money: $3,080
+===
+- 阿利多斯 (Lv. 54) (Nature: 勤奋) (Ball: Premier) (Moves: 超级角击 / 影子偷袭 / 毒击 / 挖洞 (+)) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 54) (Nature: 勤奋) (Ball: Premier) (Moves: 反射壁 (+) / 暗影爪 / 力量宝石 / 暗袭要害) (IVs: 0/0/0/0/0/0)
+- 流氓鳄 (Lv. 54) (Nature: 勤奋) (Ball: Premier) (Moves: 咬碎 / 铁尾 / 地震 / 铁头 (+)) (IVs: 0/0/0/0/0/0)
+- 头巾混混 (Lv. 55) (Nature: 勤奋) (Ball: Premier) (Moves: 爆裂拳 / 尖石攻击 (+) / 铁尾 / 咬碎) (IVs: 0/0/0/0/0/0)
+
+===
+超Z队 塔霓/盖伊 (Ev_m09_1000_hono)
+Prize Money: $5,120
+===
+- 超能妙喵 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 光墙 / 反射壁 / 精神强念 / 十万伏特 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 黏美龙 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 冲浪 / 剧毒 (+) / 流星群 (+) / 暴风雪 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 冰岩怪 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 冰柱坠击 / 咬碎 / 尖石攻击 (+) / 守住) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 大竺葵 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 寄生种子 / 大地之力 (+) / 魔法闪耀 (+) / 终极吸取) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 雷电兽 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 大声咆哮 / 打雷 / 过热 (+) / 守住 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 大力鳄 (Lv. 64) (Held Item: 大力鳄进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 广域破坏 / 水流裂破 / 冰冻牙 (+) / 重踏 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 塔霓/盖伊 (Ev_m09_1000_kusa)
+Prize Money: $5,120
+===
+- 超能妙喵 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 光墙 / 反射壁 / 精神强念 / 十万伏特 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 黏美龙 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 冲浪 / 剧毒 (+) / 流星群 (+) / 暴风雪 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 冰岩怪 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 冰柱坠击 / 咬碎 / 尖石攻击 (+) / 守住) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 大力鳄 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 广域破坏 / 水流裂破 / 冰冻牙 (+) / 重踏 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 雷电兽 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 大声咆哮 / 打雷 / 过热 (+) / 守住 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 炎武王 (Lv. 64) (Held Item: 炎武王进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 闪焰冲锋 / 尖石攻击 (+) / 雷电拳 (+) / 健美) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 塔霓/盖伊 (Ev_m09_1000_mizu)
+Prize Money: $5,120
+===
+- 超能妙喵 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 光墙 / 反射壁 / 精神强念 / 十万伏特 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 黏美龙 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 冲浪 / 剧毒 (+) / 流星群 (+) / 暴风雪 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 冰岩怪 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 冰柱坠击 / 咬碎 / 尖石攻击 (+) / 守住) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 炎武王 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 闪焰冲锋 / 尖石攻击 (+) / 雷电拳 (+) / 健美) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 雷电兽 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 大声咆哮 / 打雷 / 过热 (+) / 守住 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 大竺葵 (Lv. 64) (Held Item: 大竺葵进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 寄生种子 / 大地之力 (+) / 魔法闪耀 (+) / 终极吸取) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 玳萝 (Ev_m09_1135_multi_01)
+Prize Money: $3,304
+===
+- 宝石海星 (Lv. 59) (Held Item: 宝石海星进化石) (Nature: 勤奋) (Ball: Dive) (Moves: 精神强念 / 反射壁 (+) / 力量宝石 / 水炮) (IVs: 0/0/0/0/0/0)
+- 钢炮臂虾 (Lv. 58) (Nature: 勤奋) (Ball: Dive) (Moves: 水炮 / 恶之波动 / 波导弹 / 冰冻光束 (+)) (IVs: 0/0/0/0/0/0)
+- 双倍多多冰 (Lv. 58) (Nature: 勤奋) (Ball: Dive) (Moves: 冷冻干燥 / 加农光炮 (+) / 冰冻之风 / 冰冻光束) (IVs: 0/0/0/0/0/0)
+- 电飞鼠 (Lv. 58) (Nature: 勤奋) (Ball: Dive) (Moves: 伏特替换 / 空气之刃 / 电光 / 电光一闪) (IVs: 0/0/0/0/0/0)
+
+===
+超Z队 琵鲁 (Ev_m09_1135_multi_02)
+Prize Money: $3,304
+===
+- 头巾混混 (Lv. 59) (Held Item: 头巾混混进化石) (Nature: 勤奋) (Ball: Premier) (Moves: 爆裂拳 / 尖石攻击 (+) / 铁尾 / 咬碎) (IVs: 0/0/0/0/0/0)
+- 阿利多斯 (Lv. 58) (Nature: 勤奋) (Ball: Premier) (Moves: 超级角击 / 毒击 / 影子偷袭 / 挖洞 (+)) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 58) (Nature: 勤奋) (Ball: Premier) (Moves: 意念头锤 / 暗影爪 / 力量宝石 / 暗袭要害) (IVs: 0/0/0/0/0/0)
+- 流氓鳄 (Lv. 58) (Nature: 勤奋) (Ball: Premier) (Moves: 咬碎 / 铁尾 / 地震 / 铁头 (+)) (IVs: 0/0/0/0/0/0)
+
+===
+正义社 皙白 (Ev_m09_2000_multi_01)
+Prize Money: $4,320
+===
+- 列阵兵 (Lv. 60) (Held Item: 列阵兵进化石) (Nature: 勤奋) (Ball: Ultra) (Moves: 超级角击 / 铁头 / 意念头锤 (+) / 健美) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 赫拉克罗斯 (Lv. 58) (Nature: 勤奋) (Ball: Ultra) (Moves: 超级角击 / 岩石爆击 / 飞弹针 / 燕返) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 恰雷姆 (Lv. 59) (Nature: 勤奋) (Ball: Ultra) (Moves: 意念头锤 / 幻象光线 / 子弹拳 / 火焰拳) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 怪力 (Lv. 59) (Nature: 勤奋) (Ball: Ultra) (Moves: 重踏 / 拍落 / 子弹拳 / 狂舞挥打) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+正义社 沐净 (Ev_m09_2000_multi_02)
+Prize Money: $3,776
+===
+- 水晶灯火灵 (Lv. 59) (Held Item: 水晶灯火灵进化石) (Nature: 勤奋) (Ball: Nest) (Moves: 暗影球 / 喷射火焰 / 精神强念 (+) / 恶之波动 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 诅咒娃娃 (Lv. 57) (Nature: 勤奋) (Ball: Nest) (Moves: 垃圾射击 / 潜灵奇袭 / 暗影爪 / 拍落) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 南瓜怪人-1 (Lv. 58) (Nature: 勤奋) (Ball: Nest) (Moves: 强力鞭打 / 潜灵奇袭 / 魔法火焰 / 月亮之力) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 耿鬼 (Lv. 58) (Nature: 勤奋) (Ball: Nest) (Moves: 污泥波 / 暗影球 / 恶之波动 / 冰冻之风) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+来电伍 卡娜莉 (Ev_m09_2100_multi_01)
+Prize Money: $4,320
+===
+- 麻麻鳗鱼王 (Lv. 60) (Held Item: 麻麻鳗鱼王进化石) (Nature: 勤奋) (Ball: Quick) (Moves: 电磁炮 / 水流裂破 / 咬碎 / 十万伏特) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 光电伞蜥 (Lv. 58) (Nature: 勤奋) (Ball: Quick) (Moves: 十万伏特 / 广域破坏 / 高速星星 / 打雷) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 电龙 (Lv. 59) (Nature: 勤奋) (Ball: Quick) (Moves: 电磁炮 / 力量宝石 / 打雷 / 真气弹 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 泥巴鱼 (Lv. 59) (Nature: 勤奋) (Ball: Quick) (Moves: 污泥波 / 十万伏特 (+) / 地震 / 放电) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+ＭＳＢＣ 春紫 (Ev_m09_2200_multi_01)
+Prize Money: $3,776
+===
+- 毒藻龙 (Lv. 59) (Held Item: 毒藻龙进化石) (Nature: 勤奋) (Ball: Great) (Moves: 水炮 / 污泥波 / 龙之波动 / 泥巴射击) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 音波龙 (Lv. 58) (Nature: 勤奋) (Ball: Great) (Moves: 爆音波 / 空气之刃 / 龙之波动 / 汲取) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 怪颚龙 (Lv. 58) (Nature: 勤奋) (Ball: Great) (Moves: 地震 / 终极冲击 / 广域破坏 / 咬碎) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 烈咬陆鲨 (Lv. 58) (Nature: 勤奋) (Ball: Great) (Moves: 地震 (+) / 铁头 (+) / 龙爪 / 咬碎) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+锈蚀组 乌羽 (Ev_m09_2300_multi_01)
+Prize Money: $4,320
+===
+- 蜈蚣王 (Lv. 60) (Held Item: 蜈蚣王进化石) (Nature: 勤奋) (Ball: Dusk) (Moves: 超级角击 / 铁尾 / 十字剪 / 毒击) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 阿柏怪 (Lv. 58) (Nature: 勤奋) (Ball: Dusk) (Moves: 垃圾射击 / 毒击 / 狂舞挥打 / 汲取) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 暴鲤龙 (Lv. 59) (Nature: 勤奋) (Ball: Dusk) (Moves: 咬碎 / 攀瀑 / 龙之俯冲 / 弹跳) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 罗丝雷朵 (Lv. 59) (Nature: 勤奋) (Ball: Dusk) (Moves: 终极吸取 / 飞弹针 / 魔法叶 / 魔法闪耀 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+新闪焰队 古历 (Ev_m09_2400_multi_01)
+Prize Money: $4,536
+===
+- 喷火龙 (Lv. 63) (Held Item: 喷火龙进化石Ｘ) (Nature: 勤奋) (Ball: Timer) (Moves: 空气之刃 / 大字爆炎 / 龙之俯冲 / 火焰牙) (IVs: 30/30/30/30/30/30) (EVs: 252 HP)
+- 霸道熊猫 (Lv. 61) (Nature: 勤奋) (Ball: Timer) (Moves: 暗袭要害 / 子弹拳 / 逆鳞 / 劈瓦) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 乌贼王 (Lv. 61) (Nature: 勤奋) (Ball: Timer) (Moves: 精神冲击 / 暗袭要害 / 精神利刃 / 劈开) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 火炎狮 (♀) (Lv. 61) (Nature: 勤奋) (Ball: Timer) (Moves: 巨声 / 过热 / 大地之力 / 大声咆哮) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 班基拉斯 (Lv. 62) (Nature: 勤奋) (Ball: Timer) (Moves: 地震 / 尖石攻击 / 咬碎 / 重磅冲撞) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 暴飞龙 (Lv. 62) (Nature: 勤奋) (Ball: Timer) (Moves: 燕返 (+) / 地震 (+) / 火焰牙 (+) / 流星群 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+新闪焰队 古丽兹 (Ev_m09_2400_multi_02)
+Prize Money: $3,904
+===
+- 火炎狮 (♂) (Lv. 61) (Held Item: 火炎狮进化石) (Nature: 勤奋) (Ball: Quick) (Moves: 巨声 / 喷射火焰 / 大地之力 / 破坏光线) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 烈箭鹰 (Lv. 59) (Nature: 勤奋) (Ball: Quick) (Moves: 勇鸟猛攻 / 闪焰冲锋 / 钢翼 / 火焰轮) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 喷火驼 (Lv. 59) (Nature: 勤奋) (Ball: Quick) (Moves: 岩崩 / 高温重压 / 地震 / 大地之力) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 化石翼龙 (Lv. 60) (Nature: 勤奋) (Ball: Quick) (Moves: 尖石攻击 / 铁头 / 咬碎 / 火焰牙 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 巨金怪 (Lv. 60) (Nature: 勤奋) (Ball: Quick) (Moves: 子弹拳 / 光墙 (+) / 狂舞挥打 / 冰冻拳 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+超Z队 塔霓/盖伊 (Ev_m10_2000_hono)
+Prize Money: $5,760
+===
+- 超能妙喵 (Lv. 70) (Nature: 勤奋) (Ball: Poke) (Moves: 光墙 / 反射壁 / 精神强念 / 十万伏特 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 黏美龙 (Lv. 70) (Nature: 勤奋) (Ball: Poke) (Moves: 冲浪 / 剧毒 (+) / 流星群 (+) / 暴风雪 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 大竺葵 (Lv. 71) (Nature: 勤奋) (Ball: Poke) (Moves: 寄生种子 / 大地之力 (+) / 魔法闪耀 (+) / 终极吸取) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 雷电兽 (Lv. 71) (Nature: 勤奋) (Ball: Poke) (Moves: 大声咆哮 / 打雷 / 过热 (+) / 守住 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 大力鳄 (Lv. 71) (Nature: 勤奋) (Ball: Poke) (Moves: 广域破坏 / 水流裂破 / 冰冻牙 (+) / 重踏 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 花叶蒂-5 (Lv. 72) (Held Item: 花叶蒂进化石) (Ability: 花幕) (Nature: 内敛) (Ball: Poke) (Moves: 破灭之光 / 能量球 / 终极吸取 (+) / 光合作用) (IVs: 31/31/31/31/31/31) (EVs: 252 HP)
+
+===
+超Z队 塔霓/盖伊 (Ev_m10_2000_kusa)
+Prize Money: $5,760
+===
+- 超能妙喵 (Lv. 70) (Nature: 勤奋) (Ball: Poke) (Moves: 光墙 / 反射壁 / 精神强念 / 十万伏特 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 黏美龙 (Lv. 70) (Nature: 勤奋) (Ball: Poke) (Moves: 冲浪 / 剧毒 (+) / 流星群 (+) / 暴风雪 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 大力鳄 (Lv. 71) (Nature: 勤奋) (Ball: Poke) (Moves: 广域破坏 / 水流裂破 / 冰冻牙 (+) / 重踏 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 雷电兽 (Lv. 71) (Nature: 勤奋) (Ball: Poke) (Moves: 大声咆哮 / 打雷 / 过热 (+) / 守住 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 炎武王 (Lv. 71) (Nature: 勤奋) (Ball: Poke) (Moves: 闪焰冲锋 / 尖石攻击 (+) / 雷电拳 (+) / 健美) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 花叶蒂-5 (Lv. 72) (Held Item: 花叶蒂进化石) (Ability: 花幕) (Nature: 内敛) (Ball: Poke) (Moves: 破灭之光 / 能量球 / 终极吸取 (+) / 光合作用) (IVs: 31/31/31/31/31/31) (EVs: 252 HP)
+
+===
+超Z队 塔霓/盖伊 (Ev_m10_2000_mizu)
+Prize Money: $5,760
+===
+- 超能妙喵 (Lv. 70) (Nature: 勤奋) (Ball: Poke) (Moves: 光墙 / 反射壁 / 精神强念 / 十万伏特 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 黏美龙 (Lv. 70) (Nature: 勤奋) (Ball: Poke) (Moves: 冲浪 / 剧毒 (+) / 流星群 (+) / 暴风雪 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 炎武王 (Lv. 71) (Nature: 勤奋) (Ball: Poke) (Moves: 闪焰冲锋 / 尖石攻击 (+) / 雷电拳 (+) / 健美) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 雷电兽 (Lv. 71) (Nature: 勤奋) (Ball: Poke) (Moves: 大声咆哮 / 打雷 / 过热 (+) / 守住 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 大竺葵 (Lv. 71) (Nature: 勤奋) (Ball: Poke) (Moves: 寄生种子 / 大地之力 (+) / 魔法闪耀 (+) / 终极吸取) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 花叶蒂-5 (Lv. 72) (Held Item: 花叶蒂进化石) (Ability: 花幕) (Nature: 内敛) (Ball: Poke) (Moves: 破灭之光 / 能量球 / 终极吸取 (+) / 光合作用) (IVs: 31/31/31/31/31/31) (EVs: 252 HP)
+
+===
+宝可梦训练家 Ｆ (Ev_m10_9710)
+Prize Money: $6,400
+===
+- 火炎狮 (♂) (Lv. 78) (Nature: 勤奋) (Ball: Poke) (Moves: 巨声 / 喷射火焰 / 大声咆哮 / 日光束 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 花洁夫人 (Lv. 78) (Nature: 勤奋) (Ball: Poke) (Moves: 能量球 / 魔法闪耀 (+) / 精神强念 (+) / 冥想 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 勾魂眼 (Lv. 78) (Nature: 勤奋) (Ball: Poke) (Moves: 磷火 (+) / 暗袭要害 / 暗影爪 / 奇异之光) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 音波龙 (Lv. 79) (Nature: 勤奋) (Ball: Poke) (Moves: 爆音波 / 暴风 / 龙之波动 / 愤怒门牙) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 灰尘山 (Lv. 79) (Nature: 勤奋) (Ball: Poke) (Moves: 垃圾射击 / 狂舞挥打 / 岩石爆击 (+) / 金属爪) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 暴鲤龙 (Lv. 80) (Held Item: 暴鲤龙进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 攀瀑 / 冰冻牙 (+) / 地震 (+)) (IVs: 30/30/30/30/30/30) (EVs: 252 HP)
+
+===
+老板 湛树 (Ev_sub_003_001)
+Prize Money: $1,056
+===
+- 青绵鸟 (Lv. 22) (Held Item: 橙橙果) (Nature: 勤奋) (Ball: Poke) (Moves: 龙息 / 白雾 / 魅惑之声 / 啄) (IVs: 31/0/0/0/0/0) (EVs: 252 HP)
+- 玛沙那 (Lv. 22) (Held Item: 橙橙果) (Nature: 勤奋) (Ball: Poke) (Moves: 幻象光线 / 子弹拳 / 碎岩 / 挺住) (IVs: 31/0/0/0/0/0) (EVs: 252 HP)
+
+===
+富家少爷 袁离 (Ev_sub_004_010)
+Prize Money: $1,088
+===
+- 龟脚脚 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 水枪 / 泡沫光线) (IVs: 0/0/0/0/0/0)
+- 小箭雀 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 火花 / 高速星星) (IVs: 0/0/0/0/0/0)
+- 坐骑小羊 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 飞叶快刀 / 泥巴射击) (IVs: 0/0/0/0/0/0)
+
+===
+长袖和服少女 瑶晶 (Ev_sub_005_010)
+Prize Money: $1,728
+===
+- 皮宝宝 (Lv. 36) (Nature: 勤奋) (Ball: Poke) (Moves: 撒娇 / 吸取之吻 / 魅惑之声 / 妖精之风) (IVs: 0/0/0/0/0/0)
+- 绵绵泡芙 (Lv. 36) (Nature: 勤奋) (Ball: Poke) (Moves: 嬉闹 / 妖精之风 / 吸取之吻 / 撒娇) (IVs: 0/0/0/0/0/0)
+- 粉香香 (Lv. 36) (Nature: 勤奋) (Ball: Poke) (Moves: 吸取之吻 / 撒娇 / 月亮之力 / 魅惑之声) (IVs: 0/0/0/0/0/0)
+
+===
+学童 静桦 (Ev_sub_007_010)
+Prize Money: $440
+===
+- 铁壳蛹 (Lv. 8) (Nature: 勤奋) (Ball: Poke) (Moves: 毒针 / 吐丝 / 变硬 / 电网) (IVs: 0/0/0/0/0/0)
+- 铁壳蛹 (Lv. 8) (Nature: 勤奋) (Ball: Poke) (Moves: 毒针 / 吐丝 / 变硬 / 电网) (IVs: 0/0/0/0/0/0)
+- 铁壳蛹 (Lv. 9) (Nature: 勤奋) (Ball: Poke) (Moves: 毒针 / 电网 / 变硬 / 铁壁) (IVs: 0/0/0/0/0/0)
+- 大针蜂 (Lv. 11) (Nature: 勤奋) (Ball: Poke) (Moves: 毒针 / 电网 / 铁壁 / 飞弹针) (IVs: 0/0/0/0/0/0)
+
+===
+ＯＬ 汀婷 (Ev_sub_009_020)
+Prize Money: $960
+===
+- 差不多娃娃 (Lv. 20) (Nature: 勤奋) (Ball: Poke) (Moves: 意念头锤 / 冰冻之风 / 魅惑之声 / 吸取之吻) (IVs: 0/0/0/0/0/0)
+
+===
+艺术家 古杜莉 (Ev_sub_010_010)
+Prize Money: $768
+===
+- 百足蜈蚣 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 毒针) (IVs: 0/0/0/0/0/0)
+- 喇叭芽 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 藤鞭 / 毒粉) (IVs: 0/0/0/0/0/0)
+
+===
+千金小姐 碧麻伊 (Ev_sub_010_030)
+Prize Money: $1,088
+===
+- 落雷兽 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 电光) (IVs: 0/0/0/0/0/0)
+- 含羞苞 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 吸取 / 麻痹粉) (IVs: 0/0/0/0/0/0)
+
+===
+警察 榭露 (Ev_sub_017_001)
+Prize Money: $1,920
+===
+- 雷电兽 (Lv. 40) (Nature: 勤奋) (Ball: Poke) (Moves: 大声咆哮 / 十万伏特 / 电光一闪 / 火焰牙) (IVs: 0/0/0/0/0/0)
+- 路卡利欧 (Lv. 40) (Nature: 勤奋) (Ball: Poke) (Moves: 自我激励 / 波导弹 / 子弹拳 / 金属爪) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 友利 (Ev_sub_019_010)
+Prize Money: $1,728
+===
+- 利欧路 (Lv. 36) (Nature: 勤奋) (Ball: Poke) (Moves: 自我激励 / 电光一闪 / 子弹拳 / 金属爪) (IVs: 0/0/0/0/0/0)
+- 玛沙那 (Lv. 36) (Nature: 勤奋) (Ball: Poke) (Moves: 冥想 / 自我激励 / 幻象光线 / 子弹拳) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 布莉 (Ev_sub_019_020)
+Prize Money: $1,728
+===
+- 阿利多斯 (Lv. 36) (Nature: 勤奋) (Ball: Poke) (Moves: 吐丝 / 刺耳声 / 影子偷袭 / 飞弹针) (IVs: 0/0/0/0/0/0)
+- 阿柏怪 (Lv. 36) (Nature: 勤奋) (Ball: Poke) (Moves: 瞪眼 / 刺耳声 / 狂舞挥打 / 咬住) (IVs: 0/0/0/0/0/0)
+
+===
+游客 妮爱 (Ev_sub_020_010)
+Prize Money: $1,680
+===
+- 皮皮 (Lv. 34) (Nature: 勤奋) (Ball: Poke) (Moves: 撒娇 / 魅惑之声 / 魔法叶 / 吸取之吻) (IVs: 0/0/0/0/0/0)
+- 长耳兔 (Lv. 35) (Nature: 勤奋) (Ball: Poke) (Moves: 撒娇 / 电光一闪 / 音速拳 / 增强拳) (IVs: 0/0/0/0/0/0)
+
+===
+新星训练家 毕强 (Ev_sub_021_010)
+Prize Money: $1,440
+===
+- 勇基拉 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 反射壁 / 幻象光线 / 精神利刃 / 精神冲击) (IVs: 0/0/0/0/0/0)
+- 彩粉蝶-6 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 光墙 / 幻象光线 / 吸取之吻 / 急速折返) (IVs: 0/0/0/0/0/0)
+
+===
+服务生 火立 (Ev_sub_022_010)
+Prize Money: $1,440
+===
+- 小狮狮 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 火花 / 火焰牙) (IVs: 0/0/0/0/0/0)
+- 呆火驼 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 喷烟 / 火花 / 瞬间失忆) (IVs: 0/0/0/0/0/0)
+- 黑鲁加 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 磷火 / 火焰牙 / 火花 / 咬住) (IVs: 0/0/0/0/0/0)
+
+===
+锈蚀组 手下 (Ev_sub_025_010)
+Prize Money: $2,160
+===
+- 阿柏怪 (Lv. 45) (Nature: 勤奋) (Ball: Poke) (Moves: 毒击 / 汲取 / 狂舞挥打 / 大蛇瞪眼) (IVs: 0/0/0/0/0/0)
+
+===
+锈蚀组 手下 (Ev_sub_025_030)
+Prize Money: $2,160
+===
+- 冰鬼护 (Lv. 45) (Nature: 勤奋) (Ball: Poke) (Moves: 冰柱坠击 / 冰冻牙 / 咬住 / 影子分身) (IVs: 0/0/0/0/0/0)
+
+===
+警察 瑟娴 (Ev_sub_034_010)
+Prize Money: $1,776
+===
+- 大岩蛇 (Lv. 36) (Nature: 勤奋) (Ball: Poke) (Moves: 隐形岩 / 流沙深渊) (IVs: 0/0/0/0/0/0)
+- 喷火驼 (Lv. 36) (Nature: 勤奋) (Ball: Poke) (Moves: 岩石封锁 / 火焰旋涡 / 替身) (IVs: 0/0/0/0/0/0)
+- 灰尘山 (Lv. 37) (Nature: 勤奋) (Ball: Poke) (Moves: 烟幕 / 毒菱 / 撒菱) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 霍运 (Ev_sub_035_010)
+Prize Money: $2,064
+===
+- 波波 (Lv. 41) (Nature: 勤奋) (Ball: Poke) (Moves: 飞翔 / 起风 / 撞击 / 叫声) (IVs: 0/0/0/0/0/0)
+- 比比鸟 (Lv. 42) (Nature: 勤奋) (Ball: Poke) (Moves: 飞翔 / 起风 / 翅膀攻击 / 电光一闪) (IVs: 0/0/0/0/0/0)
+- 大比鸟 (Lv. 43) (Nature: 勤奋) (Ball: Poke) (Moves: 飞翔 / 空气之刃 / 电光一闪 / 龙卷风) (IVs: 0/0/0/0/0/0)
+
+===
+来电伍 宇满 (Ev_sub_036_010)
+Prize Money: $2,112
+===
+- 麻麻鳗 (Lv. 44) (Nature: 勤奋) (Ball: Quick) (Moves: 咬碎 / 头锤 / 撞击 / 猛撞) (IVs: 0/0/0/0/0/0)
+- 麻麻鳗 (Lv. 44) (Nature: 勤奋) (Ball: Quick) (Moves: 电磁波 / 放电 / 电光 / 怪异电波) (IVs: 0/0/0/0/0/0)
+- 麻麻鳗 (Lv. 44) (Nature: 勤奋) (Ball: Quick) (Moves: 充电 / 放电 / 电光 / 伏特替换) (IVs: 0/0/0/0/0/0)
+
+===
+商务人士 吉契 (Ev_sub_037_010)
+Prize Money: $2,112
+===
+- 大针蜂 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 聚气 / 直冲钻) (IVs: 0/0/0/0/0/0)
+- 巨牙鲨 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 聚气 / 暗袭要害) (IVs: 0/0/0/0/0/0)
+- 飞天螳螂 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 聚气 / 劈开 / 暗袭要害) (IVs: 0/0/0/0/0/0)
+
+===
+对战少女 楚安 (Ev_sub_038_010)
+Prize Money: $2,208
+===
+- 利欧路 (Lv. 45) (Nature: 勤奋) (Ball: Poke) (Moves: 看穿 / 重踏 / 碎岩 / 金属爪) (IVs: 0/0/0/0/0/0)
+- 豪力 (Lv. 45) (Nature: 勤奋) (Ball: Poke) (Moves: 看穿 / 拍落 / 重踏 / 增强拳) (IVs: 0/0/0/0/0/0)
+- 恰雷姆 (Lv. 46) (Nature: 勤奋) (Ball: Poke) (Moves: 看穿 / 意念头锤 / 碎岩 / 子弹拳) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 菲享 (Ev_sub_039_010)
+Prize Money: $2,304
+===
+- 嗡蝠 (Lv. 47) (Nature: 勤奋) (Ball: Poke) (Moves: 空气之刃 / 吹飞 / 汲取 / 愤怒门牙) (IVs: 0/0/0/0/0/0)
+- 烈箭鹰 (Lv. 47) (Nature: 勤奋) (Ball: Poke) (Moves: 火花 / 钢翼 / 火焰轮 / 电光一闪) (IVs: 0/0/0/0/0/0)
+- 七夕青鸟 (Lv. 48) (Nature: 勤奋) (Ball: Poke) (Moves: 月亮之力 / 龙息 / 魅惑之声 / 啄) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 雨臻 (Ev_sub_040_010)
+Prize Money: $2,208
+===
+- 垃垃藻 (Lv. 45) (Nature: 勤奋) (Ball: Dive) (Moves: 水枪 / 水之波动 / 泡沫光线 / 影子分身) (IVs: 0/0/0/0/0/0)
+- 钢炮臂虾 (Lv. 45) (Nature: 勤奋) (Ball: Dive) (Moves: 泡沫光线 / 水枪 / 水之波动 / 水流喷射) (IVs: 0/0/0/0/0/0)
+- 呆呆王 (Lv. 46) (Nature: 勤奋) (Ball: Dive) (Moves: 冲浪 / 水之波动 / 精神强念 / 力量宝石) (IVs: 0/0/0/0/0/0)
+
+===
+艺术家 芝宝 (Ev_sub_041_010)
+Prize Money: $2,832
+===
+- 小碎钻 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 玉石俱碎 / 月亮之力 / 尖石攻击) (IVs: 0/0/0/0/0/0)
+- 鬼斯通 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 玉石俱碎 / 冰冻之风 / 暗影球) (IVs: 0/0/0/0/0/0)
+- 大岩蛇 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 玉石俱碎 / 铁头 / 尖石攻击) (IVs: 0/0/0/0/0/0)
+- 灰尘山 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 大爆炸 / 污泥炸弹 / 真气弹) (IVs: 0/0/0/0/0/0)
+- 双倍多多冰 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 大爆炸 / 冰冻光束 / 巨声) (IVs: 0/0/0/0/0/0)
+- 南瓜怪人 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 大爆炸 / 污泥炸弹 / 魔法火焰 / 强力鞭打) (IVs: 0/0/0/0/0/0)
+
+===
+女服务生 伊琉 (Ev_sub_042_010)
+Prize Money: $2,352
+===
+- 掘地兔 (Lv. 48) (Held Item: 吃剩的东西) (Nature: 勤奋) (Ball: Poke) (Moves: 瞪眼 / 弹跳 / 挖洞 / 愤怒门牙) (IVs: 0/0/0/0/0/0)
+- 大岩蛇 (Lv. 48) (Held Item: 吃剩的东西) (Nature: 勤奋) (Ball: Poke) (Moves: 变硬 / 铁尾 / 岩崩 / 挖洞) (IVs: 0/0/0/0/0/0)
+- 河马兽 (Lv. 49) (Held Item: 吃剩的东西) (Nature: 勤奋) (Ball: Poke) (Moves: 瞬间失忆 / 挖洞 / 重磅冲撞 / 咬碎) (IVs: 0/0/0/0/0/0)
+
+===
+司机 蓿杜 (Ev_sub_046_010)
+Prize Money: $2,592
+===
+- 电飞鼠 (Lv. 53) (Nature: 勤奋) (Ball: Poke) (Moves: 高速移动 / 空气之刃 / 伏特替换 / 电光一闪) (IVs: 0/0/0/0/0/0)
+- 龙头地鼠 (Lv. 53) (Nature: 勤奋) (Ball: Poke) (Moves: 高速移动 / 直冲钻 / 金属爪 / 十字剪) (IVs: 0/0/0/0/0/0)
+- 长耳兔 (Lv. 54) (Nature: 勤奋) (Ball: Poke) (Moves: 高速移动 / 铁尾 / 狂舞挥打 / 增强拳) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 梧卫 (Ev_sub_047_010)
+Prize Money: $2,968
+===
+- 巨牙鲨 (Lv. 52) (Nature: 勤奋) (Ball: Poke) (Moves: 意念头锤 / 咬住 / 攀瀑 / 恶之波动) (IVs: 0/0/0/0/0/0)
+- 阿柏怪 (Lv. 52) (Nature: 勤奋) (Ball: Poke) (Moves: 雷电牙 / 火焰牙 / 冰冻牙 / 咬住) (IVs: 0/0/0/0/0/0)
+- 暴鲤龙 (Lv. 53) (Held Item: 王者之证) (Nature: 勤奋) (Ball: Poke) (Moves: 龙卷风 / 攀瀑 / 咬住 / 铁头) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 晖芷 (Ev_sub_048_010)
+Prize Money: $2,912
+===
+- 皮皮 (Lv. 51) (Nature: 急躁) (Ball: Poke) (Moves: 挥指) (IVs: 30/20/20/20/20/30) (EVs: 252 HP / 252 Spe)
+- 皮皮 (Lv. 51) (Nature: 急躁) (Ball: Poke) (Moves: 挥指) (IVs: 30/20/20/20/20/30) (EVs: 252 HP / 252 Spe)
+- 皮可西 (Lv. 52) (Nature: 急躁) (Ball: Poke) (Moves: 挥指) (IVs: 30/20/20/20/20/30) (EVs: 252 HP / 252 Spe)
+
+===
+学童 佳琪 (Ev_sub_049_010)
+Prize Money: $2,000
+===
+- 呆壳兽-2 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 污泥炸弹 / 预知未来 / 冲浪 / 精神强念) (IVs: 0/0/0/0/0/0)
+- 呆呆王-1 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 剧毒 / 精神强念 / 力量宝石 / 水之波动) (IVs: 0/0/0/0/0/0)
+
+===
+模特 希曲 (Ev_sub_050_010)
+Prize Money: $2,112
+===
+- 阿利多斯 (Lv. 43) (Held Item: 大根茎) (Nature: 勤奋) (Ball: Poke) (Moves: 吸取 / 汲取) (IVs: 0/0/0/0/0/0)
+- 小木灵 (Lv. 43) (Held Item: 大根茎) (Nature: 勤奋) (Ball: Poke) (Moves: 木角 / 寄生种子) (IVs: 0/0/0/0/0/0)
+- 毒蔷薇 (Lv. 44) (Held Item: 大根茎) (Nature: 勤奋) (Ball: Poke) (Moves: 吸取 / 终极吸取 / 寄生种子) (IVs: 0/0/0/0/0/0)
+
+===
+工人 修西 (Ev_sub_053_010)
+Prize Money: $480
+===
+- 波波 (Lv. 8) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 叫声) (IVs: 0/0/0/0/0/0)
+- 含羞苞 (Lv. 8) (Nature: 勤奋) (Ball: Poke) (Moves: 吸取 / 撒娇) (IVs: 0/0/0/0/0/0)
+- 电飞鼠 (Lv. 10) (Nature: 勤奋) (Ball: Poke) (Moves: 摇尾巴 / 电光一闪 / 蹭蹭脸颊) (IVs: 0/0/0/0/0/0)
+
+===
+锈蚀组 手下 (Ev_sub_054_010)
+Prize Money: $2,208
+===
+- 破破袋 (Lv. 45) (Nature: 勤奋) (Ball: Poke) (Moves: 污泥炸弹 / 毒击 / 猛撞 / 瞬间失忆) (IVs: 0/0/0/0/0/0)
+- 毒蔷薇 (Lv. 45) (Nature: 勤奋) (Ball: Poke) (Moves: 飞弹针 / 飞叶快刀 / 终极吸取 / 毒击) (IVs: 0/0/0/0/0/0)
+- 大嘴娃 (Lv. 46) (Nature: 勤奋) (Ball: Poke) (Moves: 铁头 / 咬碎 / 拍落 / 吸取之吻) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 普恩霍 (Ev_sub_060_020)
+Prize Money: $2,208
+===
+- 喷火驼 (Lv. 46) (Nature: 勤奋) (Ball: Poke) (Moves: 地震 / 喷烟 / 大地之力 / 喷射火焰) (IVs: 0/0/0/0/0/0)
+
+===
+四天王 弥叶 (Ev_sub_061_010)
+Prize Money: $2,784
+===
+- 多丽米亚-8 (♂) (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 自我激励 / 大声咆哮 / 巨声 / 吼叫) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+四天王 辉耀 (Ev_sub_061_110)
+Prize Money: $2,784
+===
+- 多丽米亚-2 (♂) (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 冲浪 / 摇尾巴 / 咬住 / 叫声) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+四天王 京刚 (Ev_sub_061_210)
+Prize Money: $2,784
+===
+- 多丽米亚-3 (♂) (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 守住 / 挖洞 / 铁尾 / 碎岩) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+四天王 瑰芙 (Ev_sub_061_310)
+Prize Money: $2,784
+===
+- 多丽米亚-5 (♀) (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 电磁波 / 替身 / 急速折返 / 舍身冲撞) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+冠军 照欣 (Ev_sub_061_410)
+Prize Money: $2,880
+===
+- 多丽米亚-1 (♀) (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 电磁波 / 撒娇 / 碎岩 / 咬住) (IVs: 30/30/30/30/30/30) (EVs: 252 HP / 252 Spe)
+- 多丽米亚-6 (♂) (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 铁尾 / 吼叫 / 挺住 / 自我激励) (IVs: 30/30/30/30/30/30) (EVs: 252 HP / 252 Spe)
+- 多丽米亚-4 (♀) (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 守住 / 头锤 / 撞击 / 撒娇) (IVs: 30/30/30/30/30/30) (EVs: 252 HP / 252 Atk)
+- 多丽米亚-7 (♀) (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 棉花防守 / 恶之波动 / 大声咆哮 / 电磁波) (IVs: 30/30/30/30/30/30) (EVs: 252 HP / 252 SpA)
+- 多丽米亚-9 (♀) (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 自我激励 / 猛撞 / 疯狂伏特 / 舍身冲撞) (IVs: 30/30/30/30/30/30) (EVs: 252 HP / 252 Atk)
+- 多丽米亚 (♂) ★ (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 终极冲击 / 意念头锤 / 铁尾 / 急速折返) (IVs: 31/31/31/31/31/31) (EVs: 252 HP / 252 Atk)
+
+===
+ＭＳＢＣ 古洛莉 (Ev_sub_062_010)
+Prize Money: $3,332
+===
+- 尖牙陆鲨 (Lv. 47) (Held Item: 龙之牙) (Nature: 勤奋) (Ball: Luxury) (Moves: 挖洞 / 劈开 / 龙爪 / 龙息) (IVs: 0/0/0/0/0/0)
+- 甲壳龙 (Lv. 48) (Held Item: 龙之牙) (Nature: 勤奋) (Ball: Luxury) (Moves: 喷射火焰 / 意念头锤 / 龙爪 / 咬碎) (IVs: 0/0/0/0/0/0)
+- 哈克龙 (Lv. 49) (Held Item: 龙之牙) (Nature: 勤奋) (Ball: Luxury) (Moves: 铁头 / 广域破坏 / 狂舞挥打 / 龙之俯冲) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 洁冰 (Ev_sub_063_010)
+Prize Money: $3,304
+===
+- 冰鬼护 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 暴风雪 / 咬碎 / 冰柱坠击 / 冰冻牙) (IVs: 0/0/0/0/0/0)
+- 暴雪王 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 暴风雪 / 木槌 / 冰冻之风 / 寄生种子) (IVs: 0/0/0/0/0/0)
+- 雪妖女 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 暴风雪 / 暗影球 / 吸取之吻 / 磷火) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 三穗 (Ev_sub_064_010)
+Prize Money: $3,248
+===
+- 大针蜂 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 直冲钻 / 毒击 / 十字剪 / 毒菱) (IVs: 0/0/0/0/0/0)
+- 阿利多斯 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 超级角击 / 影子偷袭 / 毒击 / 剑舞) (IVs: 0/0/0/0/0/0)
+- 飞天螳螂 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 聚气 / 电光一闪 / 空气之刃 / 十字剪) (IVs: 0/0/0/0/0/0)
+- 赫拉克罗斯 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 超级角击 / 岩石爆击 / 近身战 / 种子机关枪) (IVs: 0/0/0/0/0/0)
+- 凯罗斯 (Lv. 58) (Held Item: 凯罗斯进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 尖石攻击 / 猛扑 / 燕返 / 地震) (IVs: 0/0/0/0/0/0)
+
+===
+游客 班伊 (Ev_sub_065_010)
+Prize Money: $1,440
+===
+- 差不多娃娃 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 瞬间失忆 / 意念头锤 / 吸取之吻) (IVs: 0/0/0/0/0/0)
+- 步哨鼠 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 愤怒门牙 / 咬碎 / 自我激励) (IVs: 0/0/0/0/0/0)
+- 长耳兔 (Lv. 30) (Held Item: 丝绸围巾) (Nature: 勤奋) (Ball: Poke) (Moves: 高速星星 / 电光一闪 / 撒娇 / 高速移动) (IVs: 0/0/0/0/0/0)
+
+===
+正义社 昼舒 (Ev_sub_066_010)
+Prize Money: $2,784
+===
+- 朽木妖 (Lv. 57) (Held Item: 咒术之符) (Nature: 勤奋) (Ball: Poke) (Moves: 森林咒术 / 暗影爪 / 十字剪 / 木角) (IVs: 0/0/0/0/0/0)
+- 南瓜怪人 (Lv. 57) (Held Item: 咒术之符) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影爪 / 喷射火焰 / 污泥炸弹 / 潜灵奇袭) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 57) (Held Item: 咒术之符) (Nature: 勤奋) (Ball: Poke) (Moves: 冰冻拳 / 暗袭要害 / 暗影爪 / 意念头锤) (IVs: 0/0/0/0/0/0)
+- 耿鬼 (Lv. 58) (Held Item: 咒术之符) (Nature: 勤奋) (Ball: Poke) (Moves: 垃圾射击 / 暗影球 / 冰冻之风 / 恶之波动) (IVs: 0/0/0/0/0/0)
+
+===
+锈蚀组 手下 (Ev_sub_067_010)
+Prize Money: $2,688
+===
+- 龙头地鼠 (Lv. 55) (Nature: 勤奋) (Ball: Poke) (Moves: 直冲钻 / 剑舞 / 岩崩 / 金属爪) (IVs: 0/0/0/0/0/0)
+- 大钢蛇 (Lv. 55) (Nature: 勤奋) (Ball: Poke) (Moves: 隐形岩 / 铁尾 / 广域破坏 / 重磅冲撞) (IVs: 0/0/0/0/0/0)
+- 大嘴娃 (Lv. 55) (Nature: 勤奋) (Ball: Poke) (Moves: 铁头 / 咬碎 / 撒娇 / 吸取之吻) (IVs: 0/0/0/0/0/0)
+- 巨钳螳螂 (Lv. 56) (Held Item: 金属膜) (Nature: 勤奋) (Ball: Poke) (Moves: 子弹拳 / 猛扑 / 钢翼 / 狂舞挥打) (IVs: 0/0/0/0/0/0)
+
+===
+学童 冈铁 (Ev_sub_068_010)
+Prize Money: $2,120
+===
+- 独剑鞘 (Lv. 53) (Nature: 勤奋) (Ball: Poke) (Moves: 铁头 / 精神利刃 / 暗影爪 / 劈开) (IVs: 0/0/0/0/0/0) (EVs: 252 HP / 252 Def)
+
+===
+宝可梦中心前台姐姐 霍莉 (Ev_sub_069_010)
+Prize Money: $3,752
+===
+- 光电伞蜥 (Lv. 66) (Nature: 勤奋) (Ball: Heal) (Moves: 晨光 / 打雷 / 重踏 / 高速星星) (IVs: 0/0/0/0/0/0)
+- 罗丝雷朵 (Lv. 66) (Nature: 勤奋) (Ball: Heal) (Moves: 光合作用 / 飞叶风暴 / 剧毒 / 飞弹针) (IVs: 0/0/0/0/0/0)
+- 皮可西 (Lv. 66) (Nature: 勤奋) (Ball: Heal) (Moves: 月光 / 月亮之力 / 魔法火焰 / 魔法叶) (IVs: 0/0/0/0/0/0)
+- 冰岩怪 (Lv. 67) (Nature: 勤奋) (Ball: Heal) (Moves: 自我再生 / 冰柱坠击 / 尖石攻击 / 咬碎) (IVs: 0/0/0/0/0/0)
+
+===
+灵异迷 湘颂 (Ev_sub_070_010)
+Prize Money: $3,264
+===
+- 阿勃梭鲁 (Lv. 67) (Nature: 勤奋) (Ball: Poke) (Moves: 终焉之歌 / 十字剪 / 尖石攻击 / 暗袭要害) (IVs: 0/0/0/0/0/0)
+- 七夕青鸟 (Lv. 67) (Nature: 勤奋) (Ball: Poke) (Moves: 终焉之歌 / 龙之俯冲 / 月亮之力 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+- 耿鬼 (Lv. 68) (Nature: 勤奋) (Ball: Poke) (Moves: 终焉之歌 / 潜灵奇袭 / 恶之波动 / 污泥波) (IVs: 0/0/0/0/0/0)
+
+===
+学童 皮一 (Ev_sub_071_010)
+Prize Money: $3,960
+===
+- 皮卡丘 (♂) (Lv. 66) (Held Item: 电气球) (Nature: 固执) (Ball: Poke) (Moves: 守住 / 电光一闪 / 铁尾 / 挖洞) (IVs: 31/31/31/31/31/31) (EVs: 252 HP / 252 Spe)
+
+===
+游客 可莉萍 (Ev_sub_072_010)
+Prize Money: $3,072
+===
+- 雷丘-1 (♂) (Lv. 64) (Nature: 爽朗) (Ball: Poke) (Moves: 精神强念 / 打雷 / 冲浪 / 嬉闹) (IVs: 20/20/20/20/20/20)
+
+===
+资深训练家 香保子 (Ev_sub_073_010)
+Prize Money: $4,352
+===
+- 皮宝宝 (Lv. 68) (Nature: 内敛) (Ball: Poke) (Moves: 光墙 / 月亮之力 / 冰冻光束 / 喷射火焰) (IVs: 30/30/30/30/30/30) (EVs: 252 HP / 252 SpA)
+- 含羞苞 (Lv. 68) (Nature: 内敛) (Ball: Poke) (Moves: 污泥炸弹 / 暗影球 / 能量球 / 魔法闪耀) (IVs: 30/30/30/30/30/30) (EVs: 252 HP / 252 SpA)
+- 皮丘 (Lv. 68) (Nature: 固执) (Ball: Poke) (Moves: 疯狂伏特 / 铁尾 / 嬉闹 / 劈瓦) (IVs: 30/30/30/30/30/30) (EVs: 252 HP / 252 Atk)
+- 利欧路 (Lv. 68) (Nature: 固执) (Ball: Poke) (Moves: 地震 / 冰冻拳 / 子弹拳 / 毒击) (IVs: 30/30/30/30/30/30) (EVs: 252 HP / 252 Atk)
+
+===
+艺术家 然彤 (Ev_sub_085_010)
+Prize Money: $1,680
+===
+- 步哨鼠 (Lv. 35) (Nature: 勤奋) (Ball: Poke) (Moves: 愤怒门牙 / 咬碎 / 看穿 / 挖洞) (IVs: 0/0/0/0/0/0)
+- 混混鳄 (Lv. 35) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 挖洞 / 流沙深渊 / 劈瓦) (IVs: 0/0/0/0/0/0)
+- 巨牙鲨 (Lv. 35) (Nature: 勤奋) (Ball: Poke) (Moves: 水流喷射 / 咬碎 / 暗袭要害 / 咬住) (IVs: 0/0/0/0/0/0)
+
+===
+艺术家 然彤 (Ev_sub_086_010)
+Prize Money: $1,680
+===
+- 步哨鼠 (Lv. 35) (Nature: 勤奋) (Ball: Poke) (Moves: 咬住 / 咬碎 / 看穿 / 奇异之光) (IVs: 0/0/0/0/0/0)
+- 混混鳄 (Lv. 35) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 挖洞 / 流沙深渊 / 咬住) (IVs: 0/0/0/0/0/0)
+- 小碎钻 (Lv. 35) (Nature: 勤奋) (Ball: Poke) (Moves: 魔法闪耀 / 加农光炮 / 力量宝石 / 落石) (IVs: 0/0/0/0/0/0)
+
+===
+艺术家 然彤 (Ev_sub_087_010)
+Prize Money: $1,680
+===
+- 步哨鼠 (Lv. 35) (Nature: 勤奋) (Ball: Poke) (Moves: 愤怒门牙 / 咬碎 / 看穿 / 暗影球) (IVs: 0/0/0/0/0/0)
+- 混混鳄 (Lv. 35) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 挖洞 / 流沙深渊 / 暗影爪) (IVs: 0/0/0/0/0/0)
+- 超能妙喵-1 (♀) (Lv. 35) (Nature: 勤奋) (Ball: Poke) (Moves: 魅惑之声 / 幻象光线 / 高速星星 / 反射壁) (IVs: 0/0/0/0/0/0)
+
+===
+游客 奥克 (Ev_sub_103_010)
+Prize Money: $2,496
+===
+- 波士可多拉 (Lv. 52) (Nature: 勤奋) (Ball: Poke) (Moves: 铁头 / 金属爪 / 猛撞 / 头锤) (IVs: 0/0/0/0/0/0)
+- 河马兽 (Lv. 52) (Nature: 勤奋) (Ball: Poke) (Moves: 猛撞 / 咬碎 / 撞击 / 咬住) (IVs: 0/0/0/0/0/0)
+- 暴雪王 (Lv. 52) (Nature: 勤奋) (Ball: Poke) (Moves: 冰冻拳 / 飞叶快刀 / 冰砾 / 树叶) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 安黎 (Ev_sub_103_multi)
+Prize Money: $2,400
+===
+- 顽皮熊猫 (Lv. 50) (Nature: 慢吞吞) (Ball: Poke) (Moves: 劈瓦 / 咬碎 / 泰山压顶 / 自我激励) (IVs: 0/0/0/0/0/0)
+- 小碎钻 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 反射壁 / 加农光炮 / 魔法闪耀 / 力量宝石) (IVs: 0/0/0/0/0/0)
+- 坐骑山羊 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 木角 / 重踏 / 舍身冲撞 / 健美) (IVs: 0/0/0/0/0/0)
+
+===
+学童 襄昱 (Ev_sub_106_010)
+Prize Money: $2,400
+===
+- 怪颚龙 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 龙爪 / 咬碎 / 龙爪 / 地震) (IVs: 0/0/0/0/0/0)
+
+===
+正义社 小种 (Ev_sub_114_010)
+Prize Money: $3,024
+===
+- 怪力 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 毒击 (+) / 重踏 / 冰冻拳 (+) / 近身战 (+)) (IVs: 0/0/0/0/0/0)
+- 头巾混混 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 铁头 (+) / 咬碎 / 近身战 (+) / 双刃头锤) (IVs: 0/0/0/0/0/0)
+- 摔角鹰人 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 毒击 (+) / 勇鸟猛攻 / 飞身重压 / 尖石攻击 (+)) (IVs: 0/0/0/0/0/0)
+- 恰雷姆 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 精神强念 (+) / 火焰拳 / 冰冻拳 / 雷电拳) (IVs: 0/0/0/0/0/0)
+
+===
+正义社 小种 (Ev_sub_114_multi)
+Prize Money: $3,024
+===
+- 怪力 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 毒击 (+) / 重踏 / 冰冻拳 (+) / 近身战 (+)) (IVs: 0/0/0/0/0/0)
+- 头巾混混 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 铁头 (+) / 咬碎 / 近身战 (+) / 双刃头锤) (IVs: 0/0/0/0/0/0)
+- 摔角鹰人 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 毒击 (+) / 勇鸟猛攻 / 飞身重压 / 尖石攻击 (+)) (IVs: 0/0/0/0/0/0)
+- 恰雷姆 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 精神强念 (+) / 火焰拳 / 冰冻拳 / 雷电拳) (IVs: 0/0/0/0/0/0)
+
+===
+美食训练家 雨音 (Ev_sys_rest1_01)
+Prize Money: $1,440
+===
+- 花椰猴 (Lv. 30) (Held Item: 巧可果) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 魔法叶 / 咬住 / 种子机关枪) (IVs: 0/0/0/0/0/0)
+- 坐骑小羊 (Lv. 30) (Held Item: 巧可果) (Nature: 勤奋) (Ball: Poke) (Moves: 重踏 / 猛撞 / 泥巴射击 / 飞叶快刀) (IVs: 0/0/0/0/0/0)
+
+===
+美食训练家 隆治 (Ev_sys_rest1_02)
+Prize Money: $1,440
+===
+- 冷水猴 (Lv. 30) (Held Item: 罗子果) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 咬住 / 泡沫光线 / 水枪) (IVs: 0/0/0/0/0/0)
+- 利牙鱼 (Lv. 30) (Held Item: 罗子果) (Nature: 勤奋) (Ball: Poke) (Moves: 冰冻牙 / 咬住 / 水流喷射 / 刺耳声) (IVs: 0/0/0/0/0/0)
+
+===
+美食训练家 郁彦 (Ev_sys_rest1_03)
+Prize Money: $1,440
+===
+- 爆香猴 (Lv. 30) (Held Item: 千香果) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 咬住 / 火焰轮 / 火花) (IVs: 0/0/0/0/0/0)
+- 小狮狮 (Lv. 30) (Held Item: 千香果) (Nature: 勤奋) (Ball: Poke) (Moves: 头锤 / 火焰牙 / 猛撞 / 大声咆哮) (IVs: 0/0/0/0/0/0)
+
+===
+美食训练家 娜塔莉 (Ev_sys_rest2_01)
+Prize Money: $2,160
+===
+- 大比鸟 (Lv. 45) (Held Item: 锐利鸟嘴) (Nature: 勤奋) (Ball: Poke) (Moves: 热风 / 羽毛舞 / 空气之刃 / 高速移动) (IVs: 0/0/0/0/0/0)
+- 烈箭鹰 (Lv. 45) (Held Item: 锐利鸟嘴) (Nature: 勤奋) (Ball: Poke) (Moves: 暴风 / 火焰轮 / 急速折返 / 钢翼) (IVs: 0/0/0/0/0/0)
+- 七夕青鸟 (Lv. 45) (Held Item: 锐利鸟嘴) (Nature: 勤奋) (Ball: Poke) (Moves: 暴风 / 龙之波动 / 月亮之力 / 冰冻光束) (IVs: 0/0/0/0/0/0)
+
+===
+美食训练家 冬马 (Ev_sys_rest2_02)
+Prize Money: $2,160
+===
+- 大岩蛇 (Lv. 45) (Held Item: 硬石头) (Nature: 勤奋) (Ball: Poke) (Moves: 挖洞 / 岩崩 / 岩石爆击 / 铁头) (IVs: 0/0/0/0/0/0)
+- 龟足巨铠 (Lv. 45) (Held Item: 硬石头) (Nature: 勤奋) (Ball: Poke) (Moves: 水流裂破 / 暗袭要害 / 岩石爆击 / 岩石封锁) (IVs: 0/0/0/0/0/0)
+- 波士可多拉 (Lv. 45) (Held Item: 硬石头) (Nature: 勤奋) (Ball: Poke) (Moves: 岩崩 / 铁尾 / 岩石封锁 / 尖石攻击) (IVs: 0/0/0/0/0/0)
+
+===
+美食训练家 米歇尔 (Ev_sys_rest2_03)
+Prize Money: $2,160
+===
+- 毒蔷薇 (Lv. 45) (Held Item: 奇迹种子) (Nature: 勤奋) (Ball: Poke) (Moves: 毒菱 / 终极吸取 / 魔法叶 / 暗影球) (IVs: 0/0/0/0/0/0)
+- 大食花 (Lv. 45) (Held Item: 奇迹种子) (Nature: 勤奋) (Ball: Poke) (Moves: 强力鞭打 / 污泥炸弹 / 魔法叶 / 毒菱) (IVs: 0/0/0/0/0/0)
+- 暴雪王 (Lv. 45) (Held Item: 奇迹种子) (Nature: 勤奋) (Ball: Poke) (Moves: 暴风雪 / 终极吸取 / 水之波动 / 飞叶快刀) (IVs: 0/0/0/0/0/0)
+
+===
+美食训练家 爱黛琳 (Ev_sys_rest2_04)
+Prize Money: $2,160
+===
+- 信使鸟 (Lv. 45) (Held Item: 不融冰) (Nature: 勤奋) (Ball: Poke) (Moves: 冷冻干燥 / 空气之刃 / 水之波动 / 守住) (IVs: 0/0/0/0/0/0)
+- 冰鬼护 (Lv. 45) (Held Item: 不融冰) (Nature: 勤奋) (Ball: Poke) (Moves: 冰柱坠击 / 冰冻牙 / 撒菱 / 泰山压顶) (IVs: 0/0/0/0/0/0)
+- 冰岩怪 (Lv. 45) (Held Item: 不融冰) (Nature: 勤奋) (Ball: Poke) (Moves: 冰柱坠击 / 咬碎 / 地震 / 尖石攻击) (IVs: 0/0/0/0/0/0)
+
+===
+美食训练家 亚尼克 (Ev_sys_rest2_05)
+Prize Money: $2,160
+===
+- 胡地 (Lv. 45) (Held Item: 弯曲的汤匙) (Nature: 勤奋) (Ball: Poke) (Moves: 反射壁 / 精神强念 / 精神冲击 / 暗影球) (IVs: 0/0/0/0/0/0)
+- 呆壳兽 (Lv. 45) (Held Item: 弯曲的汤匙) (Nature: 勤奋) (Ball: Poke) (Moves: 冰冻光束 / 精神强念 / 精神冲击 / 冲浪) (IVs: 0/0/0/0/0/0)
+- 艾路雷朵 (Lv. 45) (Held Item: 弯曲的汤匙) (Nature: 勤奋) (Ball: Poke) (Moves: 剑舞 / 精神利刃 / 尖石攻击 / 火焰拳) (IVs: 0/0/0/0/0/0)
+
+===
+美食训练家 乔艾尔 (Ev_sys_rest3_01)
+Prize Money: $2,640
+===
+- 大食花 (Lv. 55) (Held Item: 毒针) (Nature: 勤奋) (Ball: Poke) (Moves: 剧毒 (+) / 强力鞭打 / 飞叶风暴 / 污泥炸弹) (IVs: 0/0/0/0/0/0)
+- 蜈蚣王 (Lv. 55) (Held Item: 毒针) (Nature: 勤奋) (Ball: Poke) (Moves: 剧毒 / 十字剪 / 铁尾 / 毒击) (IVs: 0/0/0/0/0/0)
+- 灰尘山 (Lv. 55) (Held Item: 毒针) (Nature: 勤奋) (Ball: Poke) (Moves: 剧毒 / 垃圾射击 / 狂舞挥打 / 守住 (+)) (IVs: 0/0/0/0/0/0)
+
+===
+美食训练家 朱利 (Ev_sys_rest3_02)
+Prize Money: $2,640
+===
+- 喷火驼 (Lv. 55) (Held Item: 贝壳之铃) (Nature: 勤奋) (Ball: Poke) (Moves: 舍身冲撞 / 猛撞 / 闪焰冲锋 / 聚气) (IVs: 0/0/0/0/0/0)
+- 烈箭鹰 (Lv. 55) (Held Item: 贝壳之铃) (Nature: 勤奋) (Ball: Poke) (Moves: 舍身冲撞 (+) / 闪焰冲锋 / 勇鸟猛攻 / 高速移动) (IVs: 0/0/0/0/0/0)
+- 火炎狮 (♂) (Lv. 55) (Held Item: 贝壳之铃) (Nature: 勤奋) (Ball: Poke) (Moves: 舍身冲撞 (+) / 疯狂伏特 (+) / 闪焰冲锋 (+) / 猛撞) (IVs: 0/0/0/0/0/0)
+
+===
+美食训练家 塞弗琳 (Ev_sys_rest3_03)
+Prize Money: $2,640
+===
+- 小碎钻 (Lv. 55) (Held Item: 妖精之羽) (Nature: 勤奋) (Ball: Poke) (Moves: 光墙 / 反射壁 (+) / 月亮之力 / 尖石攻击) (IVs: 0/0/0/0/0/0)
+- 沙奈朵 (Lv. 55) (Held Item: 妖精之羽) (Nature: 勤奋) (Ball: Poke) (Moves: 光墙 (+) / 反射壁 (+) / 月亮之力 / 精神强念) (IVs: 0/0/0/0/0/0)
+- 皮可西 (Lv. 55) (Held Item: 妖精之羽) (Nature: 勤奋) (Ball: Poke) (Moves: 光墙 (+) / 反射壁 (+) / 月亮之力 / 魔法火焰) (IVs: 0/0/0/0/0/0)
+
+===
+美食训练家 波雷特 (Ev_sys_rest3_04)
+Prize Money: $2,640
+===
+- 冰岩怪 (Lv. 55) (Held Item: 凸凸头盔) (Nature: 勤奋) (Ball: Poke) (Moves: 自我再生 / 铁壁 / 咒术 / 冰柱坠击) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 55) (Held Item: 凸凸头盔) (Nature: 勤奋) (Ball: Poke) (Moves: 自我再生 / 恶之波动 (+) / 冥想 (+) / 暗影球) (IVs: 0/0/0/0/0/0)
+- 音波龙 (Lv. 55) (Held Item: 凸凸头盔) (Nature: 勤奋) (Ball: Poke) (Moves: 月光 / 汲取 / 吸取 / 爆音波) (IVs: 0/0/0/0/0/0)
+
+===
+美食训练家 爵鲁曼 (Ev_sys_rest3_05)
+Prize Money: $2,640
+===
+- 袋兽 (Lv. 55) (Held Item: 达人带) (Nature: 勤奋) (Ball: Poke) (Moves: 火焰拳 (+) / 冰冻拳 (+) / 雷电拳 (+) / 增强拳 (+)) (IVs: 0/0/0/0/0/0)
+- 耿鬼 (Lv. 55) (Held Item: 达人带) (Nature: 勤奋) (Ball: Poke) (Moves: 垃圾射击 (+) / 能量球 (+) / 魔法闪耀 (+) / 暗影球) (IVs: 0/0/0/0/0/0)
+- 大钢蛇 (Lv. 55) (Held Item: 达人带) (Nature: 勤奋) (Ball: Poke) (Moves: 尖石攻击 / 地震 (+) / 铁头 (+) / 咬碎) (IVs: 0/0/0/0/0/0)
+
+===
+美食训练家 依丝特 (Ev_sys_rest3_06)
+Prize Money: $2,640
+===
+- 巨钳螳螂 (Lv. 55) (Held Item: 吃剩的东西) (Nature: 勤奋) (Ball: Poke) (Moves: 影子分身 / 守住 / 子弹拳 / 猛扑) (IVs: 0/0/0/0/0/0)
+- 路卡利欧 (Lv. 55) (Held Item: 吃剩的东西) (Nature: 勤奋) (Ball: Poke) (Moves: 看穿 / 守住 / 波导弹 / 加农光炮) (IVs: 0/0/0/0/0/0)
+- 坚盾剑怪 (Lv. 55) (Held Item: 吃剩的东西) (Nature: 勤奋) (Ball: Poke) (Moves: 王者盾牌 / 守住 / 铁头 / 暗影爪) (IVs: 0/0/0/0/0/0)
+
+===
+美食训练家 法比安 (Ev_sys_rest3_07)
+Prize Money: $2,640
+===
+- 化石翼龙 (Lv. 55) (Held Item: 先制之爪) (Nature: 勤奋) (Ball: Poke) (Moves: 热风 (+) / 暴风 (+) / 大地之力 (+) / 岩崩 (+)) (IVs: 0/0/0/0/0/0)
+- 宝石海星 (Lv. 55) (Held Item: 先制之爪) (Nature: 勤奋) (Ball: Poke) (Moves: 精神强念 / 十万伏特 (+) / 精神冲击 (+) / 暴风雪 (+)) (IVs: 0/0/0/0/0/0)
+- 雪妖女 (Lv. 55) (Held Item: 先制之爪) (Nature: 勤奋) (Ball: Poke) (Moves: 打雷 (+) / 精神强念 (+) / 暴风雪 / 冰冻之风) (IVs: 0/0/0/0/0/0)
+
+===
+美食训练家 珀琳 (Ev_sys_rest3_08)
+Prize Money: $2,640
+===
+- 阿柏怪 (Lv. 55) (Held Item: 大根茎) (Nature: 勤奋) (Ball: Poke) (Moves: 汲取 / 终极吸取 (+) / 毒击 / 狂舞挥打) (IVs: 0/0/0/0/0/0)
+- 罗丝雷朵 (Lv. 55) (Held Item: 大根茎) (Nature: 勤奋) (Ball: Poke) (Moves: 寄生种子 / 吸取 / 终极吸取 / 污泥炸弹 (+)) (IVs: 0/0/0/0/0/0)
+- 坐骑山羊 (Lv. 55) (Held Item: 大根茎) (Nature: 勤奋) (Ball: Poke) (Moves: 寄生种子 / 木角 / 终极吸取 (+) / 嬉闹 (+)) (IVs: 0/0/0/0/0/0)
+
+===
+美食训练家 莫里丝 (Ev_sys_rest3_09)
+Prize Money: $2,640
+===
+- 暴鲤龙 (Lv. 55) (Held Item: 生命宝珠) (Nature: 勤奋) (Ball: Poke) (Moves: 终极冲击 (+) / 铁尾 (+) / 尖石攻击 (+) / 地震 (+)) (IVs: 0/0/0/0/0/0)
+- 毒藻龙 (Lv. 55) (Held Item: 生命宝珠) (Nature: 勤奋) (Ball: Poke) (Moves: 破坏光线 (+) / 水炮 / 垃圾射击 (+) / 流星群 (+)) (IVs: 0/0/0/0/0/0)
+- 快龙 (Lv. 55) (Held Item: 生命宝珠) (Nature: 勤奋) (Ball: Poke) (Moves: 大字爆炎 (+) / 打雷 (+) / 暴风 / 暴风雪 (+)) (IVs: 0/0/0/0/0/0)
+
+===
+美食训练家 克里斯托福 (Ev_sys_rest3_10)
+Prize Money: $2,640
+===
+- 老翁龙 (Lv. 55) (Held Item: 吃剩的东西) (Nature: 勤奋) (Ball: Poke) (Moves: 巨声 / 暴风 (+) / 暴风雪 (+) / 光墙) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 盔甲鸟 (Lv. 55) (Held Item: 凸凸头盔) (Nature: 勤奋) (Ball: Poke) (Moves: 直冲钻 / 铁头 (+) / 飞翔 (+) / 隐形岩 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 班基拉斯 (Lv. 55) (Held Item: 班基拉斯进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 尖石攻击 / 地震 / 咬碎 / 火焰牙 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+侦探 玛琪艾儿 (za_inf_02)
+Prize Money: $4,260
+===
+- 电龙 (Lv. 70) (Nature: 勤奋) (Ball: Poke) (Moves: 打雷 / 力量宝石 / 龙之波动 (+) / 光墙) (IVs: 0/0/0/0/0/0)
+- 大嘴娃 (Lv. 70) (Nature: 勤奋) (Ball: Poke) (Moves: 嬉闹 / 爆裂拳 / 咬碎 / 铁头) (IVs: 0/0/0/0/0/0)
+- 长耳兔 (Lv. 70) (Nature: 勤奋) (Ball: Poke) (Moves: 火焰拳 (+) / 冰冻拳 (+) / 雷电拳 (+) / 增强拳) (IVs: 0/0/0/0/0/0)
+- 暴雪王 (Lv. 70) (Nature: 勤奋) (Ball: Poke) (Moves: 冰冻拳 / 寄生种子 / 飞叶风暴 / 地震 (+)) (IVs: 0/0/0/0/0/0)
+- 路卡利欧 (Lv. 70) (Nature: 勤奋) (Ball: Poke) (Moves: 子弹拳 / 神速 / 增强拳 (+) / 尖石攻击 (+)) (IVs: 0/0/0/0/0/0)
+- 乌贼王 (♂) (Lv. 71) (Held Item: 乌贼王进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 毒击 (+) / 暗袭要害 / 精神利刃 / 劈开) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+超Z队 琵鲁 (za_inf_03)
+Prize Money: $3,920
+===
+- 阿利多斯 (Lv. 69) (Nature: 勤奋) (Ball: Premier) (Moves: 超级角击 / 毒击 / 黏黏网 / 汲取) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 69) (Nature: 勤奋) (Ball: Premier) (Moves: 暗影爪 / 意念头锤 / 奇异之光 / 力量宝石) (IVs: 0/0/0/0/0/0)
+- 流氓鳄 (Lv. 69) (Nature: 勤奋) (Ball: Premier) (Moves: 咬碎 / 铁尾 / 地震 / 流沙深渊) (IVs: 0/0/0/0/0/0)
+- 坚盾剑怪 (Lv. 69) (Nature: 勤奋) (Ball: Premier) (Moves: 王者盾牌 / 暗影球 (+) / 加农光炮 (+) / 近身战 (+)) (IVs: 0/0/0/0/0/0)
+- 头巾混混 (Lv. 70) (Held Item: 头巾混混进化石) (Nature: 勤奋) (Ball: Premier) (Moves: 铁尾 / 冰冻拳 (+) / 增强拳 / 咬碎) (IVs: 0/0/0/0/0/0)
+
+===
+超Z队 玳萝 (za_inf_04)
+Prize Money: $3,920
+===
+- 钢炮臂虾 (Lv. 69) (Nature: 勤奋) (Ball: Dive) (Moves: 恶之波动 / 波导弹 / 水之波动 / 泥巴射击) (IVs: 0/0/0/0/0/0)
+- 双倍多多冰 (Lv. 69) (Nature: 勤奋) (Ball: Dive) (Moves: 冰冻光束 / 冰冻之风 / 加农光炮 (+) / 冰柱坠击 (+)) (IVs: 0/0/0/0/0/0)
+- 电飞鼠 (Lv. 69) (Nature: 勤奋) (Ball: Dive) (Moves: 伏特替换 / 空气之刃 / 急速折返 (+) / 铁尾 (+)) (IVs: 0/0/0/0/0/0)
+- 水伊布 (Lv. 69) (Nature: 勤奋) (Ball: Dive) (Moves: 水流环 / 暴风雪 (+) / 冲浪 / 暗影球 (+)) (IVs: 0/0/0/0/0/0)
+- 宝石海星 (Lv. 70) (Held Item: 宝石海星进化石) (Nature: 勤奋) (Ball: Dive) (Moves: 意念头锤 (+) / 水流裂破 / 健美 (+) / 暴风雪 (+)) (IVs: 0/0/0/0/0/0)
+
+===
+阔星公司 马斯卡托 (za_inf_05)
+Prize Money: $4,544
+===
+- 黑鲁加 (Lv. 69) (Nature: 勤奋) (Ball: Ultra) (Moves: 喷射火焰 / 火焰旋涡 (+) / 大声咆哮 / 污泥炸弹 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 巨牙鲨 (Lv. 69) (Nature: 勤奋) (Ball: Ultra) (Moves: 潮旋 (+) / 水流喷射 / 暗袭要害 / 劈开) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 冰鬼护 (Lv. 69) (Nature: 勤奋) (Ball: Ultra) (Moves: 冷冻干燥 / 地震 (+) / 冰冻光束 (+) / 铁头) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 长耳兔 (Lv. 69) (Nature: 勤奋) (Ball: Ultra) (Moves: 守住 (+) / 爆裂拳 / 吸取之吻 / 弹跳) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 老翁龙 (Lv. 71) (Held Item: 老翁龙进化石) (Nature: 勤奋) (Ball: Ultra) (Moves: 流星群 (+) / 冰冻之风 / 喷射火焰 (+) / 冥想 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+来电伍 卡娜莉 (za_inf_06)
+Prize Money: $5,112
+===
+- 光电伞蜥 (Lv. 69) (Nature: 勤奋) (Ball: Quick) (Moves: 日光束 (+) / 冲浪 (+) / 抛物面充电 / 放电 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 电龙 (Lv. 70) (Nature: 勤奋) (Ball: Quick) (Moves: 魔法闪耀 (+) / 打雷 / 力量宝石 / 冰冻拳 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 泥巴鱼 (Lv. 70) (Nature: 勤奋) (Ball: Quick) (Moves: 放电 / 污泥波 / 隐形岩 (+) / 大地之力 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 雷电兽 (Lv. 70) (Nature: 勤奋) (Ball: Quick) (Moves: 大声咆哮 / 喷射火焰 (+) / 十万伏特 / 守住 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 咚咚鼠 (Lv. 70) (Nature: 勤奋) (Ball: Quick) (Moves: 愤怒门牙 / 打雷 / 魔法闪耀 (+) / 撒娇) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 麻麻鳗鱼王 (Lv. 71) (Held Item: 麻麻鳗鱼王进化石) (Nature: 勤奋) (Ball: Quick) (Moves: 水流裂破 / 喷射火焰 (+) / 电磁炮 / 终极吸取 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+来电伍 塔拉刚 (za_inf_07)
+Prize Money: $4,544
+===
+- 河马兽 (Lv. 69) (Nature: 勤奋) (Ball: Repeat) (Moves: 重磅冲撞 / 瞬间失忆 / 地震 / 隐形岩 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 泥巴鱼 (Lv. 69) (Nature: 勤奋) (Ball: Repeat) (Moves: 大地之力 (+) / 污泥炸弹 (+) / 十万伏特 (+) / 隐形岩 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 掘地兔 (Lv. 69) (Nature: 勤奋) (Ball: Repeat) (Moves: 剑舞 (+) / 冰冻拳 (+) / 火焰拳 (+) / 地震) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 流氓鳄 (Lv. 69) (Nature: 勤奋) (Ball: Repeat) (Moves: 铁头 (+) / 垃圾射击 (+) / 咬碎 / 健美 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 龙头地鼠 (Lv. 71) (Held Item: 龙头地鼠进化石) (Nature: 勤奋) (Ball: Repeat) (Moves: 剑舞 / 铁头 (+) / 直冲钻 / 超级角击) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+正义社 皙白 (za_inf_08)
+Prize Money: $5,112
+===
+- 赫拉克罗斯 (Lv. 69) (Nature: 勤奋) (Ball: Ultra) (Moves: 尖石攻击 (+) / 超级角击 / 健美 (+) / 近身战) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 恰雷姆 (Lv. 70) (Nature: 勤奋) (Ball: Ultra) (Moves: 意念头锤 / 爆裂拳 / 守住 (+) / 冰冻拳) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 怪力 (Lv. 70) (Nature: 勤奋) (Ball: Ultra) (Moves: 地震 (+) / 近身战 (+) / 毒击 (+) / 健美) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 摔角鹰人 (Lv. 70) (Nature: 勤奋) (Ball: Ultra) (Moves: 剑舞 / 飞身重压 / 铁头 (+) / 雷电拳 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 艾路雷朵 (Lv. 70) (Nature: 勤奋) (Ball: Ultra) (Moves: 精神利刃 / 叶刃 / 尖石攻击 (+) / 火焰拳 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 列阵兵 (Lv. 71) (Held Item: 列阵兵进化石) (Nature: 勤奋) (Ball: Ultra) (Moves: 铁头 / 近身战 / 岩崩 (+) / 背水一战) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+正义社 沐净 (za_inf_09)
+Prize Money: $4,480
+===
+- 诅咒娃娃 (Lv. 69) (Nature: 勤奋) (Ball: Nest) (Moves: 潜灵奇袭 / 暗影爪 / 拍落 / 回复封锁 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 南瓜怪人-1 (Lv. 69) (Nature: 勤奋) (Ball: Nest) (Moves: 万圣夜 / 暗影爪 (+) / 强力鞭打 / 狂舞挥打) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 耿鬼 (Lv. 69) (Nature: 勤奋) (Ball: Nest) (Moves: 暗影球 / 魔法闪耀 (+) / 污泥炸弹 (+) / 催眠术) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 雪妖女 (Lv. 69) (Nature: 勤奋) (Ball: Nest) (Moves: 暗影球 / 冰冻光束 / 水之波动 (+) / 回复封锁 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 水晶灯火灵 (Lv. 70) (Held Item: 水晶灯火灵进化石) (Nature: 勤奋) (Ball: Nest) (Moves: 喷射火焰 / 冥想 (+) / 精神强念 (+) / 暗影球) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+锈蚀组 乌羽 (za_inf_10)
+Prize Money: $5,112
+===
+- 阿柏怪 (Lv. 69) (Nature: 勤奋) (Ball: Dusk) (Moves: 毒击 / 火焰牙 (+) / 剧毒 / 汲取) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 龟足巨铠 (Lv. 70) (Nature: 勤奋) (Ball: Dusk) (Moves: 尖石攻击 / 水流裂破 / 毒击 (+) / 隐形岩 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 罗丝雷朵 (Lv. 70) (Nature: 勤奋) (Ball: Dusk) (Moves: 终极吸取 / 光合作用 / 污泥炸弹 (+) / 暗影球 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 暴鲤龙 (Lv. 70) (Nature: 勤奋) (Ball: Dusk) (Moves: 咬碎 / 攀瀑 / 冰冻牙 (+) / 弹跳) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 灰尘山 (Lv. 70) (Nature: 勤奋) (Ball: Dusk) (Moves: 垃圾射击 / 岩石爆击 (+) / 种子机关枪 (+) / 狂舞挥打) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 蜈蚣王 (Lv. 71) (Held Item: 蜈蚣王进化石) (Nature: 勤奋) (Ball: Dusk) (Moves: 垃圾射击 (+) / 守住 / 十字剪 / 地震 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+锈蚀组 吉普索 (za_inf_11)
+Prize Money: $4,480
+===
+- 大钢蛇 (Lv. 69) (Nature: 勤奋) (Ball: Heavy) (Moves: 尖石攻击 / 重磅冲撞 / 隐形岩 / 广域破坏) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 巨钳螳螂 (Lv. 69) (Nature: 勤奋) (Ball: Heavy) (Moves: 守住 (+) / 铁头 / 十字剪 / 空气之刃) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 波士可多拉 (Lv. 69) (Nature: 勤奋) (Ball: Heavy) (Moves: 铁尾 / 岩崩 / 地震 (+) / 冰冻拳 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 钥圈儿 (Lv. 69) (Nature: 勤奋) (Ball: Heavy) (Moves: 回复封锁 / 魔法闪耀 / 加农光炮 / 光墙 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 盔甲鸟 (Lv. 70) (Held Item: 盔甲鸟进化石) (Nature: 勤奋) (Ball: Heavy) (Moves: 直冲钻 / 暗袭要害 / 钢翼 / 守住 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+ＭＳＢＣ 由紫 (za_inf_12)
+Prize Money: $5,112
+===
+- 小碎钻 (Lv. 69) (Nature: 勤奋) (Ball: Luxury) (Moves: 隐形岩 / 尖石攻击 / 月亮之力 / 加农光炮) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 大嘴娃 (Lv. 70) (Nature: 勤奋) (Ball: Luxury) (Moves: 嬉闹 / 铁头 / 咬碎 / 火焰牙 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 冰雪巨龙 (Lv. 70) (Nature: 勤奋) (Ball: Luxury) (Moves: 暴风雪 / 冷冻干燥 / 岩石爆击 / 守住 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 沙奈朵 (Lv. 70) (Nature: 勤奋) (Ball: Luxury) (Moves: 月亮之力 / 魔法火焰 / 精神强念 / 冥想) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 仙子伊布 (Lv. 70) (Nature: 勤奋) (Ball: Luxury) (Moves: 月亮之力 / 暗影球 (+) / 魔法闪耀 / 假哭) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 皮可西 (Lv. 71) (Held Item: 皮可西进化石) (Nature: 勤奋) (Ball: Luxury) (Moves: 空气之刃 / 月亮之力 / 魔法火焰 / 守住 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+ＭＳＢＣ 春紫 (za_inf_13)
+Prize Money: $4,480
+===
+- 音波龙 (Lv. 69) (Nature: 勤奋) (Ball: Great) (Moves: 暴风 / 愤怒门牙 / 龙之波动 / 喷射火焰 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 怪颚龙 (Lv. 69) (Nature: 勤奋) (Ball: Great) (Moves: 地震 / 广域破坏 / 尖石攻击 (+) / 铁头 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 七夕青鸟 (Lv. 69) (Nature: 勤奋) (Ball: Great) (Moves: 棉花防守 / 火焰旋涡 (+) / 暴风 (+) / 龙息) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 烈咬陆鲨 (Lv. 69) (Nature: 勤奋) (Ball: Great) (Moves: 地震 (+) / 剑舞 (+) / 龙爪 / 铁头 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 毒藻龙 (Lv. 70) (Held Item: 毒藻龙进化石) (Nature: 勤奋) (Ball: Great) (Moves: 污泥炸弹 / 龙之波动 / 水炮 / 守住 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+新闪焰队 古历 (za_inf_14)
+Prize Money: $5,184
+===
+- 霸道熊猫 (Lv. 70) (Nature: 勤奋) (Ball: Timer) (Moves: 近身战 / 咬碎 / 增强拳 (+) / 守住 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 乌贼王 (Lv. 70) (Nature: 勤奋) (Ball: Timer) (Moves: 健美 (+) / 精神冲击 / 暗袭要害 / 水流裂破 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 火炎狮 (♀) (Lv. 70) (Nature: 勤奋) (Ball: Timer) (Moves: 过热 / 大地之力 / 大声咆哮 / 巨声) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 班基拉斯 (Lv. 71) (Nature: 勤奋) (Ball: Timer) (Moves: 尖石攻击 / 冰冻拳 (+) / 咬碎 / 地震) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 暴飞龙 (Lv. 71) (Nature: 勤奋) (Ball: Timer) (Moves: 燕返 (+) / 地震 (+) / 火焰牙 (+) / 流星群 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 喷火龙 (Lv. 72) (Held Item: 喷火龙进化石Ｘ) (Nature: 勤奋) (Ball: Timer) (Moves: 闪焰冲锋 / 空气之刃 / 龙之俯冲 / 守住 (+)) (IVs: 30/30/30/30/30/30) (EVs: 252 HP)
+
+===
+新闪焰队 古丽兹 (za_inf_15)
+Prize Money: $4,544
+===
+- 烈箭鹰 (Lv. 69) (Nature: 勤奋) (Ball: Quick) (Moves: 闪焰冲锋 / 钢翼 / 勇鸟猛攻 / 急速折返 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 喷火驼 (Lv. 69) (Nature: 勤奋) (Ball: Quick) (Moves: 地震 / 喷烟 / 岩崩 / 守住 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 化石翼龙 (Lv. 70) (Nature: 勤奋) (Ball: Quick) (Moves: 尖石攻击 / 铁头 / 咬碎 / 雷电牙 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 巨金怪 (Lv. 70) (Nature: 勤奋) (Ball: Quick) (Moves: 子弹拳 / 精神利刃 / 地震 (+) / 冰冻拳 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 火炎狮 (♂) (Lv. 71) (Held Item: 火炎狮进化石) (Nature: 勤奋) (Ball: Quick) (Moves: 喷射火焰 / 大地之力 / 巨声 / 大声咆哮) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+司机 札克 (za_inf_16)
+Prize Money: $600
+===
+- 呆呆兽 (Lv. 9) (Nature: 爽朗) (Ball: Great) (Moves: 水枪 / 叫声 / 撞击 / 念力) (IVs: 0/0/0/0/0/0)
+- 波波 (Lv. 10) (Nature: 勤奋) (Ball: Great) (Moves: 撞击 / 叫声 / 起风) (IVs: 0/0/0/0/0/0)
+- 皮卡丘 (Lv. 10) (Nature: 勤奋) (Ball: Great) (Moves: 电光一闪 / 叫声 / 电磁波 / 电击) (IVs: 0/0/0/0/0/0)
+
+===
+ＯＬ 伊冯 (za_inf_17)
+Prize Money: $4,140
+===
+- 芳香精 (Lv. 68) (Nature: 勤奋) (Ball: Great) (Moves: 催眠术 / 月亮之力 / 精神强念 / 回复封锁) (IVs: 0/0/0/0/0/0)
+- 呆壳兽 (Lv. 68) (Nature: 勤奋) (Ball: Great) (Moves: 精神强念 / 喷射火焰 (+) / 水炮 (+) / 暗影球 (+)) (IVs: 0/0/0/0/0/0)
+- 胖甜妮 (Lv. 68) (Nature: 勤奋) (Ball: Great) (Moves: 黏黏网 / 假哭 / 魔法闪耀 (+) / 能量球) (IVs: 0/0/0/0/0/0)
+- 朽木妖 (Lv. 68) (Nature: 勤奋) (Ball: Great) (Moves: 木槌 / 潜灵奇袭 / 十字剪 (+) / 森林咒术) (IVs: 0/0/0/0/0/0)
+- 彩粉蝶-6 (Lv. 69) (Nature: 勤奋) (Ball: Great) (Moves: 暴风 / 虫鸣 / 魔法闪耀 (+) / 守住) (IVs: 0/0/0/0/0/0)
+
+===
+学童 夏比 (za_inf_18)
+Prize Money: $4,140
+===
+- 蜈蚣王 (Lv. 68) (Nature: 勤奋) (Ball: Great) (Moves: 超级角击 / 垃圾射击 (+) / 地震 (+) / 撒菱 (+)) (IVs: 0/0/0/0/0/0)
+- 呆呆王 (Lv. 68) (Nature: 勤奋) (Ball: Great) (Moves: 预知未来 / 水炮 (+) / 暴风雪 (+) / 挥指 (+)) (IVs: 0/0/0/0/0/0)
+- 罗丝雷朵 (Lv. 68) (Nature: 勤奋) (Ball: Great) (Moves: 撒菱 (+) / 毒菱 / 能量球 (+) / 魔法闪耀 (+)) (IVs: 0/0/0/0/0/0)
+- 胡地 (Lv. 68) (Nature: 勤奋) (Ball: Great) (Moves: 精神强念 / 反射壁 / 暗影球 (+) / 真气弹 (+)) (IVs: 0/0/0/0/0/0)
+- 多丽米亚 (Lv. 69) (Nature: 勤奋) (Ball: Great) (Moves: 火焰牙 (+) / 雷电牙 (+) / 冰冻牙 (+) / 咬碎) (IVs: 0/0/0/0/0/0)
+
+===
+服务生 凛太郎 (za_inf_19)
+Prize Money: $4,140
+===
+- 花椰猿 (Lv. 69) (Nature: 勤奋) (Ball: Friend) (Moves: 守住 (+) / 终极吸取 (+) / 咬碎 / 岩石封锁) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 月亮伊布 (Lv. 69) (Nature: 勤奋) (Ball: Friend) (Moves: 守住 (+) / 大声咆哮 / 月光 / 剧毒 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 冷水猿 (Lv. 69) (Nature: 勤奋) (Ball: Friend) (Moves: 守住 (+) / 水流裂破 (+) / 冰冻光束 (+) / 垃圾射击 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 太阳伊布 (Lv. 69) (Nature: 勤奋) (Ball: Friend) (Moves: 守住 (+) / 力量宝石 (+) / 撒娇 / 精神强念) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 爆香猿 (Lv. 69) (Nature: 勤奋) (Ball: Friend) (Moves: 守住 (+) / 大字爆炎 / 日光束 / 火焰轮) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+正义社 小种 (za_inf_20)
+Prize Money: $3,312
+===
+- 怪力 (Lv. 69) (Nature: 勤奋) (Ball: Poke) (Moves: 毒击 (+) / 地震 (+) / 冰冻拳 (+) / 近身战 (+)) (IVs: 0/0/0/0/0/0)
+- 头巾混混 (Lv. 69) (Nature: 勤奋) (Ball: Poke) (Moves: 铁头 (+) / 咬碎 / 近身战 (+) / 双刃头锤) (IVs: 0/0/0/0/0/0)
+- 摔角鹰人 (Lv. 69) (Nature: 勤奋) (Ball: Poke) (Moves: 毒击 (+) / 勇鸟猛攻 / 飞身重压 / 尖石攻击 (+)) (IVs: 0/0/0/0/0/0)
+- 霸道熊猫 (Lv. 69) (Nature: 勤奋) (Ball: Poke) (Moves: 近身战 / 暗袭要害 / 垃圾射击 (+) / 铁头 (+)) (IVs: 0/0/0/0/0/0)
+- 恰雷姆 (Lv. 69) (Nature: 勤奋) (Ball: Poke) (Moves: 精神强念 (+) / 火焰拳 / 冰冻拳 / 雷电拳) (IVs: 0/0/0/0/0/0)
+
+===
+来电伍 玛迷 (za_inf_21)
+Prize Money: $3,312
+===
+- 光电伞蜥 (Lv. 68) (Nature: 勤奋) (Ball: Quick) (Moves: 日光束 (+) / 打雷 / 重踏 / 电网 (+)) (IVs: 0/0/0/0/0/0)
+- 电飞鼠 (Lv. 68) (Nature: 勤奋) (Ball: Quick) (Moves: 放电 / 空气之刃 / 充电 / 打雷 (+)) (IVs: 0/0/0/0/0/0)
+- 雷丘-1 (Lv. 68) (Nature: 勤奋) (Ball: Quick) (Moves: 精神强念 / 十万伏特 / 嬉闹 (+) / 反射壁 (+)) (IVs: 0/0/0/0/0/0)
+- 雷伊布 (Lv. 68) (Nature: 勤奋) (Ball: Quick) (Moves: 撒娇 / 暗影球 (+) / 十万伏特 / 守住 (+)) (IVs: 0/0/0/0/0/0)
+- 雷丘 (Lv. 69) (Nature: 勤奋) (Ball: Quick) (Moves: 铁尾 (+) / 嬉闹 (+) / 挖洞 (+) / 伏特替换 (+)) (IVs: 0/0/0/0/0/0)
+
+===
+长袖和服少女 亚莎美 (za_inf_22)
+Prize Money: $3,312
+===
+- 花洁夫人-3 (Lv. 69) (Nature: 勤奋) (Ball: Poke) (Moves: 魔法叶 / 吸取之吻 / 能量球 / 妖精之风) (IVs: 0/0/0/0/0/0)
+- 花洁夫人-4 (Lv. 69) (Nature: 勤奋) (Ball: Poke) (Moves: 光墙 (+) / 光合作用 / 吸取之吻 / 终极吸取 (+)) (IVs: 0/0/0/0/0/0)
+- 花洁夫人 (Lv. 69) (Nature: 勤奋) (Ball: Poke) (Moves: 高速星星 (+) / 撒娇 / 日光束 / 魔法闪耀 (+)) (IVs: 0/0/0/0/0/0)
+- 花洁夫人-2 (Lv. 69) (Nature: 勤奋) (Ball: Poke) (Moves: 神秘守护 / 冥想 (+) / 吸取之吻 / 精神强念 (+)) (IVs: 0/0/0/0/0/0)
+- 花洁夫人-1 (Lv. 69) (Nature: 勤奋) (Ball: Poke) (Moves: 精神强念 (+) / 月亮之力 / 祈愿 / 守住 (+)) (IVs: 0/0/0/0/0/0)
+
+===
+超Z队 塔霓/盖伊 (za_inf_strong_01_hono)
+Prize Money: $6,080
+===
+- 超能妙喵 (Lv. 74) (Nature: 勤奋) (Ball: Poke) (Moves: 光墙 / 反射壁 / 精神强念 / 十万伏特 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 黏美龙 (Lv. 74) (Nature: 勤奋) (Ball: Poke) (Moves: 冲浪 / 剧毒 (+) / 流星群 (+) / 暴风雪 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 冰岩怪 (Lv. 75) (Nature: 勤奋) (Ball: Poke) (Moves: 冰柱坠击 / 咬碎 / 尖石攻击 (+) / 守住) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 大竺葵 (Lv. 75) (Nature: 勤奋) (Ball: Poke) (Moves: 寄生种子 / 大地之力 (+) / 魔法闪耀 (+) / 终极吸取) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 雷电兽 (Lv. 76) (Nature: 勤奋) (Ball: Poke) (Moves: 大声咆哮 / 打雷 / 过热 (+) / 守住 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 大力鳄 (Lv. 76) (Held Item: 大力鳄进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 广域破坏 / 水流裂破 / 冰冻牙 (+) / 重踏 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 塔霓/盖伊 (za_inf_strong_01_kusa)
+Prize Money: $6,080
+===
+- 超能妙喵 (Lv. 74) (Nature: 勤奋) (Ball: Poke) (Moves: 光墙 / 反射壁 / 精神强念 / 十万伏特 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 黏美龙 (Lv. 74) (Nature: 勤奋) (Ball: Poke) (Moves: 冲浪 / 剧毒 (+) / 流星群 (+) / 暴风雪 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 冰岩怪 (Lv. 75) (Nature: 勤奋) (Ball: Poke) (Moves: 冰柱坠击 / 咬碎 / 尖石攻击 (+) / 守住) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 大力鳄 (Lv. 75) (Nature: 勤奋) (Ball: Poke) (Moves: 广域破坏 / 水流裂破 / 冰冻牙 (+) / 重踏 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 雷电兽 (Lv. 76) (Nature: 勤奋) (Ball: Poke) (Moves: 大声咆哮 / 打雷 / 过热 (+) / 守住 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 炎武王 (Lv. 76) (Held Item: 炎武王进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 闪焰冲锋 / 尖石攻击 (+) / 雷电拳 (+) / 健美) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+超Z队 塔霓/盖伊 (za_inf_strong_01_mizu)
+Prize Money: $6,080
+===
+- 超能妙喵 (Lv. 74) (Nature: 勤奋) (Ball: Poke) (Moves: 光墙 / 反射壁 / 精神强念 / 十万伏特 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 黏美龙 (Lv. 74) (Nature: 勤奋) (Ball: Poke) (Moves: 冲浪 / 剧毒 (+) / 流星群 (+) / 暴风雪 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 冰岩怪 (Lv. 75) (Nature: 勤奋) (Ball: Poke) (Moves: 冰柱坠击 / 咬碎 / 尖石攻击 (+) / 守住) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 炎武王 (Lv. 75) (Nature: 勤奋) (Ball: Poke) (Moves: 闪焰冲锋 / 尖石攻击 (+) / 雷电拳 (+) / 健美) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 雷电兽 (Lv. 76) (Nature: 勤奋) (Ball: Poke) (Moves: 大声咆哮 / 打雷 / 过热 (+) / 守住 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 大竺葵 (Lv. 76) (Held Item: 大竺葵进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 寄生种子 / 大地之力 (+) / 魔法闪耀 (+) / 终极吸取) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+侦探 玛琪艾儿 (za_inf_strong_02)
+Prize Money: $4,500
+===
+- 电龙 (Lv. 74) (Nature: 勤奋) (Ball: Poke) (Moves: 打雷 / 力量宝石 / 龙之波动 (+) / 光墙) (IVs: 0/0/0/0/0/0)
+- 大嘴娃 (Lv. 74) (Nature: 勤奋) (Ball: Poke) (Moves: 嬉闹 / 爆裂拳 / 咬碎 / 铁头) (IVs: 0/0/0/0/0/0)
+- 长耳兔 (Lv. 74) (Nature: 勤奋) (Ball: Poke) (Moves: 火焰拳 (+) / 冰冻拳 (+) / 雷电拳 (+) / 增强拳) (IVs: 0/0/0/0/0/0)
+- 暴雪王 (Lv. 74) (Nature: 勤奋) (Ball: Poke) (Moves: 冰冻拳 / 寄生种子 / 飞叶风暴 / 地震 (+)) (IVs: 0/0/0/0/0/0)
+- 路卡利欧 (Lv. 74) (Nature: 勤奋) (Ball: Poke) (Moves: 子弹拳 / 神速 / 增强拳 (+) / 尖石攻击 (+)) (IVs: 0/0/0/0/0/0)
+- 乌贼王 (♂) (Lv. 75) (Held Item: 乌贼王进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 毒击 (+) / 暗袭要害 / 精神利刃 / 劈开) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+超Z队 琵鲁 (za_inf_strong_03)
+Prize Money: $4,144
+===
+- 阿利多斯 (Lv. 73) (Nature: 勤奋) (Ball: Premier) (Moves: 超级角击 / 毒击 / 黏黏网 / 汲取) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 73) (Nature: 勤奋) (Ball: Premier) (Moves: 暗影爪 / 意念头锤 / 奇异之光 / 力量宝石) (IVs: 0/0/0/0/0/0)
+- 流氓鳄 (Lv. 73) (Nature: 勤奋) (Ball: Premier) (Moves: 咬碎 / 铁尾 / 地震 / 流沙深渊) (IVs: 0/0/0/0/0/0)
+- 坚盾剑怪 (Lv. 73) (Nature: 勤奋) (Ball: Premier) (Moves: 王者盾牌 / 暗影球 (+) / 加农光炮 (+) / 近身战 (+)) (IVs: 0/0/0/0/0/0)
+- 头巾混混 (Lv. 74) (Held Item: 头巾混混进化石) (Nature: 勤奋) (Ball: Premier) (Moves: 铁尾 / 冰冻拳 (+) / 增强拳 / 咬碎) (IVs: 0/0/0/0/0/0)
+
+===
+超Z队 玳萝 (za_inf_strong_04)
+Prize Money: $4,144
+===
+- 钢炮臂虾 (Lv. 73) (Nature: 勤奋) (Ball: Dive) (Moves: 恶之波动 / 波导弹 / 水之波动 / 泥巴射击) (IVs: 0/0/0/0/0/0)
+- 双倍多多冰 (Lv. 73) (Nature: 勤奋) (Ball: Dive) (Moves: 冰冻光束 / 冰冻之风 / 加农光炮 (+) / 冰柱坠击 (+)) (IVs: 0/0/0/0/0/0)
+- 电飞鼠 (Lv. 73) (Nature: 勤奋) (Ball: Dive) (Moves: 伏特替换 / 空气之刃 / 急速折返 (+) / 铁尾 (+)) (IVs: 0/0/0/0/0/0)
+- 水伊布 (Lv. 73) (Nature: 勤奋) (Ball: Dive) (Moves: 水流环 / 暴风雪 (+) / 冲浪 / 暗影球 (+)) (IVs: 0/0/0/0/0/0)
+- 宝石海星 (Lv. 74) (Held Item: 宝石海星进化石) (Nature: 勤奋) (Ball: Dive) (Moves: 意念头锤 (+) / 水流裂破 / 健美 (+) / 暴风雪 (+)) (IVs: 0/0/0/0/0/0)
+
+===
+阔星公司 马斯卡托 (za_inf_strong_05)
+Prize Money: $4,800
+===
+- 黑鲁加 (Lv. 73) (Nature: 勤奋) (Ball: Ultra) (Moves: 喷射火焰 / 火焰旋涡 (+) / 大声咆哮 / 污泥炸弹 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 巨牙鲨 (Lv. 73) (Nature: 勤奋) (Ball: Ultra) (Moves: 潮旋 (+) / 水流喷射 / 暗袭要害 / 劈开) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 冰鬼护 (Lv. 73) (Nature: 勤奋) (Ball: Ultra) (Moves: 冷冻干燥 / 地震 (+) / 冰冻光束 (+) / 铁头 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 长耳兔 (Lv. 73) (Nature: 勤奋) (Ball: Ultra) (Moves: 守住 (+) / 爆裂拳 / 吸取之吻 / 弹跳) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 老翁龙 (Lv. 75) (Held Item: 老翁龙进化石) (Nature: 勤奋) (Ball: Ultra) (Moves: 流星群 (+) / 冰冻之风 / 喷射火焰 (+) / 冥想 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+来电伍 卡娜莉 (za_inf_strong_06)
+Prize Money: $5,400
+===
+- 光电伞蜥 (Lv. 73) (Nature: 勤奋) (Ball: Quick) (Moves: 日光束 (+) / 冲浪 (+) / 抛物面充电 / 放电 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 电龙 (Lv. 74) (Nature: 勤奋) (Ball: Quick) (Moves: 魔法闪耀 (+) / 打雷 / 力量宝石 / 冰冻拳 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 泥巴鱼 (Lv. 74) (Nature: 勤奋) (Ball: Quick) (Moves: 放电 / 污泥波 / 隐形岩 (+) / 大地之力 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 雷电兽 (Lv. 74) (Nature: 勤奋) (Ball: Quick) (Moves: 大声咆哮 / 喷射火焰 (+) / 十万伏特 / 守住 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 咚咚鼠 (Lv. 74) (Nature: 勤奋) (Ball: Quick) (Moves: 愤怒门牙 / 打雷 / 魔法闪耀 (+) / 撒娇) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 麻麻鳗鱼王 (Lv. 75) (Held Item: 麻麻鳗鱼王进化石) (Nature: 勤奋) (Ball: Quick) (Moves: 水流裂破 / 喷射火焰 (+) / 电磁炮 / 终极吸取 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+来电伍 塔拉刚 (za_inf_strong_07)
+Prize Money: $4,800
+===
+- 河马兽 (Lv. 73) (Nature: 勤奋) (Ball: Repeat) (Moves: 重磅冲撞 / 瞬间失忆 / 地震 / 隐形岩 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 泥巴鱼 (Lv. 73) (Nature: 勤奋) (Ball: Repeat) (Moves: 大地之力 (+) / 污泥炸弹 (+) / 十万伏特 (+) / 隐形岩 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 掘地兔 (Lv. 73) (Nature: 勤奋) (Ball: Repeat) (Moves: 剑舞 (+) / 冰冻拳 (+) / 火焰拳 (+) / 地震) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 流氓鳄 (Lv. 73) (Nature: 勤奋) (Ball: Repeat) (Moves: 铁头 (+) / 垃圾射击 (+) / 咬碎 / 健美 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 龙头地鼠 (Lv. 75) (Held Item: 龙头地鼠进化石) (Nature: 勤奋) (Ball: Repeat) (Moves: 剑舞 / 铁头 (+) / 直冲钻 / 超级角击) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+正义社 皙白 (za_inf_strong_08)
+Prize Money: $5,400
+===
+- 赫拉克罗斯 (Lv. 73) (Nature: 勤奋) (Ball: Ultra) (Moves: 尖石攻击 (+) / 超级角击 / 健美 (+) / 近身战) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 恰雷姆 (Lv. 74) (Nature: 勤奋) (Ball: Ultra) (Moves: 意念头锤 / 爆裂拳 / 守住 (+) / 冰冻拳) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 怪力 (Lv. 74) (Nature: 勤奋) (Ball: Ultra) (Moves: 地震 (+) / 近身战 (+) / 毒击 (+) / 健美) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 摔角鹰人 (Lv. 74) (Nature: 勤奋) (Ball: Ultra) (Moves: 剑舞 / 飞身重压 / 铁头 (+) / 雷电拳 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 艾路雷朵 (Lv. 74) (Nature: 勤奋) (Ball: Ultra) (Moves: 精神利刃 / 叶刃 / 尖石攻击 (+) / 火焰拳 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 列阵兵 (Lv. 75) (Held Item: 列阵兵进化石) (Nature: 勤奋) (Ball: Ultra) (Moves: 铁头 / 近身战 / 岩崩 (+) / 背水一战) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+正义社 沐净 (za_inf_strong_09)
+Prize Money: $4,736
+===
+- 诅咒娃娃 (Lv. 73) (Nature: 勤奋) (Ball: Nest) (Moves: 潜灵奇袭 / 暗影爪 / 拍落 / 回复封锁 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 南瓜怪人-1 (Lv. 73) (Nature: 勤奋) (Ball: Nest) (Moves: 万圣夜 / 暗影爪 (+) / 强力鞭打 / 狂舞挥打) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 耿鬼 (Lv. 73) (Nature: 勤奋) (Ball: Nest) (Moves: 暗影球 / 魔法闪耀 (+) / 污泥炸弹 (+) / 催眠术) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 雪妖女 (Lv. 73) (Nature: 勤奋) (Ball: Nest) (Moves: 暗影球 / 冰冻光束 / 水之波动 (+) / 回复封锁 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 水晶灯火灵 (Lv. 74) (Held Item: 水晶灯火灵进化石) (Nature: 勤奋) (Ball: Nest) (Moves: 喷射火焰 / 冥想 (+) / 精神强念 (+) / 暗影球) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+锈蚀组 乌羽 (za_inf_strong_10)
+Prize Money: $5,400
+===
+- 阿柏怪 (Lv. 73) (Nature: 勤奋) (Ball: Dusk) (Moves: 毒击 / 火焰牙 (+) / 剧毒 / 汲取) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 龟足巨铠 (Lv. 74) (Nature: 勤奋) (Ball: Dusk) (Moves: 尖石攻击 / 水流裂破 / 毒击 (+) / 隐形岩 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 罗丝雷朵 (Lv. 74) (Nature: 勤奋) (Ball: Dusk) (Moves: 终极吸取 / 光合作用 / 污泥炸弹 (+) / 暗影球 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 暴鲤龙 (Lv. 74) (Nature: 勤奋) (Ball: Dusk) (Moves: 咬碎 / 攀瀑 / 冰冻牙 (+) / 弹跳) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 灰尘山 (Lv. 74) (Nature: 勤奋) (Ball: Dusk) (Moves: 垃圾射击 / 岩石爆击 (+) / 种子机关枪 (+) / 狂舞挥打) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 蜈蚣王 (Lv. 75) (Held Item: 蜈蚣王进化石) (Nature: 勤奋) (Ball: Dusk) (Moves: 垃圾射击 (+) / 守住 / 十字剪 / 地震 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+锈蚀组 吉普索 (za_inf_strong_11)
+Prize Money: $4,736
+===
+- 大钢蛇 (Lv. 73) (Nature: 勤奋) (Ball: Heavy) (Moves: 尖石攻击 / 重磅冲撞 / 隐形岩 / 广域破坏) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 巨钳螳螂 (Lv. 73) (Nature: 勤奋) (Ball: Heavy) (Moves: 守住 (+) / 铁头 / 十字剪 / 空气之刃) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 波士可多拉 (Lv. 73) (Nature: 勤奋) (Ball: Heavy) (Moves: 铁尾 / 岩崩 / 地震 (+) / 冰冻拳 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 钥圈儿 (Lv. 73) (Nature: 勤奋) (Ball: Heavy) (Moves: 回复封锁 / 魔法闪耀 / 加农光炮 / 光墙 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 盔甲鸟 (Lv. 74) (Held Item: 盔甲鸟进化石) (Nature: 勤奋) (Ball: Heavy) (Moves: 直冲钻 / 暗袭要害 / 钢翼 / 守住 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+ＭＳＢＣ 由紫 (za_inf_strong_12)
+Prize Money: $5,400
+===
+- 小碎钻 (Lv. 73) (Nature: 勤奋) (Ball: Luxury) (Moves: 隐形岩 / 尖石攻击 / 月亮之力 / 加农光炮) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 大嘴娃 (Lv. 74) (Nature: 勤奋) (Ball: Luxury) (Moves: 嬉闹 / 铁头 / 咬碎 / 火焰牙 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 冰雪巨龙 (Lv. 74) (Nature: 勤奋) (Ball: Luxury) (Moves: 暴风雪 / 冷冻干燥 / 岩石爆击 / 守住 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 沙奈朵 (Lv. 74) (Nature: 勤奋) (Ball: Luxury) (Moves: 月亮之力 / 魔法火焰 / 精神强念 / 冥想) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 仙子伊布 (Lv. 74) (Nature: 勤奋) (Ball: Luxury) (Moves: 月亮之力 / 暗影球 (+) / 魔法闪耀 / 假哭) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 皮可西 (Lv. 75) (Held Item: 皮可西进化石) (Nature: 勤奋) (Ball: Luxury) (Moves: 空气之刃 / 月亮之力 / 魔法火焰 / 守住 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+ＭＳＢＣ 春紫 (za_inf_strong_13)
+Prize Money: $4,736
+===
+- 音波龙 (Lv. 73) (Nature: 勤奋) (Ball: Great) (Moves: 暴风 / 愤怒门牙 / 龙之波动 / 喷射火焰 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 怪颚龙 (Lv. 73) (Nature: 勤奋) (Ball: Great) (Moves: 地震 / 广域破坏 / 尖石攻击 (+) / 铁头 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 七夕青鸟 (Lv. 73) (Nature: 勤奋) (Ball: Great) (Moves: 棉花防守 / 火焰旋涡 (+) / 暴风 (+) / 龙息) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 烈咬陆鲨 (Lv. 73) (Nature: 勤奋) (Ball: Great) (Moves: 地震 (+) / 剑舞 (+) / 龙爪 / 铁头 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 毒藻龙 (Lv. 74) (Held Item: 毒藻龙进化石) (Nature: 勤奋) (Ball: Great) (Moves: 污泥炸弹 / 龙之波动 / 水炮 / 守住 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+新闪焰队 古历 (za_inf_strong_14)
+Prize Money: $5,472
+===
+- 霸道熊猫 (Lv. 74) (Nature: 勤奋) (Ball: Timer) (Moves: 近身战 / 咬碎 / 增强拳 (+) / 守住 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 乌贼王 (Lv. 74) (Nature: 勤奋) (Ball: Timer) (Moves: 健美 (+) / 精神冲击 / 暗袭要害 / 水流裂破 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 火炎狮 (♀) (Lv. 74) (Nature: 勤奋) (Ball: Timer) (Moves: 过热 / 大地之力 / 大声咆哮 / 巨声) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 班基拉斯 (Lv. 75) (Nature: 勤奋) (Ball: Timer) (Moves: 尖石攻击 / 冰冻拳 (+) / 咬碎 / 地震) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 暴飞龙 (Lv. 75) (Nature: 勤奋) (Ball: Timer) (Moves: 燕返 (+) / 地震 (+) / 火焰牙 (+) / 流星群 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 喷火龙 (Lv. 76) (Held Item: 喷火龙进化石Ｘ) (Nature: 勤奋) (Ball: Timer) (Moves: 闪焰冲锋 / 空气之刃 / 龙之俯冲 / 守住 (+)) (IVs: 30/30/30/30/30/30) (EVs: 252 HP)
+
+===
+新闪焰队 古丽兹 (za_inf_strong_15)
+Prize Money: $4,800
+===
+- 烈箭鹰 (Lv. 73) (Nature: 勤奋) (Ball: Quick) (Moves: 闪焰冲锋 / 钢翼 / 勇鸟猛攻 / 急速折返 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 喷火驼 (Lv. 73) (Nature: 勤奋) (Ball: Quick) (Moves: 地震 / 喷烟 / 岩崩 / 守住 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 化石翼龙 (Lv. 74) (Nature: 勤奋) (Ball: Quick) (Moves: 尖石攻击 / 铁头 / 咬碎 / 雷电牙 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 巨金怪 (Lv. 74) (Nature: 勤奋) (Ball: Quick) (Moves: 子弹拳 / 精神利刃 / 地震 (+) / 冰冻拳 (+)) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+- 火炎狮 (♂) (Lv. 75) (Held Item: 火炎狮进化石) (Nature: 勤奋) (Ball: Quick) (Moves: 喷射火焰 / 大地之力 / 巨声 / 大声咆哮) (IVs: 15/15/15/15/15/15) (EVs: 252 HP)
+
+===
+司机 札克 (za_inf_strong_16)
+Prize Money: $660
+===
+- 呆呆兽 (Lv. 10) (Nature: 爽朗) (Ball: Great) (Moves: 水枪 / 叫声 / 撞击 / 念力) (IVs: 0/0/0/0/0/0)
+- 波波 (Lv. 11) (Nature: 勤奋) (Ball: Great) (Moves: 撞击 / 叫声 / 起风 / 燕返) (IVs: 0/0/0/0/0/0)
+- 皮卡丘 (Lv. 11) (Nature: 勤奋) (Ball: Great) (Moves: 电光一闪 / 高速星星 / 电磁波 / 电击) (IVs: 0/0/0/0/0/0)
+
+===
+ＯＬ 伊冯 (za_inf_strong_17)
+Prize Money: $4,380
+===
+- 芳香精 (Lv. 72) (Nature: 勤奋) (Ball: Great) (Moves: 催眠术 / 月亮之力 / 精神强念 / 回复封锁) (IVs: 0/0/0/0/0/0)
+- 呆壳兽 (Lv. 72) (Nature: 勤奋) (Ball: Great) (Moves: 精神强念 / 喷射火焰 (+) / 水炮 (+) / 暗影球 (+)) (IVs: 0/0/0/0/0/0)
+- 胖甜妮 (Lv. 72) (Nature: 勤奋) (Ball: Great) (Moves: 黏黏网 / 假哭 / 魔法闪耀 (+) / 能量球) (IVs: 0/0/0/0/0/0)
+- 朽木妖 (Lv. 72) (Nature: 勤奋) (Ball: Great) (Moves: 木槌 / 潜灵奇袭 / 十字剪 (+) / 森林咒术) (IVs: 0/0/0/0/0/0)
+- 彩粉蝶-6 (Lv. 73) (Nature: 勤奋) (Ball: Great) (Moves: 暴风 / 虫鸣 / 魔法闪耀 (+) / 守住) (IVs: 0/0/0/0/0/0)
+
+===
+学童 夏比 (za_inf_strong_18)
+Prize Money: $4,380
+===
+- 蜈蚣王 (Lv. 72) (Nature: 勤奋) (Ball: Great) (Moves: 超级角击 / 垃圾射击 (+) / 地震 (+) / 撒菱 (+)) (IVs: 0/0/0/0/0/0)
+- 呆呆王 (Lv. 72) (Nature: 勤奋) (Ball: Great) (Moves: 预知未来 / 水炮 (+) / 暴风雪 (+) / 挥指 (+)) (IVs: 0/0/0/0/0/0)
+- 罗丝雷朵 (Lv. 72) (Nature: 勤奋) (Ball: Great) (Moves: 撒菱 (+) / 毒菱 / 能量球 (+) / 魔法闪耀 (+)) (IVs: 0/0/0/0/0/0)
+- 胡地 (Lv. 72) (Nature: 勤奋) (Ball: Great) (Moves: 精神强念 / 反射壁 / 暗影球 (+) / 真气弹 (+)) (IVs: 0/0/0/0/0/0)
+- 多丽米亚 (Lv. 73) (Nature: 勤奋) (Ball: Great) (Moves: 火焰牙 (+) / 雷电牙 (+) / 冰冻牙 (+) / 咬碎) (IVs: 0/0/0/0/0/0)
+
+===
+服务生 凛太郎 (za_inf_strong_19)
+Prize Money: $4,380
+===
+- 花椰猿 (Lv. 73) (Nature: 勤奋) (Ball: Friend) (Moves: 守住 (+) / 终极吸取 (+) / 咬碎 / 岩石封锁) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 月亮伊布 (Lv. 73) (Nature: 勤奋) (Ball: Friend) (Moves: 守住 (+) / 大声咆哮 / 月光 / 剧毒 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 冷水猿 (Lv. 73) (Nature: 勤奋) (Ball: Friend) (Moves: 守住 (+) / 水流裂破 (+) / 冰冻光束 (+) / 垃圾射击 (+)) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 太阳伊布 (Lv. 73) (Nature: 勤奋) (Ball: Friend) (Moves: 守住 (+) / 力量宝石 (+) / 撒娇 / 精神强念) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+- 爆香猿 (Lv. 73) (Nature: 勤奋) (Ball: Friend) (Moves: 守住 (+) / 大字爆炎 / 日光束 / 火焰轮) (IVs: 0/0/0/0/0/0) (EVs: 252 HP)
+
+===
+正义社 小种 (za_inf_strong_20)
+Prize Money: $3,504
+===
+- 怪力 (Lv. 73) (Nature: 勤奋) (Ball: Poke) (Moves: 毒击 (+) / 地震 (+) / 冰冻拳 (+) / 近身战 (+)) (IVs: 0/0/0/0/0/0)
+- 头巾混混 (Lv. 73) (Nature: 勤奋) (Ball: Poke) (Moves: 铁头 (+) / 咬碎 / 近身战 (+) / 双刃头锤) (IVs: 0/0/0/0/0/0)
+- 摔角鹰人 (Lv. 73) (Nature: 勤奋) (Ball: Poke) (Moves: 毒击 (+) / 勇鸟猛攻 / 飞身重压 / 尖石攻击 (+)) (IVs: 0/0/0/0/0/0)
+- 霸道熊猫 (Lv. 73) (Nature: 勤奋) (Ball: Poke) (Moves: 近身战 / 暗袭要害 / 垃圾射击 (+) / 铁头 (+)) (IVs: 0/0/0/0/0/0)
+- 恰雷姆 (Lv. 73) (Nature: 勤奋) (Ball: Poke) (Moves: 精神强念 (+) / 火焰拳 / 冰冻拳 / 雷电拳) (IVs: 0/0/0/0/0/0)
+
+===
+来电伍 玛迷 (za_inf_strong_21)
+Prize Money: $3,504
+===
+- 光电伞蜥 (Lv. 72) (Nature: 勤奋) (Ball: Quick) (Moves: 日光束 (+) / 打雷 / 重踏 / 电网 (+)) (IVs: 0/0/0/0/0/0)
+- 电飞鼠 (Lv. 72) (Nature: 勤奋) (Ball: Quick) (Moves: 放电 / 空气之刃 / 充电 / 打雷 (+)) (IVs: 0/0/0/0/0/0)
+- 雷丘-1 (Lv. 72) (Nature: 勤奋) (Ball: Quick) (Moves: 精神强念 / 十万伏特 / 嬉闹 (+) / 反射壁 (+)) (IVs: 0/0/0/0/0/0)
+- 雷伊布 (Lv. 72) (Nature: 勤奋) (Ball: Quick) (Moves: 撒娇 / 暗影球 (+) / 十万伏特 / 守住 (+)) (IVs: 0/0/0/0/0/0)
+- 雷丘 (Lv. 73) (Nature: 勤奋) (Ball: Quick) (Moves: 铁尾 (+) / 嬉闹 (+) / 挖洞 (+) / 伏特替换 (+)) (IVs: 0/0/0/0/0/0)
+
+===
+长袖和服少女 亚莎美 (za_inf_strong_22)
+Prize Money: $3,504
+===
+- 花洁夫人-3 (Lv. 73) (Nature: 勤奋) (Ball: Poke) (Moves: 魔法叶 / 吸取之吻 / 能量球 / 妖精之风) (IVs: 0/0/0/0/0/0)
+- 花洁夫人-4 (Lv. 73) (Nature: 勤奋) (Ball: Poke) (Moves: 光墙 (+) / 光合作用 / 吸取之吻 / 终极吸取 (+)) (IVs: 0/0/0/0/0/0)
+- 花洁夫人 (Lv. 73) (Nature: 勤奋) (Ball: Poke) (Moves: 高速星星 (+) / 撒娇 / 日光束 / 魔法闪耀 (+)) (IVs: 0/0/0/0/0/0)
+- 花洁夫人-2 (Lv. 73) (Nature: 勤奋) (Ball: Poke) (Moves: 神秘守护 / 冥想 (+) / 吸取之吻 / 精神强念 (+)) (IVs: 0/0/0/0/0/0)
+- 花洁夫人-1 (Lv. 73) (Nature: 勤奋) (Ball: Poke) (Moves: 精神强念 (+) / 月亮之力 / 祈愿 / 守住 (+)) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 安黎 (za_inf_strong_23)
+Prize Money: $3,504
+===
+- 小碎钻 (Lv. 73) (Nature: 勤奋) (Ball: Poke) (Moves: 隐形岩 / 月亮之力 / 光墙 / 尖石攻击) (IVs: 0/0/0/0/0/0)
+- 坐骑山羊 (Lv. 73) (Nature: 勤奋) (Ball: Poke) (Moves: 地震 / 叶刃 / 超级角击 / 健美) (IVs: 0/0/0/0/0/0)
+- 钥圈儿 (Lv. 73) (Nature: 勤奋) (Ball: Poke) (Moves: 魔法闪耀 / 加农光炮 / 吸取之吻 / 金属音) (IVs: 0/0/0/0/0/0)
+- 差不多娃娃 (Lv. 73) (Nature: 勤奋) (Ball: Poke) (Moves: 巨声 / 祈愿 / 猛撞 / 意念头锤) (IVs: 0/0/0/0/0/0)
+- 顽皮熊猫 (Lv. 73) (Held Item: 进化奇石) (Nature: 慢吞吞) (Ball: Poke) (Moves: 劈瓦 / 泰山压顶 / 看穿 / 咬碎) (IVs: 0/0/0/0/0/0)
+
+===
+富家少爷 安索尼 (za_rank_b_01)
+Z-A Royale Rank: B
+===
+- 毒藻龙 (Lv. 48) (Nature: 勤奋) (Ball: Poke) (Moves: 毒击 / 龙之波动 / 污泥炸弹 / 水炮) (IVs: 0/0/0/0/0/0)
+- 音波龙 (Lv. 48) (Nature: 勤奋) (Ball: Poke) (Moves: 愤怒门牙 / 空气之刃 / 刺耳声 / 暴风) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 俊树 (za_rank_b_02)
+Z-A Royale Rank: B
+===
+- 沙基拉斯 (Lv. 48) (Nature: 勤奋) (Ball: Poke) (Moves: 地震 / 尖石攻击 / 岩石爆击 / 破坏光线) (IVs: 0/0/0/0/0/0)
+- 黏美儿 (Lv. 48) (Nature: 勤奋) (Ball: Poke) (Moves: 龙之波动 / 猛撞 / 咒术 / 泰山压顶) (IVs: 0/0/0/0/0/0)
+
+===
+工人 金雄 (za_rank_b_03)
+Z-A Royale Rank: B
+===
+- 波士可多拉 (Lv. 48) (Nature: 勤奋) (Ball: Poke) (Moves: 金属音 / 猛撞 / 铁尾 / 铁壁) (IVs: 0/0/0/0/0/0)
+- 龙头地鼠 (Lv. 48) (Nature: 勤奋) (Ball: Poke) (Moves: 岩崩 / 剑舞 / 直冲钻 / 地震) (IVs: 0/0/0/0/0/0)
+
+===
+长袖和服少女 麻衣子 (za_rank_b_04)
+Z-A Royale Rank: B
+===
+- 胖甜妮 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 能量球 / 祈愿 / 嬉闹 / 黏黏网) (IVs: 0/0/0/0/0/0)
+- 芳香精 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 月亮之力 / 精神强念 / 回复封锁 / 催眠术) (IVs: 0/0/0/0/0/0)
+
+===
+灵异迷 桐子 (za_rank_b_05)
+Z-A Royale Rank: B
+===
+- 朽木妖 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 森林咒术 / 潜灵奇袭 / 木槌 / 咒术) (IVs: 0/0/0/0/0/0)
+- 诅咒娃娃 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影球 / 剑舞 / 潜灵奇袭 / 垃圾射击) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 弗雷德里克 (za_rank_b_06)
+Z-A Royale Rank: B
+===
+- 妖火红狐 (Lv. 54) (Nature: 勤奋) (Ball: Poke) (Moves: 磷火 / 精神强念 / 高速移动 / 大字爆炎) (IVs: 0/0/0/0/0/0)
+- 暴鲤龙 (Lv. 54) (Nature: 勤奋) (Ball: Poke) (Moves: 弹跳 / 暴风 / 龙之俯冲 / 水炮) (IVs: 0/0/0/0/0/0)
+- 龙头地鼠 (Lv. 54) (Nature: 勤奋) (Ball: Poke) (Moves: 剑舞 / 直冲钻 / 地震 / 超级角击) (IVs: 0/0/0/0/0/0)
+
+===
+资深训练家 萝莎 (za_rank_b_07)
+Z-A Royale Rank: B
+===
+- 甲贺忍蛙 (Lv. 55) (Nature: 勤奋) (Ball: Poke) (Moves: 替身 / 暗袭要害 / 弹跳 / 影子分身) (IVs: 0/0/0/0/0/0)
+- 水晶灯火灵 (Lv. 55) (Nature: 勤奋) (Ball: Poke) (Moves: 火焰轮 / 咒术 / 回复封锁 / 过热) (IVs: 0/0/0/0/0/0)
+- 暴雪王 (Lv. 55) (Nature: 勤奋) (Ball: Poke) (Moves: 寄生种子 / 木槌 / 暴风雪 / 飞叶风暴) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦中心前台姐姐 奈央 (za_rank_b_08)
+Z-A Royale Rank: B
+===
+- 音波龙 (Lv. 56) (Nature: 勤奋) (Ball: Heal) (Moves: 空气之刃 / 刺耳声 / 暴风 / 爆音波) (IVs: 0/0/0/0/0/0)
+- 坚盾剑怪 (Lv. 56) (Nature: 勤奋) (Ball: Heal) (Moves: 铁壁 / 铁头 / 剑舞 / 双刃头锤) (IVs: 0/0/0/0/0/0)
+- 差不多娃娃 (Lv. 56) (Held Item: 差不多娃娃进化石) (Nature: 勤奋) (Ball: Heal) (Moves: 猛撞 / 祈愿 / 巨声 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+资深训练家 凯萨琳 (za_rank_b_09)
+Z-A Royale Rank: B
+===
+- 呆壳兽 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 瞬间失忆 / 冲浪 / 精神强念 / 预知未来) (IVs: 0/0/0/0/0/0)
+- 麻麻鳗鱼王 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 十万伏特 / 疯狂伏特 / 电磁炮 / 愤怒门牙) (IVs: 0/0/0/0/0/0)
+- 长耳兔 (Lv. 56) (Held Item: 长耳兔进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 铁尾 / 棉花防守 / 弹跳 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+
+===
+资深训练家 纱友里 (za_rank_b_10)
+Z-A Royale Rank: B
+===
+- 袋兽 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 挺住 / 逆鳞 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+- 沙奈朵 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 冥想 / 精神强念 / 魔法火焰 / 月亮之力) (IVs: 0/0/0/0/0/0)
+- 大比鸟 (Lv. 56) (Held Item: 大比鸟进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 空气之刃 / 羽毛舞 / 暴风 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+
+===
+学童 宏武 (za_rank_b_11)
+Z-A Royale Rank: B
+===
+- 飞天螳螂 (Lv. 49) (Nature: 勤奋) (Ball: Poke) (Moves: 虫鸣 / 空气之刃 / 剑舞 / 猛扑) (IVs: 0/0/0/0/0/0)
+- 巨钳螳螂 (Lv. 49) (Nature: 勤奋) (Ball: Poke) (Moves: 铁壁 / 剑舞 / 猛扑 / 铁头) (IVs: 0/0/0/0/0/0)
+
+===
+学童 玛露 (za_rank_b_12)
+Z-A Royale Rank: B
+===
+- 烈箭鹰 (Lv. 49) (Nature: 勤奋) (Ball: Poke) (Moves: 钢翼 / 空气之刃 / 高速移动 / 闪焰冲锋) (IVs: 0/0/0/0/0/0)
+- 大比鸟 (Lv. 49) (Nature: 勤奋) (Ball: Poke) (Moves: 高速移动 / 空气之刃 / 羽毛舞 / 暴风) (IVs: 0/0/0/0/0/0)
+
+===
+游客 亚古拉 (za_rank_b_13)
+Z-A Royale Rank: B
+===
+- 巨牙鲨 (Lv. 49) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 高速移动 / 猛撞 / 水流裂破) (IVs: 0/0/0/0/0/0)
+- 喷火驼 (Lv. 49) (Nature: 勤奋) (Ball: Poke) (Moves: 咒术 / 猛撞 / 地震 / 喷射火焰) (IVs: 0/0/0/0/0/0)
+
+===
+游客 洋琪 (za_rank_b_14)
+Z-A Royale Rank: B
+===
+- 盔甲鸟 (Lv. 49) (Nature: 勤奋) (Ball: Poke) (Moves: 暗袭要害 / 直冲钻 / 金属音 / 撒菱) (IVs: 0/0/0/0/0/0)
+- 信使鸟 (Lv. 49) (Nature: 勤奋) (Ball: Poke) (Moves: 羽毛舞 / 冰冻拳 / 冷冻干燥 / 暴风雪) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 迦纳尔 (za_rank_b_15)
+Z-A Royale Rank: B
+===
+- 音波龙 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 愤怒门牙 / 空气之刃 / 刺耳声 / 暴风) (IVs: 0/0/0/0/0/0)
+- 盔甲鸟 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 直冲钻 / 金属音 / 撒菱 / 铁壁) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 友穗 (za_rank_b_16)
+Z-A Royale Rank: B
+===
+- 暴雪王 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 生长 / 寄生种子 / 木槌 / 暴风雪) (IVs: 0/0/0/0/0/0)
+- 朽木妖 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 森林咒术 / 潜灵奇袭 / 木槌 / 咒术) (IVs: 0/0/0/0/0/0)
+
+===
+灵异迷 纱依子 (za_rank_b_17)
+Z-A Royale Rank: B
+===
+- 诅咒娃娃 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影球 / 剑舞 / 潜灵奇袭 / 垃圾射击) (IVs: 0/0/0/0/0/0)
+- 南瓜怪人 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影球 / 魔法火焰 / 潜灵奇袭 / 强力鞭打) (IVs: 0/0/0/0/0/0)
+
+===
+正义社 蒲江 (za_rank_b_18)
+Z-A Royale Rank: B
+===
+- 列阵兵 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 劈瓦 / 背水一战 / 铁壁 / 近身战) (IVs: 0/0/0/0/0/0)
+- 怪力 (Lv. 50) (Nature: 勤奋) (Ball: Poke) (Moves: 重踏 / 看穿 / 重磅冲撞 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+警察 圭佑 (za_rank_b_19)
+Z-A Royale Rank: B
+===
+- 路卡利欧 (Lv. 51) (Nature: 勤奋) (Ball: Poke) (Moves: 金属音 / 剑舞 / 龙之波动 / 神速) (IVs: 0/0/0/0/0/0)
+- 摔角鹰人 (Lv. 51) (Nature: 勤奋) (Ball: Poke) (Moves: 挑衅 / 飞身重压 / 剑舞 / 空气之刃) (IVs: 0/0/0/0/0/0)
+
+===
+女服务生 娜娜 (za_rank_b_20)
+Z-A Royale Rank: B
+===
+- 双倍多多冰 (Lv. 51) (Nature: 勤奋) (Ball: Poke) (Moves: 冰柱坠击 / 溶化 / 冰冻光束 / 大爆炸) (IVs: 0/0/0/0/0/0)
+- 冰岩怪 (Lv. 51) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 猛撞 / 冰柱坠击 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+锈蚀组 手下 (za_rank_b_21)
+Z-A Royale Rank: B
+===
+- 龙头地鼠 (Lv. 51) (Nature: 勤奋) (Ball: Poke) (Moves: 剑舞 / 直冲钻 / 地震 / 超级角击) (IVs: 0/0/0/0/0/0)
+- 波士可多拉 (Lv. 51) (Nature: 勤奋) (Ball: Poke) (Moves: 金属音 / 猛撞 / 铁尾 / 铁壁) (IVs: 0/0/0/0/0/0)
+
+===
+商务人士 悟聪 (za_rank_b_22)
+Z-A Royale Rank: B
+===
+- 乌贼王 (Lv. 51) (Nature: 勤奋) (Ball: Poke) (Moves: 暗袭要害 / 精神利刃 / 精神冲击 / 颠倒) (IVs: 0/0/0/0/0/0)
+- 流氓鳄 (Lv. 51) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 铁尾 / 地震 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+ＯＬ 凯莉 (za_rank_b_23)
+Z-A Royale Rank: B
+===
+- 罗丝雷朵 (Lv. 52) (Nature: 勤奋) (Ball: Poke) (Moves: 终极吸取 / 毒击 / 光合作用 / 剧毒) (IVs: 0/0/0/0/0/0)
+- 差不多娃娃 (Lv. 52) (Nature: 勤奋) (Ball: Poke) (Moves: 猛撞 / 祈愿 / 巨声 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+ＭＳＢＣ 祈菈儿 (za_rank_b_24)
+Z-A Royale Rank: B
+===
+- 皮可西 (Lv. 53) (Nature: 勤奋) (Ball: Luxury) (Moves: 魔法闪耀 / 魔法火焰 / 月亮之力 / 空气之刃) (IVs: 0/0/0/0/0/0)
+- 沙奈朵 (Lv. 53) (Nature: 勤奋) (Ball: Luxury) (Moves: 冥想 / 精神强念 / 魔法火焰 / 月亮之力) (IVs: 0/0/0/0/0/0)
+- 花洁夫人-2 (Lv. 53) (Nature: 勤奋) (Ball: Luxury) (Moves: 魔法叶 / 撒娇 / 光合作用 / 能量球) (IVs: 0/0/0/0/0/0)
+
+===
+司机 玛丘斯 (za_rank_b_25)
+Z-A Royale Rank: B
+===
+- 七夕青鸟 (Lv. 52) (Nature: 勤奋) (Ball: Poke) (Moves: 猛撞 / 月亮之力 / 羽毛舞 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+- 大比鸟 (Lv. 52) (Nature: 勤奋) (Ball: Poke) (Moves: 空气之刃 / 羽毛舞 / 暴风 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+
+===
+服务生 弗洛伊 (za_rank_b_26)
+Z-A Royale Rank: B
+===
+- 冷水猿 (Lv. 52) (Nature: 勤奋) (Ball: Poke) (Moves: 头锤 / 水炮 / 咬碎 / 真气弹) (IVs: 0/0/0/0/0/0)
+- 龟足巨铠 (Lv. 52) (Nature: 勤奋) (Ball: Poke) (Moves: 暗袭要害 / 劈瓦 / 水流裂破 / 尖石攻击) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 晋丞 (za_rank_b_27)
+Z-A Royale Rank: B
+===
+- 大食花 (Lv. 53) (Nature: 勤奋) (Ball: Poke) (Moves: 汲取 / 污泥波 / 强力鞭打 / 飞叶风暴) (IVs: 0/0/0/0/0/0)
+- 花椰猿 (Lv. 53) (Nature: 勤奋) (Ball: Poke) (Moves: 头锤 / 飞叶风暴 / 咬碎 / 真气弹) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 桃代 (za_rank_b_28)
+Z-A Royale Rank: B
+===
+- 信使鸟 (Lv. 53) (Nature: 勤奋) (Ball: Poke) (Moves: 羽毛舞 / 冰冻拳 / 冷冻干燥 / 暴风雪) (IVs: 0/0/0/0/0/0)
+- 信使鸟 (Lv. 53) (Nature: 勤奋) (Ball: Poke) (Moves: 羽毛舞 / 冰冻拳 / 冷冻干燥 / 暴风雪) (IVs: 0/0/0/0/0/0)
+
+===
+服务生 兰丸 (za_rank_b_29)
+Z-A Royale Rank: B
+===
+- 火炎狮 (♂) (Lv. 54) (Nature: 勤奋) (Ball: Poke) (Moves: 大地之力 / 喷射火焰 / 咬碎 / 巨声) (IVs: 0/0/0/0/0/0)
+- 爆香猿 (Lv. 54) (Nature: 勤奋) (Ball: Poke) (Moves: 头锤 / 大字爆炎 / 咬碎 / 真气弹) (IVs: 0/0/0/0/0/0)
+
+===
+新星训练家 皮埃尔 (za_rank_b_30)
+Z-A Royale Rank: B
+===
+- 皮皮 (Lv. 54) (Nature: 勤奋) (Ball: Poke) (Moves: 瞬间失忆 / 魔法闪耀 / 魔法火焰 / 月亮之力) (IVs: 0/0/0/0/0/0)
+- 皮卡丘 (Lv. 54) (Nature: 勤奋) (Ball: Poke) (Moves: 十万伏特 / 充电 / 光墙 / 打雷) (IVs: 0/0/0/0/0/0)
+- 黏美儿 (Lv. 54) (Nature: 勤奋) (Ball: Poke) (Moves: 龙之波动 / 猛撞 / 咒术 / 泰山压顶) (IVs: 0/0/0/0/0/0)
+
+===
+长袖和服少女 华莲 (za_rank_b_31)
+Z-A Royale Rank: B
+===
+- 钥圈儿 (Lv. 54) (Nature: 勤奋) (Ball: Poke) (Moves: 加农光炮 / 嬉闹 / 魔法闪耀 / 回复封锁) (IVs: 0/0/0/0/0/0)
+- 咚咚鼠 (Lv. 54) (Nature: 勤奋) (Ball: Poke) (Moves: 嬉闹 / 十万伏特 / 愤怒门牙 / 打雷) (IVs: 0/0/0/0/0/0)
+
+===
+艺术家 伊织 (za_rank_b_32)
+Z-A Royale Rank: B
+===
+- 灰尘山 (Lv. 55) (Nature: 勤奋) (Ball: Poke) (Moves: 玉石俱碎 / 污泥波 / 垃圾射击 / 大爆炸) (IVs: 0/0/0/0/0/0)
+- 毒藻龙 (Lv. 55) (Nature: 勤奋) (Ball: Poke) (Moves: 龙之波动 / 污泥炸弹 / 水炮 / 污泥波) (IVs: 0/0/0/0/0/0)
+
+===
+警察 实里 (za_rank_b_33)
+Z-A Royale Rank: B
+===
+- 老翁龙 (Lv. 55) (Nature: 勤奋) (Ball: Poke) (Moves: 光墙 / 飞翔 / 巨声 / 逆鳞) (IVs: 0/0/0/0/0/0)
+- 火炎狮 (♀) (Lv. 55) (Nature: 勤奋) (Ball: Poke) (Moves: 大地之力 / 喷射火焰 / 咬碎 / 巨声) (IVs: 0/0/0/0/0/0)
+
+===
+对战少女 晶晶 (za_rank_b_34)
+Z-A Royale Rank: B
+===
+- 艾路雷朵 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 影子分身 / 剑舞 / 精神利刃 / 叶刃) (IVs: 0/0/0/0/0/0)
+- 头巾混混 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 铁尾 / 爆裂拳 / 双刃头锤) (IVs: 0/0/0/0/0/0)
+- 恰雷姆 (Lv. 56) (Held Item: 恰雷姆进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 猛撞 / 高速移动 / 自我再生 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 修史 (za_rank_b_35)
+Z-A Royale Rank: B
+===
+- 冰雪巨龙 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 冰冻光束 / 光墙 / 暴风雪 / 破坏光线) (IVs: 0/0/0/0/0/0)
+- 怪颚龙 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 龙爪 / 地震 / 终极冲击) (IVs: 0/0/0/0/0/0)
+- 化石翼龙 (Lv. 56) (Held Item: 化石翼龙进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 铁头 / 猛撞 / 尖石攻击 / 破坏光线) (IVs: 0/0/0/0/0/0)
+
+===
+来电伍 希典 (za_rank_b_36)
+Z-A Royale Rank: B
+===
+- 泥巴鱼 (Lv. 48) (Nature: 勤奋) (Ball: Poke) (Moves: 地震 / 放电 / 弹跳 / 怪异电波) (IVs: 0/0/0/0/0/0)
+- 大钢蛇 (Lv. 48) (Nature: 勤奋) (Ball: Poke) (Moves: 流沙深渊 / 隐形岩 / 重磅冲撞 / 挖洞) (IVs: 0/0/0/0/0/0)
+
+===
+正义社 可心 (za_rank_b_37)
+Z-A Royale Rank: B
+===
+- 雪妖女 (Lv. 48) (Nature: 勤奋) (Ball: Poke) (Moves: 黑雾 / 冰冻光束 / 暗影球 / 磷火) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 48) (Nature: 勤奋) (Ball: Poke) (Moves: 暗袭要害 / 力量宝石 / 意念头锤 / 暗影球) (IVs: 0/0/0/0/0/0)
+
+===
+ＭＳＢＣ 历奇 (za_rank_b_38)
+Z-A Royale Rank: B
+===
+- 哈克龙 (Lv. 53) (Nature: 勤奋) (Ball: Luxury) (Moves: 狂舞挥打 / 龙之俯冲 / 神秘守护 / 神速) (IVs: 0/0/0/0/0/0)
+- 七夕青鸟 (Lv. 53) (Nature: 勤奋) (Ball: Luxury) (Moves: 猛撞 / 月亮之力 / 羽毛舞 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+- 老翁龙 (Lv. 53) (Nature: 勤奋) (Ball: Luxury) (Moves: 龙之波动 / 光墙 / 飞翔 / 巨声) (IVs: 0/0/0/0/0/0)
+
+===
+学童 莉莉卡 (za_rank_c_01)
+Z-A Royale Rank: C
+===
+- 烈箭鹰 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 火焰轮 / 钢翼 / 空气之刃 / 高速移动) (IVs: 0/0/0/0/0/0)
+- 彩粉蝶-6 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 空气之刃 / 虫鸣 / 神秘守护 / 暴风) (IVs: 0/0/0/0/0/0)
+
+===
+商务人士 荣太 (za_rank_c_02)
+Z-A Royale Rank: C
+===
+- 霸道熊猫 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 抛下狠话 / 狂舞挥打 / 咬碎 / 泰山压顶) (IVs: 0/0/0/0/0/0)
+- 头巾混混 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 劈瓦 / 看穿 / 咬碎 / 铁尾) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 库奥 (za_rank_c_03)
+Z-A Royale Rank: C
+===
+- 超能妙喵 (♂) (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 光墙 / 反射壁 / 精神冲击 / 精神强念) (IVs: 0/0/0/0/0/0)
+- 超能妙喵-1 (♀) (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 反射壁 / 精神冲击 / 暗影球 / 精神强念) (IVs: 0/0/0/0/0/0)
+
+===
+新星训练家 翔一 (za_rank_c_04)
+Z-A Royale Rank: C
+===
+- 甲壳龙 (Lv. 46) (Nature: 勤奋) (Ball: Poke) (Moves: 龙爪 / 意念头锤 / 聚气 / 喷射火焰) (IVs: 0/0/0/0/0/0)
+- 沙基拉斯 (Lv. 46) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 地震 / 尖石攻击 / 岩石爆击) (IVs: 0/0/0/0/0/0)
+- 哈克龙 (Lv. 46) (Nature: 勤奋) (Ball: Poke) (Moves: 广域破坏 / 狂舞挥打 / 龙之俯冲 / 神秘守护) (IVs: 0/0/0/0/0/0)
+
+===
+游客 纯子 (za_rank_c_05)
+Z-A Royale Rank: C
+===
+- 冰鬼护 (Lv. 45) (Nature: 勤奋) (Ball: Poke) (Moves: 冰冻牙 / 影子分身 / 冰柱坠击 / 咬碎) (IVs: 0/0/0/0/0/0)
+- 冰岩怪 (Lv. 45) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 猛撞 / 冰柱坠击 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 塞尔丘 (za_rank_c_06)
+Z-A Royale Rank: C
+===
+- 飞天螳螂 (Lv. 45) (Nature: 勤奋) (Ball: Poke) (Moves: 十字剪 / 虫鸣 / 空气之刃 / 剑舞) (IVs: 0/0/0/0/0/0)
+- 飞天螳螂 (Lv. 45) (Nature: 勤奋) (Ball: Poke) (Moves: 十字剪 / 虫鸣 / 空气之刃 / 剑舞) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 美智子 (za_rank_c_07)
+Z-A Royale Rank: C
+===
+- 信使鸟 (Lv. 46) (Nature: 勤奋) (Ball: Poke) (Moves: 羽毛舞 / 冰冻拳 / 冷冻干燥 / 暴风雪) (IVs: 0/0/0/0/0/0)
+- 烈箭鹰 (Lv. 46) (Nature: 勤奋) (Ball: Poke) (Moves: 钢翼 / 空气之刃 / 高速移动 / 闪焰冲锋) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 卡穆洛 (za_rank_c_08)
+Z-A Royale Rank: C
+===
+- 大比鸟 (Lv. 46) (Nature: 勤奋) (Ball: Poke) (Moves: 高速移动 / 空气之刃 / 羽毛舞 / 暴风) (IVs: 0/0/0/0/0/0)
+- 七夕青鸟 (Lv. 46) (Nature: 勤奋) (Ball: Poke) (Moves: 龙卷风 / 猛撞 / 月亮之力 / 羽毛舞) (IVs: 0/0/0/0/0/0)
+
+===
+女服务生 美里 (za_rank_c_09)
+Z-A Royale Rank: C
+===
+- 多多冰 (Lv. 46) (Nature: 勤奋) (Ball: Poke) (Moves: 冰柱坠击 / 溶化 / 冰冻光束 / 大爆炸) (IVs: 0/0/0/0/0/0)
+- 冷水猿 (Lv. 46) (Nature: 勤奋) (Ball: Poke) (Moves: 头锤 / 水炮 / 咬碎 / 真气弹) (IVs: 0/0/0/0/0/0)
+
+===
+游客 晴美 (za_rank_c_10)
+Z-A Royale Rank: C
+===
+- 暴雪王 (Lv. 46) (Nature: 勤奋) (Ball: Poke) (Moves: 生长 / 寄生种子 / 木槌 / 暴风雪) (IVs: 0/0/0/0/0/0)
+- 长耳兔 (Lv. 46) (Nature: 勤奋) (Ball: Poke) (Moves: 狂舞挥打 / 头锤 / 铁尾 / 棉花防守) (IVs: 0/0/0/0/0/0)
+
+===
+警察 岚士 (za_rank_c_11)
+Z-A Royale Rank: C
+===
+- 老翁龙 (Lv. 47) (Nature: 勤奋) (Ball: Poke) (Moves: 瞬间失忆 / 龙之波动 / 光墙 / 飞翔) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 47) (Nature: 勤奋) (Ball: Poke) (Moves: 大声咆哮 / 充电 / 十万伏特 / 疯狂伏特) (IVs: 0/0/0/0/0/0)
+
+===
+对战少女 岚子 (za_rank_c_12)
+Z-A Royale Rank: C
+===
+- 怪力 (Lv. 47) (Nature: 勤奋) (Ball: Poke) (Moves: 重踏 / 看穿 / 重磅冲撞 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+- 恰雷姆 (Lv. 47) (Nature: 勤奋) (Ball: Poke) (Moves: 意念头锤 / 猛撞 / 高速移动 / 自我再生) (IVs: 0/0/0/0/0/0)
+
+===
+艺术家 藤子 (za_rank_c_13)
+Z-A Royale Rank: C
+===
+- 南瓜怪人 (Lv. 47) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影球 / 魔法火焰 / 潜灵奇袭 / 强力鞭打) (IVs: 0/0/0/0/0/0)
+- 诅咒娃娃 (Lv. 47) (Nature: 勤奋) (Ball: Poke) (Moves: 咒术 / 暗影球 / 剑舞 / 潜灵奇袭) (IVs: 0/0/0/0/0/0)
+
+===
+千金小姐 雪乃 (za_rank_c_14)
+Z-A Royale Rank: C
+===
+- 长耳兔 (Lv. 47) (Nature: 勤奋) (Ball: Poke) (Moves: 狂舞挥打 / 头锤 / 铁尾 / 棉花防守) (IVs: 0/0/0/0/0/0)
+- 七夕青鸟 (Lv. 47) (Nature: 勤奋) (Ball: Poke) (Moves: 龙卷风 / 猛撞 / 月亮之力 / 羽毛舞) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 亚雷克西 (za_rank_c_15)
+Z-A Royale Rank: C
+===
+- 布里卡隆 (Lv. 47) (Nature: 勤奋) (Ball: Poke) (Moves: 劈瓦 / 健美 / 泰山压顶 / 近身战) (IVs: 0/0/0/0/0/0)
+- 河马兽 (Lv. 47) (Nature: 勤奋) (Ball: Poke) (Moves: 吼叫 / 重磅冲撞 / 地震 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+- 乌贼王 (Lv. 47) (Nature: 勤奋) (Ball: Poke) (Moves: 暗袭要害 / 精神利刃 / 精神冲击 / 颠倒) (IVs: 0/0/0/0/0/0)
+
+===
+来电伍 千那 (za_rank_c_16)
+Z-A Royale Rank: C
+===
+- 麻麻鳗鱼王 (Lv. 45) (Nature: 勤奋) (Ball: Quick) (Moves: 怪异电波 / 水流裂破 / 充电 / 十万伏特) (IVs: 0/0/0/0/0/0)
+- 电飞鼠 (Lv. 45) (Nature: 勤奋) (Ball: Quick) (Moves: 电光 / 空气之刃 / 伏特替换 / 光墙) (IVs: 0/0/0/0/0/0)
+
+===
+正义社 瓦莱黎 (za_rank_c_17)
+Z-A Royale Rank: C
+===
+- 赫拉克罗斯 (Lv. 45) (Nature: 勤奋) (Ball: Poke) (Moves: 虫鸣 / 猛扑 / 剑舞 / 超级角击) (IVs: 0/0/0/0/0/0)
+- 霸道熊猫 (Lv. 45) (Nature: 勤奋) (Ball: Poke) (Moves: 抛下狠话 / 狂舞挥打 / 咬碎 / 泰山压顶) (IVs: 0/0/0/0/0/0)
+
+===
+锈蚀组 手下 (za_rank_c_18)
+Z-A Royale Rank: C
+===
+- 巨钳螳螂 (Lv. 46) (Nature: 勤奋) (Ball: Poke) (Moves: 空气之刃 / 铁壁 / 剑舞 / 猛扑) (IVs: 0/0/0/0/0/0)
+- 波士可多拉 (Lv. 46) (Nature: 勤奋) (Ball: Poke) (Moves: 铁头 / 金属音 / 猛撞 / 铁尾) (IVs: 0/0/0/0/0/0)
+
+===
+锈蚀组 手下 (za_rank_c_19)
+Z-A Royale Rank: C
+===
+- 阿柏怪 (Lv. 46) (Nature: 勤奋) (Ball: Poke) (Moves: 剧毒 / 汲取 / 毒击 / 黑雾) (IVs: 0/0/0/0/0/0)
+- 蜈蚣王 (Lv. 46) (Nature: 勤奋) (Ball: Poke) (Moves: 毒击 / 剧毒 / 铁尾 / 十字剪) (IVs: 0/0/0/0/0/0)
+
+===
+ＭＳＢＣ 泰阳 (za_rank_c_20)
+Z-A Royale Rank: C
+===
+- 黏美儿 (Lv. 48) (Nature: 勤奋) (Ball: Luxury) (Moves: 龙之波动 / 猛撞 / 咒术 / 泰山压顶) (IVs: 0/0/0/0/0/0)
+- 甲壳龙 (Lv. 48) (Nature: 勤奋) (Ball: Luxury) (Moves: 龙爪 / 意念头锤 / 聚气 / 喷射火焰) (IVs: 0/0/0/0/0/0)
+- 音波龙 (Lv. 48) (Nature: 勤奋) (Ball: Luxury) (Moves: 愤怒门牙 / 空气之刃 / 刺耳声 / 暴风) (IVs: 0/0/0/0/0/0)
+
+===
+ＭＳＢＣ 美海 (za_rank_c_21)
+Z-A Royale Rank: C
+===
+- 芳香精 (Lv. 48) (Nature: 勤奋) (Ball: Luxury) (Moves: 月亮之力 / 精神强念 / 回复封锁 / 催眠术) (IVs: 0/0/0/0/0/0)
+- 胖甜妮 (Lv. 48) (Nature: 勤奋) (Ball: Luxury) (Moves: 能量球 / 祈愿 / 嬉闹 / 黏黏网) (IVs: 0/0/0/0/0/0)
+- 大嘴娃 (Lv. 48) (Nature: 勤奋) (Ball: Luxury) (Moves: 咬碎 / 铁头 / 挑衅 / 嬉闹) (IVs: 0/0/0/0/0/0)
+
+===
+学童 健太 (za_rank_d_01)
+Z-A Royale Rank: D
+===
+- 掘地兔 (Lv. 40) (Nature: 勤奋) (Ball: Poke) (Moves: 挖洞 / 弹跳 / 猛撞 / 愤怒门牙) (IVs: 0/0/0/0/0/0)
+- 步哨鼠 (Lv. 40) (Nature: 勤奋) (Ball: Poke) (Moves: 聚气 / 自我激励 / 诡计 / 铁尾) (IVs: 0/0/0/0/0/0)
+
+===
+服务生 后津 (za_rank_d_02)
+Z-A Royale Rank: D
+===
+- 爆香猿 (Lv. 40) (Nature: 勤奋) (Ball: Poke) (Moves: 瞬间失忆 / 头锤 / 大字爆炎 / 咬碎) (IVs: 0/0/0/0/0/0)
+- 钢炮臂虾 (Lv. 40) (Nature: 勤奋) (Ball: Poke) (Moves: 水之波动 / 剑舞 / 波导弹 / 恶之波动) (IVs: 0/0/0/0/0/0)
+
+===
+游客 真悟 (za_rank_d_03)
+Z-A Royale Rank: D
+===
+- 头巾混混 (Lv. 40) (Nature: 勤奋) (Ball: Poke) (Moves: 抛下狠话 / 劈瓦 / 看穿 / 咬碎) (IVs: 0/0/0/0/0/0)
+- 电飞鼠 (Lv. 40) (Nature: 勤奋) (Ball: Poke) (Moves: 怪异电波 / 电光 / 空气之刃 / 伏特替换) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 希拉 (za_rank_d_04)
+Z-A Royale Rank: D
+===
+- 多丽米亚-1 (Lv. 41) (Nature: 勤奋) (Ball: Poke) (Moves: 撒娇 / 咬碎 / 大声咆哮 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+- 黑鲁加 (Lv. 41) (Nature: 勤奋) (Ball: Poke) (Moves: 大声咆哮 / 猛撞 / 火焰牙 / 恶之波动) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 艾尔莎 (za_rank_d_05)
+Z-A Royale Rank: D
+===
+- 金属怪 (Lv. 43) (Nature: 勤奋) (Ball: Poke) (Moves: 加农光炮 / 猛撞 / 精神利刃 / 精神强念) (IVs: 0/0/0/0/0/0)
+- 盔甲鸟 (Lv. 43) (Nature: 勤奋) (Ball: Poke) (Moves: 钢翼 / 暗袭要害 / 直冲钻 / 金属音) (IVs: 0/0/0/0/0/0)
+
+===
+司机 荷黑 (za_rank_d_06)
+Z-A Royale Rank: D
+===
+- 流氓鳄 (Lv. 41) (Nature: 勤奋) (Ball: Poke) (Moves: 挖洞 / 猛撞 / 咬碎 / 铁尾) (IVs: 0/0/0/0/0/0)
+- 流氓鳄 (Lv. 41) (Nature: 勤奋) (Ball: Poke) (Moves: 挖洞 / 猛撞 / 咬碎 / 铁尾) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 源也 (za_rank_d_07)
+Z-A Royale Rank: D
+===
+- 灰尘山 (Lv. 42) (Nature: 勤奋) (Ball: Poke) (Moves: 污泥炸弹 / 剧毒 / 玉石俱碎 / 污泥波) (IVs: 0/0/0/0/0/0)
+- 灰尘山 (Lv. 42) (Nature: 勤奋) (Ball: Poke) (Moves: 污泥炸弹 / 剧毒 / 玉石俱碎 / 污泥波) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 真宵 (za_rank_d_08)
+Z-A Royale Rank: D
+===
+- 光电伞蜥 (Lv. 42) (Nature: 勤奋) (Ball: Poke) (Moves: 广域破坏 / 晨光 / 十万伏特 / 充电) (IVs: 0/0/0/0/0/0)
+- 嗡蝠 (Lv. 42) (Nature: 勤奋) (Ball: Poke) (Moves: 吹飞 / 愤怒门牙 / 空气之刃 / 刺耳声) (IVs: 0/0/0/0/0/0)
+
+===
+工人 金治 (za_rank_d_09)
+Z-A Royale Rank: D
+===
+- 大钢蛇 (Lv. 42) (Nature: 勤奋) (Ball: Poke) (Moves: 刺耳声 / 流沙深渊 / 隐形岩 / 重磅冲撞) (IVs: 0/0/0/0/0/0)
+- 小碎钻 (Lv. 42) (Nature: 勤奋) (Ball: Poke) (Moves: 光墙 / 加农光炮 / 岩崩 / 隐形岩) (IVs: 0/0/0/0/0/0)
+
+===
+警察 美沙希 (za_rank_d_10)
+Z-A Royale Rank: D
+===
+- 摔角鹰人 (Lv. 43) (Nature: 勤奋) (Ball: Poke) (Moves: 弹跳 / 挑衅 / 飞身重压 / 剑舞) (IVs: 0/0/0/0/0/0)
+- 怪力 (Lv. 43) (Nature: 勤奋) (Ball: Poke) (Moves: 劈瓦 / 重踏 / 看穿 / 重磅冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+灵异迷 科莱特 (za_rank_d_11)
+Z-A Royale Rank: D
+===
+- 灯火幽灵 (Lv. 43) (Nature: 勤奋) (Ball: Poke) (Moves: 火焰旋涡 / 喷射火焰 / 暗影球 / 火焰轮) (IVs: 0/0/0/0/0/0)
+- 灯火幽灵 (Lv. 43) (Nature: 勤奋) (Ball: Poke) (Moves: 火焰旋涡 / 喷射火焰 / 暗影球 / 火焰轮) (IVs: 0/0/0/0/0/0)
+
+===
+对战少女 莉莉可 (za_rank_d_12)
+Z-A Royale Rank: D
+===
+- 列阵兵 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 铁头 / 劈瓦 / 背水一战 / 铁壁) (IVs: 0/0/0/0/0/0)
+- 霸道熊猫 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 抛下狠话 / 狂舞挥打 / 咬碎 / 泰山压顶) (IVs: 0/0/0/0/0/0)
+
+===
+长袖和服少女 汐音 (za_rank_d_13)
+Z-A Royale Rank: D
+===
+- 花洁夫人-1 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 魔法叶 / 撒娇 / 光合作用 / 能量球) (IVs: 0/0/0/0/0/0)
+- 花洁夫人-2 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 魔法叶 / 撒娇 / 光合作用 / 能量球) (IVs: 0/0/0/0/0/0)
+
+===
+富家少爷 利欧 (za_rank_d_14)
+Z-A Royale Rank: D
+===
+- 双剑鞘 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影爪 / 铁壁 / 铁头 / 剑舞) (IVs: 0/0/0/0/0/0)
+- 沙基拉斯 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 地震 / 尖石攻击 / 岩石爆击) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 明日香 (za_rank_d_15)
+Z-A Royale Rank: D
+===
+- 冰岩怪 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 猛撞 / 冰柱坠击 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+- 皮可西 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 月光 / 瞬间失忆 / 魔法闪耀 / 魔法火焰) (IVs: 0/0/0/0/0/0)
+- 喷火驼 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 大地之力 / 咒术 / 猛撞 / 地震) (IVs: 0/0/0/0/0/0)
+
+===
+来电伍 太志 (za_rank_d_16)
+Z-A Royale Rank: D
+===
+- 咚咚鼠 (Lv. 42) (Nature: 勤奋) (Ball: Poke) (Moves: 伏特替换 / 嬉闹 / 十万伏特 / 愤怒门牙) (IVs: 0/0/0/0/0/0)
+- 皮卡丘 (Lv. 42) (Nature: 勤奋) (Ball: Poke) (Moves: 十万伏特 / 充电 / 光墙 / 打雷) (IVs: 0/0/0/0/0/0)
+
+===
+正义社 居荷 (za_rank_d_17)
+Z-A Royale Rank: D
+===
+- 恰雷姆 (Lv. 43) (Nature: 勤奋) (Ball: Poke) (Moves: 意念头锤 / 猛撞 / 高速移动 / 自我再生) (IVs: 0/0/0/0/0/0)
+- 赫拉克罗斯 (Lv. 43) (Nature: 勤奋) (Ball: Poke) (Moves: 岩石爆击 / 虫鸣 / 猛扑 / 剑舞) (IVs: 0/0/0/0/0/0)
+
+===
+正义社 爱菜 (za_rank_d_18)
+Z-A Royale Rank: D
+===
+- 南瓜精 (Lv. 43) (Nature: 勤奋) (Ball: Poke) (Moves: 狂舞挥打 / 催眠术 / 暗影球 / 魔法火焰) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 43) (Nature: 勤奋) (Ball: Poke) (Moves: 幻象光线 / 暗袭要害 / 力量宝石 / 意念头锤) (IVs: 0/0/0/0/0/0)
+
+===
+锈蚀组 手下 (za_rank_d_19)
+Z-A Royale Rank: D
+===
+- 波士可多拉 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 铁头 / 金属音 / 猛撞 / 铁尾) (IVs: 0/0/0/0/0/0)
+- 大钢蛇 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 流沙深渊 / 隐形岩 / 重磅冲撞 / 挖洞) (IVs: 0/0/0/0/0/0)
+
+===
+锈蚀组 手下 (za_rank_d_20)
+Z-A Royale Rank: D
+===
+- 大食花 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 毒击 / 汲取 / 污泥波 / 强力鞭打) (IVs: 0/0/0/0/0/0)
+- 毒蔷薇 (Lv. 44) (Nature: 勤奋) (Ball: Poke) (Moves: 终极吸取 / 毒击 / 光合作用 / 剧毒) (IVs: 0/0/0/0/0/0)
+
+===
+商务人士 库克诺 (za_rank_e_01)
+Z-A Royale Rank: E
+===
+- 头巾混混 (Lv. 39) (Nature: 勤奋) (Ball: Poke) (Moves: 守住 / 抛下狠话 / 劈瓦 / 看穿) (IVs: 0/0/0/0/0/0)
+- 黑鲁加 (Lv. 39) (Nature: 勤奋) (Ball: Poke) (Moves: 大声咆哮 / 猛撞 / 火焰牙 / 恶之波动) (IVs: 0/0/0/0/0/0)
+
+===
+灵异迷 克蕾露 (za_rank_e_02)
+Z-A Royale Rank: E
+===
+- 怨影娃娃 (Lv. 35) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影爪 / 咒术 / 暗影球 / 剑舞) (IVs: 0/0/0/0/0/0)
+- 烛光灵 (Lv. 35) (Nature: 勤奋) (Ball: Poke) (Moves: 磷火 / 火焰旋涡 / 喷射火焰 / 暗影球) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 麻雅 (za_rank_e_03)
+Z-A Royale Rank: E
+===
+- 伞电蜥 (Lv. 35) (Nature: 勤奋) (Ball: Poke) (Moves: 重踏 / 伏特替换 / 广域破坏 / 晨光) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 35) (Nature: 勤奋) (Ball: Poke) (Moves: 怪异电波 / 雷电牙 / 吼叫 / 大声咆哮) (IVs: 0/0/0/0/0/0)
+
+===
+司机 尤莉 (za_rank_e_04)
+Z-A Royale Rank: E
+===
+- 勇基拉 (Lv. 36) (Nature: 勤奋) (Ball: Poke) (Moves: 精神利刃 / 自我再生 / 精神冲击 / 精神强念) (IVs: 0/0/0/0/0/0)
+- 大比鸟 (Lv. 36) (Nature: 勤奋) (Ball: Poke) (Moves: 翅膀攻击 / 吹飞 / 高速移动 / 空气之刃) (IVs: 0/0/0/0/0/0)
+
+===
+千金小姐 秋穗 (za_rank_e_05)
+Z-A Royale Rank: E
+===
+- 黏美儿 (Lv. 40) (Nature: 勤奋) (Ball: Poke) (Moves: 泥巴射击 / 水之波动 / 龙之波动 / 猛撞) (IVs: 0/0/0/0/0/0)
+- 皮可西 (Lv. 40) (Nature: 勤奋) (Ball: Poke) (Moves: 泡沫光线 / 月光 / 瞬间失忆 / 魔法闪耀) (IVs: 0/0/0/0/0/0)
+
+===
+工人 典久 (za_rank_e_06)
+Z-A Royale Rank: E
+===
+- 大岩蛇 (Lv. 36) (Nature: 勤奋) (Ball: Poke) (Moves: 广域破坏 / 刺耳声 / 流沙深渊 / 隐形岩) (IVs: 0/0/0/0/0/0)
+- 可多拉 (Lv. 36) (Nature: 勤奋) (Ball: Poke) (Moves: 岩崩 / 铁头 / 金属音 / 猛撞) (IVs: 0/0/0/0/0/0)
+
+===
+服务生 唯人 (za_rank_e_07)
+Z-A Royale Rank: E
+===
+- 垃垃藻 (Lv. 39) (Nature: 勤奋) (Ball: Poke) (Moves: 剧毒 / 水之波动 / 毒击 / 龙之波动) (IVs: 0/0/0/0/0/0)
+- 龟足巨铠 (Lv. 39) (Nature: 勤奋) (Ball: Poke) (Moves: 岩石爆击 / 重踏 / 劈开 / 铁壁) (IVs: 0/0/0/0/0/0)
+
+===
+游客 君惠 (za_rank_e_08)
+Z-A Royale Rank: E
+===
+- 蜈蚣王 (Lv. 37) (Nature: 勤奋) (Ball: Poke) (Moves: 飞弹针 / 猛撞 / 毒击 / 剧毒) (IVs: 0/0/0/0/0/0)
+- 泥巴鱼 (Lv. 37) (Nature: 勤奋) (Ball: Poke) (Moves: 充电 / 电光 / 地震 / 放电) (IVs: 0/0/0/0/0/0)
+
+===
+艺术家 莉丽 (za_rank_e_09)
+Z-A Royale Rank: E
+===
+- 多多冰 (Lv. 37) (Nature: 勤奋) (Ball: Poke) (Moves: 玉石俱碎 / 冰柱坠击 / 溶化 / 冰冻光束) (IVs: 0/0/0/0/0/0)
+- 灰尘山 (Lv. 37) (Nature: 勤奋) (Ball: Poke) (Moves: 毒击 / 污泥炸弹 / 剧毒 / 玉石俱碎) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 孝人 (za_rank_e_10)
+Z-A Royale Rank: E
+===
+- 嗡蝠 (Lv. 38) (Nature: 勤奋) (Ball: Poke) (Moves: 汲取 / 吹飞 / 愤怒门牙 / 空气之刃) (IVs: 0/0/0/0/0/0)
+- 七夕青鸟 (Lv. 38) (Nature: 勤奋) (Ball: Poke) (Moves: 神秘守护 / 棉花防守 / 龙卷风 / 猛撞) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 多米奥 (za_rank_e_11)
+Z-A Royale Rank: E
+===
+- 尖牙陆鲨 (Lv. 39) (Nature: 勤奋) (Ball: Poke) (Moves: 重踏 / 咬住 / 劈开 / 龙爪) (IVs: 0/0/0/0/0/0)
+- 雷丘 (Lv. 39) (Nature: 勤奋) (Ball: Poke) (Moves: 撒娇 / 十万伏特 / 充电 / 光墙) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 克蕾亚 (za_rank_e_12)
+Z-A Royale Rank: E
+===
+- 可多拉 (Lv. 36) (Nature: 勤奋) (Ball: Poke) (Moves: 岩崩 / 铁头 / 金属音 / 猛撞) (IVs: 0/0/0/0/0/0)
+- 喷火驼 (Lv. 36) (Nature: 勤奋) (Ball: Poke) (Moves: 喷烟 / 大地之力 / 咒术 / 猛撞) (IVs: 0/0/0/0/0/0)
+
+===
+灵异迷 希实 (za_rank_e_13)
+Z-A Royale Rank: E
+===
+- 南瓜精 (Lv. 38) (Nature: 勤奋) (Ball: Poke) (Moves: 种子机关枪 / 狂舞挥打 / 催眠术 / 暗影球) (IVs: 0/0/0/0/0/0)
+- 小木灵 (Lv. 38) (Nature: 勤奋) (Ball: Poke) (Moves: 生长 / 木角 / 森林咒术 / 潜灵奇袭) (IVs: 0/0/0/0/0/0)
+
+===
+长袖和服少女 桐华 (za_rank_e_14)
+Z-A Royale Rank: E
+===
+- 钥圈儿 (Lv. 39) (Nature: 勤奋) (Ball: Poke) (Moves: 金属爪 / 金属音 / 吸取之吻 / 加农光炮) (IVs: 0/0/0/0/0/0)
+- 沙奈朵 (Lv. 39) (Nature: 勤奋) (Ball: Poke) (Moves: 影子分身 / 祈愿 / 冥想 / 精神强念) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 杰斯坦 (za_rank_e_15)
+Z-A Royale Rank: E
+===
+- 巨钳螳螂 (Lv. 39) (Nature: 勤奋) (Ball: Poke) (Moves: 聚气 / 十字剪 / 虫鸣 / 空气之刃) (IVs: 0/0/0/0/0/0)
+- 龟足巨铠 (Lv. 39) (Nature: 勤奋) (Ball: Poke) (Moves: 岩石爆击 / 重踏 / 劈开 / 铁壁) (IVs: 0/0/0/0/0/0)
+- 灰尘山 (Lv. 39) (Nature: 勤奋) (Ball: Poke) (Moves: 污泥炸弹 / 剧毒 / 玉石俱碎 / 污泥波) (IVs: 0/0/0/0/0/0)
+
+===
+来电伍 欧席 (za_rank_e_16)
+Z-A Royale Rank: E
+===
+- 河马兽 (Lv. 38) (Nature: 勤奋) (Ball: Poke) (Moves: 瞬间失忆 / 猛撞 / 吼叫 / 重磅冲撞) (IVs: 0/0/0/0/0/0)
+- 大岩蛇 (Lv. 38) (Nature: 勤奋) (Ball: Poke) (Moves: 广域破坏 / 刺耳声 / 流沙深渊 / 隐形岩) (IVs: 0/0/0/0/0/0)
+
+===
+来电伍 熙集 (za_rank_e_17)
+Z-A Royale Rank: E
+===
+- 电龙 (Lv. 38) (Nature: 勤奋) (Ball: Quick) (Moves: 奇异之光 / 棉花防守 / 力量宝石 / 十万伏特) (IVs: 0/0/0/0/0/0)
+- 电飞鼠 (Lv. 38) (Nature: 勤奋) (Ball: Quick) (Moves: 翅膀攻击 / 怪异电波 / 电光 / 空气之刃) (IVs: 0/0/0/0/0/0)
+
+===
+正义社 蓝木 (za_rank_e_18)
+Z-A Royale Rank: E
+===
+- 恰雷姆 (Lv. 39) (Nature: 勤奋) (Ball: Poke) (Moves: 冥想 / 意念头锤 / 猛撞 / 高速移动) (IVs: 0/0/0/0/0/0)
+- 豪力 (Lv. 39) (Nature: 勤奋) (Ball: Poke) (Moves: 健美 / 劈瓦 / 重踏 / 看穿) (IVs: 0/0/0/0/0/0)
+
+===
+正义社 梦子 (za_rank_e_19)
+Z-A Royale Rank: E
+===
+- 诅咒娃娃 (Lv. 39) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影爪 / 咒术 / 暗影球 / 剑舞) (IVs: 0/0/0/0/0/0)
+- 鬼斯通 (Lv. 39) (Nature: 勤奋) (Ball: Poke) (Moves: 咒术 / 黑雾 / 冰冻之风 / 恶之波动) (IVs: 0/0/0/0/0/0)
+
+===
+学童 多尼 (za_rank_f_01)
+Z-A Royale Rank: F
+===
+- 呱头蛙 (Lv. 31) (Nature: 勤奋) (Ball: Poke) (Moves: 泡沫光线 / 烟幕 / 燕返 / 影子偷袭) (IVs: 0/0/0/0/0/0)
+- 彩粉蝶-6 (Lv. 31) (Nature: 勤奋) (Ball: Poke) (Moves: 超音波 / 幻象光线 / 急速折返 / 空气之刃) (IVs: 0/0/0/0/0/0)
+
+===
+学童 诺艾美 (za_rank_f_02)
+Z-A Royale Rank: F
+===
+- 胖胖哈力 (Lv. 31) (Nature: 勤奋) (Ball: Poke) (Moves: 咬住 / 寄生种子 / 飞弹针 / 猛撞) (IVs: 0/0/0/0/0/0)
+- 火箭雀 (Lv. 31) (Nature: 勤奋) (Ball: Poke) (Moves: 羽毛舞 / 吹飞 / 火焰轮 / 钢翼) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 桃次郎 (za_rank_f_03)
+Z-A Royale Rank: F
+===
+- 麻麻小鱼 (Lv. 33) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 电磁波 / 电光) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 33) (Nature: 勤奋) (Ball: Poke) (Moves: 怪异电波 / 雷电牙 / 吼叫 / 大声咆哮) (IVs: 0/0/0/0/0/0)
+
+===
+服务生 树也 (za_rank_f_04)
+Z-A Royale Rank: F
+===
+- 铁臂枪虾 (Lv. 33) (Nature: 勤奋) (Ball: Poke) (Moves: 水流喷射 / 泥巴射击 / 水之波动 / 剑舞) (IVs: 0/0/0/0/0/0)
+- 迷你冰 (Lv. 33) (Nature: 勤奋) (Ball: Poke) (Moves: 冰冻之风 / 玉石俱碎 / 冰柱坠击 / 溶化) (IVs: 0/0/0/0/0/0)
+
+===
+女服务生 千春 (za_rank_f_05)
+Z-A Royale Rank: F
+===
+- 冰宝 (Lv. 33) (Nature: 勤奋) (Ball: Poke) (Moves: 冰冻牙 / 铁壁 / 自我再生 / 咬碎) (IVs: 0/0/0/0/0/0)
+- 雪笠怪 (Lv. 33) (Nature: 勤奋) (Ball: Poke) (Moves: 冰砾 / 飞叶快刀 / 冰冻之风 / 生长) (IVs: 0/0/0/0/0/0)
+
+===
+ＯＬ 特鲁娃 (za_rank_f_06)
+Z-A Royale Rank: F
+===
+- 多丽米亚 (Lv. 32) (Nature: 勤奋) (Ball: Poke) (Moves: 棉花防守 / 撒娇 / 咬碎 / 大声咆哮) (IVs: 0/0/0/0/0/0)
+- 超能妙喵 (Lv. 32) (Nature: 勤奋) (Ball: Poke) (Moves: 撒娇 / 幻象光线 / 光墙 / 反射壁) (IVs: 0/0/0/0/0/0)
+
+===
+灵异迷 小祈 (za_rank_f_07)
+Z-A Royale Rank: F
+===
+- 怨影娃娃 (Lv. 31) (Nature: 勤奋) (Ball: Poke) (Moves: 影子偷袭 / 暗影爪 / 咒术 / 暗影球) (IVs: 0/0/0/0/0/0)
+- 小木灵 (Lv. 31) (Nature: 勤奋) (Ball: Poke) (Moves: 奇异之光 / 磷火 / 生长 / 木角) (IVs: 0/0/0/0/0/0)
+
+===
+对战少女 玛莉恩 (za_rank_f_08)
+Z-A Royale Rank: F
+===
+- 利欧路 (Lv. 31) (Nature: 勤奋) (Ball: Poke) (Moves: 碎岩 / 刺耳声 / 看穿 / 重踏) (IVs: 0/0/0/0/0/0)
+- 玛沙那 (Lv. 31) (Nature: 勤奋) (Ball: Poke) (Moves: 幻象光线 / 冥想 / 意念头锤 / 猛撞) (IVs: 0/0/0/0/0/0)
+
+===
+工人 长德 (za_rank_f_09)
+Z-A Royale Rank: F
+===
+- 泥巴鱼 (Lv. 34) (Nature: 勤奋) (Ball: Poke) (Moves: 岩石封锁 / 充电 / 电光 / 地震) (IVs: 0/0/0/0/0/0)
+- 河马兽 (Lv. 34) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 瞬间失忆 / 猛撞 / 吼叫) (IVs: 0/0/0/0/0/0)
+
+===
+游客 真纪子 (za_rank_f_10)
+Z-A Royale Rank: F
+===
+- 凯罗斯 (Lv. 31) (Nature: 勤奋) (Ball: Poke) (Moves: 碎岩 / 狂舞挥打 / 看穿 / 猛撞) (IVs: 0/0/0/0/0/0)
+- 飞天螳螂 (Lv. 31) (Nature: 勤奋) (Ball: Poke) (Moves: 影子分身 / 狂舞挥打 / 劈开 / 聚气) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 达米安 (za_rank_f_11)
+Z-A Royale Rank: F
+===
+- 雪童子 (Lv. 32) (Nature: 勤奋) (Ball: Poke) (Moves: 守住 / 冰冻之风 / 假哭 / 冰冻牙) (IVs: 0/0/0/0/0/0)
+- 雪笠怪 (Lv. 32) (Nature: 勤奋) (Ball: Poke) (Moves: 冰砾 / 飞叶快刀 / 冰冻之风 / 生长) (IVs: 0/0/0/0/0/0)
+
+===
+新星训练家 真守 (za_rank_f_12)
+Z-A Royale Rank: F
+===
+- 火恐龙 (Lv. 32) (Nature: 勤奋) (Ball: Poke) (Moves: 火焰牙 / 火焰旋涡 / 劈开 / 喷射火焰) (IVs: 0/0/0/0/0/0)
+- 哈克龙 (Lv. 32) (Nature: 勤奋) (Ball: Poke) (Moves: 猛撞 / 广域破坏 / 狂舞挥打 / 龙之俯冲) (IVs: 0/0/0/0/0/0)
+- 鬼斯通 (Lv. 32) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影爪 / 咒术 / 黑雾 / 冰冻之风) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 塔姆 (za_rank_f_13)
+Z-A Royale Rank: F
+===
+- 好啦鱿 (Lv. 32) (Nature: 勤奋) (Ball: Poke) (Moves: 拍落 / 幻象光线 / 劈开 / 暗袭要害) (IVs: 0/0/0/0/0/0)
+- 黏黏宝 (Lv. 32) (Nature: 勤奋) (Ball: Poke) (Moves: 守住 / 泥巴射击 / 水之波动 / 龙之波动) (IVs: 0/0/0/0/0/0)
+
+===
+富家少爷 光次 (za_rank_f_14)
+Z-A Royale Rank: F
+===
+- 阿勃梭鲁 (Lv. 34) (Nature: 勤奋) (Ball: Poke) (Moves: 剑舞 / 劈开 / 暗袭要害 / 影子分身) (IVs: 0/0/0/0/0/0)
+- 多丽米亚-2 (Lv. 34) (Nature: 勤奋) (Ball: Poke) (Moves: 棉花防守 / 撒娇 / 咬碎 / 大声咆哮) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 仁美 (za_rank_f_15)
+Z-A Royale Rank: F
+===
+- 卡咪龟 (Lv. 34) (Nature: 勤奋) (Ball: Poke) (Moves: 咬住 / 泡沫光线 / 冰冻之风 / 水流环) (IVs: 0/0/0/0/0/0)
+- 飞天螳螂 (Lv. 34) (Nature: 勤奋) (Ball: Poke) (Moves: 劈开 / 聚气 / 十字剪 / 虫鸣) (IVs: 0/0/0/0/0/0)
+- 胡地 (Lv. 34) (Nature: 勤奋) (Ball: Poke) (Moves: 反射壁 / 精神利刃 / 自我再生 / 精神冲击) (IVs: 0/0/0/0/0/0)
+
+===
+来电伍 方斯 (za_rank_f_16)
+Z-A Royale Rank: F
+===
+- 喷火驼 (Lv. 34) (Nature: 勤奋) (Ball: Poke) (Moves: 喷烟 / 大地之力 / 咒术 / 猛撞) (IVs: 0/0/0/0/0/0)
+- 泥巴鱼 (Lv. 34) (Nature: 勤奋) (Ball: Poke) (Moves: 岩石封锁 / 充电 / 电光 / 地震) (IVs: 0/0/0/0/0/0)
+
+===
+来电伍 温井 (za_rank_f_17)
+Z-A Royale Rank: F
+===
+- 麻麻小鱼 (Lv. 34) (Nature: 勤奋) (Ball: Quick) (Moves: 撞击 / 电磁波 / 电光) (IVs: 0/0/0/0/0/0)
+- 电飞鼠 (Lv. 34) (Nature: 勤奋) (Ball: Quick) (Moves: 充电 / 翅膀攻击 / 怪异电波 / 电光) (IVs: 0/0/0/0/0/0)
+
+===
+商务人士 拓郎 (za_rank_g_01)
+Z-A Royale Rank: G
+===
+- 滑滑小子 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 增强拳 / 岩石封锁 / 守住 / 抛下狠话) (IVs: 0/0/0/0/0/0)
+- 利牙鱼 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 聚气 / 咬住 / 快速折返 / 刺耳声) (IVs: 0/0/0/0/0/0)
+
+===
+ＯＬ 花奏 (za_rank_g_02)
+Z-A Royale Rank: G
+===
+- 爆香猴 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 火焰轮 / 咬住 / 瞬间失忆 / 头锤) (IVs: 0/0/0/0/0/0)
+- 长耳兔 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 电光一闪 / 高速移动 / 撒娇 / 狂舞挥打) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 久直 (za_rank_g_03)
+Z-A Royale Rank: G
+===
+- 破破袋 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 狂舞挥打 / 猛撞 / 毒击 / 污泥炸弹) (IVs: 0/0/0/0/0/0)
+- 滑滑小子 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 增强拳 / 岩石封锁 / 守住 / 抛下狠话) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 爱里 (za_rank_g_04)
+Z-A Royale Rank: G
+===
+- 呆火驼 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 瞬间失忆 / 喷烟 / 大地之力 / 咒术) (IVs: 0/0/0/0/0/0)
+- 车轮球 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 刺耳声 / 飞弹针 / 猛撞 / 毒击) (IVs: 0/0/0/0/0/0)
+
+===
+对战少女 真琴 (za_rank_g_05)
+Z-A Royale Rank: G
+===
+- 玛沙那 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 子弹拳 / 幻象光线 / 冥想 / 意念头锤) (IVs: 0/0/0/0/0/0)
+- 摔角鹰人 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 羽毛舞 / 劈瓦 / 猛扑 / 弹跳) (IVs: 0/0/0/0/0/0)
+
+===
+工人 正彦 (za_rank_g_06)
+Z-A Royale Rank: G
+===
+- 豪力 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 拍落 / 健美 / 劈瓦 / 重踏) (IVs: 0/0/0/0/0/0)
+- 豪力 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 拍落 / 健美 / 劈瓦 / 重踏) (IVs: 0/0/0/0/0/0)
+
+===
+工人 杰路姆 (za_rank_g_07)
+Z-A Royale Rank: G
+===
+- 可可多拉 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 头锤 / 守住 / 岩崩 / 铁头) (IVs: 0/0/0/0/0/0)
+- 螺钉地鼠 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 流沙深渊 / 重踏 / 劈开 / 挖洞) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 隆生 (za_rank_g_08)
+Z-A Royale Rank: G
+===
+- 伞电蜥 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 高速星星 / 抛物面充电 / 重踏 / 伏特替换) (IVs: 0/0/0/0/0/0)
+- 利欧路 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 碎岩 / 刺耳声 / 看穿 / 重踏) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 风花 (za_rank_g_09)
+Z-A Royale Rank: G
+===
+- 坐骑小羊 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 泥巴射击 / 光合作用 / 猛撞 / 重踏) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 怪异电波 / 雷电牙 / 吼叫 / 大声咆哮) (IVs: 0/0/0/0/0/0)
+
+===
+司机 亚齐姆 (za_rank_g_10)
+Z-A Royale Rank: G
+===
+- 混混鳄 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 咬住 / 挖洞 / 猛撞 / 咬碎) (IVs: 0/0/0/0/0/0)
+- 比比鸟 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 龙卷风 / 翅膀攻击 / 吹飞 / 高速移动) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 美星 (za_rank_g_11)
+Z-A Royale Rank: G
+===
+- 青绵鸟 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 魅惑之声 / 白雾 / 龙息 / 神秘守护) (IVs: 0/0/0/0/0/0)
+- 坐骑小羊 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 泥巴射击 / 光合作用 / 猛撞 / 重踏) (IVs: 0/0/0/0/0/0)
+
+===
+艺术家 千寻 (za_rank_g_12)
+Z-A Royale Rank: G
+===
+- 呆火驼 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 瞬间失忆 / 喷烟 / 大地之力 / 咒术) (IVs: 0/0/0/0/0/0)
+- 阿利多斯 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 十字剪 / 刺耳声 / 黏黏网 / 飞弹针) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 小集 (za_rank_g_13)
+Z-A Royale Rank: G
+===
+- 麻麻小鱼 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 电磁波 / 电光) (IVs: 0/0/0/0/0/0)
+- 迷你龙 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 电磁波 / 猛撞 / 广域破坏 / 狂舞挥打) (IVs: 0/0/0/0/0/0)
+
+===
+长袖和服少女 小纺 (za_rank_g_14)
+Z-A Royale Rank: G
+===
+- 花叶蒂 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 吸取之吻 / 祈愿 / 魔法叶 / 撒娇) (IVs: 0/0/0/0/0/0)
+- 咚咚鼠 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 撒娇 / 抛物面充电 / 怪异电波 / 伏特替换) (IVs: 0/0/0/0/0/0)
+
+===
+灵异迷 乔杰特 (za_rank_g_15)
+Z-A Royale Rank: G
+===
+- 勾魂眼 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影爪 / 奇异之光 / 拍落 / 幻象光线) (IVs: 0/0/0/0/0/0)
+- 鬼斯通 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影爪 / 咒术 / 黑雾 / 冰冻之风) (IVs: 0/0/0/0/0/0)
+
+===
+新星训练家 时雄 (za_rank_g_16)
+Z-A Royale Rank: G
+===
+- 鬼斯通 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影爪 / 咒术 / 黑雾 / 冰冻之风) (IVs: 0/0/0/0/0/0)
+- 口呆花 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 拍落 / 魔法叶 / 毒菱 / 毒击) (IVs: 0/0/0/0/0/0)
+- 混混鳄 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 咬住 / 挖洞 / 猛撞 / 咬碎) (IVs: 0/0/0/0/0/0)
+
+===
+千金小姐 小碧 (za_rank_g_17)
+Z-A Royale Rank: G
+===
+- 小碎钻 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 猛撞 / 魔法闪耀 / 铁壁 / 力量宝石) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影爪 / 奇异之光 / 拍落 / 幻象光线) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 崔斯坦 (za_rank_g_18)
+Z-A Royale Rank: G
+===
+- 超能妙喵 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 撒娇 / 幻象光线 / 光墙 / 反射壁) (IVs: 0/0/0/0/0/0)
+- 沙奈朵 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 魔法叶 / 奇异之光 / 撒娇 / 影子分身) (IVs: 0/0/0/0/0/0)
+- 大食花 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 拍落 / 魔法叶 / 毒菱 / 毒击) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 弥生 (za_rank_g_19)
+Z-A Royale Rank: G
+===
+- 幼基拉斯 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 流沙深渊 / 岩崩 / 刺耳声 / 咬碎) (IVs: 0/0/0/0/0/0)
+- 宝石海星 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 水流喷射 / 高速星星 / 泡沫光线 / 幻象光线) (IVs: 0/0/0/0/0/0)
+- 电龙 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 电磁波 / 充电 / 奇异之光 / 棉花防守) (IVs: 0/0/0/0/0/0)
+
+===
+新星训练家 悟朗 (za_rank_g_20)
+Z-A Royale Rank: G
+===
+- 妙蛙草 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 飞叶快刀 / 毒粉 / 催眠粉 / 猛撞) (IVs: 0/0/0/0/0/0)
+- 豪力 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 子弹拳 / 拍落 / 健美 / 劈瓦) (IVs: 0/0/0/0/0/0)
+- 鬼斯通 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影爪 / 咒术 / 黑雾 / 冰冻之风) (IVs: 0/0/0/0/0/0)
+
+===
+富家少爷 大智 (za_rank_g_21)
+Z-A Royale Rank: G
+===
+- 雷电兽 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 怪异电波 / 雷电牙 / 吼叫 / 大声咆哮) (IVs: 0/0/0/0/0/0)
+- 阿勃梭鲁 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 看穿 / 剑舞 / 劈开 / 暗袭要害) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 慎一郎 (za_rank_g_22)
+Z-A Royale Rank: G
+===
+- 蜈蚣王 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 刺耳声 / 飞弹针 / 猛撞 / 毒击) (IVs: 0/0/0/0/0/0)
+- 巨牙鲨 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 聚气 / 咬住 / 快速折返 / 刺耳声) (IVs: 0/0/0/0/0/0)
+- 黑鲁加 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 咬住 / 大声咆哮 / 猛撞 / 火焰牙) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 翔子 (za_rank_g_23)
+Z-A Royale Rank: G
+===
+- 皮可西 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 挥指 / 泡沫光线 / 月光 / 瞬间失忆) (IVs: 0/0/0/0/0/0)
+- 大嘴娃 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 撒娇 / 吸取之吻 / 铁壁 / 咬碎) (IVs: 0/0/0/0/0/0)
+- 路卡利欧 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 碎岩 / 刺耳声 / 波导弹 / 重踏) (IVs: 0/0/0/0/0/0)
+
+===
+新星训练家 玛空 (za_rank_g_24)
+Z-A Royale Rank: G
+===
+- 长尾火狐 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 撒娇 / 幻象光线 / 火焰旋涡 / 光墙) (IVs: 0/0/0/0/0/0)
+- 车轮球 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 刺耳声 / 飞弹针 / 猛撞 / 毒击) (IVs: 0/0/0/0/0/0)
+- 阿利多斯 (Lv. 29) (Nature: 勤奋) (Ball: Poke) (Moves: 十字剪 / 刺耳声 / 黏黏网 / 飞弹针) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦中心前台姐姐 伊雅丝 (za_rank_g_25)
+Z-A Royale Rank: G
+===
+- 差不多娃娃 (Lv. 30) (Nature: 勤奋) (Ball: Heal) (Moves: 冰冻之风 / 吸取之吻 / 意念头锤 / 瞬间失忆) (IVs: 0/0/0/0/0/0)
+- 差不多娃娃 (Lv. 30) (Nature: 勤奋) (Ball: Heal) (Moves: 冰冻之风 / 吸取之吻 / 意念头锤 / 瞬间失忆) (IVs: 0/0/0/0/0/0)
+- 沙奈朵 (Lv. 30) (Nature: 勤奋) (Ball: Heal) (Moves: 魔法叶 / 奇异之光 / 撒娇 / 影子分身) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 平河 (za_rank_g_26)
+Z-A Royale Rank: G
+===
+- 勾魂眼 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影爪 / 奇异之光 / 拍落 / 幻象光线) (IVs: 0/0/0/0/0/0)
+- 大食花 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 拍落 / 魔法叶 / 毒菱 / 毒击) (IVs: 0/0/0/0/0/0)
+- 小碎钻 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 魔法闪耀 / 铁壁 / 力量宝石 / 光墙) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 惠美 (za_rank_g_27)
+Z-A Royale Rank: G
+===
+- 电龙 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 电磁波 / 充电 / 奇异之光 / 棉花防守) (IVs: 0/0/0/0/0/0)
+- 毒蔷薇 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 魔法叶 / 催眠粉 / 毒菱 / 终极吸取) (IVs: 0/0/0/0/0/0)
+- 暴鲤龙 (Lv. 30) (Nature: 勤奋) (Ball: Poke) (Moves: 跃起 / 龙卷风 / 攀瀑 / 咬碎) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 保罗 (za_rank_inf1_01)
+Z-A Royale Rank: Infinite
+===
+- 宝石海星 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 水流裂破 / 冲浪 / 自我再生 / 水炮) (IVs: 0/0/0/0/0/0)
+- 暴鲤龙 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 暴风 / 龙之俯冲 / 水炮 / 破坏光线) (IVs: 0/0/0/0/0/0)
+
+===
+游客 洋琪 (za_rank_inf1_02)
+Z-A Royale Rank: Infinite
+===
+- 盔甲鸟 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 金属音 / 撒菱 / 铁壁 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+- 信使鸟 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 羽毛舞 / 冰冻拳 / 冷冻干燥 / 暴风雪) (IVs: 0/0/0/0/0/0)
+
+===
+对战少女 莉莉可 (za_rank_inf1_03)
+Z-A Royale Rank: Infinite
+===
+- 列阵兵 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 背水一战 / 铁壁 / 近身战 / 超级角击) (IVs: 0/0/0/0/0/0)
+- 霸道熊猫 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 泰山压顶 / 逆鳞 / 聚气) (IVs: 0/0/0/0/0/0)
+
+===
+ＯＬ 凯莉 (za_rank_inf1_04)
+Z-A Royale Rank: Infinite
+===
+- 罗丝雷朵 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 毒击 / 光合作用 / 剧毒 / 飞叶风暴) (IVs: 0/0/0/0/0/0)
+- 差不多娃娃 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 猛撞 / 祈愿 / 巨声 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 晋丞 (za_rank_inf1_05)
+Z-A Royale Rank: Infinite
+===
+- 河马兽 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 吼叫 / 重磅冲撞 / 地震 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+- 流氓鳄 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 铁尾 / 地震 / 舍身冲撞 / 逆鳞) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 芽衣 (za_rank_inf1_06)
+Z-A Royale Rank: Infinite
+===
+- 龙头地鼠 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 剑舞 / 直冲钻 / 地震 / 超级角击) (IVs: 0/0/0/0/0/0)
+- 喷火驼 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 地震 / 喷射火焰 / 舍身冲撞 / 高温重压) (IVs: 0/0/0/0/0/0)
+
+===
+工人 典久 (za_rank_inf1_07)
+Z-A Royale Rank: Infinite
+===
+- 大钢蛇 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 重磅冲撞 / 挖洞 / 尖石攻击 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+- 波士可多拉 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 铁尾 / 铁壁 / 重磅冲撞 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+工人 大地 (za_rank_inf1_08)
+Z-A Royale Rank: Infinite
+===
+- 怪力 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 看穿 / 重磅冲撞 / 舍身冲撞 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+- 掘地兔 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 弹跳 / 猛撞 / 愤怒门牙 / 地震) (IVs: 0/0/0/0/0/0)
+
+===
+学童 千美 (za_rank_inf1_09)
+Z-A Royale Rank: Infinite
+===
+- 掘地兔 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 弹跳 / 猛撞 / 愤怒门牙 / 地震) (IVs: 0/0/0/0/0/0)
+- 妖火红狐 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 磷火 / 精神强念 / 高速移动 / 大字爆炎) (IVs: 0/0/0/0/0/0)
+
+===
+商务人士 敦也 (za_rank_inf1_10)
+Z-A Royale Rank: Infinite
+===
+- 头巾混混 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 铁尾 / 爆裂拳 / 双刃头锤) (IVs: 0/0/0/0/0/0)
+- 黑鲁加 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 恶之波动 / 喷射火焰 / 咬碎 / 过热) (IVs: 0/0/0/0/0/0)
+
+===
+灵异迷 乔杰特 (za_rank_inf1_11)
+Z-A Royale Rank: Infinite
+===
+- 耿鬼 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影球 / 污泥波 / 终焉之歌 / 潜灵奇袭) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 58) (Held Item: 勾魂眼进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影球 / 自我再生 / 抛下狠话 / 潜灵奇袭) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 达米安 (za_rank_inf1_12)
+Z-A Royale Rank: Infinite
+===
+- 冰鬼护 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 冰柱坠击 / 咬碎 / 暴风雪 / 大爆炸) (IVs: 0/0/0/0/0/0)
+- 暴雪王 (Lv. 57) (Held Item: 暴雪王进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 寄生种子 / 木槌 / 暴风雪 / 飞叶风暴) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 俊介 (za_rank_inf1_13)
+Z-A Royale Rank: Infinite
+===
+- 黑鲁加 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 恶之波动 / 喷射火焰 / 咬碎 / 过热) (IVs: 0/0/0/0/0/0)
+- 坐骑山羊 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 舍身冲撞 / 叶刃 / 超级角击 / 地震) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 卡丽妮 (za_rank_inf1_14)
+Z-A Royale Rank: Infinite
+===
+- 火炎狮 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 大地之力 / 喷射火焰 / 咬碎 / 巨声) (IVs: 0/0/0/0/0/0)
+- 烈箭鹰 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 钢翼 / 空气之刃 / 高速移动 / 闪焰冲锋) (IVs: 0/0/0/0/0/0)
+
+===
+游客 亚古拉 (za_rank_inf1_15)
+Z-A Royale Rank: Infinite
+===
+- 喷火驼 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 地震 / 喷射火焰 / 舍身冲撞 / 高温重压) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影球 / 自我再生 / 抛下狠话 / 潜灵奇袭) (IVs: 0/0/0/0/0/0)
+- 巨牙鲨 (Lv. 57) (Held Item: 巨牙鲨进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 猛撞 / 水流裂破 / 弹跳 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+长袖和服少女 麻衣子 (za_rank_inf1_16)
+Z-A Royale Rank: Infinite
+===
+- 胖甜妮 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 能量球 / 祈愿 / 嬉闹 / 黏黏网) (IVs: 0/0/0/0/0/0)
+- 芳香精 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 月亮之力 / 精神强念 / 回复封锁 / 催眠术) (IVs: 0/0/0/0/0/0)
+
+===
+司机 亚齐姆 (za_rank_inf1_17)
+Z-A Royale Rank: Infinite
+===
+- 流氓鳄 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 铁尾 / 地震 / 舍身冲撞 / 逆鳞) (IVs: 0/0/0/0/0/0)
+- 大比鸟 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 空气之刃 / 羽毛舞 / 暴风 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+
+===
+司机 尤莉 (za_rank_inf1_18)
+Z-A Royale Rank: Infinite
+===
+- 胡地 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 精神强念 / 神秘守护 / 预知未来 / 冥想) (IVs: 0/0/0/0/0/0)
+- 大比鸟 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 空气之刃 / 羽毛舞 / 暴风 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+
+===
+学童 克勤 (za_rank_inf1_19)
+Z-A Royale Rank: Infinite
+===
+- 阿利多斯 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 虫鸣 / 汲取 / 猛扑 / 超级角击) (IVs: 0/0/0/0/0/0)
+- 蜈蚣王 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 十字剪 / 高速移动 / 舍身冲撞 / 超级角击) (IVs: 0/0/0/0/0/0)
+
+===
+ＯＬ 琉美 (za_rank_inf1_20)
+Z-A Royale Rank: Infinite
+===
+- 雷丘 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 十万伏特 / 充电 / 光墙 / 打雷) (IVs: 0/0/0/0/0/0)
+- 皮可西 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 魔法火焰 / 月亮之力 / 空气之刃 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+商务人士 匠恩 (za_rank_inf1_21)
+Z-A Royale Rank: Infinite
+===
+- 大针蜂 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 毒菱 / 猛扑 / 毒击 / 直冲钻) (IVs: 0/0/0/0/0/0)
+- 霸道熊猫 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 泰山压顶 / 逆鳞 / 聚气) (IVs: 0/0/0/0/0/0)
+- 袋兽 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 挺住 / 逆鳞 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+
+===
+游客 真纪子 (za_rank_inf1_22)
+Z-A Royale Rank: Infinite
+===
+- 凯罗斯 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 十字剪 / 猛扑 / 剑舞 / 近身战) (IVs: 0/0/0/0/0/0)
+- 飞天螳螂 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 虫鸣 / 空气之刃 / 剑舞 / 猛扑) (IVs: 0/0/0/0/0/0)
+
+===
+艺术家 莉丽 (za_rank_inf1_23)
+Z-A Royale Rank: Infinite
+===
+- 双倍多多冰 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 溶化 / 冰冻光束 / 大爆炸 / 暴风雪) (IVs: 0/0/0/0/0/0)
+- 灰尘山 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 玉石俱碎 / 污泥波 / 垃圾射击 / 大爆炸) (IVs: 0/0/0/0/0/0)
+- 冰鬼护 (Lv. 58) (Held Item: 冰鬼护进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 暴风雪 / 咬碎 / 冰柱坠击 / 冷冻干燥) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 真宵 (za_rank_inf1_24)
+Z-A Royale Rank: Infinite
+===
+- 光电伞蜥 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 晨光 / 十万伏特 / 充电 / 打雷) (IVs: 0/0/0/0/0/0)
+- 音波龙 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 空气之刃 / 刺耳声 / 暴风 / 爆音波) (IVs: 0/0/0/0/0/0)
+
+===
+新星训练家 真守 (za_rank_inf1_25)
+Z-A Royale Rank: Infinite
+===
+- 喷火龙 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 劈开 / 喷射火焰 / 龙之俯冲 / 闪焰冲锋) (IVs: 0/0/0/0/0/0)
+- 快龙 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 龙之俯冲 / 神秘守护 / 神速 / 逆鳞) (IVs: 0/0/0/0/0/0)
+
+===
+ＯＬ 莉卡 (za_rank_inf1_26)
+Z-A Royale Rank: Infinite
+===
+- 咚咚鼠 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 嬉闹 / 十万伏特 / 愤怒门牙 / 打雷) (IVs: 0/0/0/0/0/0)
+- 大食花 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 汲取 / 污泥波 / 强力鞭打 / 飞叶风暴) (IVs: 0/0/0/0/0/0)
+
+===
+长袖和服少女 汐音 (za_rank_inf1_27)
+Z-A Royale Rank: Infinite
+===
+- 花洁夫人-1 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 撒娇 / 光合作用 / 能量球 / 日光束) (IVs: 0/0/0/0/0/0)
+- 花洁夫人-2 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 撒娇 / 光合作用 / 能量球 / 日光束) (IVs: 0/0/0/0/0/0)
+
+===
+资深训练家 凯萨琳 (za_rank_inf1_28)
+Z-A Royale Rank: Infinite
+===
+- 呆壳兽 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 瞬间失忆 / 冲浪 / 精神强念 / 预知未来) (IVs: 0/0/0/0/0/0)
+- 麻麻鳗鱼王 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 十万伏特 / 疯狂伏特 / 电磁炮 / 愤怒门牙) (IVs: 0/0/0/0/0/0)
+- 长耳兔 (Lv. 58) (Held Item: 长耳兔进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 铁尾 / 棉花防守 / 弹跳 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 尚恩 (za_rank_inf1_29)
+Z-A Royale Rank: Infinite
+===
+- 沙奈朵 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 冥想 / 精神强念 / 魔法火焰 / 月亮之力) (IVs: 0/0/0/0/0/0)
+- 胡地 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 精神强念 / 神秘守护 / 预知未来 / 冥想) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 源也 (za_rank_inf1_30)
+Z-A Royale Rank: Infinite
+===
+- 灰尘山 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 玉石俱碎 / 污泥波 / 垃圾射击 / 大爆炸) (IVs: 0/0/0/0/0/0)
+- 灰尘山 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 玉石俱碎 / 污泥波 / 垃圾射击 / 大爆炸) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 修史 (za_rank_inf1_31)
+Z-A Royale Rank: Infinite
+===
+- 冰雪巨龙 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 冰冻光束 / 光墙 / 暴风雪 / 破坏光线) (IVs: 0/0/0/0/0/0)
+- 怪颚龙 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 龙爪 / 地震 / 终极冲击 / 双刃头锤) (IVs: 0/0/0/0/0/0)
+- 化石翼龙 (Lv. 58) (Held Item: 化石翼龙进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 铁头 / 猛撞 / 尖石攻击 / 破坏光线) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 桃代 (za_rank_inf1_32)
+Z-A Royale Rank: Infinite
+===
+- 信使鸟 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 羽毛舞 / 冰冻拳 / 冷冻干燥 / 暴风雪) (IVs: 0/0/0/0/0/0)
+- 信使鸟 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 羽毛舞 / 冰冻拳 / 冷冻干燥 / 暴风雪) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 罗塞尼 (za_rank_inf1_33)
+Z-A Royale Rank: Infinite
+===
+- 大比鸟 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 空气之刃 / 羽毛舞 / 暴风 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+- 烈箭鹰 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 钢翼 / 空气之刃 / 高速移动 / 闪焰冲锋) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 美星 (za_rank_inf1_34)
+Z-A Royale Rank: Infinite
+===
+- 坐骑山羊 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 舍身冲撞 / 叶刃 / 超级角击 / 地震) (IVs: 0/0/0/0/0/0)
+- 七夕青鸟 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 月亮之力 / 羽毛舞 / 勇鸟猛攻 / 龙之俯冲) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦中心前台姐姐 伊雅丝 (za_rank_inf1_35)
+Z-A Royale Rank: Infinite
+===
+- 差不多娃娃 (Lv. 56) (Nature: 勤奋) (Ball: Heal) (Moves: 猛撞 / 祈愿 / 巨声 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+- 呆呆王 (Lv. 56) (Nature: 勤奋) (Ball: Heal) (Moves: 瞬间失忆 / 冲浪 / 精神强念 / 预知未来) (IVs: 0/0/0/0/0/0)
+- 咚咚鼠 (Lv. 56) (Nature: 勤奋) (Ball: Heal) (Moves: 嬉闹 / 十万伏特 / 愤怒门牙 / 打雷) (IVs: 0/0/0/0/0/0)
+
+===
+女服务生 布妮吉特 (za_rank_inf1_36)
+Z-A Royale Rank: Infinite
+===
+- 掘地兔 (Lv. 57) (Nature: 内敛) (Ball: Poke) (Moves: 弹跳 / 猛撞 / 愤怒门牙 / 地震) (IVs: 0/0/0/0/0/0)
+- 皮可西 (Lv. 57) (Nature: 内敛) (Ball: Poke) (Moves: 魔法火焰 / 月亮之力 / 空气之刃 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+- 超能妙喵-1 (♀) (Lv. 57) (Nature: 内敛) (Ball: Poke) (Moves: 精神冲击 / 暗影球 / 精神强念 / 预知未来) (IVs: 0/0/0/0/0/0)
+
+===
+服务生 弗洛伊 (za_rank_inf1_37)
+Z-A Royale Rank: Infinite
+===
+- 冷水猿 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 头锤 / 水炮 / 咬碎 / 真气弹) (IVs: 0/0/0/0/0/0)
+- 龟足巨铠 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 劈瓦 / 水流裂破 / 尖石攻击 / 近身战) (IVs: 0/0/0/0/0/0)
+
+===
+富家少爷 大智 (za_rank_inf1_38)
+Z-A Royale Rank: Infinite
+===
+- 雷电兽 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 充电 / 十万伏特 / 疯狂伏特 / 打雷) (IVs: 0/0/0/0/0/0)
+- 阿勃梭鲁 (Lv. 56) (Nature: 勤奋) (Ball: Poke) (Moves: 聚气 / 空气之刃 / 预知未来 / 终焉之歌) (IVs: 0/0/0/0/0/0)
+
+===
+富家少爷 利欧 (za_rank_inf1_39)
+Z-A Royale Rank: Infinite
+===
+- 坚盾剑怪 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 铁壁 / 铁头 / 剑舞 / 双刃头锤) (IVs: 0/0/0/0/0/0)
+- 班基拉斯 (Lv. 58) (Nature: 勤奋) (Ball: Poke) (Moves: 岩石爆击 / 破坏光线 / 重磅冲撞 / 终极冲击) (IVs: 0/0/0/0/0/0)
+
+===
+千金小姐 雪乃 (za_rank_inf1_40)
+Z-A Royale Rank: Infinite
+===
+- 长耳兔 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 铁尾 / 棉花防守 / 弹跳 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+- 七夕青鸟 (Lv. 57) (Nature: 勤奋) (Ball: Poke) (Moves: 月亮之力 / 羽毛舞 / 勇鸟猛攻 / 龙之俯冲) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 时也 (za_rank_inf2_01)
+Z-A Royale Rank: Infinite
+===
+- 小碎钻 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 岩崩 / 隐形岩 / 月亮之力 / 尖石攻击) (IVs: 0/0/0/0/0/0)
+- 大嘴娃 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 铁头 / 挑衅 / 嬉闹 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+- 阿勃梭鲁 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 聚气 / 空气之刃 / 预知未来 / 终焉之歌) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 翔子 (za_rank_inf2_02)
+Z-A Royale Rank: Infinite
+===
+- 大嘴娃 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 铁头 / 挑衅 / 嬉闹 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+- 皮可西 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 魔法火焰 / 月亮之力 / 空气之刃 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+- 路卡利欧 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 剑舞 / 龙之波动 / 神速 / 近身战) (IVs: 0/0/0/0/0/0)
+
+===
+警察 美沙希 (za_rank_inf2_03)
+Z-A Royale Rank: Infinite
+===
+- 摔角鹰人 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 飞身重压 / 剑舞 / 空气之刃 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+- 怪力 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 看穿 / 重磅冲撞 / 舍身冲撞 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+
+===
+正义社 爱菜 (za_rank_inf2_04)
+Z-A Royale Rank: Infinite
+===
+- 南瓜怪人 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 魔法火焰 / 潜灵奇袭 / 强力鞭打 / 大爆炸) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影球 / 自我再生 / 抛下狠话 / 潜灵奇袭) (IVs: 0/0/0/0/0/0)
+
+===
+艺术家 伊织 (za_rank_inf2_05)
+Z-A Royale Rank: Infinite
+===
+- 毒藻龙 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 龙之波动 / 污泥炸弹 / 水炮 / 污泥波) (IVs: 0/0/0/0/0/0)
+- 灰尘山 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 玉石俱碎 / 污泥波 / 垃圾射击 / 大爆炸) (IVs: 0/0/0/0/0/0)
+
+===
+锈蚀组 手下 (za_rank_inf2_06)
+Z-A Royale Rank: Infinite
+===
+- 波士可多拉 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 铁尾 / 铁壁 / 重磅冲撞 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+- 大钢蛇 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 重磅冲撞 / 挖洞 / 尖石攻击 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+锈蚀组 手下 (za_rank_inf2_07)
+Z-A Royale Rank: Infinite
+===
+- 阿柏怪 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 汲取 / 毒击 / 黑雾 / 垃圾射击) (IVs: 0/0/0/0/0/0)
+- 蜈蚣王 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 十字剪 / 高速移动 / 舍身冲撞 / 超级角击) (IVs: 0/0/0/0/0/0)
+
+===
+正义社 瓦莱黎 (za_rank_inf2_08)
+Z-A Royale Rank: Infinite
+===
+- 赫拉克罗斯 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 猛扑 / 剑舞 / 超级角击 / 近身战) (IVs: 0/0/0/0/0/0)
+- 霸道熊猫 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 泰山压顶 / 逆鳞 / 聚气 / 近身战) (IVs: 0/0/0/0/0/0)
+
+===
+学童 宏武 (za_rank_inf2_09)
+Z-A Royale Rank: Infinite
+===
+- 飞天螳螂 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 虫鸣 / 空气之刃 / 剑舞 / 猛扑) (IVs: 0/0/0/0/0/0)
+- 巨钳螳螂 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 铁壁 / 剑舞 / 猛扑 / 铁头) (IVs: 0/0/0/0/0/0)
+
+===
+来电伍 希典 (za_rank_inf2_10)
+Z-A Royale Rank: Infinite
+===
+- 泥巴鱼 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 放电 / 弹跳 / 怪异电波 / 污泥波) (IVs: 0/0/0/0/0/0)
+- 大钢蛇 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 重磅冲撞 / 挖洞 / 尖石攻击 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+司机 玛丘斯 (za_rank_inf2_11)
+Z-A Royale Rank: Infinite
+===
+- 七夕青鸟 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 羽毛舞 / 勇鸟猛攻 / 龙之俯冲 / 终焉之歌) (IVs: 0/0/0/0/0/0)
+- 巨牙鲨 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 猛撞 / 水流裂破 / 弹跳 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+来电伍 种罗 (za_rank_inf2_12)
+Z-A Royale Rank: Infinite
+===
+- 麻麻鳗鱼王 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 十万伏特 / 疯狂伏特 / 电磁炮 / 愤怒门牙) (IVs: 0/0/0/0/0/0)
+- 喷火驼 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 地震 / 喷射火焰 / 舍身冲撞 / 高温重压) (IVs: 0/0/0/0/0/0)
+
+===
+新星训练家 悟朗 (za_rank_inf2_13)
+Z-A Royale Rank: Infinite
+===
+- 妙蛙花 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 瞬间失忆 / 污泥波 / 舍身冲撞 / 日光束) (IVs: 0/0/0/0/0/0)
+- 怪力 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 看穿 / 重磅冲撞 / 舍身冲撞 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 杰斯坦 (za_rank_inf2_14)
+Z-A Royale Rank: Infinite
+===
+- 龟足巨铠 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 劈瓦 / 水流裂破 / 尖石攻击 / 近身战) (IVs: 0/0/0/0/0/0)
+- 灰尘山 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 玉石俱碎 / 污泥波 / 垃圾射击 / 大爆炸) (IVs: 0/0/0/0/0/0)
+- 巨钳螳螂 (Lv. 60) (Held Item: 巨钳螳螂进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 铁壁 / 剑舞 / 猛扑 / 铁头) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 仁美 (za_rank_inf2_15)
+Z-A Royale Rank: Infinite
+===
+- 水箭龟 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 水流环 / 水流喷射 / 铁壁 / 水流裂破) (IVs: 0/0/0/0/0/0)
+- 飞天螳螂 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 虫鸣 / 空气之刃 / 剑舞 / 猛扑) (IVs: 0/0/0/0/0/0)
+- 胡地 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 精神强念 / 神秘守护 / 预知未来 / 冥想) (IVs: 0/0/0/0/0/0)
+
+===
+警察 圭佑 (za_rank_inf2_16)
+Z-A Royale Rank: Infinite
+===
+- 路卡利欧 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 剑舞 / 龙之波动 / 神速 / 近身战) (IVs: 0/0/0/0/0/0)
+- 摔角鹰人 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 飞身重压 / 剑舞 / 空气之刃 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+
+===
+警察 艾蜜莉 (za_rank_inf2_17)
+Z-A Royale Rank: Infinite
+===
+- 大比鸟 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 空气之刃 / 羽毛舞 / 暴风 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+- 大钢蛇 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 重磅冲撞 / 挖洞 / 尖石攻击 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+- 艾路雷朵 (Lv. 60) (Held Item: 艾路雷朵进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 剑舞 / 精神利刃 / 叶刃 / 近身战) (IVs: 0/0/0/0/0/0)
+
+===
+长袖和服少女 华莲 (za_rank_inf2_18)
+Z-A Royale Rank: Infinite
+===
+- 钥圈儿 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 加农光炮 / 嬉闹 / 魔法闪耀 / 回复封锁) (IVs: 0/0/0/0/0/0)
+- 咚咚鼠 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 嬉闹 / 十万伏特 / 愤怒门牙 / 打雷) (IVs: 0/0/0/0/0/0)
+
+===
+灵异迷 小祈 (za_rank_inf2_19)
+Z-A Royale Rank: Infinite
+===
+- 朽木妖 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 森林咒术 / 潜灵奇袭 / 木槌 / 咒术) (IVs: 0/0/0/0/0/0)
+- 诅咒娃娃 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影球 / 剑舞 / 潜灵奇袭 / 垃圾射击) (IVs: 0/0/0/0/0/0)
+
+===
+学童 诺艾美 (za_rank_inf2_20)
+Z-A Royale Rank: Infinite
+===
+- 布里卡隆 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 泰山压顶 / 近身战 / 木槌 / 终极冲击) (IVs: 0/0/0/0/0/0)
+- 掘地兔 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 弹跳 / 猛撞 / 愤怒门牙 / 地震) (IVs: 0/0/0/0/0/0)
+- 烈箭鹰 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 钢翼 / 空气之刃 / 高速移动 / 闪焰冲锋) (IVs: 0/0/0/0/0/0)
+
+===
+资深训练家 萝莎 (za_rank_inf2_21)
+Z-A Royale Rank: Infinite
+===
+- 甲贺忍蛙 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 暗袭要害 / 弹跳 / 影子分身 / 水炮) (IVs: 0/0/0/0/0/0)
+- 水晶灯火灵 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 火焰轮 / 咒术 / 回复封锁 / 过热) (IVs: 0/0/0/0/0/0)
+- 暴雪王 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 寄生种子 / 木槌 / 暴风雪 / 飞叶风暴) (IVs: 0/0/0/0/0/0)
+
+===
+锈蚀组 手下 (za_rank_inf2_22)
+Z-A Royale Rank: Infinite
+===
+- 巨钳螳螂 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 铁壁 / 剑舞 / 猛扑 / 铁头) (IVs: 0/0/0/0/0/0)
+- 波士可多拉 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 铁尾 / 铁壁 / 重磅冲撞 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+锈蚀组 手下 (za_rank_inf2_23)
+Z-A Royale Rank: Infinite
+===
+- 大食花 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 汲取 / 污泥波 / 强力鞭打 / 飞叶风暴) (IVs: 0/0/0/0/0/0)
+- 罗丝雷朵 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 毒击 / 光合作用 / 剧毒 / 飞叶风暴) (IVs: 0/0/0/0/0/0)
+
+===
+来电伍 方斯 (za_rank_inf2_24)
+Z-A Royale Rank: Infinite
+===
+- 喷火驼 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 地震 / 喷射火焰 / 舍身冲撞 / 高温重压) (IVs: 0/0/0/0/0/0)
+- 泥巴鱼 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 放电 / 弹跳 / 怪异电波 / 污泥波) (IVs: 0/0/0/0/0/0)
+- 河马兽 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 吼叫 / 重磅冲撞 / 地震 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+正义社 蓝木 (za_rank_inf2_25)
+Z-A Royale Rank: Infinite
+===
+- 恰雷姆 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 猛撞 / 高速移动 / 自我再生 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+- 怪力 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 看穿 / 重磅冲撞 / 舍身冲撞 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+
+===
+正义社 可心 (za_rank_inf2_26)
+Z-A Royale Rank: Infinite
+===
+- 雪妖女 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 磷火 / 暴风雪 / 潜灵奇袭 / 咒术) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影球 / 自我再生 / 抛下狠话 / 潜灵奇袭) (IVs: 0/0/0/0/0/0)
+
+===
+资深训练家 纱友里 (za_rank_inf2_27)
+Z-A Royale Rank: Infinite
+===
+- 袋兽 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 挺住 / 逆鳞 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+- 沙奈朵 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 精神强念 / 魔法火焰 / 月亮之力 / 预知未来) (IVs: 0/0/0/0/0/0)
+- 大比鸟 (Lv. 60) (Held Item: 大比鸟进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 空气之刃 / 羽毛舞 / 暴风 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+
+===
+对战少女 晶晶 (za_rank_inf2_28)
+Z-A Royale Rank: Infinite
+===
+- 艾路雷朵 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 剑舞 / 精神利刃 / 叶刃 / 近身战) (IVs: 0/0/0/0/0/0)
+- 头巾混混 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 铁尾 / 爆裂拳 / 双刃头锤) (IVs: 0/0/0/0/0/0)
+- 恰雷姆 (Lv. 59) (Held Item: 恰雷姆进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 猛撞 / 高速移动 / 自我再生 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 库奥 (za_rank_inf2_29)
+Z-A Royale Rank: Infinite
+===
+- 超能妙喵 (♂) (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 精神冲击 / 精神强念 / 回复封锁 / 祈愿) (IVs: 0/0/0/0/0/0)
+- 超能妙喵-1 (♀) (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 精神冲击 / 暗影球 / 精神强念 / 预知未来) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 义雄 (za_rank_inf2_30)
+Z-A Royale Rank: Infinite
+===
+- 水伊布 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 水流环 / 冲浪 / 溶化 / 水炮) (IVs: 0/0/0/0/0/0)
+- 冰伊布 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 冰冻牙 / 冰冻光束 / 冷冻干燥 / 暴风雪) (IVs: 0/0/0/0/0/0)
+- 仙子伊布 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 魔法闪耀 / 巨声 / 假哭 / 月亮之力) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 悠作 (za_rank_inf2_31)
+Z-A Royale Rank: Infinite
+===
+- 雷丘 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 十万伏特 / 充电 / 光墙 / 打雷) (IVs: 0/0/0/0/0/0)
+- 沙奈朵 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 精神强念 / 魔法火焰 / 月亮之力 / 预知未来) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 艾尔莎 (za_rank_inf2_32)
+Z-A Royale Rank: Infinite
+===
+- 巨金怪 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 狂舞挥打 / 铁头 / 铁壁 / 破坏光线) (IVs: 0/0/0/0/0/0)
+- 盔甲鸟 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 金属音 / 撒菱 / 铁壁 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 桃次郎 (za_rank_inf2_33)
+Z-A Royale Rank: Infinite
+===
+- 雷电兽 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 充电 / 十万伏特 / 疯狂伏特 / 打雷) (IVs: 0/0/0/0/0/0)
+- 麻麻鳗鱼王 (Lv. 59) (Nature: 勤奋) (Ball: Poke) (Moves: 十万伏特 / 疯狂伏特 / 电磁炮 / 愤怒门牙) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 马赛尔 (za_rank_inf2_34)
+Z-A Royale Rank: Infinite
+===
+- 电龙 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 光墙 / 广域破坏 / 打雷 / 电磁炮) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 充电 / 十万伏特 / 疯狂伏特 / 打雷) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦中心前台姐姐 奈央 (za_rank_inf2_35)
+Z-A Royale Rank: Infinite
+===
+- 音波龙 (Lv. 59) (Nature: 勤奋) (Ball: Heal) (Moves: 空气之刃 / 刺耳声 / 暴风 / 爆音波) (IVs: 0/0/0/0/0/0)
+- 坚盾剑怪 (Lv. 59) (Nature: 勤奋) (Ball: Heal) (Moves: 铁壁 / 铁头 / 剑舞 / 双刃头锤) (IVs: 0/0/0/0/0/0)
+- 差不多娃娃 (Lv. 59) (Held Item: 差不多娃娃进化石) (Nature: 勤奋) (Ball: Heal) (Moves: 猛撞 / 祈愿 / 巨声 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+新闪焰队 布顿 (za_rank_inf2_36)
+Z-A Royale Rank: Infinite
+===
+- 头巾混混 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 铁尾 / 爆裂拳 / 双刃头锤) (IVs: 0/0/0/0/0/0)
+- 流氓鳄 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 铁尾 / 地震 / 舍身冲撞 / 逆鳞) (IVs: 0/0/0/0/0/0)
+- 乌贼王 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 精神利刃 / 精神冲击 / 颠倒 / 近身战) (IVs: 0/0/0/0/0/0)
+
+===
+新闪焰队 布娇 (za_rank_inf2_37)
+Z-A Royale Rank: Infinite
+===
+- 烈箭鹰 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 钢翼 / 空气之刃 / 高速移动 / 闪焰冲锋) (IVs: 0/0/0/0/0/0)
+- 水晶灯火灵 (Lv. 60) (Nature: 勤奋) (Ball: Poke) (Moves: 火焰轮 / 咒术 / 回复封锁 / 过热) (IVs: 0/0/0/0/0/0)
+- 黑鲁加 (Lv. 60) (Held Item: 黑鲁加进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 恶之波动 / 喷射火焰 / 咬碎 / 过热) (IVs: 0/0/0/0/0/0)
+
+===
+ＭＳＢＣ 祈菈儿 (za_rank_inf2_38)
+Z-A Royale Rank: Infinite
+===
+- 皮可西 (Lv. 59) (Nature: 勤奋) (Ball: Luxury) (Moves: 魔法火焰 / 月亮之力 / 空气之刃 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+- 沙奈朵 (Lv. 59) (Nature: 勤奋) (Ball: Luxury) (Moves: 精神强念 / 魔法火焰 / 月亮之力 / 预知未来) (IVs: 0/0/0/0/0/0)
+- 花洁夫人-2 (Lv. 59) (Nature: 勤奋) (Ball: Luxury) (Moves: 撒娇 / 光合作用 / 能量球 / 日光束) (IVs: 0/0/0/0/0/0)
+
+===
+ＭＳＢＣ 西诺瓦 (za_rank_inf2_39)
+Z-A Royale Rank: Infinite
+===
+- 快龙 (Lv. 60) (Nature: 勤奋) (Ball: Luxury) (Moves: 神秘守护 / 神速 / 逆鳞 / 破坏光线) (IVs: 0/0/0/0/0/0)
+- 暴飞龙 (Lv. 60) (Nature: 勤奋) (Ball: Luxury) (Moves: 喷射火焰 / 逆鳞 / 舍身冲撞 / 空气之刃) (IVs: 0/0/0/0/0/0)
+
+===
+ＭＳＢＣ 美美 (za_rank_inf2_40)
+Z-A Royale Rank: Infinite
+===
+- 芳香精 (Lv. 59) (Nature: 勤奋) (Ball: Luxury) (Moves: 月亮之力 / 精神强念 / 回复封锁 / 催眠术) (IVs: 0/0/0/0/0/0)
+- 胖甜妮 (Lv. 59) (Nature: 勤奋) (Ball: Luxury) (Moves: 能量球 / 祈愿 / 嬉闹 / 黏黏网) (IVs: 0/0/0/0/0/0)
+- 大嘴娃 (Lv. 59) (Nature: 勤奋) (Ball: Luxury) (Moves: 铁头 / 挑衅 / 嬉闹 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 保罗 (za_rank_inf3_01)
+Z-A Royale Rank: Infinite
+===
+- 宝石海星 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 水流裂破 / 冲浪 / 自我再生 / 水炮) (IVs: 0/0/0/0/0/0)
+- 暴鲤龙 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 暴风 / 龙之俯冲 / 水炮 / 破坏光线) (IVs: 0/0/0/0/0/0)
+
+===
+游客 洋琪 (za_rank_inf3_02)
+Z-A Royale Rank: Infinite
+===
+- 盔甲鸟 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 金属音 / 撒菱 / 铁壁 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+- 信使鸟 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 羽毛舞 / 冰冻拳 / 冷冻干燥 / 暴风雪) (IVs: 0/0/0/0/0/0)
+
+===
+对战少女 莉莉可 (za_rank_inf3_03)
+Z-A Royale Rank: Infinite
+===
+- 列阵兵 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 背水一战 / 铁壁 / 近身战 / 超级角击) (IVs: 0/0/0/0/0/0)
+- 霸道熊猫 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 泰山压顶 / 逆鳞 / 聚气 / 近身战) (IVs: 0/0/0/0/0/0)
+
+===
+ＯＬ 凯莉 (za_rank_inf3_04)
+Z-A Royale Rank: Infinite
+===
+- 罗丝雷朵 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 毒击 / 光合作用 / 剧毒 / 飞叶风暴) (IVs: 0/0/0/0/0/0)
+- 差不多娃娃 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 猛撞 / 祈愿 / 巨声 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 晋丞 (za_rank_inf3_05)
+Z-A Royale Rank: Infinite
+===
+- 河马兽 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 吼叫 / 重磅冲撞 / 地震 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+- 流氓鳄 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 铁尾 / 地震 / 舍身冲撞 / 逆鳞) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 芽衣 (za_rank_inf3_06)
+Z-A Royale Rank: Infinite
+===
+- 龙头地鼠 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 剑舞 / 直冲钻 / 地震 / 超级角击) (IVs: 0/0/0/0/0/0)
+- 喷火驼 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 地震 / 喷射火焰 / 舍身冲撞 / 高温重压) (IVs: 0/0/0/0/0/0)
+
+===
+工人 典久 (za_rank_inf3_07)
+Z-A Royale Rank: Infinite
+===
+- 大钢蛇 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 重磅冲撞 / 挖洞 / 尖石攻击 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+- 波士可多拉 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 铁尾 / 铁壁 / 重磅冲撞 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+工人 大地 (za_rank_inf3_08)
+Z-A Royale Rank: Infinite
+===
+- 怪力 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 看穿 / 重磅冲撞 / 舍身冲撞 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+- 掘地兔 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 弹跳 / 猛撞 / 愤怒门牙 / 地震) (IVs: 0/0/0/0/0/0)
+
+===
+学童 千美 (za_rank_inf3_09)
+Z-A Royale Rank: Infinite
+===
+- 掘地兔 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 弹跳 / 猛撞 / 愤怒门牙 / 地震) (IVs: 0/0/0/0/0/0)
+- 妖火红狐 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 磷火 / 精神强念 / 高速移动 / 大字爆炎) (IVs: 0/0/0/0/0/0)
+
+===
+商务人士 敦也 (za_rank_inf3_10)
+Z-A Royale Rank: Infinite
+===
+- 头巾混混 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 铁尾 / 爆裂拳 / 双刃头锤) (IVs: 0/0/0/0/0/0)
+- 黑鲁加 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 恶之波动 / 喷射火焰 / 咬碎 / 过热) (IVs: 0/0/0/0/0/0)
+
+===
+灵异迷 乔杰特 (za_rank_inf3_11)
+Z-A Royale Rank: Infinite
+===
+- 耿鬼 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影球 / 污泥波 / 终焉之歌 / 潜灵奇袭) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 63) (Held Item: 勾魂眼进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影球 / 自我再生 / 抛下狠话 / 潜灵奇袭) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 达米安 (za_rank_inf3_12)
+Z-A Royale Rank: Infinite
+===
+- 冰鬼护 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 冰柱坠击 / 咬碎 / 暴风雪 / 大爆炸) (IVs: 0/0/0/0/0/0)
+- 暴雪王 (Lv. 62) (Held Item: 暴雪王进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 寄生种子 / 木槌 / 暴风雪 / 飞叶风暴) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 俊介 (za_rank_inf3_13)
+Z-A Royale Rank: Infinite
+===
+- 黑鲁加 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 恶之波动 / 喷射火焰 / 咬碎 / 过热) (IVs: 0/0/0/0/0/0)
+- 坐骑山羊 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 舍身冲撞 / 叶刃 / 超级角击 / 地震) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 卡丽妮 (za_rank_inf3_14)
+Z-A Royale Rank: Infinite
+===
+- 火炎狮 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 大地之力 / 喷射火焰 / 咬碎 / 巨声) (IVs: 0/0/0/0/0/0)
+- 烈箭鹰 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 钢翼 / 空气之刃 / 高速移动 / 闪焰冲锋) (IVs: 0/0/0/0/0/0)
+
+===
+游客 亚古拉 (za_rank_inf3_15)
+Z-A Royale Rank: Infinite
+===
+- 喷火驼 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 地震 / 喷射火焰 / 舍身冲撞 / 高温重压) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影球 / 自我再生 / 抛下狠话 / 潜灵奇袭) (IVs: 0/0/0/0/0/0)
+- 巨牙鲨 (Lv. 62) (Held Item: 巨牙鲨进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 猛撞 / 水流裂破 / 弹跳 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+长袖和服少女 麻衣子 (za_rank_inf3_16)
+Z-A Royale Rank: Infinite
+===
+- 胖甜妮 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 能量球 / 祈愿 / 嬉闹 / 黏黏网) (IVs: 0/0/0/0/0/0)
+- 芳香精 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 月亮之力 / 精神强念 / 回复封锁 / 催眠术) (IVs: 0/0/0/0/0/0)
+
+===
+司机 亚齐姆 (za_rank_inf3_17)
+Z-A Royale Rank: Infinite
+===
+- 流氓鳄 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 铁尾 / 地震 / 舍身冲撞 / 逆鳞) (IVs: 0/0/0/0/0/0)
+- 大比鸟 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 空气之刃 / 羽毛舞 / 暴风 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+
+===
+司机 尤莉 (za_rank_inf3_18)
+Z-A Royale Rank: Infinite
+===
+- 胡地 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 精神强念 / 神秘守护 / 预知未来 / 冥想) (IVs: 0/0/0/0/0/0)
+- 大比鸟 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 空气之刃 / 羽毛舞 / 暴风 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+
+===
+学童 克勤 (za_rank_inf3_19)
+Z-A Royale Rank: Infinite
+===
+- 阿利多斯 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 虫鸣 / 汲取 / 猛扑 / 超级角击) (IVs: 0/0/0/0/0/0)
+- 蜈蚣王 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 十字剪 / 高速移动 / 舍身冲撞 / 超级角击) (IVs: 0/0/0/0/0/0)
+
+===
+ＯＬ 琉美 (za_rank_inf3_20)
+Z-A Royale Rank: Infinite
+===
+- 雷丘 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 十万伏特 / 充电 / 光墙 / 打雷) (IVs: 0/0/0/0/0/0)
+- 皮可西 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 魔法火焰 / 月亮之力 / 空气之刃 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+商务人士 匠恩 (za_rank_inf3_21)
+Z-A Royale Rank: Infinite
+===
+- 大针蜂 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 毒菱 / 猛扑 / 毒击 / 直冲钻) (IVs: 0/0/0/0/0/0)
+- 霸道熊猫 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 泰山压顶 / 逆鳞 / 聚气 / 近身战) (IVs: 0/0/0/0/0/0)
+- 袋兽 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 挺住 / 逆鳞 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+
+===
+游客 真纪子 (za_rank_inf3_22)
+Z-A Royale Rank: Infinite
+===
+- 凯罗斯 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 十字剪 / 猛扑 / 剑舞 / 近身战) (IVs: 0/0/0/0/0/0)
+- 飞天螳螂 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 虫鸣 / 空气之刃 / 剑舞 / 猛扑) (IVs: 0/0/0/0/0/0)
+
+===
+艺术家 莉丽 (za_rank_inf3_23)
+Z-A Royale Rank: Infinite
+===
+- 双倍多多冰 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 溶化 / 冰冻光束 / 大爆炸 / 暴风雪) (IVs: 0/0/0/0/0/0)
+- 灰尘山 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 玉石俱碎 / 污泥波 / 垃圾射击 / 大爆炸) (IVs: 0/0/0/0/0/0)
+- 冰鬼护 (Lv. 63) (Held Item: 冰鬼护进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 暴风雪 / 咬碎 / 冰柱坠击 / 冷冻干燥) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 真宵 (za_rank_inf3_24)
+Z-A Royale Rank: Infinite
+===
+- 光电伞蜥 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 晨光 / 十万伏特 / 充电 / 打雷) (IVs: 0/0/0/0/0/0)
+- 音波龙 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 空气之刃 / 刺耳声 / 暴风 / 爆音波) (IVs: 0/0/0/0/0/0)
+
+===
+新星训练家 真守 (za_rank_inf3_25)
+Z-A Royale Rank: Infinite
+===
+- 喷火龙 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 劈开 / 喷射火焰 / 龙之俯冲 / 闪焰冲锋) (IVs: 0/0/0/0/0/0)
+- 快龙 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 神秘守护 / 神速 / 逆鳞 / 破坏光线) (IVs: 0/0/0/0/0/0)
+
+===
+ＯＬ 莉卡 (za_rank_inf3_26)
+Z-A Royale Rank: Infinite
+===
+- 咚咚鼠 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 嬉闹 / 十万伏特 / 愤怒门牙 / 打雷) (IVs: 0/0/0/0/0/0)
+- 大食花 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 汲取 / 污泥波 / 强力鞭打 / 飞叶风暴) (IVs: 0/0/0/0/0/0)
+
+===
+长袖和服少女 汐音 (za_rank_inf3_27)
+Z-A Royale Rank: Infinite
+===
+- 花洁夫人-1 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 撒娇 / 光合作用 / 能量球 / 日光束) (IVs: 0/0/0/0/0/0)
+- 花洁夫人-2 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 撒娇 / 光合作用 / 能量球 / 日光束) (IVs: 0/0/0/0/0/0)
+
+===
+资深训练家 凯萨琳 (za_rank_inf3_28)
+Z-A Royale Rank: Infinite
+===
+- 呆壳兽 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 瞬间失忆 / 冲浪 / 精神强念 / 预知未来) (IVs: 0/0/0/0/0/0)
+- 麻麻鳗鱼王 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 十万伏特 / 疯狂伏特 / 电磁炮 / 愤怒门牙) (IVs: 0/0/0/0/0/0)
+- 长耳兔 (Lv. 63) (Held Item: 长耳兔进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 铁尾 / 棉花防守 / 弹跳 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 尚恩 (za_rank_inf3_29)
+Z-A Royale Rank: Infinite
+===
+- 沙奈朵 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 精神强念 / 魔法火焰 / 月亮之力 / 预知未来) (IVs: 0/0/0/0/0/0)
+- 胡地 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 精神强念 / 神秘守护 / 预知未来 / 冥想) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 源也 (za_rank_inf3_30)
+Z-A Royale Rank: Infinite
+===
+- 灰尘山 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 玉石俱碎 / 污泥波 / 垃圾射击 / 大爆炸) (IVs: 0/0/0/0/0/0)
+- 灰尘山 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 玉石俱碎 / 污泥波 / 垃圾射击 / 大爆炸) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 修史 (za_rank_inf3_31)
+Z-A Royale Rank: Infinite
+===
+- 冰雪巨龙 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 冰冻光束 / 光墙 / 暴风雪 / 破坏光线) (IVs: 0/0/0/0/0/0)
+- 怪颚龙 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 龙爪 / 地震 / 终极冲击 / 双刃头锤) (IVs: 0/0/0/0/0/0)
+- 化石翼龙 (Lv. 63) (Held Item: 化石翼龙进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 猛撞 / 尖石攻击 / 破坏光线 / 终极冲击) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 桃代 (za_rank_inf3_32)
+Z-A Royale Rank: Infinite
+===
+- 信使鸟 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 羽毛舞 / 冰冻拳 / 冷冻干燥 / 暴风雪) (IVs: 0/0/0/0/0/0)
+- 信使鸟 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 羽毛舞 / 冰冻拳 / 冷冻干燥 / 暴风雪) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 罗塞尼 (za_rank_inf3_33)
+Z-A Royale Rank: Infinite
+===
+- 大比鸟 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 空气之刃 / 羽毛舞 / 暴风 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+- 烈箭鹰 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 钢翼 / 空气之刃 / 高速移动 / 闪焰冲锋) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 美星 (za_rank_inf3_34)
+Z-A Royale Rank: Infinite
+===
+- 坐骑山羊 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 舍身冲撞 / 叶刃 / 超级角击 / 地震) (IVs: 0/0/0/0/0/0)
+- 七夕青鸟 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 羽毛舞 / 勇鸟猛攻 / 龙之俯冲 / 终焉之歌) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦中心前台姐姐 伊雅丝 (za_rank_inf3_35)
+Z-A Royale Rank: Infinite
+===
+- 差不多娃娃 (Lv. 61) (Nature: 勤奋) (Ball: Heal) (Moves: 猛撞 / 祈愿 / 巨声 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+- 呆呆王 (Lv. 61) (Nature: 勤奋) (Ball: Heal) (Moves: 瞬间失忆 / 冲浪 / 精神强念 / 预知未来) (IVs: 0/0/0/0/0/0)
+- 咚咚鼠 (Lv. 61) (Nature: 勤奋) (Ball: Heal) (Moves: 嬉闹 / 十万伏特 / 愤怒门牙 / 打雷) (IVs: 0/0/0/0/0/0)
+
+===
+女服务生 布妮吉特 (za_rank_inf3_36)
+Z-A Royale Rank: Infinite
+===
+- 掘地兔 (Lv. 62) (Nature: 内敛) (Ball: Poke) (Moves: 弹跳 / 猛撞 / 愤怒门牙 / 地震) (IVs: 0/0/0/0/0/0)
+- 皮可西 (Lv. 62) (Nature: 内敛) (Ball: Poke) (Moves: 魔法火焰 / 月亮之力 / 空气之刃 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+- 超能妙喵-1 (♀) (Lv. 62) (Nature: 内敛) (Ball: Poke) (Moves: 精神冲击 / 暗影球 / 精神强念 / 预知未来) (IVs: 0/0/0/0/0/0)
+
+===
+服务生 弗洛伊 (za_rank_inf3_37)
+Z-A Royale Rank: Infinite
+===
+- 冷水猿 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 头锤 / 水炮 / 咬碎 / 真气弹) (IVs: 0/0/0/0/0/0)
+- 龟足巨铠 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 劈瓦 / 水流裂破 / 尖石攻击 / 近身战) (IVs: 0/0/0/0/0/0)
+
+===
+富家少爷 大智 (za_rank_inf3_38)
+Z-A Royale Rank: Infinite
+===
+- 雷电兽 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 充电 / 十万伏特 / 疯狂伏特 / 打雷) (IVs: 0/0/0/0/0/0)
+- 阿勃梭鲁 (Lv. 61) (Nature: 勤奋) (Ball: Poke) (Moves: 聚气 / 空气之刃 / 预知未来 / 终焉之歌) (IVs: 0/0/0/0/0/0)
+
+===
+富家少爷 利欧 (za_rank_inf3_39)
+Z-A Royale Rank: Infinite
+===
+- 坚盾剑怪 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 铁壁 / 铁头 / 剑舞 / 双刃头锤) (IVs: 0/0/0/0/0/0)
+- 班基拉斯 (Lv. 63) (Nature: 勤奋) (Ball: Poke) (Moves: 岩石爆击 / 破坏光线 / 重磅冲撞 / 终极冲击) (IVs: 0/0/0/0/0/0)
+
+===
+千金小姐 雪乃 (za_rank_inf3_40)
+Z-A Royale Rank: Infinite
+===
+- 长耳兔 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 铁尾 / 棉花防守 / 弹跳 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+- 七夕青鸟 (Lv. 62) (Nature: 勤奋) (Ball: Poke) (Moves: 羽毛舞 / 勇鸟猛攻 / 龙之俯冲 / 终焉之歌) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 时也 (za_rank_inf4_01)
+Z-A Royale Rank: Infinite
+===
+- 小碎钻 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 岩崩 / 隐形岩 / 月亮之力 / 尖石攻击) (IVs: 0/0/0/0/0/0)
+- 大嘴娃 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 铁头 / 挑衅 / 嬉闹 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+- 阿勃梭鲁 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 聚气 / 空气之刃 / 预知未来 / 终焉之歌) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 翔子 (za_rank_inf4_02)
+Z-A Royale Rank: Infinite
+===
+- 大嘴娃 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 铁头 / 挑衅 / 嬉闹 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+- 皮可西 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 魔法火焰 / 月亮之力 / 空气之刃 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+- 路卡利欧 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 剑舞 / 龙之波动 / 神速 / 近身战) (IVs: 0/0/0/0/0/0)
+
+===
+警察 美沙希 (za_rank_inf4_03)
+Z-A Royale Rank: Infinite
+===
+- 摔角鹰人 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 飞身重压 / 剑舞 / 空气之刃 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+- 怪力 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 看穿 / 重磅冲撞 / 舍身冲撞 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+
+===
+正义社 爱菜 (za_rank_inf4_04)
+Z-A Royale Rank: Infinite
+===
+- 南瓜怪人 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 魔法火焰 / 潜灵奇袭 / 强力鞭打 / 大爆炸) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影球 / 自我再生 / 抛下狠话 / 潜灵奇袭) (IVs: 0/0/0/0/0/0)
+
+===
+艺术家 伊织 (za_rank_inf4_05)
+Z-A Royale Rank: Infinite
+===
+- 毒藻龙 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 龙之波动 / 污泥炸弹 / 水炮 / 污泥波) (IVs: 0/0/0/0/0/0)
+- 灰尘山 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 玉石俱碎 / 污泥波 / 垃圾射击 / 大爆炸) (IVs: 0/0/0/0/0/0)
+
+===
+锈蚀组 手下 (za_rank_inf4_06)
+Z-A Royale Rank: Infinite
+===
+- 波士可多拉 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 铁尾 / 铁壁 / 重磅冲撞 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+- 大钢蛇 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 挖洞 / 尖石攻击 / 舍身冲撞 / 双刃头锤) (IVs: 0/0/0/0/0/0)
+
+===
+锈蚀组 手下 (za_rank_inf4_07)
+Z-A Royale Rank: Infinite
+===
+- 阿柏怪 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 汲取 / 毒击 / 黑雾 / 垃圾射击) (IVs: 0/0/0/0/0/0)
+- 蜈蚣王 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 十字剪 / 高速移动 / 舍身冲撞 / 超级角击) (IVs: 0/0/0/0/0/0)
+
+===
+正义社 瓦莱黎 (za_rank_inf4_08)
+Z-A Royale Rank: Infinite
+===
+- 赫拉克罗斯 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 猛扑 / 剑舞 / 超级角击 / 近身战) (IVs: 0/0/0/0/0/0)
+- 霸道熊猫 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 泰山压顶 / 逆鳞 / 聚气 / 近身战) (IVs: 0/0/0/0/0/0)
+
+===
+学童 宏武 (za_rank_inf4_09)
+Z-A Royale Rank: Infinite
+===
+- 飞天螳螂 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 虫鸣 / 空气之刃 / 剑舞 / 猛扑) (IVs: 0/0/0/0/0/0)
+- 巨钳螳螂 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 铁壁 / 剑舞 / 猛扑 / 铁头) (IVs: 0/0/0/0/0/0)
+
+===
+来电伍 希典 (za_rank_inf4_10)
+Z-A Royale Rank: Infinite
+===
+- 泥巴鱼 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 放电 / 弹跳 / 怪异电波 / 污泥波) (IVs: 0/0/0/0/0/0)
+- 大钢蛇 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 挖洞 / 尖石攻击 / 舍身冲撞 / 双刃头锤) (IVs: 0/0/0/0/0/0)
+
+===
+司机 玛丘斯 (za_rank_inf4_11)
+Z-A Royale Rank: Infinite
+===
+- 七夕青鸟 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 羽毛舞 / 勇鸟猛攻 / 龙之俯冲 / 终焉之歌) (IVs: 0/0/0/0/0/0)
+- 巨牙鲨 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 猛撞 / 水流裂破 / 弹跳 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+来电伍 种罗 (za_rank_inf4_12)
+Z-A Royale Rank: Infinite
+===
+- 麻麻鳗鱼王 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 十万伏特 / 疯狂伏特 / 电磁炮 / 愤怒门牙) (IVs: 0/0/0/0/0/0)
+- 喷火驼 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 地震 / 喷射火焰 / 舍身冲撞 / 高温重压) (IVs: 0/0/0/0/0/0)
+
+===
+新星训练家 悟朗 (za_rank_inf4_13)
+Z-A Royale Rank: Infinite
+===
+- 妙蛙花 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 瞬间失忆 / 污泥波 / 舍身冲撞 / 日光束) (IVs: 0/0/0/0/0/0)
+- 怪力 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 看穿 / 重磅冲撞 / 舍身冲撞 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 杰斯坦 (za_rank_inf4_14)
+Z-A Royale Rank: Infinite
+===
+- 龟足巨铠 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 劈瓦 / 水流裂破 / 尖石攻击 / 近身战) (IVs: 0/0/0/0/0/0)
+- 灰尘山 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 玉石俱碎 / 污泥波 / 垃圾射击 / 大爆炸) (IVs: 0/0/0/0/0/0)
+- 巨钳螳螂 (Lv. 65) (Held Item: 巨钳螳螂进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 铁壁 / 剑舞 / 猛扑 / 铁头) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 仁美 (za_rank_inf4_15)
+Z-A Royale Rank: Infinite
+===
+- 水箭龟 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 水流环 / 水流喷射 / 铁壁 / 水流裂破) (IVs: 0/0/0/0/0/0)
+- 飞天螳螂 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 虫鸣 / 空气之刃 / 剑舞 / 猛扑) (IVs: 0/0/0/0/0/0)
+- 胡地 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 精神强念 / 神秘守护 / 预知未来 / 冥想) (IVs: 0/0/0/0/0/0)
+
+===
+警察 圭佑 (za_rank_inf4_16)
+Z-A Royale Rank: Infinite
+===
+- 路卡利欧 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 剑舞 / 龙之波动 / 神速 / 近身战) (IVs: 0/0/0/0/0/0)
+- 摔角鹰人 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 飞身重压 / 剑舞 / 空气之刃 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+
+===
+警察 艾蜜莉 (za_rank_inf4_17)
+Z-A Royale Rank: Infinite
+===
+- 大比鸟 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 空气之刃 / 羽毛舞 / 暴风 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+- 大钢蛇 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 挖洞 / 尖石攻击 / 舍身冲撞 / 双刃头锤) (IVs: 0/0/0/0/0/0)
+- 艾路雷朵 (Lv. 65) (Held Item: 艾路雷朵进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 剑舞 / 精神利刃 / 叶刃 / 近身战) (IVs: 0/0/0/0/0/0)
+
+===
+长袖和服少女 华莲 (za_rank_inf4_18)
+Z-A Royale Rank: Infinite
+===
+- 钥圈儿 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 加农光炮 / 嬉闹 / 魔法闪耀 / 回复封锁) (IVs: 0/0/0/0/0/0)
+- 咚咚鼠 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 嬉闹 / 十万伏特 / 愤怒门牙 / 打雷) (IVs: 0/0/0/0/0/0)
+
+===
+灵异迷 小祈 (za_rank_inf4_19)
+Z-A Royale Rank: Infinite
+===
+- 朽木妖 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 森林咒术 / 潜灵奇袭 / 木槌 / 咒术) (IVs: 0/0/0/0/0/0)
+- 诅咒娃娃 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影球 / 剑舞 / 潜灵奇袭 / 垃圾射击) (IVs: 0/0/0/0/0/0)
+
+===
+学童 诺艾美 (za_rank_inf4_20)
+Z-A Royale Rank: Infinite
+===
+- 布里卡隆 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 泰山压顶 / 近身战 / 木槌 / 终极冲击) (IVs: 0/0/0/0/0/0)
+- 掘地兔 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 弹跳 / 猛撞 / 愤怒门牙 / 地震) (IVs: 0/0/0/0/0/0)
+- 烈箭鹰 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 钢翼 / 空气之刃 / 高速移动 / 闪焰冲锋) (IVs: 0/0/0/0/0/0)
+
+===
+资深训练家 萝莎 (za_rank_inf4_21)
+Z-A Royale Rank: Infinite
+===
+- 甲贺忍蛙 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 暗袭要害 / 弹跳 / 影子分身 / 水炮) (IVs: 0/0/0/0/0/0)
+- 水晶灯火灵 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 火焰轮 / 咒术 / 回复封锁 / 过热) (IVs: 0/0/0/0/0/0)
+- 暴雪王 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 寄生种子 / 木槌 / 暴风雪 / 飞叶风暴) (IVs: 0/0/0/0/0/0)
+
+===
+锈蚀组 手下 (za_rank_inf4_22)
+Z-A Royale Rank: Infinite
+===
+- 巨钳螳螂 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 铁壁 / 剑舞 / 猛扑 / 铁头) (IVs: 0/0/0/0/0/0)
+- 波士可多拉 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 铁尾 / 铁壁 / 重磅冲撞 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+锈蚀组 手下 (za_rank_inf4_23)
+Z-A Royale Rank: Infinite
+===
+- 大食花 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 汲取 / 污泥波 / 强力鞭打 / 飞叶风暴) (IVs: 0/0/0/0/0/0)
+- 罗丝雷朵 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 毒击 / 光合作用 / 剧毒 / 飞叶风暴) (IVs: 0/0/0/0/0/0)
+
+===
+来电伍 方斯 (za_rank_inf4_24)
+Z-A Royale Rank: Infinite
+===
+- 喷火驼 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 地震 / 喷射火焰 / 舍身冲撞 / 高温重压) (IVs: 0/0/0/0/0/0)
+- 泥巴鱼 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 放电 / 弹跳 / 怪异电波 / 污泥波) (IVs: 0/0/0/0/0/0)
+- 河马兽 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 吼叫 / 重磅冲撞 / 地震 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+正义社 蓝木 (za_rank_inf4_25)
+Z-A Royale Rank: Infinite
+===
+- 恰雷姆 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 猛撞 / 高速移动 / 自我再生 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+- 怪力 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 看穿 / 重磅冲撞 / 舍身冲撞 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+
+===
+正义社 可心 (za_rank_inf4_26)
+Z-A Royale Rank: Infinite
+===
+- 雪妖女 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 磷火 / 暴风雪 / 潜灵奇袭 / 咒术) (IVs: 0/0/0/0/0/0)
+- 勾魂眼 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 暗影球 / 自我再生 / 抛下狠话 / 潜灵奇袭) (IVs: 0/0/0/0/0/0)
+
+===
+资深训练家 纱友里 (za_rank_inf4_27)
+Z-A Royale Rank: Infinite
+===
+- 袋兽 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 挺住 / 逆鳞 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+- 沙奈朵 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 精神强念 / 魔法火焰 / 月亮之力 / 预知未来) (IVs: 0/0/0/0/0/0)
+- 大比鸟 (Lv. 65) (Held Item: 大比鸟进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 空气之刃 / 羽毛舞 / 暴风 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+
+===
+对战少女 晶晶 (za_rank_inf4_28)
+Z-A Royale Rank: Infinite
+===
+- 艾路雷朵 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 剑舞 / 精神利刃 / 叶刃 / 近身战) (IVs: 0/0/0/0/0/0)
+- 头巾混混 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 铁尾 / 爆裂拳 / 双刃头锤) (IVs: 0/0/0/0/0/0)
+- 恰雷姆 (Lv. 64) (Held Item: 恰雷姆进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 猛撞 / 高速移动 / 自我再生 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 库奥 (za_rank_inf4_29)
+Z-A Royale Rank: Infinite
+===
+- 超能妙喵 (♂) (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 精神冲击 / 精神强念 / 回复封锁 / 祈愿) (IVs: 0/0/0/0/0/0)
+- 超能妙喵-1 (♀) (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 精神冲击 / 暗影球 / 精神强念 / 预知未来) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 义雄 (za_rank_inf4_30)
+Z-A Royale Rank: Infinite
+===
+- 水伊布 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 水流环 / 冲浪 / 溶化 / 水炮) (IVs: 0/0/0/0/0/0)
+- 冰伊布 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 冰冻牙 / 冰冻光束 / 冷冻干燥 / 暴风雪) (IVs: 0/0/0/0/0/0)
+- 仙子伊布 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 魔法闪耀 / 巨声 / 假哭 / 月亮之力) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 悠作 (za_rank_inf4_31)
+Z-A Royale Rank: Infinite
+===
+- 雷丘 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 十万伏特 / 充电 / 光墙 / 打雷) (IVs: 0/0/0/0/0/0)
+- 沙奈朵 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 精神强念 / 魔法火焰 / 月亮之力 / 预知未来) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 艾尔莎 (za_rank_inf4_32)
+Z-A Royale Rank: Infinite
+===
+- 巨金怪 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 狂舞挥打 / 铁头 / 铁壁 / 破坏光线) (IVs: 0/0/0/0/0/0)
+- 盔甲鸟 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 金属音 / 撒菱 / 铁壁 / 勇鸟猛攻) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 桃次郎 (za_rank_inf4_33)
+Z-A Royale Rank: Infinite
+===
+- 雷电兽 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 充电 / 十万伏特 / 疯狂伏特 / 打雷) (IVs: 0/0/0/0/0/0)
+- 麻麻鳗鱼王 (Lv. 64) (Nature: 勤奋) (Ball: Poke) (Moves: 十万伏特 / 疯狂伏特 / 电磁炮 / 愤怒门牙) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 马赛尔 (za_rank_inf4_34)
+Z-A Royale Rank: Infinite
+===
+- 电龙 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 光墙 / 广域破坏 / 打雷 / 电磁炮) (IVs: 0/0/0/0/0/0)
+- 雷电兽 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 充电 / 十万伏特 / 疯狂伏特 / 打雷) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦中心前台姐姐 奈央 (za_rank_inf4_35)
+Z-A Royale Rank: Infinite
+===
+- 音波龙 (Lv. 64) (Nature: 勤奋) (Ball: Heal) (Moves: 空气之刃 / 刺耳声 / 暴风 / 爆音波) (IVs: 0/0/0/0/0/0)
+- 坚盾剑怪 (Lv. 64) (Nature: 勤奋) (Ball: Heal) (Moves: 铁壁 / 铁头 / 剑舞 / 双刃头锤) (IVs: 0/0/0/0/0/0)
+- 差不多娃娃 (Lv. 64) (Held Item: 差不多娃娃进化石) (Nature: 勤奋) (Ball: Heal) (Moves: 猛撞 / 祈愿 / 巨声 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+
+===
+新闪焰队 布顿 (za_rank_inf4_36)
+Z-A Royale Rank: Infinite
+===
+- 头巾混混 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 咬碎 / 铁尾 / 爆裂拳 / 双刃头锤) (IVs: 0/0/0/0/0/0)
+- 流氓鳄 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 铁尾 / 地震 / 舍身冲撞 / 逆鳞) (IVs: 0/0/0/0/0/0)
+- 乌贼王 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 精神利刃 / 精神冲击 / 颠倒 / 近身战) (IVs: 0/0/0/0/0/0)
+
+===
+新闪焰队 布娇 (za_rank_inf4_37)
+Z-A Royale Rank: Infinite
+===
+- 烈箭鹰 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 钢翼 / 空气之刃 / 高速移动 / 闪焰冲锋) (IVs: 0/0/0/0/0/0)
+- 水晶灯火灵 (Lv. 65) (Nature: 勤奋) (Ball: Poke) (Moves: 火焰轮 / 咒术 / 回复封锁 / 过热) (IVs: 0/0/0/0/0/0)
+- 黑鲁加 (Lv. 65) (Held Item: 黑鲁加进化石) (Nature: 勤奋) (Ball: Poke) (Moves: 恶之波动 / 喷射火焰 / 咬碎 / 过热) (IVs: 0/0/0/0/0/0)
+
+===
+ＭＳＢＣ 祈菈儿 (za_rank_inf4_38)
+Z-A Royale Rank: Infinite
+===
+- 皮可西 (Lv. 64) (Nature: 勤奋) (Ball: Luxury) (Moves: 魔法火焰 / 月亮之力 / 空气之刃 / 舍身冲撞) (IVs: 0/0/0/0/0/0)
+- 沙奈朵 (Lv. 64) (Nature: 勤奋) (Ball: Luxury) (Moves: 精神强念 / 魔法火焰 / 月亮之力 / 预知未来) (IVs: 0/0/0/0/0/0)
+- 花洁夫人-2 (Lv. 64) (Nature: 勤奋) (Ball: Luxury) (Moves: 撒娇 / 光合作用 / 能量球 / 日光束) (IVs: 0/0/0/0/0/0)
+
+===
+ＭＳＢＣ 西诺瓦 (za_rank_inf4_39)
+Z-A Royale Rank: Infinite
+===
+- 快龙 (Lv. 65) (Nature: 勤奋) (Ball: Luxury) (Moves: 神秘守护 / 神速 / 逆鳞 / 破坏光线) (IVs: 0/0/0/0/0/0)
+- 暴飞龙 (Lv. 65) (Nature: 勤奋) (Ball: Luxury) (Moves: 喷射火焰 / 逆鳞 / 舍身冲撞 / 空气之刃) (IVs: 0/0/0/0/0/0)
+
+===
+ＭＳＢＣ 美美 (za_rank_inf4_40)
+Z-A Royale Rank: Infinite
+===
+- 芳香精 (Lv. 64) (Nature: 勤奋) (Ball: Luxury) (Moves: 月亮之力 / 精神强念 / 回复封锁 / 催眠术) (IVs: 0/0/0/0/0/0)
+- 胖甜妮 (Lv. 64) (Nature: 勤奋) (Ball: Luxury) (Moves: 能量球 / 祈愿 / 嬉闹 / 黏黏网) (IVs: 0/0/0/0/0/0)
+- 大嘴娃 (Lv. 64) (Nature: 勤奋) (Ball: Luxury) (Moves: 铁头 / 挑衅 / 嬉闹 / 爆裂拳) (IVs: 0/0/0/0/0/0)
+
+===
+服务生 辉实 (za_rank_u_01)
+Z-A Royale Rank: U
+===
+- 龟脚脚 (Lv. 25) (Nature: 勤奋) (Ball: Poke) (Moves: 泡沫光线 / 岩石爆击 / 重踏 / 劈开) (IVs: 0/0/0/0/0/0)
+- 呆呆兽 (Lv. 25) (Nature: 勤奋) (Ball: Poke) (Moves: 幻象光线 / 水之波动 / 头锤 / 意念头锤) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 悦司 (za_rank_u_02)
+Z-A Royale Rank: U
+===
+- 迷你冰 (Lv. 25) (Nature: 勤奋) (Ball: Poke) (Moves: 白雾 / 冰冻之风 / 玉石俱碎 / 冰柱坠击) (IVs: 0/0/0/0/0/0)
+- 迷你龙 (Lv. 25) (Nature: 勤奋) (Ball: Poke) (Moves: 电磁波 / 猛撞 / 广域破坏 / 狂舞挥打) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 笛迪 (za_rank_u_03)
+Z-A Royale Rank: U
+===
+- 顽皮熊猫 (Lv. 25) (Nature: 勤奋) (Ball: Poke) (Moves: 挑衅 / 劈瓦 / 自我激励 / 劈开) (IVs: 0/0/0/0/0/0)
+- 青绵鸟 (Lv. 25) (Nature: 勤奋) (Ball: Poke) (Moves: 魅惑之声 / 白雾 / 龙息 / 神秘守护) (IVs: 0/0/0/0/0/0)
+
+===
+商务人士 敦也 (za_rank_u_04)
+Z-A Royale Rank: U
+===
+- 滑滑小子 (Lv. 26) (Nature: 勤奋) (Ball: Poke) (Moves: 增强拳 / 岩石封锁 / 守住 / 抛下狠话) (IVs: 0/0/0/0/0/0)
+- 黑鲁加 (Lv. 26) (Nature: 勤奋) (Ball: Poke) (Moves: 吼叫 / 咬住 / 大声咆哮 / 猛撞) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 梅尔萝 (za_rank_u_05)
+Z-A Royale Rank: U
+===
+- 腕力 (Lv. 26) (Nature: 勤奋) (Ball: Poke) (Moves: 子弹拳 / 拍落 / 健美 / 劈瓦) (IVs: 0/0/0/0/0/0)
+- 玛沙那 (Lv. 26) (Nature: 勤奋) (Ball: Poke) (Moves: 子弹拳 / 幻象光线 / 冥想 / 意念头锤) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 芽衣 (za_rank_u_06)
+Z-A Royale Rank: U
+===
+- 呆火驼 (Lv. 27) (Nature: 勤奋) (Ball: Poke) (Moves: 重踏 / 瞬间失忆 / 喷烟 / 大地之力) (IVs: 0/0/0/0/0/0)
+- 螺钉地鼠 (Lv. 27) (Nature: 勤奋) (Ball: Poke) (Moves: 金属爪 / 流沙深渊 / 重踏 / 劈开) (IVs: 0/0/0/0/0/0)
+
+===
+游客 明莉 (za_rank_u_07)
+Z-A Royale Rank: U
+===
+- 含羞苞 (Lv. 27) (Nature: 勤奋) (Ball: Poke) (Moves: 吸取 / 生长 / 麻痹粉 / 撒娇) (IVs: 0/0/0/0/0/0)
+- 卷卷耳 (Lv. 27) (Nature: 勤奋) (Ball: Poke) (Moves: 吸取之吻 / 电光一闪 / 高速移动 / 撒娇) (IVs: 0/0/0/0/0/0)
+
+===
+千金小姐 丽华 (za_rank_u_08)
+Z-A Royale Rank: U
+===
+- 大嘴娃 (Lv. 28) (Nature: 勤奋) (Ball: Poke) (Moves: 撒娇 / 吸取之吻 / 铁壁 / 咬碎) (IVs: 0/0/0/0/0/0)
+- 咚咚鼠 (Lv. 28) (Nature: 勤奋) (Ball: Poke) (Moves: 撒娇 / 抛物面充电 / 怪异电波 / 伏特替换) (IVs: 0/0/0/0/0/0)
+
+===
+艺术家 亚津沙 (za_rank_u_09)
+Z-A Royale Rank: U
+===
+- 怨影娃娃 (Lv. 28) (Nature: 勤奋) (Ball: Poke) (Moves: 磷火 / 影子偷袭 / 暗影爪 / 咒术) (IVs: 0/0/0/0/0/0)
+- 迷你冰 (Lv. 28) (Nature: 勤奋) (Ball: Poke) (Moves: 白雾 / 冰冻之风 / 玉石俱碎 / 冰柱坠击) (IVs: 0/0/0/0/0/0)
+
+===
+精英训练家 时也 (za_rank_u_10)
+Z-A Royale Rank: U
+===
+- 小碎钻 (Lv. 28) (Nature: 勤奋) (Ball: Poke) (Moves: 猛撞 / 魔法闪耀 / 铁壁 / 力量宝石) (IVs: 0/0/0/0/0/0)
+- 大嘴娃 (Lv. 28) (Nature: 勤奋) (Ball: Poke) (Moves: 撒娇 / 吸取之吻 / 铁壁 / 咬碎) (IVs: 0/0/0/0/0/0)
+- 阿勃梭鲁 (Lv. 28) (Nature: 勤奋) (Ball: Poke) (Moves: 看穿 / 剑舞 / 劈开 / 暗袭要害) (IVs: 0/0/0/0/0/0)
+
+===
+学童 阿尔诺 (za_rank_v_01)
+Z-A Royale Rank: V
+===
+- 彩粉蝶-6 (Lv. 21) (Nature: 勤奋) (Ball: Poke) (Moves: 光墙 / 吸取之吻 / 超音波 / 幻象光线) (IVs: 0/0/0/0/0/0)
+- 大针蜂 (Lv. 21) (Nature: 勤奋) (Ball: Poke) (Moves: 吐丝 / 变硬 / 聚气 / 狂舞挥打) (IVs: 0/0/0/0/0/0)
+
+===
+女服务生 安娜 (za_rank_v_02)
+Z-A Royale Rank: V
+===
+- 呆呆兽 (Lv. 21) (Nature: 勤奋) (Ball: Poke) (Moves: 水枪 / 幻象光线 / 水之波动 / 头锤) (IVs: 0/0/0/0/0/0)
+- 冷水猴 (Lv. 21) (Nature: 勤奋) (Ball: Poke) (Moves: 舌舔 / 水枪 / 泡沫光线 / 咬住) (IVs: 0/0/0/0/0/0)
+
+===
+ＯＬ 晓都 (za_rank_v_03)
+Z-A Royale Rank: V
+===
+- 花叶蒂 (Lv. 21) (Nature: 勤奋) (Ball: Poke) (Moves: 神秘守护 / 飞叶快刀 / 吸取之吻 / 祈愿) (IVs: 0/0/0/0/0/0)
+- 茸茸羊 (Lv. 21) (Nature: 勤奋) (Ball: Poke) (Moves: 电击 / 电磁波 / 充电 / 奇异之光) (IVs: 0/0/0/0/0/0)
+
+===
+游客 道隆 (za_rank_v_04)
+Z-A Royale Rank: V
+===
+- 阿柏怪 (Lv. 22) (Nature: 勤奋) (Ball: Poke) (Moves: 咬住 / 大蛇瞪眼 / 狂舞挥打 / 刺耳声) (IVs: 0/0/0/0/0/0)
+- 比比鸟 (Lv. 22) (Nature: 勤奋) (Ball: Poke) (Moves: 起风 / 电光一闪 / 龙卷风 / 翅膀攻击) (IVs: 0/0/0/0/0/0)
+
+===
+工人 大地 (za_rank_v_05)
+Z-A Royale Rank: V
+===
+- 腕力 (Lv. 22) (Nature: 勤奋) (Ball: Poke) (Moves: 狂舞挥打 / 子弹拳 / 拍落 / 健美) (IVs: 0/0/0/0/0/0)
+- 掘地兔 (Lv. 22) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 瞪眼 / 泥巴射击 / 电光一闪) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 满雄 (za_rank_v_06)
+Z-A Royale Rank: V
+===
+- 沙河马 (Lv. 22) (Nature: 勤奋) (Ball: Poke) (Moves: 咒术 / 流沙深渊 / 挖洞 / 咬碎) (IVs: 0/0/0/0/0/0)
+- 黑眼鳄 (Lv. 22) (Nature: 勤奋) (Ball: Poke) (Moves: 瞪眼 / 流沙深渊 / 咬住 / 挖洞) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 罗塞尼 (za_rank_v_07)
+Z-A Royale Rank: V
+===
+- 比比鸟 (Lv. 24) (Nature: 勤奋) (Ball: Poke) (Moves: 起风 / 电光一闪 / 龙卷风 / 翅膀攻击) (IVs: 0/0/0/0/0/0)
+- 火箭雀 (Lv. 24) (Nature: 勤奋) (Ball: Poke) (Moves: 电光一闪 / 火花 / 羽毛舞 / 吹飞) (IVs: 0/0/0/0/0/0)
+
+===
+警察 美玲 (za_rank_v_08)
+Z-A Royale Rank: V
+===
+- 落雷兽 (Lv. 23) (Nature: 勤奋) (Ball: Poke) (Moves: 电磁波 / 电光 / 咬住 / 怪异电波) (IVs: 0/0/0/0/0/0)
+- 利欧路 (Lv. 23) (Nature: 勤奋) (Ball: Poke) (Moves: 子弹拳 / 金属爪 / 自我激励 / 碎岩) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 元树 (za_rank_v_09)
+Z-A Royale Rank: V
+===
+- 圆陆鲨 (Lv. 23) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 流沙深渊 / 龙息 / 重踏) (IVs: 0/0/0/0/0/0)
+- 青绵鸟 (Lv. 23) (Nature: 勤奋) (Ball: Poke) (Moves: 啄 / 魅惑之声 / 白雾 / 龙息) (IVs: 0/0/0/0/0/0)
+
+===
+千金小姐 志帆美 (za_rank_v_10)
+Z-A Royale Rank: V
+===
+- 黏黏宝 (Lv. 24) (Nature: 勤奋) (Ball: Poke) (Moves: 撒娇 / 龙息 / 守住 / 泥巴射击) (IVs: 0/0/0/0/0/0)
+- 黏黏宝 (Lv. 24) (Nature: 勤奋) (Ball: Poke) (Moves: 撒娇 / 龙息 / 守住 / 泥巴射击) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 俊介 (za_rank_w_01)
+Z-A Royale Rank: W
+===
+- 戴鲁比 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 火花 / 撞击 / 吼叫 / 咬住) (IVs: 0/0/0/0/0/0)
+- 坐骑小羊 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 摇尾巴 / 寄生种子 / 飞叶快刀 / 泥巴射击) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 亚由美 (za_rank_w_02)
+Z-A Royale Rank: W
+===
+- 火箭雀 (Lv. 18) (Nature: 勤奋) (Ball: Poke) (Moves: 啄 / 电光一闪 / 火花 / 羽毛舞) (IVs: 0/0/0/0/0/0)
+- 比比鸟 (Lv. 18) (Nature: 勤奋) (Ball: Poke) (Moves: 叫声 / 起风 / 电光一闪 / 龙卷风) (IVs: 0/0/0/0/0/0)
+
+===
+新星训练家 尼克洛 (za_rank_w_03)
+Z-A Royale Rank: W
+===
+- 哈力栗 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 生长 / 滚动 / 咬住 / 寄生种子) (IVs: 0/0/0/0/0/0)
+- 拉鲁拉丝 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 念力 / 催眠术 / 吸取之吻 / 瞬间移动) (IVs: 0/0/0/0/0/0)
+- 皮卡丘 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 电击 / 电光一闪 / 电磁波 / 蹭蹭脸颊) (IVs: 0/0/0/0/0/0)
+
+===
+工人 刚史 (za_rank_w_04)
+Z-A Royale Rank: W
+===
+- 龟脚脚 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 纠缠不休 / 落石 / 泡沫光线 / 岩石爆击) (IVs: 0/0/0/0/0/0)
+- 鬼斯 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 舌舔 / 催眠术 / 念力 / 影子偷袭) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 凛子 (za_rank_w_05)
+Z-A Royale Rank: W
+===
+- 玛沙那 (Lv. 18) (Nature: 勤奋) (Ball: Poke) (Moves: 看穿 / 挺住 / 碎岩 / 子弹拳) (IVs: 0/0/0/0/0/0)
+- 卷卷耳 (Lv. 18) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 跃起 / 吸取之吻 / 电光一闪) (IVs: 0/0/0/0/0/0)
+
+===
+女服务生 佩琇 (za_rank_w_06)
+Z-A Royale Rank: W
+===
+- 探探鼠 (Lv. 19) (Nature: 勤奋) (Ball: Poke) (Moves: 咬住 / 看穿 / 咬碎 / 催眠术) (IVs: 0/0/0/0/0/0)
+- 差不多娃娃 (Lv. 19) (Nature: 勤奋) (Ball: Poke) (Moves: 叫声 / 魅惑之声 / 冰冻之风 / 吸取之吻) (IVs: 0/0/0/0/0/0)
+
+===
+新星训练家 尼斯 (za_rank_w_07)
+Z-A Royale Rank: W
+===
+- 呱呱泡蛙 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 水枪 / 电光一闪 / 舌舔 / 泡沫光线) (IVs: 0/0/0/0/0/0)
+- 小箭雀 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 叫声 / 啄 / 电光一闪 / 火花) (IVs: 0/0/0/0/0/0)
+- 茸茸羊 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 叫声 / 电击 / 电磁波 / 充电) (IVs: 0/0/0/0/0/0)
+
+===
+服务生 席蒙 (za_rank_w_08)
+Z-A Royale Rank: W
+===
+- 海星星 (Lv. 17) (Nature: 勤奋) (Ball: Poke) (Moves: 水枪 / 奇异之光 / 水流喷射 / 高速星星) (IVs: 0/0/0/0/0/0)
+- 龟脚脚 (Lv. 17) (Nature: 勤奋) (Ball: Poke) (Moves: 纠缠不休 / 落石 / 泡沫光线 / 岩石爆击) (IVs: 0/0/0/0/0/0)
+
+===
+千金小姐 由衣 (za_rank_w_09)
+Z-A Royale Rank: W
+===
+- 粉香香 (Lv. 18) (Nature: 勤奋) (Ball: Poke) (Moves: 妖精之风 / 假哭 / 魅惑之声 / 吸取之吻) (IVs: 0/0/0/0/0/0)
+- 皮丘 (Lv. 18) (Nature: 勤奋) (Ball: Poke) (Moves: 电光一闪 / 电磁波 / 蹭蹭脸颊 / 电光) (IVs: 0/0/0/0/0/0)
+- 皮宝宝 (Lv. 18) (Nature: 勤奋) (Ball: Poke) (Moves: 魅惑之声 / 撒娇 / 吸取之吻 / 魔法叶) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 义雄 (za_rank_w_10)
+Z-A Royale Rank: W
+===
+- 迷你龙 (Lv. 19) (Nature: 勤奋) (Ball: Poke) (Moves: 瞪眼 / 龙卷风 / 电磁波 / 猛撞) (IVs: 0/0/0/0/0/0)
+- 伊布 (Lv. 19) (Nature: 勤奋) (Ball: Poke) (Moves: 摇尾巴 / 叫声 / 电光一闪 / 魅惑之声) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 美雨 (za_rank_w_11)
+Z-A Royale Rank: W
+===
+- 利欧路 (Lv. 17) (Nature: 勤奋) (Ball: Poke) (Moves: 挺住 / 子弹拳 / 金属爪 / 自我激励) (IVs: 0/0/0/0/0/0)
+- 腕力 (Lv. 17) (Nature: 勤奋) (Ball: Poke) (Moves: 聚气 / 增强拳 / 狂舞挥打 / 子弹拳) (IVs: 0/0/0/0/0/0)
+
+===
+新星训练家 拓海 (za_rank_w_12)
+Z-A Royale Rank: W
+===
+- 花叶蒂-3 (Lv. 20) (Nature: 勤奋) (Ball: Poke) (Moves: 神秘守护 / 飞叶快刀 / 吸取之吻 / 祈愿) (IVs: 0/0/0/0/0/0)
+- 大针蜂 (Lv. 20) (Nature: 勤奋) (Ball: Poke) (Moves: 吐丝 / 变硬 / 聚气 / 狂舞挥打) (IVs: 0/0/0/0/0/0)
+- 皮皮 (Lv. 20) (Nature: 勤奋) (Ball: Poke) (Moves: 撒娇 / 吸取之吻 / 魔法叶 / 挥指) (IVs: 0/0/0/0/0/0)
+
+===
+商务人士 卫太郎 (za_rank_x_01)
+Z-A Royale Rank: X
+===
+- 阿柏蛇 (Lv. 14) (Nature: 勤奋) (Ball: Poke) (Moves: 瞪眼 / 毒针 / 咬住 / 大蛇瞪眼) (IVs: 0/0/0/0/0/0)
+- 鬼斯 (Lv. 14) (Nature: 勤奋) (Ball: Poke) (Moves: 舌舔 / 催眠术 / 念力 / 影子偷袭) (IVs: 0/0/0/0/0/0)
+
+===
+ＯＬ 琉美 (za_rank_x_02)
+Z-A Royale Rank: X
+===
+- 皮卡丘 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 电击 / 电光一闪 / 电磁波 / 蹭蹭脸颊) (IVs: 0/0/0/0/0/0)
+- 皮皮 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 跃起 / 妖精之风 / 魅惑之声 / 撒娇) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 捷朗 (za_rank_x_03)
+Z-A Royale Rank: X
+===
+- 坐骑小羊 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 摇尾巴 / 寄生种子 / 飞叶快刀 / 泥巴射击) (IVs: 0/0/0/0/0/0)
+- 落雷兽 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 电光一闪 / 电击 / 电磁波 / 电光) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 席梦妮 (za_rank_x_04)
+Z-A Royale Rank: X
+===
+- 小箭雀 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 啄 / 电光一闪 / 火花 / 羽毛舞) (IVs: 0/0/0/0/0/0)
+- 波波 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 叫声 / 起风 / 电光一闪) (IVs: 0/0/0/0/0/0)
+
+===
+工人 小翊 (za_rank_x_05)
+Z-A Royale Rank: X
+===
+- 顽皮熊猫 (Lv. 17) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 瞪眼 / 挑衅 / 劈瓦) (IVs: 0/0/0/0/0/0)
+- 掘掘兔 (Lv. 17) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 瞪眼 / 泥巴射击 / 电光一闪) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 阿驱 (za_rank_x_06)
+Z-A Royale Rank: X
+===
+- 落雷兽 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 电光一闪 / 电击 / 电磁波 / 电光) (IVs: 0/0/0/0/0/0)
+- 戴鲁比 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 火花 / 撞击 / 吼叫 / 咬住) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 卡丽妮 (za_rank_x_07)
+Z-A Royale Rank: X
+===
+- 小狮狮 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 吼叫 / 自我激励 / 头锤 / 大声咆哮) (IVs: 0/0/0/0/0/0)
+- 小箭雀 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 啄 / 电光一闪 / 火花 / 羽毛舞) (IVs: 0/0/0/0/0/0)
+
+===
+游客 史蒂芬 (za_rank_x_08)
+Z-A Royale Rank: X
+===
+- 喇叭芽 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 纠缠不休 / 飞叶快刀 / 催眠粉 / 毒粉) (IVs: 0/0/0/0/0/0)
+- 波波 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 叫声 / 起风 / 电光一闪) (IVs: 0/0/0/0/0/0)
+
+===
+游客 慎二 (za_rank_x_09)
+Z-A Royale Rank: X
+===
+- 茸茸羊 (Lv. 17) (Nature: 勤奋) (Ball: Poke) (Moves: 电击 / 电磁波 / 充电 / 奇异之光) (IVs: 0/0/0/0/0/0)
+- 圆丝蛛 (Lv. 17) (Nature: 勤奋) (Ball: Poke) (Moves: 吸取 / 纠缠不休 / 影子偷袭 / 十字剪) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 尚恩 (za_rank_x_10)
+Z-A Royale Rank: X
+===
+- 凯西 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 高速星星 / 瞬间移动) (IVs: 0/0/0/0/0/0)
+- 拉鲁拉丝 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 念力 / 催眠术 / 吸取之吻 / 瞬间移动) (IVs: 0/0/0/0/0/0)
+
+===
+游客 亚美 (za_rank_x_11)
+Z-A Royale Rank: X
+===
+- 青绵鸟 (Lv. 17) (Nature: 勤奋) (Ball: Poke) (Moves: 叫声 / 啄 / 魅惑之声 / 白雾) (IVs: 0/0/0/0/0/0)
+- 落雷兽 (Lv. 17) (Nature: 勤奋) (Ball: Poke) (Moves: 电光一闪 / 电击 / 电磁波 / 电光) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 拓尔 (za_rank_x_12)
+Z-A Royale Rank: X
+===
+- 大针蜂 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 毒针 / 吐丝 / 变硬 / 聚气) (IVs: 0/0/0/0/0/0)
+- 喇叭芽 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 纠缠不休 / 飞叶快刀 / 催眠粉 / 毒粉) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 艾玛 (za_rank_x_13)
+Z-A Royale Rank: X
+===
+- 龟脚脚 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 纠缠不休 / 落石 / 泡沫光线 / 岩石爆击) (IVs: 0/0/0/0/0/0)
+- 阿柏蛇 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 毒针 / 咬住 / 大蛇瞪眼 / 狂舞挥打) (IVs: 0/0/0/0/0/0)
+
+===
+商务人士 秋基 (za_rank_x_14)
+Z-A Royale Rank: X
+===
+- 探探鼠 (Lv. 14) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 瞪眼 / 咬住 / 看穿) (IVs: 0/0/0/0/0/0)
+- 探探鼠 (Lv. 14) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 瞪眼 / 咬住 / 看穿) (IVs: 0/0/0/0/0/0)
+- 探探鼠 (Lv. 14) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 瞪眼 / 咬住 / 看穿) (IVs: 0/0/0/0/0/0)
+
+===
+ＯＬ 裕子 (za_rank_x_15)
+Z-A Royale Rank: X
+===
+- 波波 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 叫声 / 起风 / 电光一闪) (IVs: 0/0/0/0/0/0)
+- 顽皮熊猫 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 瞪眼 / 挑衅 / 劈瓦) (IVs: 0/0/0/0/0/0)
+
+===
+服务生 敦史 (za_rank_x_16)
+Z-A Royale Rank: X
+===
+- 鲤鱼王 (Lv. 17) (Nature: 勤奋) (Ball: Poke) (Moves: 跃起 / 撞击) (IVs: 0/0/0/0/0/0)
+- 鲤鱼王 (Lv. 17) (Nature: 勤奋) (Ball: Poke) (Moves: 跃起 / 撞击) (IVs: 0/0/0/0/0/0)
+
+===
+商务人士 光范 (za_rank_x_17)
+Z-A Royale Rank: X
+===
+- 独剑鞘 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 刺耳声 / 影子偷袭 / 燕返) (IVs: 0/0/0/0/0/0)
+- 顽皮熊猫 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 瞪眼 / 挑衅 / 劈瓦) (IVs: 0/0/0/0/0/0)
+
+===
+ＯＬ 花奈 (za_rank_x_18)
+Z-A Royale Rank: X
+===
+- 花蓓蓓-1 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 妖精之风 / 神秘守护 / 飞叶快刀) (IVs: 0/0/0/0/0/0)
+- 妙喵 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 魅惑之声 / 念力 / 假哭 / 高速星星) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 保罗 (za_rank_x_19)
+Z-A Royale Rank: X
+===
+- 海星星 (Lv. 17) (Nature: 勤奋) (Ball: Poke) (Moves: 水枪 / 奇异之光 / 水流喷射 / 高速星星) (IVs: 0/0/0/0/0/0)
+- 呆呆兽 (Lv. 17) (Nature: 勤奋) (Ball: Poke) (Moves: 咒术 / 叫声 / 水枪 / 幻象光线) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 马赛尔 (za_rank_x_20)
+Z-A Royale Rank: X
+===
+- 咩利羊 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 叫声 / 电击 / 电磁波 / 充电) (IVs: 0/0/0/0/0/0)
+- 落雷兽 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 瞪眼 / 电光一闪 / 电击 / 电磁波) (IVs: 0/0/0/0/0/0)
+
+===
+游客 派翠西亚 (za_rank_x_21)
+Z-A Royale Rank: X
+===
+- 鬼斯 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 舌舔 / 催眠术 / 念力 / 影子偷袭) (IVs: 0/0/0/0/0/0)
+- 大针蜂 (Lv. 16) (Nature: 勤奋) (Ball: Poke) (Moves: 毒针 / 吐丝 / 变硬 / 聚气) (IVs: 0/0/0/0/0/0)
+
+===
+富家少爷 理查 (za_rank_x_22)
+Z-A Royale Rank: X
+===
+- 妙喵 (Lv. 17) (Nature: 勤奋) (Ball: Poke) (Moves: 魅惑之声 / 念力 / 假哭 / 高速星星) (IVs: 0/0/0/0/0/0)
+- 独剑鞘 (Lv. 17) (Nature: 勤奋) (Ball: Poke) (Moves: 刺耳声 / 影子偷袭 / 燕返 / 金属音) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 美空 (za_rank_x_23)
+Z-A Royale Rank: X
+===
+- 百足蜈蚣 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 瞪眼 / 滚动 / 守住 / 纠缠不休) (IVs: 0/0/0/0/0/0)
+- 喇叭芽 (Lv. 15) (Nature: 勤奋) (Ball: Poke) (Moves: 纠缠不休 / 飞叶快刀 / 催眠粉 / 毒粉) (IVs: 0/0/0/0/0/0)
+
+===
+学童 克勤 (za_rank_y_01)
+Z-A Royale Rank: Y
+===
+- 圆丝蛛 (Lv. 10) (Nature: 勤奋) (Ball: Poke) (Moves: 毒针 / 吐丝 / 吸取 / 纠缠不休) (IVs: 0/0/0/0/0/0)
+- 百足蜈蚣 (Lv. 10) (Nature: 勤奋) (Ball: Poke) (Moves: 毒针 / 瞪眼 / 滚动 / 守住) (IVs: 0/0/0/0/0/0)
+
+===
+宝可梦收藏家 悠作 (za_rank_y_02)
+Z-A Royale Rank: Y
+===
+- 拉鲁拉丝 (Lv. 11) (Nature: 勤奋) (Ball: Poke) (Moves: 叫声 / 魅惑之声 / 念力 / 催眠术) (IVs: 0/0/0/0/0/0)
+- 皮丘 (Lv. 11) (Nature: 勤奋) (Ball: Poke) (Moves: 叫声 / 电击 / 电光一闪 / 电磁波) (IVs: 0/0/0/0/0/0)
+
+===
+学童 敦子 (za_rank_y_03)
+Z-A Royale Rank: Y
+===
+- 波波 (Lv. 10) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 叫声 / 起风) (IVs: 0/0/0/0/0/0)
+- 小箭雀 (Lv. 10) (Nature: 勤奋) (Ball: Poke) (Moves: 叫声 / 啄 / 电光一闪) (IVs: 0/0/0/0/0/0)
+
+===
+快递员 千早 (za_rank_y_04)
+Z-A Royale Rank: Y
+===
+- 顽皮熊猫 (Lv. 12) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 瞪眼 / 挑衅) (IVs: 0/0/0/0/0/0)
+- 小狮狮 (Lv. 12) (Nature: 勤奋) (Ball: Poke) (Moves: 火花 / 吼叫 / 自我激励 / 头锤) (IVs: 0/0/0/0/0/0)
+
+===
+商务人士 雄二 (za_rank_y_05)
+Z-A Royale Rank: Y
+===
+- 戴鲁比 (Lv. 13) (Nature: 勤奋) (Ball: Poke) (Moves: 瞪眼 / 火花 / 撞击 / 吼叫) (IVs: 0/0/0/0/0/0)
+- 阿柏蛇 (Lv. 13) (Nature: 勤奋) (Ball: Poke) (Moves: 瞪眼 / 毒针 / 咬住 / 大蛇瞪眼) (IVs: 0/0/0/0/0/0)
+
+===
+ＯＬ 久美 (za_rank_y_06)
+Z-A Royale Rank: Y
+===
+- 小狮狮 (Lv. 13) (Nature: 勤奋) (Ball: Poke) (Moves: 火花 / 吼叫 / 自我激励 / 头锤) (IVs: 0/0/0/0/0/0)
+- 妙喵 (Lv. 13) (Nature: 勤奋) (Ball: Poke) (Moves: 瞪眼 / 魅惑之声 / 念力 / 假哭) (IVs: 0/0/0/0/0/0)
+
+===
+游客 爱实 (za_rank_y_07)
+Z-A Royale Rank: Y
+===
+- 海星星 (Lv. 13) (Nature: 勤奋) (Ball: Poke) (Moves: 变硬 / 水枪 / 奇异之光 / 水流喷射) (IVs: 0/0/0/0/0/0)
+- 大针蜂 (Lv. 13) (Nature: 勤奋) (Ball: Poke) (Moves: 飞弹针 / 毒针 / 吐丝 / 变硬) (IVs: 0/0/0/0/0/0)
+
+===
+学童 千美 (za_rank_y_08)
+Z-A Royale Rank: Y
+===
+- 火狐狸 (Lv. 14) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 摇尾巴 / 火花 / 撒娇) (IVs: 0/0/0/0/0/0)
+- 掘掘兔 (Lv. 14) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 瞪眼 / 泥巴射击 / 电光一闪) (IVs: 0/0/0/0/0/0)
+
+===
+服务生 正崇 (za_rank_y_09)
+Z-A Royale Rank: Y
+===
+- 花椰猴 (Lv. 13) (Nature: 勤奋) (Ball: Poke) (Moves: 自我激励 / 瞪眼 / 舌舔 / 藤鞭) (IVs: 0/0/0/0/0/0)
+- 喇叭芽 (Lv. 13) (Nature: 勤奋) (Ball: Poke) (Moves: 生长 / 纠缠不休 / 飞叶快刀 / 催眠粉) (IVs: 0/0/0/0/0/0)
+
+===
+千金小姐 娟香 (za_rank_y_10)
+Z-A Royale Rank: Y
+===
+- 皮宝宝 (Lv. 13) (Nature: 勤奋) (Ball: Poke) (Moves: 跃起 / 妖精之风 / 魅惑之声 / 撒娇) (IVs: 0/0/0/0/0/0)
+- 皮宝宝 (Lv. 13) (Nature: 勤奋) (Ball: Poke) (Moves: 跃起 / 妖精之风 / 魅惑之声 / 撒娇) (IVs: 0/0/0/0/0/0)
+
+===
+商务人士 匠恩 (za_rank_z_01)
+Z-A Royale Rank: Z
+===
+- 独角虫 (Lv. 6) (Nature: 勤奋) (Ball: Poke) (Moves: 毒针 / 吐丝) (IVs: 0/0/0/0/0/0)
+
+===
+ＯＬ 莉卡 (za_rank_z_02)
+Z-A Royale Rank: Z
+===
+- 喇叭芽 (Lv. 6) (Nature: 勤奋) (Ball: Poke) (Moves: 藤鞭 / 生长) (IVs: 0/0/0/0/0/0)
+
+===
+背包客 丹尼尔 (za_rank_z_03)
+Z-A Royale Rank: Z
+===
+- 掘掘兔 (Lv. 6) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 瞪眼) (IVs: 0/0/0/0/0/0)
+- 小箭雀 (Lv. 6) (Nature: 勤奋) (Ball: Poke) (Moves: 叫声 / 啄) (IVs: 0/0/0/0/0/0)
+
+===
+学童 美季子 (za_rank_z_04)
+Z-A Royale Rank: Z
+===
+- 咩利羊 (Lv. 7) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 叫声 / 电击) (IVs: 0/0/0/0/0/0)
+- 掘掘兔 (Lv. 7) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 瞪眼 / 泥巴射击) (IVs: 0/0/0/0/0/0)
+
+===
+慢跑者 佑人 (za_rank_z_05)
+Z-A Royale Rank: Z
+===
+- 铁壳蛹 (Lv. 8) (Nature: 勤奋) (Ball: Poke) (Moves: 毒针 / 吐丝 / 变硬) (IVs: 0/0/0/0/0/0)
+- 波波 (Lv. 8) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 叫声) (IVs: 0/0/0/0/0/0)
+
+===
+警察 艾蜜莉 (za_rank_z_strong_01)
+Z-A Royale Rank: X
+===
+- 比比鸟 (Lv. 18) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 起风 / 电光一闪 / 龙卷风) (IVs: 0/0/0/0/0/0)
+- 大岩蛇 (Lv. 18) (Nature: 勤奋) (Ball: Poke) (Moves: 撞击 / 变硬 / 落石 / 龙息) (IVs: 0/0/0/0/0/0)
+

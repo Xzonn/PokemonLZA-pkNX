@@ -1,0 +1,2 @@
+Spawner	Item ID	Item Name	X	Y	Z
+itb_t1_i007a_01	0050	神奇糖果	-14.188804	0.002423263	-14.386582

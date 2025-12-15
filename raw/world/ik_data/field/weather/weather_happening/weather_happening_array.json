@@ -1,0 +1,37 @@
+{
+  "Table": [
+    {
+      "Name": "rainbow",
+      "TemplatePath": "world/ik_obj_template/field/weather/sp_rainbow_/sp_rainbow",
+      "SceneName": "field_weather_happenings",
+      "PrevWeather0": -1,
+      "PrevWeather1": -1,
+      "PrevWeather2": -1,
+      "CurWeather0": 10,
+      "CurWeather1": -1,
+      "CurWeather2": -1,
+      "TimeZone0": {
+        "From": -1,
+        "To": -1
+      },
+      "TimeZone1": {
+        "From": -1,
+        "To": -1
+      },
+      "TimeZone2": {
+        "From": -1,
+        "To": -1
+      },
+      "Prob": 100,
+      "MinDuration": 30,
+      "MaxDuration": 60,
+      "FollowCamera": true,
+      "Offset": {
+        "X": 0,
+        "Y": 0,
+        "Z": -100
+      },
+      "FollowSun": true
+    }
+  ]
+}

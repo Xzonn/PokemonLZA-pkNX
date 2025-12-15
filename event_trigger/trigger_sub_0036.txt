@@ -1,0 +1,37 @@
+File: trigger_sub_0036.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub036_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_036_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_36", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub036_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_036_010"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_36", "10"
+			- Condition: za_battlezone_activated - 2 - "a0201_b01"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub036_001", "sub_036", "msg_Ev_sub_036_010_talk_04", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_36", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_036_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub36_0001"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args

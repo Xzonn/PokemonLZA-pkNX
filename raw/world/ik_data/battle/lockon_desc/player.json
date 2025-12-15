@@ -1,0 +1,77 @@
+{
+  "Presets": [
+    {
+      "Enter": {
+        "Width": 0.5,
+        "Top": 0.8,
+        "Bottom": 0.65,
+        "Near": 0,
+        "Far": 16
+      },
+      "Change": {
+        "Width": 0.9,
+        "Top": 0.95,
+        "Bottom": 0.7,
+        "Near": 0,
+        "Far": 16
+      },
+      "Leave": {
+        "Width": 1,
+        "Top": 1,
+        "Bottom": 0.85,
+        "Near": 0,
+        "Far": 20
+      }
+    },
+    {
+      "Enter": {
+        "Width": 0.5,
+        "Top": 0.8,
+        "Bottom": 0.65,
+        "Near": 0,
+        "Far": 14
+      },
+      "Change": {
+        "Width": 0.9,
+        "Top": 0.95,
+        "Bottom": 0.7,
+        "Near": 0,
+        "Far": 14
+      },
+      "Leave": {
+        "Width": 1,
+        "Top": 1,
+        "Bottom": 0.85,
+        "Near": 0,
+        "Far": 17
+      }
+    },
+    {
+      "Enter": {
+        "Width": 0.5,
+        "Top": 0.8,
+        "Bottom": 0.65,
+        "Near": 0,
+        "Far": 20
+      },
+      "Change": {
+        "Width": 0.9,
+        "Top": 0.95,
+        "Bottom": 0.7,
+        "Near": 0,
+        "Far": 20
+      },
+      "Leave": {
+        "Width": 1,
+        "Top": 1,
+        "Bottom": 0.85,
+        "Near": 0,
+        "Far": 25
+      }
+    }
+  ],
+  "ReticleRange": 20,
+  "UpdateCycle": 1,
+  "Target": 7,
+  "UnlockDelay": 1
+}

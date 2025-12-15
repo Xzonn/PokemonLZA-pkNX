@@ -1,0 +1,76 @@
+File: trigger_sub_0106.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub106_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_106_001"
+Command: 61 - "-497.04", "0.01", "-852.34", "95.02"
+Command: 87 - "18.345", "0.352"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_106", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub106_002
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_106_001"
+Command: 61 - "-497.04", "0.01", "-852.34", "95.02"
+Command: 87 - "18.345", "0.352"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_106", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub106_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_106_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_106", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_106_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub106_0001"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub106_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub106_002", "sub_106", "msg_Ev_sub_106_002_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_106", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub106_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub106_001", "sub_106", "msg_Ev_sub_106_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_106", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub106_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub106_002", "sub_106", "msg_Ev_sub_106_255_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_106", "255"

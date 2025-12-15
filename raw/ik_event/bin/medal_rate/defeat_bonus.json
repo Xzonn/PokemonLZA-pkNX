@@ -1,0 +1,24 @@
+{
+  "Table": [
+    {
+      "NumTrainersDefeated": 0,
+      "Multiplier": 1
+    },
+    {
+      "NumTrainersDefeated": 5,
+      "Multiplier": 1.5
+    },
+    {
+      "NumTrainersDefeated": 10,
+      "Multiplier": 2
+    },
+    {
+      "NumTrainersDefeated": 20,
+      "Multiplier": 2.5
+    },
+    {
+      "NumTrainersDefeated": 30,
+      "Multiplier": 3
+    }
+  ]
+}

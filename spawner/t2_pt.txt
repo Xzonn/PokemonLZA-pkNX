@@ -1,0 +1,8 @@
+(-24.862421f, 0.003319768f, 72.05697f, 234, "spn_d01_01_032", "pokemon_spawner_box_object"),
+(-9.855987f, 0.005187853f, 84.135284f, 234, "spn_d01_01_071", "pokemon_spawner_box_object"),
+(-38.086994f, 0.002034003f, 52.064537f, 234, "spn_d01_01_162", "pokemon_spawner_box_object"),
+(-34.4497f, 0.0008155875f, 18.399431f, 234, "spn_d01_01_033", "pokemon_spawner_box_object"),
+(-72.21876f, 0.00200983f, 50.233723f, 234, "spn_d01_01_073", "pokemon_spawner_box_object"),
+(-41.485657f, 0.010707984f, 128.7104f, 234, "spn_d01_01_132", "pokemon_spawner_box_object"),
+(-38.310757f, 0.14775105f, 141.85071f, 234, "spn_d01_01_141", "pokemon_spawner_box_object"),
+(-27.826118f, 0.007836487f, 132.92783f, 234, "spn_d01_01_131", "pokemon_spawner_box_object"),

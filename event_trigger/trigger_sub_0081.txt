@@ -1,0 +1,26 @@
+File: trigger_sub_0081.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_trainer_rankW_rankup
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_081_001"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_81", "1", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_081_001
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 16 - "1"
+Command: 8 - "flag_Rest_Battle", "TRUE"
+Command: 22 - "Ev_sys_rest1_court", "0"
+Command: 8 - "flag_Ev_sub_081_001", "TRUE"
+Command: 23 - "btr_rest1_1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_81", "1", "10"

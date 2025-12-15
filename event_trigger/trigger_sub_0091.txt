@@ -1,0 +1,127 @@
+File: trigger_sub_0091.bin
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest091_hole_01
+		Activators:
+		(Triggers: 1)
+			- Command: 9 - "SYS_WORK_QUEST_91", "10"
+Command: 22 - "Ev_sub_091_001"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_91", "1"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest091_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_091_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_91", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_091_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 53 - "btl_sub_091"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest091_hole_01
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "none", "sub_091", "msg_Ev_sub_091_010_talk_02", "4"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_91", "10"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest091_hole_02
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "none", "sub_091", "msg_Ev_sub_091_010_talk_02", "4"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_91", "10"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest091_hole_03
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "none", "sub_091", "msg_Ev_sub_091_010_talk_02", "4"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_91", "10"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest091_hole_04
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "none", "sub_091", "msg_Ev_sub_091_010_talk_02", "4"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_91", "10"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest091_hole_05
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "none", "sub_091", "msg_Ev_sub_091_010_talk_02", "4"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_91", "10"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest091_hole_06
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "none", "sub_091", "msg_Ev_sub_091_010_talk_02", "4"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_91", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub091_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_091_030"
+Command: 9 - "SYS_WORK_QUEST_91", "255"
+Command: 123 - "sub_0091"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_91", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub091_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub091_001", "sub_091", "msg_Ev_sub_091_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_91", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub091_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub091_001", "sub_091", "msg_Ev_sub_091_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_91", "255"

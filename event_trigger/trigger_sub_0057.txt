@@ -1,0 +1,83 @@
+File: trigger_sub_0057.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub057_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_057_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_57", "1"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest057_stop
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_057_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_57", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_057_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 53 - "btl_sub_057"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_057_010
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 61 - "-745.5", "0.02", "-170.36", "-119.93"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub057_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub057_002", "sub_057", "msg_Ev_sub_057_000_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_57", "0"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest057_stop
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_057_stop"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_57", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub057_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub057_001", "sub_057", "msg_Ev_sub_057_001_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_57", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub057_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub057_001", "sub_057", "msg_Ev_sub_057_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_57", "255"

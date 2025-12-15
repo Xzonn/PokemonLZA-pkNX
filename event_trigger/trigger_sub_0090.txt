@@ -1,0 +1,42 @@
+File: trigger_sub_0090.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub089_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_090_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_90", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub089_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_090_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_90", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_090_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 53 - "btl_sub_090"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub089_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub089_001", "sub_090", "msg_Ev_sub_090_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_90", "255"

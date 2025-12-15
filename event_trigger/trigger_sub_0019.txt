@@ -1,0 +1,103 @@
+File: trigger_sub_0019.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub019_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_019_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_19", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub019_002
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_019_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_19", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub019_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_019_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_19", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_019_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub19_0001"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub019_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub019_002", "sub_019", "msg_Ev_sub_019_011_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_19", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub019_002
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_019_030"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_19", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_019_030
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub19_0002"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub019_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub019_001", "sub_019", "msg_Ev_sub_019_031_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_19", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub019_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub019_001", "sub_019", "msg_Ev_sub_019_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_19", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub019_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub019_002", "sub_019", "msg_Ev_sub_019_255_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_19", "255"

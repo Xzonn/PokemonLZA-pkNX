@@ -1,0 +1,556 @@
+{
+  "Table": [
+    {
+      "Species": 3,
+      "Item": 659,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_poke",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 6,
+      "Item": 660,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0006x",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 6,
+      "Item": 678,
+      "FromForm": 0,
+      "ToForm": 2,
+      "Type": "m_shinka_pm0006y",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 9,
+      "Item": 661,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm_oyabun_grow",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 15,
+      "Item": 770,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0150",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 18,
+      "Item": 762,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0018",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 36,
+      "Item": 2559,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_grow",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 65,
+      "Item": 679,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0065",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 71,
+      "Item": 2560,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0071",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 80,
+      "Item": 760,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0080",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 94,
+      "Item": 656,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm_oyabun_grow",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 115,
+      "Item": 675,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_poke",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 121,
+      "Item": 2561,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_grow",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 127,
+      "Item": 671,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm_ground_sky",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 130,
+      "Item": 676,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0130",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 142,
+      "Item": 672,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0142",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 149,
+      "Item": 2562,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0149",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 150,
+      "Item": 662,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0150",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 150,
+      "Item": 663,
+      "FromForm": 0,
+      "ToForm": 2,
+      "Type": "m_shinka_pm0150y",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 154,
+      "Item": 2563,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm_oyabun_grow",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 160,
+      "Item": 2564,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm_oyabun_grow",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 181,
+      "Item": 658,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0150",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 208,
+      "Item": 761,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0208",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 212,
+      "Item": 670,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0150",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 214,
+      "Item": 680,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0214",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 227,
+      "Item": 2565,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm_skygrow",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 229,
+      "Item": 666,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0150",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 248,
+      "Item": 669,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm_oyabun_grow",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 282,
+      "Item": 657,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0282",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 302,
+      "Item": 754,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm_oyabun_grow",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 303,
+      "Item": 681,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_grow",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 306,
+      "Item": 667,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm_oyabun_grow",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 308,
+      "Item": 665,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_poke",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 310,
+      "Item": 682,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0310",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 319,
+      "Item": 759,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_grow",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 323,
+      "Item": 767,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_grow",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 334,
+      "Item": 755,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm_skygrow",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 354,
+      "Item": 668,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_poke",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 359,
+      "Item": 677,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_poke",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 362,
+      "Item": 763,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm_skygrow",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 373,
+      "Item": 769,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0373",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 376,
+      "Item": 758,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0376",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 428,
+      "Item": 768,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_poke",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 445,
+      "Item": 683,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0445",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 448,
+      "Item": 673,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0448",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 460,
+      "Item": 674,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_poke",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 475,
+      "Item": 756,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0475",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 478,
+      "Item": 2566,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_grow",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 500,
+      "Item": 2569,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm_oyabun_grow",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 530,
+      "Item": 2570,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0530",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 531,
+      "Item": 757,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_poke",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 545,
+      "Item": 2571,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_grow",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 560,
+      "Item": 2572,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_poke",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 604,
+      "Item": 2573,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0604",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 609,
+      "Item": 2574,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0609",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 652,
+      "Item": 2575,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_poke",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 655,
+      "Item": 2576,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm_oyabun_grow",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 658,
+      "Item": 2577,
+      "FromForm": 0,
+      "ToForm": 3,
+      "Type": "m_shinka_pm0658",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 658,
+      "Item": 2577,
+      "FromForm": 1,
+      "ToForm": 3,
+      "Type": "m_shinka_pm0658",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 668,
+      "Item": 2578,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_grow",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 670,
+      "Item": 2579,
+      "FromForm": 5,
+      "ToForm": 6,
+      "Type": "m_shinka_pm0670",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 687,
+      "Item": 2580,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_grow",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 689,
+      "Item": 2581,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_grow",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 691,
+      "Item": 2582,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0691",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 701,
+      "Item": 2583,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_grow",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 718,
+      "Item": 2584,
+      "FromForm": 4,
+      "ToForm": 5,
+      "Type": "m_shinka_pm0718",
+      "Short": "m_shinka_pcshort"
+    },
+    {
+      "Species": 719,
+      "Item": 764,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm_skygrow",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 780,
+      "Item": 2585,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0780",
+      "Short": "m_shinka_growshort"
+    },
+    {
+      "Species": 870,
+      "Item": 2587,
+      "FromForm": 0,
+      "ToForm": 1,
+      "Type": "m_shinka_pm0870",
+      "Short": "m_shinka_growshort"
+    }
+  ]
+}

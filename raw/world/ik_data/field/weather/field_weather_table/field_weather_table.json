@@ -1,0 +1,4106 @@
+{
+  "TransitionSpan": 30,
+  "TransitionSpanForFix": 1,
+  "Main": {
+    "Tag": 0,
+    "Climate": 0,
+    "MinDuration": 40,
+    "MaxDuration": 100,
+    "Weather": [
+      {
+        "Type": 0,
+        "Prob": 65
+      },
+      {
+        "Type": 1,
+        "Prob": 30
+      },
+      {
+        "Type": 2,
+        "Prob": 5
+      },
+      {
+        "Type": -1,
+        "Prob": 0
+      },
+      {
+        "Type": -1,
+        "Prob": 0
+      },
+      {
+        "Type": -1,
+        "Prob": 0
+      },
+      {
+        "Type": -1,
+        "Prob": 0
+      },
+      {
+        "Type": -1,
+        "Prob": 0
+      },
+      {
+        "Type": -1,
+        "Prob": 0
+      }
+    ],
+    "SpecialTransition": [
+      {
+        "Type": -1,
+        "TransitionFrom": -1,
+        "TransitionTo": -1,
+        "MinDuration": 0,
+        "MaxDuration": 0
+      },
+      {
+        "Type": -1,
+        "TransitionFrom": -1,
+        "TransitionTo": -1,
+        "MinDuration": 0,
+        "MaxDuration": 0
+      },
+      {
+        "Type": -1,
+        "TransitionFrom": 0,
+        "TransitionTo": 0,
+        "MinDuration": 0,
+        "MaxDuration": 0
+      },
+      {
+        "Type": -1,
+        "TransitionFrom": 0,
+        "TransitionTo": 0,
+        "MinDuration": 0,
+        "MaxDuration": 0
+      }
+    ],
+    "Replace": [
+      {
+        "OrgWeather": 10,
+        "ReplaceWeather": 9,
+        "ValidTimeZone": [
+          {
+            "From": 4,
+            "To": 20
+          },
+          {
+            "From": 0,
+            "To": 0
+          },
+          {
+            "From": 0,
+            "To": 0
+          }
+        ]
+      },
+      {
+        "OrgWeather": -1,
+        "ReplaceWeather": -1,
+        "ValidTimeZone": [
+          {
+            "From": 0,
+            "To": 0
+          },
+          {
+            "From": 0,
+            "To": 0
+          },
+          {
+            "From": 0,
+            "To": 0
+          }
+        ]
+      },
+      {
+        "OrgWeather": -1,
+        "ReplaceWeather": -1,
+        "ValidTimeZone": [
+          {
+            "From": 0,
+            "To": 0
+          },
+          {
+            "From": 0,
+            "To": 0
+          },
+          {
+            "From": 0,
+            "To": 0
+          }
+        ]
+      },
+      {
+        "OrgWeather": -1,
+        "ReplaceWeather": -1,
+        "ValidTimeZone": [
+          {
+            "From": 0,
+            "To": 0
+          },
+          {
+            "From": 0,
+            "To": 0
+          },
+          {
+            "From": 0,
+            "To": 0
+          }
+        ]
+      }
+    ]
+  },
+  "Sub": {
+    "List": [
+      {
+        "Tag": 1,
+        "Climate": 2,
+        "MinDuration": 40,
+        "MaxDuration": 100,
+        "OutdoorWeatherTable": 1,
+        "Weather": [
+          {
+            "MainWeather": 0,
+            "SubWeather": [
+              {
+                "Type": 0,
+                "Prob": 80
+              },
+              {
+                "Type": 7,
+                "Prob": 20
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": 1,
+            "SubWeather": [
+              {
+                "Type": 1,
+                "Prob": 55
+              },
+              {
+                "Type": 7,
+                "Prob": 45
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": 2,
+            "SubWeather": [
+              {
+                "Type": 1,
+                "Prob": 95
+              },
+              {
+                "Type": 2,
+                "Prob": 5
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": 3,
+            "SubWeather": [
+              {
+                "Type": 1,
+                "Prob": 85
+              },
+              {
+                "Type": 2,
+                "Prob": 15
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          }
+        ],
+        "SpecialTransition": [
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          }
+        ]
+      },
+      {
+        "Tag": 2,
+        "Climate": 1,
+        "MinDuration": 20,
+        "MaxDuration": 40,
+        "OutdoorWeatherTable": 2,
+        "Weather": [
+          {
+            "MainWeather": 0,
+            "SubWeather": [
+              {
+                "Type": 0,
+                "Prob": 50
+              },
+              {
+                "Type": 1,
+                "Prob": 15
+              },
+              {
+                "Type": 4,
+                "Prob": 30
+              },
+              {
+                "Type": 5,
+                "Prob": 4
+              },
+              {
+                "Type": 6,
+                "Prob": 1
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": 1,
+            "SubWeather": [
+              {
+                "Type": 1,
+                "Prob": 40
+              },
+              {
+                "Type": 4,
+                "Prob": 40
+              },
+              {
+                "Type": 5,
+                "Prob": 19
+              },
+              {
+                "Type": 6,
+                "Prob": 1
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": 2,
+            "SubWeather": [
+              {
+                "Type": 4,
+                "Prob": 60
+              },
+              {
+                "Type": 5,
+                "Prob": 39
+              },
+              {
+                "Type": 6,
+                "Prob": 1
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": 3,
+            "SubWeather": [
+              {
+                "Type": 4,
+                "Prob": 30
+              },
+              {
+                "Type": 5,
+                "Prob": 65
+              },
+              {
+                "Type": 6,
+                "Prob": 5
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          }
+        ],
+        "SpecialTransition": [
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          }
+        ]
+      },
+      {
+        "Tag": 3,
+        "Climate": 0,
+        "MinDuration": 0,
+        "MaxDuration": 0,
+        "OutdoorWeatherTable": 0,
+        "Weather": [
+          {
+            "MainWeather": 2,
+            "SubWeather": [
+              {
+                "Type": 0,
+                "Prob": 100
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": 3,
+            "SubWeather": [
+              {
+                "Type": 1,
+                "Prob": 100
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": 4,
+            "SubWeather": [
+              {
+                "Type": 1,
+                "Prob": 100
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": 5,
+            "SubWeather": [
+              {
+                "Type": 1,
+                "Prob": 100
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": 6,
+            "SubWeather": [
+              {
+                "Type": 1,
+                "Prob": 100
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": 7,
+            "SubWeather": [
+              {
+                "Type": 1,
+                "Prob": 100
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": 8,
+            "SubWeather": [
+              {
+                "Type": 0,
+                "Prob": 100
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": 1,
+            "SubWeather": [
+              {
+                "Type": 0,
+                "Prob": 100
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": 0,
+            "SubWeather": [
+              {
+                "Type": 0,
+                "Prob": 100
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": 9,
+            "SubWeather": [
+              {
+                "Type": 0,
+                "Prob": 100
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": 10,
+            "SubWeather": [
+              {
+                "Type": 0,
+                "Prob": 100
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          }
+        ],
+        "SpecialTransition": [
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          }
+        ]
+      },
+      {
+        "Tag": -1,
+        "Climate": -1,
+        "MinDuration": 0,
+        "MaxDuration": 0,
+        "OutdoorWeatherTable": 0,
+        "Weather": [
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          }
+        ],
+        "SpecialTransition": [
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          }
+        ]
+      },
+      {
+        "Tag": -1,
+        "Climate": -1,
+        "MinDuration": 0,
+        "MaxDuration": 0,
+        "OutdoorWeatherTable": 0,
+        "Weather": [
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          }
+        ],
+        "SpecialTransition": [
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          }
+        ]
+      },
+      {
+        "Tag": -1,
+        "Climate": -1,
+        "MinDuration": 0,
+        "MaxDuration": 0,
+        "OutdoorWeatherTable": 0,
+        "Weather": [
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          }
+        ],
+        "SpecialTransition": [
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          }
+        ]
+      },
+      {
+        "Tag": -1,
+        "Climate": -1,
+        "MinDuration": 0,
+        "MaxDuration": 0,
+        "OutdoorWeatherTable": 0,
+        "Weather": [
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          }
+        ],
+        "SpecialTransition": [
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          }
+        ]
+      },
+      {
+        "Tag": -1,
+        "Climate": -1,
+        "MinDuration": 0,
+        "MaxDuration": 0,
+        "OutdoorWeatherTable": 0,
+        "Weather": [
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          },
+          {
+            "MainWeather": -1,
+            "SubWeather": [
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              },
+              {
+                "Type": -1,
+                "Prob": 0
+              }
+            ]
+          }
+        ],
+        "SpecialTransition": [
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          },
+          {
+            "Type": -1,
+            "TransitionFrom": 0,
+            "TransitionTo": 0,
+            "MinDuration": 0,
+            "MaxDuration": 0
+          }
+        ]
+      }
+    ]
+  },
+  "Sound": {
+    "Sunny": {
+      "SoundStateEventName": "SET_STATE_WEATHER_SUNNY",
+      "SoundRTPCValue": 0
+    },
+    "Cloudy": {
+      "SoundStateEventName": "SET_STATE_WEATHER_CLOUDY",
+      "SoundRTPCValue": 0
+    },
+    "Rain": {
+      "SoundStateEventName": "SET_STATE_WEATHER_RAIN",
+      "SoundRTPCValue": 1
+    },
+    "Storm": {
+      "SoundStateEventName": "SET_STATE_WEATHER_STORM",
+      "SoundRTPCValue": 1
+    },
+    "Mist": {
+      "SoundStateEventName": "SET_STATE_WEATHER_MIST",
+      "SoundRTPCValue": 0
+    },
+    "ClearSunny": {
+      "SoundStateEventName": "SET_STATE_WEATHER_CLEAR",
+      "SoundRTPCValue": 0
+    },
+    "Rainbow": {
+      "SoundStateEventName": "SET_STATE_WEATHER_RAINBOW",
+      "SoundRTPCValue": 0
+    }
+  }
+}

@@ -1,0 +1,151 @@
+File: trigger_sub_0088.bin
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest088_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_088_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_88", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_pa_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_088_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_88", "1"
+	Trigger:
+		Start:
+		Condition: 3
+		Params:
+			mj_t1_12
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_088_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_88", "1"
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t1_i012_2
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_088_010"
+Command: 22 - "Ev_sub_088_011"
+Command: 9 - "SYS_WORK_sub088_COUNT", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_88", "10"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_088_010"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_pa_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_088_011"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_88", "20"
+			- Condition: work_condition - 8 - "SYS_WORK_sub088_COUNT", "0", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_088_020"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_88", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub088_COUNT", "2"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_088_030"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_88", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub088_COUNT", "3"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_088_040"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_88", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_sub088_COUNT", "4"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_088_011
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_za_inf_pa_boss_sub088"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_088_012
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_za_inf_pa_boss_sub088"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_088_020
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_za_inf_pa_boss_sub088"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_088_030
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_za_inf_pa_boss_sub088"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_088_040
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_za_inf_pa_boss_sub088"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_pa_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_pa_boss", "sub_088", "msg_Ev_sub_088_050_talk_03", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_88", "255"
+			- Condition: flag_condition - 1 - "TEMP_FLAG_sub088"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_pa_leader
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_pa_leader", "sub_088", "msg_Ev_sub_088_010_talk_19", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_88", "10", "20"
+		(Triggers: 1)
+			- Command: 3 - "npc_main_pa_leader", "sub_088", "msg_Ev_sub_088_050_talk_04", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_88", "255"
+			- Condition: flag_condition - 1 - "TEMP_FLAG_sub088"

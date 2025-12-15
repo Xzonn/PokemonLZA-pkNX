@@ -1,0 +1,91 @@
+File: trigger_sub_0111.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub111_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_111_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_111", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub111_1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_111_010"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_111", "10"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_111_020_boxfull"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_111_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 53 - "btl_sub_111_01"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_111_020
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_111_020", "TRUE"
+Command: 8 - "flag_Ev_sub_111_020_boxfull", "TRUE"
+Command: 9 - "SYS_WORK_QUEST_111", "255"
+Command: 10 - "sub_addpoke_harimaron", "NONE", "NONE", "NONE", "MAPNAME_Academie"
+Command: 123 - "sub_0111"
+Command: 8 - "TEMP_FLAG_sub111", "TRUE"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_111_020
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_111_020_boxfull", "TRUE"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub111_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_111_020"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_111", "20"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_111_020_boxfull"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub111_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub111_001", "sub_111", "msg_Ev_sub_111_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_111", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub111_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub111_001", "sub_111", "msg_Ev_sub_111_020_talk_11", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_111", "255"

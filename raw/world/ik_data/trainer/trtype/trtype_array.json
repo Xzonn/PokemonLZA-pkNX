@@ -1,0 +1,18 @@
+{
+  "Table": [
+    {
+      "NameLabel": "tanpan",
+      "MsgLabel": "MSG_TRTYPE_TANPAN",
+      "Sex": 0,
+      "Category": 0,
+      "IntroTml": "",
+      "ThrowTml": "",
+      "CameraObjectName": "",
+      "LoseTml": "",
+      "IntroObjectName": "",
+      "LoseObjectName": "",
+      "BGMEventName": "",
+      "TrainerBodySize": 1
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "SystemSceneLoadTimeoutSeconds": 60,
+  "MapChangeTimeoutSeconds": 60,
+  "UnLoadWaitFrame": 20,
+  "AllocatableSizeThreshold": 11534336,
+  "NightVisibleControllerConfig": {
+    "NightBeginTimeInHour": 20,
+    "NightEndTimeInHour": 4
+  },
+  "SpawnerConfig": {
+    "IsSkipSpawnByDiffYLimitMinEnable": false,
+    "IsSkipSpawnByDiffYLimitMaxEnable": true,
+    "SkipSpawnByDiffYLimitMin": 0,
+    "SkipSpawnByDiffYLimitMax": 10
+  }
+}

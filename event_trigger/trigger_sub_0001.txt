@@ -1,0 +1,72 @@
+File: trigger_sub_0001.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub03_0003
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_001_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_1", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub03_0003
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_001_010", "0"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_1", "10"
+			- Condition: work_condition - 2 - "SYS_WORK_QUEST_2", "255"
+			- Condition: work_condition - 2 - "SYS_WORK_QUEST_3", "255"
+			- Condition: have_pokemon_whole_condition - 5 - "25", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_001_010", "1"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_1", "10"
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_2", "255"
+			- Condition: work_condition - 2 - "SYS_WORK_QUEST_3", "255"
+			- Condition: have_pokemon_whole_condition - 5 - "25", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_001_010", "1"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_1", "10"
+			- Condition: work_condition - 2 - "SYS_WORK_QUEST_2", "255"
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_3", "255"
+			- Condition: have_pokemon_whole_condition - 5 - "25", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_001_010", "2"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_1", "10"
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_2", "255"
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_3", "255"
+			- Condition: have_pokemon_whole_condition - 5 - "25", "1"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub03_0003", "sub_001", "msg_Ev_sub_004_talk_12", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_1", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_001_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_001_010", "TRUE"
+Command: 10 - "sub_tradepoke_heracros", "npc_sub03_0003", "797394", "trade_a_nickname_01", "NONE", "FEMALE"
+Command: 65 - "sub_0001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_1", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub03_0003
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub03_0003", "sub_001", "msg_Ev_sub_004_talk_21", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_1", "255"

@@ -1,0 +1,60 @@
+File: trigger_sub_0023.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub023_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_023_001"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_23", "1"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest023_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_023_010"
+Command: 53 - "btl_sub_023"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_23", "10"
+			- Condition: time_noon_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub023_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub023_001", "sub_023", "msg_Ev_sub_023_001_talk_05", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_23", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub023_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub023_001", "sub_023", "msg_Ev_sub_023_255_talk_01", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_23", "255"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_023_Give_OYABUN"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub023_001", "sub_023", "msg_Ev_sub_023_255_talk_03", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_23", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub023_1
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub023_1", "sub_023", "msg_Ev_sub_023_255_talk_02", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_23", "255"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_023_Give_OYABUN"

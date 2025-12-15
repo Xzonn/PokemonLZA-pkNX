@@ -1,0 +1,733 @@
+{
+  "Table": [
+    {
+      "Name": "ws_dressup_1_01",
+      "Field01": 1,
+      "Field02": 2,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            1080101,
+            2020202,
+            3040303,
+            7070505
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_1_02",
+      "Field01": 1,
+      "Field02": 8,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            1120108,
+            8110105,
+            7040112,
+            2140114
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_1_03",
+      "Field01": 1,
+      "Field02": 3,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            3110101,
+            1041010,
+            8140101,
+            7080101
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_1_04",
+      "Field01": 1,
+      "Field02": 5,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            3080404,
+            4030107,
+            2100101,
+            6020101
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_1_05",
+      "Field01": 1,
+      "Field02": 7,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            1140101,
+            3010101,
+            2011111,
+            8080102
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_1_06",
+      "Field01": 1,
+      "Field02": 4,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            1130404,
+            1110101,
+            4080108,
+            2080909
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_1_07",
+      "Field01": 1,
+      "Field02": 1,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            4060106,
+            9030105,
+            4020107,
+            9010109
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_1_08",
+      "Field01": 1,
+      "Field02": 6,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            8030101,
+            8040115,
+            7020118,
+            8010113
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_2_01",
+      "Field01": 2,
+      "Field02": 3,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            1090202,
+            4070118,
+            1120117,
+            1090101
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_2_02",
+      "Field01": 2,
+      "Field02": 2,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            3090404,
+            1041616,
+            2110404,
+            3080101
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_2_03",
+      "Field01": 2,
+      "Field02": 4,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            1150109,
+            2101313,
+            7060101,
+            8080114
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_2_04",
+      "Field01": 2,
+      "Field02": 5,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            3090505,
+            2130909,
+            7050117,
+            7040123
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_2_05",
+      "Field01": 2,
+      "Field02": 9,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            3081010,
+            2101414,
+            7040120,
+            2091010
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_2_06",
+      "Field01": 2,
+      "Field02": 8,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            8110110,
+            8040110,
+            8100101,
+            8100102
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_2_07",
+      "Field01": 2,
+      "Field02": 6,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            1050303,
+            9020104,
+            4090105,
+            7060109
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_2_08",
+      "Field01": 2,
+      "Field02": 5,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            3070202,
+            10020105,
+            7040129,
+            3060606
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_2_09",
+      "Field01": 2,
+      "Field02": 9,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            1180404,
+            4060104,
+            8020115,
+            4130108
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_2_10",
+      "Field01": 2,
+      "Field02": 6,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            8180103,
+            9040101,
+            6030104,
+            7050121
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_2_11",
+      "Field01": 2,
+      "Field02": 7,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            3011818,
+            1160104,
+            3020303,
+            3011414
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_2_12",
+      "Field01": 2,
+      "Field02": 3,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            7030109,
+            1120121,
+            2140104,
+            8060110
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_2_13",
+      "Field01": 2,
+      "Field02": 1,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            4040101,
+            9030112,
+            4070111,
+            10040108
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_2_14",
+      "Field01": 2,
+      "Field02": 4,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            4080101,
+            9050104,
+            6020114,
+            10020102
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_3_01",
+      "Field01": 3,
+      "Field02": 8,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            2040112,
+            4100105,
+            1030101,
+            8150104
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_3_02",
+      "Field01": 3,
+      "Field02": 4,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            1150102,
+            3030707,
+            1081313,
+            8020102
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_3_03",
+      "Field01": 3,
+      "Field02": 1,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            9020119,
+            4050101,
+            10050102,
+            9010110
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_3_04",
+      "Field01": 3,
+      "Field02": 7,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            1010505,
+            1020505,
+            7020101,
+            8040103
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_3_05",
+      "Field01": 3,
+      "Field02": 2,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            8060101,
+            4070101,
+            1120101,
+            2050101
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_3_06",
+      "Field01": 3,
+      "Field02": 0,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            5010101,
+            5020105,
+            5030104,
+            5040102
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_4_01",
+      "Field01": 5,
+      "Field02": 7,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            1190101,
+            2130505,
+            1160102,
+            8110115
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_4_02",
+      "Field01": 5,
+      "Field02": 2,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            2011818,
+            1170101,
+            8170101,
+            2110202
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_4_03",
+      "Field01": 5,
+      "Field02": 4,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            1100505,
+            2070105,
+            3060303,
+            8080107
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_4_04",
+      "Field01": 5,
+      "Field02": 1,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            4010110,
+            9020109,
+            10030118,
+            10040113
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_4_05",
+      "Field01": 6,
+      "Field02": 0,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            3021313,
+            4120101,
+            6010102,
+            8160101
+          ]
+        },
+        {
+          "Field00": 2,
+          "Items": [
+            1060101,
+            2060101,
+            7010124,
+            8070102
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_5_01",
+      "Field01": 4,
+      "Field02": 9,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            3100202,
+            1220505,
+            2050112,
+            7040126
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_5_02",
+      "Field01": 4,
+      "Field02": 2,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            1131616,
+            3031212,
+            2120202,
+            8030116
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_5_03",
+      "Field01": 4,
+      "Field02": 3,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            1210404,
+            1120115,
+            2050110,
+            8060108
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_5_04",
+      "Field01": 4,
+      "Field02": 1,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            4010120,
+            10010108,
+            9020102,
+            4040110
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_5_05",
+      "Field01": 4,
+      "Field02": 5,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            5050102,
+            1060606,
+            8210103,
+            4140113
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_5_06",
+      "Field01": 4,
+      "Field02": 6,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            8120107,
+            8130107,
+            7020130,
+            8160104
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_5_07",
+      "Field01": 4,
+      "Field02": 7,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            2030202,
+            4070114,
+            1020909,
+            2040108
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_dressup_5_08",
+      "Field01": 4,
+      "Field02": 8,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            3020707,
+            1200101,
+            2011616,
+            6030107
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_hairsalon_1_01",
+      "Field01": 9,
+      "Field02": 0,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            9,
+            7,
+            10,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_hairsalon_2_01",
+      "Field01": 10,
+      "Field02": 0,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            2,
+            5,
+            14,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_a02_stoneshop_01",
+      "Field01": 7,
+      "Field02": 0,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            82,
+            83,
+            84,
+            85
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ws_a04_ballshop_01",
+      "Field01": 8,
+      "Field02": 0,
+      "Inventory": [
+        {
+          "Field00": 1,
+          "Items": [
+            7,
+            14,
+            9,
+            11
+          ]
+        }
+      ]
+    }
+  ]
+}

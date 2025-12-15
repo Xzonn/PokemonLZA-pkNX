@@ -1,0 +1,32 @@
+File: trigger_sub_0094.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub094_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_094_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_94", "1"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest094_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_094_010"
+Command: 65 - "sub_0094"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_94", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub094_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub094_001", "sub_094", "msg_Ev_sub_094_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_94", "10"

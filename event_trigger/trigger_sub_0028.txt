@@ -1,0 +1,72 @@
+File: trigger_sub_0028.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub028_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_028_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_28", "1"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest028_00_0
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_028_005"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_28", "5"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest028_01_1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_028_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_28", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub028_1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_028_020"
+Command: 53 - "btl_sub_028"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_28", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub028_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub028_001", "sub_028", "msg_Ev_sub_028_001_talk_08", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_28", "5", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub028_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub028_001", "sub_028", "msg_Ev_sub_028_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_28", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub028_1
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_sub028_1", "sub_028", "msg_Ev_sub_028_255_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_28", "255"

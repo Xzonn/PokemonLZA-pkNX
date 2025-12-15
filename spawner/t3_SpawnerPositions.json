@@ -1,0 +1,354 @@
+{
+  "spn_d02_01_001": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(60.00, 0.00, -17.50)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_001",
+    "Inner": []
+  },
+  "spn_d02_01_002": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(60.00, 0.00, -38.57)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_002",
+    "Inner": []
+  },
+  "spn_d02_01_003": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(82.00, 0.00, -90.00)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_003",
+    "Inner": []
+  },
+  "spn_d02_01_011": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-5.00, 0.00, -230.00)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_011",
+    "Inner": []
+  },
+  "spn_d02_01_012": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(5.00, 0.00, -230.00)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_012",
+    "Inner": []
+  },
+  "spn_d02_01_013": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-40.34, 6.00, -252.75)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_013",
+    "Inner": []
+  },
+  "spn_d02_01_022": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-13.70, 0.00, -150.00)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_022",
+    "Inner": []
+  },
+  "spn_d02_01_023": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-28.90, 4.22, -139.30)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_023",
+    "Inner": []
+  },
+  "spn_d02_01_031": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-1.75, 0.00, -43.80)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_031",
+    "Inner": []
+  },
+  "spn_d02_01_032": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-30.00, 0.00, -35.00)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_032",
+    "Inner": []
+  },
+  "spn_d02_01_033": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-27.50, 0.00, -60.00)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_033",
+    "Inner": []
+  },
+  "spn_d02_01_034": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-30.00, 0.00, -20.00)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_034",
+    "Inner": []
+  },
+  "spn_d02_01_035": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(42.00, 0.00, -61.75)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_035",
+    "Inner": []
+  },
+  "spn_d02_01_036": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(43.00, 0.00, -180.00)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_036",
+    "Inner": []
+  },
+  "spn_d02_01_037": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(83.95, 0.00, -181.12)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_037",
+    "Inner": []
+  },
+  "spn_d02_01_038": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(60.14, -0.07, -198.78)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_038",
+    "Inner": []
+  },
+  "spn_d02_01_051": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(0.00, 0.00, -210.00)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_051",
+    "Inner": []
+  },
+  "spn_d02_01_052": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(0.00, 0.00, -197.50)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_052",
+    "Inner": []
+  },
+  "spn_d02_01_061": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(90.00, 0.00, -55.00)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_061",
+    "Inner": []
+  },
+  "spn_d02_01_062": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(90.00, 0.00, -70.00)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_062",
+    "Inner": []
+  },
+  "spn_d02_01_063": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-90.05, -0.22, -120.24)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_063",
+    "Inner": []
+  },
+  "spn_d02_01_081": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(17.50, 3.18, -270.67)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_081",
+    "Inner": []
+  },
+  "spn_d02_01_082": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-10.00, 3.10, -270.00)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_082",
+    "Inner": []
+  },
+  "spn_d02_01_083": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-10.00, 3.10, -300.00)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_083",
+    "Inner": []
+  },
+  "spn_d02_01_084": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(61.50, 0.00, -245.00)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_084",
+    "Inner": []
+  },
+  "spn_d02_01_085": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(58.50, 0.00, -235.00)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_085",
+    "Inner": []
+  },
+  "spn_d02_01_086": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(78.46, -0.14, -150.05)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_086",
+    "Inner": []
+  },
+  "spn_d02_01_087": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(90.16, -0.21, -205.15)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_087",
+    "Inner": []
+  },
+  "spn_d02_01_088": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(89.78, -0.20, -220.07)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_088",
+    "Inner": []
+  },
+  "spn_d02_01_091": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(60.00, 0.00, -150.00)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_091",
+    "Inner": []
+  },
+  "spn_d02_01_112": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 1.57, -0.00)",
+    "Position": "(-40.11, 6.00, -264.38)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_112",
+    "Inner": []
+  },
+  "spn_d02_01_121": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-107.83, -0.22, -120.24)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_01_121",
+    "Inner": []
+  },
+  "spn_d02_02_001": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-70.00, 3.10, -100.00)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_02_001",
+    "Inner": []
+  },
+  "spn_d02_02_002": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-78.00, 3.10, -90.00)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_02_002",
+    "Inner": []
+  },
+  "spn_d02_02_003": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-70.00, 3.10, -80.00)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_02_003",
+    "Inner": []
+  },
+  "spn_d02_02_011": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-13.68, -0.01, -55.98)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_02_011",
+    "Inner": []
+  },
+  "spn_d02_02_012": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-37.97, -0.25, -90.30)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_02_012",
+    "Inner": []
+  },
+  "spn_d02_02_013": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-43.85, -0.25, -90.04)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_02_013",
+    "Inner": []
+  },
+  "spn_d02_02_021": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-31.40, 0.10, -46.06)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_02_021",
+    "Inner": []
+  },
+  "spn_d02_02_022": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-0.44, -0.24, -42.72)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_02_022",
+    "Inner": []
+  },
+  "spn_d02_02_023": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-62.47, 3.03, -23.70)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_02_023",
+    "Inner": []
+  },
+  "spn_d02_02_031": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-70.00, 3.10, -40.00)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_02_031",
+    "Inner": []
+  },
+  "spn_d02_02_032": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-80.00, 3.10, -30.00)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_02_032",
+    "Inner": []
+  },
+  "spn_d02_02_033": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-76.98, 3.11, -26.75)",
+    "Type": "pokemon_spawner_box_object",
+    "Name": "spn_d02_02_033",
+    "Inner": []
+  }
+}

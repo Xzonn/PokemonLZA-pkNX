@@ -1,0 +1,123 @@
+File: trigger_sub_0077.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub077_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_077_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_77", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub077_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_077_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_77", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_077_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_077_010", "TRUE"
+Command: 65 - "sub_0077"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub077_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub077_002", "sub_077", "msg_Ev_sub_077_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_77", "1", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub077_003
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub077_003", "sub_077", "msg_Ev_sub_077_002_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_77", "1", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub077_004
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub077_004", "sub_077", "msg_Ev_sub_077_002_talk_03", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_77", "1", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub077_005
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub077_005", "sub_077", "msg_Ev_sub_077_002_talk_04", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_77", "1", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub077_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub077_001", "sub_077", "msg_Ev_sub_077_010_talk_32", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_77", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub077_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub077_002", "sub_077", "msg_Ev_sub_077_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_77", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub077_003
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub077_003", "sub_077", "msg_Ev_sub_077_255_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_77", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub077_004
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub077_004", "sub_077", "msg_Ev_sub_077_255_talk_03", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_77", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub077_005
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub077_005", "sub_077", "msg_Ev_sub_077_255_talk_04", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_77", "255"

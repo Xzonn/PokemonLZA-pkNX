@@ -1,0 +1,2 @@
+Spawner	Item ID	Item Name	X	Y	Z
+itb_t1_i006_2_01	0003	超级球	-7.287	0.05161363	4.62

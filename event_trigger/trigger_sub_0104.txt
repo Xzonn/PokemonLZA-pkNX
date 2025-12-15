@@ -1,0 +1,598 @@
+File: trigger_sub_0104.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub104_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_104_001"
+Command: 8 - "flag_sub104_nestBall", "TRUE"
+Command: 8 - "flag_pos_subquest104_1", "TRUE"
+Command: 8 - "flag_pos_subquest104_2", "TRUE"
+Command: 8 - "flag_pos_subquest104_3", "TRUE"
+Command: 8 - "flag_pos_subquest104_4", "TRUE"
+Command: 8 - "flag_pos_subquest104_5", "TRUE"
+Command: 8 - "flag_pos_subquest104_6", "TRUE"
+Command: 8 - "flag_pos_subquest104_7", "TRUE"
+Command: 8 - "flag_pos_subquest104_8", "TRUE"
+Command: 8 - "flag_pos_subquest104_9", "TRUE"
+Command: 8 - "flag_pos_subquest104_10", "TRUE"
+Command: 8 - "flag_pos_subquest104_11", "TRUE"
+Command: 8 - "flag_pos_subquest104_12", "TRUE"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub104_002
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_104_001"
+Command: 8 - "flag_sub104_nestBall", "TRUE"
+Command: 8 - "flag_pos_subquest104_1", "TRUE"
+Command: 8 - "flag_pos_subquest104_2", "TRUE"
+Command: 8 - "flag_pos_subquest104_3", "TRUE"
+Command: 8 - "flag_pos_subquest104_4", "TRUE"
+Command: 8 - "flag_pos_subquest104_5", "TRUE"
+Command: 8 - "flag_pos_subquest104_6", "TRUE"
+Command: 8 - "flag_pos_subquest104_7", "TRUE"
+Command: 8 - "flag_pos_subquest104_8", "TRUE"
+Command: 8 - "flag_pos_subquest104_9", "TRUE"
+Command: 8 - "flag_pos_subquest104_10", "TRUE"
+Command: 8 - "flag_pos_subquest104_11", "TRUE"
+Command: 8 - "flag_pos_subquest104_12", "TRUE"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "1"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest104_1
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_1", "FALSE"
+Command: 22 - "Ev_sub_104_010_1"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 13 - "True"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 4 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_006"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_12", "FALSE"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 22 - "Ev_sub_104_010_1"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "0"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_006"
+			- Condition: add_item_whole_condition - 1 - "0"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_1", "FALSE"
+Command: 22 - "Ev_sub_104_010_1"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "1"
+Command: 10 - "sub_addpoke_kofuurai", "NONE", "NONE", "NONE", "MAPNAME_Museum"
+Command: 8 - "flag_Ev_sub_104_End", "TRUE"
+Command: 9 - "SYS_WORK_QUEST_104", "255"
+Command: 123 - "sub_0104"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_006"
+			- Condition: add_item_whole_condition - 1 - "1"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest104_2
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_2", "FALSE"
+Command: 22 - "Ev_sub_104_010_2"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 13 - "True"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 4 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_007"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_12", "FALSE"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 22 - "Ev_sub_104_010_2"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "0"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_007"
+			- Condition: add_item_whole_condition - 1 - "0"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_2", "FALSE"
+Command: 22 - "Ev_sub_104_010_2"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "1"
+Command: 10 - "sub_addpoke_kofuurai", "NONE", "NONE", "NONE", "MAPNAME_Museum"
+Command: 8 - "flag_Ev_sub_104_End", "TRUE"
+Command: 9 - "SYS_WORK_QUEST_104", "255"
+Command: 123 - "sub_0104"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_007"
+			- Condition: add_item_whole_condition - 1 - "1"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_bg_message_122
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_3", "FALSE"
+Command: 8 - "flag_sub104_nestBall", "FALSE"
+Command: 22 - "Ev_sub_104_010_3"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 13 - "True"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 4 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_008"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_12", "FALSE"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 8 - "flag_sub104_nestBall", "FALSE"
+Command: 22 - "Ev_sub_104_010_3"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "0"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_008"
+			- Condition: add_item_whole_condition - 1 - "0"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_3", "FALSE"
+Command: 22 - "Ev_sub_104_010_3"
+Command: 8 - "flag_sub104_nestBall", "FALSE"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "1"
+Command: 10 - "sub_addpoke_kofuurai", "NONE", "NONE", "NONE", "MAPNAME_Museum"
+Command: 8 - "flag_Ev_sub_104_End", "TRUE"
+Command: 9 - "SYS_WORK_QUEST_104", "255"
+Command: 123 - "sub_0104"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_008"
+			- Condition: add_item_whole_condition - 1 - "1"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest104_4
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_4", "FALSE"
+Command: 22 - "Ev_sub_104_010_4"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 13 - "True"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 4 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_009"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_12", "FALSE"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 22 - "Ev_sub_104_010_4"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "0"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_009"
+			- Condition: add_item_whole_condition - 1 - "0"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_4", "FALSE"
+Command: 22 - "Ev_sub_104_010_4"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "1"
+Command: 10 - "sub_addpoke_kofuurai", "NONE", "NONE", "NONE", "MAPNAME_Museum"
+Command: 8 - "flag_Ev_sub_104_End", "TRUE"
+Command: 9 - "SYS_WORK_QUEST_104", "255"
+Command: 123 - "sub_0104"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_009"
+			- Condition: add_item_whole_condition - 1 - "1"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest104_5
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_5", "FALSE"
+Command: 22 - "Ev_sub_104_010_5"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 13 - "True"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 4 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_010"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_12", "FALSE"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 22 - "Ev_sub_104_010_5"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "0"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_010"
+			- Condition: add_item_whole_condition - 1 - "0"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_5", "FALSE"
+Command: 22 - "Ev_sub_104_010_5"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "1"
+Command: 10 - "sub_addpoke_kofuurai", "NONE", "NONE", "NONE", "MAPNAME_Museum"
+Command: 8 - "flag_Ev_sub_104_End", "TRUE"
+Command: 9 - "SYS_WORK_QUEST_104", "255"
+Command: 123 - "sub_0104"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_010"
+			- Condition: add_item_whole_condition - 1 - "1"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_bg_message_210
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_6", "FALSE"
+Command: 22 - "Ev_sub_104_010_6"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 13 - "True"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 4 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_011"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_12", "FALSE"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 22 - "Ev_sub_104_010_6"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "0"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_011"
+			- Condition: add_item_whole_condition - 1 - "0"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_6", "FALSE"
+Command: 22 - "Ev_sub_104_010_6"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "1"
+Command: 10 - "sub_addpoke_kofuurai", "NONE", "NONE", "NONE", "MAPNAME_Museum"
+Command: 8 - "flag_Ev_sub_104_End", "TRUE"
+Command: 9 - "SYS_WORK_QUEST_104", "255"
+Command: 123 - "sub_0104"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_011"
+			- Condition: add_item_whole_condition - 1 - "1"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_bg_message_215
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_7", "FALSE"
+Command: 22 - "Ev_sub_104_010_7"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 13 - "True"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 4 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_012"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_12", "FALSE"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 22 - "Ev_sub_104_010_7"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "0"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_012"
+			- Condition: add_item_whole_condition - 1 - "0"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_7", "FALSE"
+Command: 22 - "Ev_sub_104_010_7"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "1"
+Command: 10 - "sub_addpoke_kofuurai", "NONE", "NONE", "NONE", "MAPNAME_Museum"
+Command: 8 - "flag_Ev_sub_104_End", "TRUE"
+Command: 9 - "SYS_WORK_QUEST_104", "255"
+Command: 123 - "sub_0104"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_012"
+			- Condition: add_item_whole_condition - 1 - "1"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_bg_message_214
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_8", "FALSE"
+Command: 22 - "Ev_sub_104_010_8"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 13 - "True"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 4 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_013"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_12", "FALSE"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 22 - "Ev_sub_104_010_8"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "0"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_013"
+			- Condition: add_item_whole_condition - 1 - "0"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_8", "FALSE"
+Command: 22 - "Ev_sub_104_010_8"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "1"
+Command: 10 - "sub_addpoke_kofuurai", "NONE", "NONE", "NONE", "MAPNAME_Museum"
+Command: 8 - "flag_Ev_sub_104_End", "TRUE"
+Command: 9 - "SYS_WORK_QUEST_104", "255"
+Command: 123 - "sub_0104"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_013"
+			- Condition: add_item_whole_condition - 1 - "1"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_bg_message_220
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_9", "FALSE"
+Command: 22 - "Ev_sub_104_010_9"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 13 - "True"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 4 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_014"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_12", "FALSE"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 22 - "Ev_sub_104_010_9"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "0"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_014"
+			- Condition: add_item_whole_condition - 1 - "0"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_9", "FALSE"
+Command: 22 - "Ev_sub_104_010_9"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "1"
+Command: 10 - "sub_addpoke_kofuurai", "NONE", "NONE", "NONE", "MAPNAME_Museum"
+Command: 8 - "flag_Ev_sub_104_End", "TRUE"
+Command: 9 - "SYS_WORK_QUEST_104", "255"
+Command: 123 - "sub_0104"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_014"
+			- Condition: add_item_whole_condition - 1 - "1"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest104_10
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_10", "FALSE"
+Command: 22 - "Ev_sub_104_010_10"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 13 - "True"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 4 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_015"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_12", "FALSE"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 22 - "Ev_sub_104_010_10"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "0"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_015"
+			- Condition: add_item_whole_condition - 1 - "0"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_10", "FALSE"
+Command: 22 - "Ev_sub_104_010_10"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "1"
+Command: 10 - "sub_addpoke_kofuurai", "NONE", "NONE", "NONE", "MAPNAME_Museum"
+Command: 8 - "flag_Ev_sub_104_End", "TRUE"
+Command: 9 - "SYS_WORK_QUEST_104", "255"
+Command: 123 - "sub_0104"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_015"
+			- Condition: add_item_whole_condition - 1 - "1"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_bg_message_227
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_11", "FALSE"
+Command: 22 - "Ev_sub_104_010_11"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 13 - "True"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 4 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_016"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_12", "FALSE"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 22 - "Ev_sub_104_010_11"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "0"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_016"
+			- Condition: add_item_whole_condition - 1 - "0"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_11", "FALSE"
+Command: 22 - "Ev_sub_104_010_11"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "1"
+Command: 10 - "sub_addpoke_kofuurai", "NONE", "NONE", "NONE", "MAPNAME_Museum"
+Command: 8 - "flag_Ev_sub_104_End", "TRUE"
+Command: 9 - "SYS_WORK_QUEST_104", "255"
+Command: 123 - "sub_0104"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_016"
+			- Condition: add_item_whole_condition - 1 - "1"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest104_12
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_12", "FALSE"
+Command: 22 - "Ev_sub_104_010_12"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 13 - "True"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 4 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_017"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_12", "FALSE"
+Command: 93 - "SYS_WORK_sub104_COUNT", "1"
+Command: 22 - "Ev_sub_104_010_12"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "0"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_017"
+			- Condition: add_item_whole_condition - 1 - "0"
+		(Triggers: 1)
+			- Command: 8 - "flag_pos_subquest104_12", "FALSE"
+Command: 22 - "Ev_sub_104_010_12"
+Command: 6 - "t1_i008_1", "-14.37", "0.02", "-25.89", "0", "-91.36", "0", "0"
+Command: 22 - "Ev_sub_104_020", "1"
+Command: 10 - "sub_addpoke_kofuurai", "NONE", "NONE", "NONE", "MAPNAME_Museum"
+Command: 8 - "flag_Ev_sub_104_End", "TRUE"
+Command: 9 - "SYS_WORK_QUEST_104", "255"
+Command: 123 - "sub_0104"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub104_COUNT", "11"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_104_017"
+			- Condition: add_item_whole_condition - 1 - "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub104_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_104_020", "3"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "20"
+			- Condition: add_item_whole_condition - 1 - "0"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub104_001
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_104_End", "TRUE"
+Command: 22 - "Ev_sub_104_020", "4"
+Command: 10 - "sub_addpoke_kofuurai", "NONE", "NONE", "NONE", "MAPNAME_Museum"
+Command: 65 - "sub_0104"
+Command: 13 - "True"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "20"
+			- Condition: add_item_whole_condition - 1 - "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub104_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub104_001", "sub_104", "msg_Ev_sub_104_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub104_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub104_002", "sub_104", "msg_Ev_sub_104_002_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub104_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_104_020", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub104_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub104_002", "sub_104", "msg_Ev_sub_104_030_talk_09", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_104", "20"

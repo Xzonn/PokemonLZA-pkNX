@@ -1,0 +1,542 @@
+File: trigger_sub_0029.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_002", "sub_029", "msg_Ev_sub_029_000_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_003
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_003", "sub_029", "msg_Ev_sub_029_000_talk_02", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_004
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_004", "sub_029", "msg_Ev_sub_029_000_talk_03", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_005
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_005", "sub_029", "msg_Ev_sub_029_000_talk_04", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_007
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_006", "sub_029", "msg_Ev_sub_029_000_talk_05", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_006
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_007", "sub_029", "msg_Ev_sub_029_000_talk_06", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_009
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_009", "sub_029", "msg_Ev_sub_029_000_talk_07", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_008
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_008", "sub_029", "msg_Ev_sub_029_000_talk_08", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_010
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_010", "sub_029", "msg_Ev_sub_029_000_talk_09", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_011
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_011", "sub_029", "msg_Ev_sub_029_000_talk_10", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_029_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_001", "sub_029", "msg_Ev_sub_029_002_talk_06", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: work_condition - 1 - "SYS_WORK_sub029_COUNT", "4"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_001", "sub_029", "msg_Ev_sub_029_002_talk_05", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: work_condition - 1 - "SYS_WORK_sub029_COUNT", "3"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_001", "sub_029", "msg_Ev_sub_029_002_talk_04", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: work_condition - 1 - "SYS_WORK_sub029_COUNT", "2"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_001", "sub_029", "msg_Ev_sub_029_002_talk_03", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: work_condition - 1 - "SYS_WORK_sub029_COUNT", "1"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_001", "sub_029", "msg_Ev_sub_029_002_talk_02", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: work_condition - 1 - "SYS_WORK_sub029_COUNT", "0"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_002
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_029_010"
+Command: 93 - "SYS_WORK_sub029_COUNT", "1"
+Command: 22 - "Ev_sub_029_020"
+Command: 65 - "sub_0029"
+		Elements: 5
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_011"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_012"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_013"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_014"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_003
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_029_010"
+Command: 93 - "SYS_WORK_sub029_COUNT", "1"
+Command: 22 - "Ev_sub_029_020"
+Command: 65 - "sub_0029"
+		Elements: 5
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_011"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_012"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_013"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_014"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_002
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_029_010"
+Command: 93 - "SYS_WORK_sub029_COUNT", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_029_010"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_003
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_029_010"
+Command: 93 - "SYS_WORK_sub029_COUNT", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_029_010"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_002", "sub_029", "msg_Ev_sub_029_010_talk_09", "1"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_010"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_003
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_003", "sub_029", "msg_Ev_sub_029_010_talk_08", "1"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_010"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_004
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_029_011"
+Command: 93 - "SYS_WORK_sub029_COUNT", "1"
+Command: 22 - "Ev_sub_029_020"
+Command: 65 - "sub_0029"
+		Elements: 5
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_010"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_012"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_013"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_014"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_005
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_029_011"
+Command: 93 - "SYS_WORK_sub029_COUNT", "1"
+Command: 22 - "Ev_sub_029_020"
+Command: 65 - "sub_0029"
+		Elements: 5
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_010"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_012"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_013"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_014"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_004
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_029_011"
+Command: 93 - "SYS_WORK_sub029_COUNT", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_029_011"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_005
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_029_011"
+Command: 93 - "SYS_WORK_sub029_COUNT", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_029_011"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_004
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_004", "sub_029", "msg_Ev_sub_029_011_talk_08", "1"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_011"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_005
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_005", "sub_029", "msg_Ev_sub_029_011_talk_09", "1"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_011"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_006
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_029_012"
+Command: 93 - "SYS_WORK_sub029_COUNT", "1"
+Command: 22 - "Ev_sub_029_020"
+Command: 65 - "sub_0029"
+		Elements: 5
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_010"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_011"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_013"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_014"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_007
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_029_012"
+Command: 93 - "SYS_WORK_sub029_COUNT", "1"
+Command: 22 - "Ev_sub_029_020"
+Command: 65 - "sub_0029"
+		Elements: 5
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_010"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_011"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_013"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_014"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_006
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_029_012"
+Command: 93 - "SYS_WORK_sub029_COUNT", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_029_012"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_007
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_029_012"
+Command: 93 - "SYS_WORK_sub029_COUNT", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_029_012"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_007
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_007", "sub_029", "msg_Ev_sub_029_012_talk_08", "1"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_012"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_006
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_006", "sub_029", "msg_Ev_sub_029_012_talk_09", "1"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_012"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_008
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_029_013"
+Command: 93 - "SYS_WORK_sub029_COUNT", "1"
+Command: 22 - "Ev_sub_029_020"
+Command: 65 - "sub_0029"
+		Elements: 5
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_010"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_011"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_012"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_014"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_009
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_029_013"
+Command: 93 - "SYS_WORK_sub029_COUNT", "1"
+Command: 22 - "Ev_sub_029_020"
+Command: 65 - "sub_0029"
+		Elements: 5
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_010"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_011"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_012"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_014"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_008
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_029_013"
+Command: 93 - "SYS_WORK_sub029_COUNT", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_029_013"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_009
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_029_013"
+Command: 93 - "SYS_WORK_sub029_COUNT", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_029_013"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_009
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_009", "sub_029", "msg_Ev_sub_029_013_talk_09", "1"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_013"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_008
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_008", "sub_029", "msg_Ev_sub_029_013_talk_08", "1"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_013"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_010
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_029_014"
+Command: 93 - "SYS_WORK_sub029_COUNT", "1"
+Command: 22 - "Ev_sub_029_020"
+Command: 65 - "sub_0029"
+		Elements: 5
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_010"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_011"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_012"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_013"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_011
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_029_014"
+Command: 93 - "SYS_WORK_sub029_COUNT", "1"
+Command: 22 - "Ev_sub_029_020"
+Command: 65 - "sub_0029"
+		Elements: 5
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_010"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_011"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_012"
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_013"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_010
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_029_014"
+Command: 93 - "SYS_WORK_sub029_COUNT", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_029_014"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_011
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_029_014"
+Command: 93 - "SYS_WORK_sub029_COUNT", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "10"
+			- Condition: flag_condition - 2 - "flag_Ev_sub_029_014"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_010
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_010", "sub_029", "msg_Ev_sub_029_014_talk_08", "1"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_014"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_011
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_011", "sub_029", "msg_Ev_sub_029_014_talk_09", "1"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_Ev_sub_029_014"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub029_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub029_001", "sub_029", "msg_Ev_sub_029_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_29", "255"

@@ -1,0 +1,49 @@
+File: trigger_sub_0096.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub096_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_096_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_96", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub096_002
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_096_010"
+Command: 8 - "TEMP_FLAG_sub096", "TRUE"
+Command: 65 - "sub_0096"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_96", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub096_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub096_001", "sub_096", "msg_Ev_sub_096_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_96", "10"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub096_001", "sub_096", "msg_Ev_sub_096_255_talk_01", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_96", "255"
+			- Condition: flag_condition - 1 - "TEMP_FLAG_sub096"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub096_002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub096_002", "sub_096", "msg_Ev_sub_096_255_talk_02", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_96", "255"
+			- Condition: flag_condition - 1 - "TEMP_FLAG_sub096"

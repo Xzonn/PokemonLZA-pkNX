@@ -1,0 +1,83 @@
+File: trigger_sub_0119.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_moko_2
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_119_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_119", "1"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest119_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_119_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_119", "10"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest119_02
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_119_020"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_119", "20"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest119_03
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_119_025"
+Command: 116 - "False", "FALSE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_119", "30"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest119_04
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_119_030"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_119", "40"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest119_05
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_119_040"
+Command: 53 - "btl_sub_119"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_119", "50"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_detective
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_detective", "sub_119", "msg_Ev_sub_119_030_talk_10", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_119", "50"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_moko_2
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_pokemon_moko_2", "sub_119", "msg_Ev_sub_119_030_talk_04", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_119", "50"

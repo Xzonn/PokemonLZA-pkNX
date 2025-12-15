@@ -1,0 +1,72 @@
+File: trigger_sub_0115.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub115_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_115_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_115", "1"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest115_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_115_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_115", "10"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest115_02
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_115_020"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_115", "20"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest115_03
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_115_025"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_115", "25"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest115_04
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_115_030"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_115", "30"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub115_1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_115_040"
+Command: 53 - "btl_sub_115"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_115", "40"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub115_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub115_001", "sub_115", "msg_Ev_sub_115_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_115", "10", "40"

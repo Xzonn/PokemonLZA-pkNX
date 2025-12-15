@@ -1,0 +1,31 @@
+File: trigger_sub_0016.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub016_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_016_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_16", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_016_010"
+Command: 8 - "flag_Ev_sub_016_010", "TRUE"
+Command: 8 - "TEMP_FLAG_sub016", "TRUE"
+Command: 65 - "sub_0016"
+		Elements: 4
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_16", "10"
+			- Condition: have_pokemon_on_hand_condition - 5 - "511", "1"
+			- Condition: have_pokemon_on_hand_condition - 5 - "513", "1"
+			- Condition: have_pokemon_on_hand_condition - 5 - "515", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub016_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub016_001", "sub_016", "msg_Ev_sub_016_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_16", "10"

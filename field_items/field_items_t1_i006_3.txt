@@ -1,0 +1,2 @@
+Spawner	Item ID	Item Name	X	Y	Z
+itb_t1_i006_3_01	0088	珍珠	-0.0026986152	0.018003732	-5.661863

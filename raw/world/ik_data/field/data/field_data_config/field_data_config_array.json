@@ -1,0 +1,508 @@
+{
+  "Table": [
+    {
+      "Info": {
+        "Type": 58,
+        "Category": "",
+        "BasePath": "world/ik_data/field/area/area_config/area_config_data"
+      }
+    },
+    {
+      "Info": {
+        "Type": 28,
+        "Category": "",
+        "BasePath": "world/ik_data/field/battle_area/battle_area_data/battle_area_data_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 46,
+        "Category": "",
+        "BasePath": "world/ik_data/field/battle_zone/battle_zone_lottery_data/battle_zone_lottery_data/battle_zone_lottery_data"
+      }
+    },
+    {
+      "Info": {
+        "Type": 8,
+        "Category": "",
+        "BasePath": "world/ik_data/field/config/field_config/field_config_data"
+      }
+    },
+    {
+      "Info": {
+        "Type": 32,
+        "Category": "",
+        "BasePath": "world/ik_data/field/weather/distant_view_effect/distant_view_effect"
+      }
+    },
+    {
+      "Info": {
+        "Type": 31,
+        "Category": "",
+        "BasePath": "world/ik_data/field/weather/distant_view_effect_config/distant_view_effect_config"
+      }
+    },
+    {
+      "Info": {
+        "Type": 30,
+        "Category": "",
+        "BasePath": "world/ik_data/field/egg/egg_hatch_data/egg_hatch_data"
+      }
+    },
+    {
+      "Info": {
+        "Type": 9,
+        "Category": "EncountData",
+        "BasePath": "world/ik_data/field/pokemon/encount_data/encount_data/encount_data_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 3,
+        "Category": "",
+        "BasePath": "world/ik_data/field/environment/field_environment_table/field_environment_table"
+      }
+    },
+    {
+      "Info": {
+        "Type": 0,
+        "Category": "",
+        "BasePath": "world/ik_data/field/area/field_battle_zone/field_battle_zone_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 0,
+        "Category": "",
+        "BasePath": "world/ik_data/field/area/field_location/field_location_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 0,
+        "Category": "",
+        "BasePath": "world/ik_data/field/area/field_main_area/field_main_area_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 0,
+        "Category": "",
+        "BasePath": "world/ik_data/field/area/field_scene_area/field_scene_area_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 0,
+        "Category": "",
+        "BasePath": "world/ik_data/field/area/field_sub_area/field_sub_area_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 0,
+        "Category": "",
+        "BasePath": "world/ik_data/field/area/field_wild_zone/field_wild_zone_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 44,
+        "Category": "",
+        "BasePath": "world/ik_data/field/medal_data/get_medal_count_data/get_medal_count_data/get_medal_count_data"
+      }
+    },
+    {
+      "Info": {
+        "Type": 24,
+        "Category": "",
+        "BasePath": "world/ik_data/field/weather/ground_effect/ground_effect_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 23,
+        "Category": "",
+        "BasePath": "world/ik_data/field/weather/ground_effect_config/ground_effect_config"
+      }
+    },
+    {
+      "Info": {
+        "Type": 47,
+        "Category": "",
+        "BasePath": "world/ik_data/field/imap/imap_bake_scene/imap_bake_scene_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 49,
+        "Category": "",
+        "BasePath": "world/ik_data/field/imap/imap_override_bake_ashiba_gimmick/imap_override_bake_ashiba_gimmick_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 48,
+        "Category": "",
+        "BasePath": "world/ik_data/field/imap/imap_override_bake_scene/imap_override_bake_scene_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 26,
+        "Category": "ItemBall",
+        "BasePath": "world/ik_data/field/item_ball/item_ball_item_data/item_ball_item_data/item_ball_item_data_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 37,
+        "Category": "",
+        "BasePath": "world/ik_data/field/item_ball/item_ball_object_template_data/item_ball_object_template_data/item_ball_object_template_data"
+      }
+    },
+    {
+      "Info": {
+        "Type": 27,
+        "Category": "ItemBall",
+        "BasePath": "world/ik_data/field/item_ball/item_ball_spawner_data/item_ball_spawner_data/item_ball_spawner_data_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 43,
+        "Category": "",
+        "BasePath": "world/ik_data/field/item/item_type_data/item_type_data"
+      }
+    },
+    {
+      "Info": {
+        "Type": 2,
+        "Category": "",
+        "BasePath": "world/ik_data/field/area_jump/field_area_jump_point/field_area_jump_point_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 54,
+        "Category": "",
+        "BasePath": "world/ik_data/field/light/light_override_flagwork/light_override_flagwork_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 22,
+        "Category": "",
+        "BasePath": "world/ik_data/field/map_replace/map_replace_data/map_replace_data_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 27,
+        "Category": "Medal",
+        "BasePath": "world/ik_data/field/medal_spawner/medal_spawner_data/medal_spawner_data_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 26,
+        "Category": "Medal",
+        "BasePath": "world/ik_data/field/medal_data/medal_table/medal_table_data/medal_table_data_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 40,
+        "Category": "",
+        "BasePath": "world/ik_data/field/npc/npc_asset_data/npc_asset_data/npc_asset_data"
+      }
+    },
+    {
+      "Info": {
+        "Type": 18,
+        "Category": "",
+        "BasePath": "world/ik_data/field/npc/npc_group_data/npc_group_data/npc_group_data"
+      }
+    },
+    {
+      "Info": {
+        "Type": 19,
+        "Category": "",
+        "BasePath": "world/ik_data/field/npc/npc_object_template_data/npc_object_template_data/npc_object_template_data"
+      }
+    },
+    {
+      "Info": {
+        "Type": 52,
+        "Category": "",
+        "BasePath": "world/ik_data/field/npc/npc_pokemon_group_data/npc_pokemon_group_data/npc_pokemon_group_data"
+      }
+    },
+    {
+      "Info": {
+        "Type": 45,
+        "Category": "",
+        "BasePath": "world/ik_data/field/oyabun/oyabun_setting/oyabun_setting"
+      }
+    },
+    {
+      "Info": {
+        "Type": 57,
+        "Category": "",
+        "BasePath": "world/ik_data/field/oyabun/oyabun_waza/oyabun_waza"
+      }
+    },
+    {
+      "Info": {
+        "Type": 41,
+        "Category": "",
+        "BasePath": "world/ik_data/field/npc_spawner/placement_npc_spawner_data/placement_npc_spawner_data/placement_npc_spawner_data_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 9,
+        "Category": "PokemonData",
+        "BasePath": "world/ik_data/field/pokemon/pokemon_data/pokemon_data/pokemon_data_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 26,
+        "Category": "PokemonDropItem",
+        "BasePath": "world/ik_data/field/pokemon/pokemon_drop_item_table/pokemon_drop_item_table_data/pokemon_drop_item_table_data_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 10,
+        "Category": "Pokemon",
+        "BasePath": "world/ik_data/field/pokemon_spawner/pokemon_spawner_data/pokemon_spawner_data_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 27,
+        "Category": "RandomPopItem",
+        "BasePath": "world/ik_data/field/random_pop_item_spawner/random_pop_item_spawner_data/random_pop_item_spawner_data_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 26,
+        "Category": "RandomPopItem",
+        "BasePath": "world/ik_data/field/random_pop_item/random_pop_item_table/random_pop_item_table_data/random_pop_item_table_data_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 27,
+        "Category": "RoyaleCard",
+        "BasePath": "world/ik_data/field/royale_card_spawner/royale_card_spawner_data/royale_card_spawner_data_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 26,
+        "Category": "RoyaleCard",
+        "BasePath": "world/ik_data/field/royale_card/royale_card_table/royale_card_table_data/royale_card_table_data_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 1,
+        "Category": "",
+        "BasePath": "world/ik_data/field/shadow/field_shadow_preset/field_shadow_preset_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 42,
+        "Category": "item_ball_spawner",
+        "BasePath": "world/ik_data/field/spawner_transform_data/itemball_spawner_transform/itemball_spawner_transform/itemball_spawner_transform_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 42,
+        "Category": "placement_npc_spawner",
+        "BasePath": "world/ik_data/field/spawner_transform_data/placement_npc_spawner_transform/placement_npc_spawner_transform/placement_npc_spawner_transform_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 42,
+        "Category": "pokemon_spawner",
+        "BasePath": "world/ik_data/field/spawner_transform_data/pokemon_spawner_transform/pokemon_spawner_transform/pokemon_spawner_transform_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 42,
+        "Category": "random_pop_item_spawner",
+        "BasePath": "world/ik_data/field/spawner_transform_data/random_pop_item_spawner_transform/random_pop_item_spawner_transform/random_pop_item_spawner_transform_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 42,
+        "Category": "royale_card_spawner",
+        "BasePath": "world/ik_data/field/spawner_transform_data/royale_card_spawner_transform/royale_card_spawner_transform/royale_card_spawner_transform_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 42,
+        "Category": "traffic_npc_spawner",
+        "BasePath": "world/ik_data/field/spawner_transform_data/traffic_npc_spawner_transform/traffic_npc_spawner_transform/traffic_npc_spawner_transform_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 42,
+        "Category": "wazagimmick_spawner",
+        "BasePath": "world/ik_data/field/spawner_transform_data/wazagimmick_spawner_transform/wazagimmick_spawner_transform/wazagimmick_spawner_transform_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 4,
+        "Category": "",
+        "BasePath": "world/ik_data/field/time/field_time_preset/field_time_preset_data"
+      }
+    },
+    {
+      "Info": {
+        "Type": 5,
+        "Category": "",
+        "BasePath": "world/ik_data/field/time/field_time_zone/field_time_zone_data"
+      }
+    },
+    {
+      "Info": {
+        "Type": 17,
+        "Category": "",
+        "BasePath": "world/ik_data/field/npc_spawner/traffic_npc_spawner_data/traffic_npc_spawner_data/traffic_npc_spawner_data_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 39,
+        "Category": "PFX",
+        "BasePath": "world/ik_data/field/pfx/field_vignette_data_table/field_vignette_data_table_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 38,
+        "Category": "",
+        "BasePath": "world/ik_data/field/waza_attribute/waza_attribute_data/waza_attribute_data"
+      }
+    },
+    {
+      "Info": {
+        "Type": 29,
+        "Category": "",
+        "BasePath": "world/ik_data/field/wazagimmick_item_spawner/wazagimmick_item_spawner/wazagimmick_item_spawner"
+      }
+    },
+    {
+      "Info": {
+        "Type": 26,
+        "Category": "WazagimmickItem",
+        "BasePath": "world/ik_data/field/wazagimmick_item_table/wazagimmick_item_table/wazagimmick_item_table_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 14,
+        "Category": "",
+        "BasePath": "world/ik_data/field/wazagimmick_pokemon_spawner/wazagimmick_pokemon_spawner/wazagimmick_pokemon_spawner"
+      }
+    },
+    {
+      "Info": {
+        "Type": 11,
+        "Category": "",
+        "BasePath": "world/ik_data/field/field_wazagimmick_private/field_wazagimmick_private/field_wazagimmick_private_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 12,
+        "Category": "",
+        "BasePath": "world/ik_data/field/field_wazagimmick_public/field_wazagimmick_public/field_wazagimmick_public"
+      }
+    },
+    {
+      "Info": {
+        "Type": 35,
+        "Category": "",
+        "BasePath": "world/ik_data/field/field_wazagimmick_spawner/wazagimmick_spawner_data/wazagimmick_spawner_data_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 33,
+        "Category": "",
+        "BasePath": "world/ik_data/field/weather/weather_happening/weather_happening_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 34,
+        "Category": "",
+        "BasePath": "world/ik_data/field/weather/weather_schedule_table/weather_schedule_table/weather_schedule_table"
+      }
+    },
+    {
+      "Info": {
+        "Type": 6,
+        "Category": "",
+        "BasePath": "world/ik_data/field/weather/field_weather_table/field_weather_table"
+      }
+    },
+    {
+      "Info": {
+        "Type": 25,
+        "Category": "Wild",
+        "BasePath": "world/ik_data/field/zone/wild_zone_data/wild_zone"
+      }
+    },
+    {
+      "Info": {
+        "Type": 7,
+        "Category": "",
+        "BasePath": "world/ik_data/field/wind/field_wind_table/field_wind_table"
+      }
+    },
+    {
+      "Info": {
+        "Type": 25,
+        "Category": "ZaBattle",
+        "BasePath": "world/ik_data/field/zone/za_battle_zone_data/za_battle_zone"
+      }
+    },
+    {
+      "Info": {
+        "Type": 51,
+        "Category": "",
+        "BasePath": "world/ik_data/field/npc/za_trainer_data/za_trainer_data/za_trainer_data_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 50,
+        "Category": "",
+        "BasePath": "world/ik_data/field/npc_spawner/za_battle_trainer_spawner_data/za_battle_trainer_spawner_data/za_battle_trainer_spawner_data_array"
+      }
+    },
+    {
+      "Info": {
+        "Type": 53,
+        "Category": "",
+        "BasePath": "world/ik_data/field/npc/za_trainer_table_data/za_trainer_table_data/za_trainer_table_data_array"
+      }
+    }
+  ]
+}

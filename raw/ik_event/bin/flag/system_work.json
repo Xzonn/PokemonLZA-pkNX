@@ -1,0 +1,160 @@
+{
+  "Table": [
+    {
+      "Name": "SYS_WORK_PHASE"
+    },
+    {
+      "Name": "SYS_WORK_M6_MegaMate_Break"
+    },
+    {
+      "Name": "SYS_WORK_M10_RewardBattle_Count"
+    },
+    {
+      "Name": "SYS_WORK_INITIAL_SELECT_POKEMON"
+    },
+    {
+      "Name": "SYS_WORK_TOWER_CONDITION"
+    },
+    {
+      "Name": "SYS_WORK_M9_HUD"
+    },
+    {
+      "Name": "SYS_WORK_ROYALE_MATCHING_INFO"
+    },
+    {
+      "Name": "SYS_WORK_M5_Talk"
+    },
+    {
+      "Name": "SYS_WORK_M1_HUD"
+    },
+    {
+      "Name": "SYS_WORK_M2_HUD"
+    },
+    {
+      "Name": "SYS_WORK_TAXI_RIDES_COUNT"
+    },
+    {
+      "Name": "SYS_WORK_ZA_REWARD_TRAINER_LOTTERY_RATE"
+    },
+    {
+      "Name": "SYS_WORK_ZA_REWARD_ITEM_LOTTERY_RATE_01"
+    },
+    {
+      "Name": "SYS_WORK_ZA_REWARD_ITEM_LOTTERY_RATE_02"
+    },
+    {
+      "Name": "SYS_WORK_OYABUN_MOMIJI"
+    },
+    {
+      "Name": "SYS_WORK_M9_RIVAL_HUD"
+    },
+    {
+      "Name": "SYS_WORK_NUVO_CAFE_FAVORITE_INDEX"
+    },
+    {
+      "Name": "SYS_WORK_NUVO_CAFE_LAST_ORDER_INDEX"
+    },
+    {
+      "Name": "SYS_WORK_NUVO_CAFE_LAST_ORDER_COUNT"
+    },
+    {
+      "Name": "SYS_WORK_M3_Rival_HUD"
+    },
+    {
+      "Name": "SYS_WORK_M3_ZIGARUDE_HUD"
+    },
+    {
+      "Name": "SYS_WORK_RANDOM_DRESSUP"
+    },
+    {
+      "Name": "SYS_WORK_sub088_COUNT"
+    },
+    {
+      "Name": "SYS_WORK_sub098_COUNT"
+    },
+    {
+      "Name": "SYS_WORK_sub104_COUNT"
+    },
+    {
+      "Name": "SYS_WORK_sub112_COUNT"
+    },
+    {
+      "Name": "SYS_WORK_YUKARI_Inf_COUNT"
+    },
+    {
+      "Name": "SYS_WORK_sub090_COUNT"
+    },
+    {
+      "Name": "SYS_WORK_sub029_COUNT"
+    },
+    {
+      "Name": "SYS_WORK_sub061_COUNT"
+    },
+    {
+      "Name": "SYS_WORK_sub089_COUNT"
+    },
+    {
+      "Name": "SYS_WORK_YUKARI_Inf_COUNT_RECORD"
+    },
+    {
+      "Name": "SYS_WORK_FURADARI_LAB_FLOOR"
+    },
+    {
+      "Name": "SYS_WORK_sub058_COUNT"
+    },
+    {
+      "Name": "knockdown_wild_encount"
+    },
+    {
+      "Name": "run_wild_encount"
+    },
+    {
+      "Name": "get_symbol_encount"
+    },
+    {
+      "Name": "event_battle_cnt"
+    },
+    {
+      "Name": "npc_battle_cnt"
+    },
+    {
+      "Name": "win_trainer_cnt"
+    },
+    {
+      "Name": "surprise_attack_cnt"
+    },
+    {
+      "Name": "medal_cnt"
+    },
+    {
+      "Name": "point_bonuscard"
+    },
+    {
+      "Name": "clear_bonuscard"
+    },
+    {
+      "Name": "get_bonuscard"
+    },
+    {
+      "Name": "za_point"
+    },
+    {
+      "Name": "npc_cnt"
+    },
+    {
+      "Name": "ball_cnt"
+    },
+    {
+      "Name": "get_pkmn_cnt"
+    },
+    {
+      "Name": "knockdown_pkmn_cnt"
+    },
+    {
+      "Name": "spent_time"
+    },
+    {
+      "Name": "area_no"
+    }
+  ]
+}

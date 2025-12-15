@@ -1,0 +1,101 @@
+File: trigger_sub_0098.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub098_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_098_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_98", "1"
+		(Triggers: 1)
+			- Command: 9 - "SYS_WORK_sub098_COUNT", "0"
+Command: 22 - "Ev_sub_098_010"
+Command: 6 - "t1", "-775.65", "0.01", "-203.63", "0", "32.76", "0", "0"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_98", "10"
+			- Condition: work_condition - 5 - "SYS_WORK_sub098_COUNT", "1"
+		(Triggers: 1)
+			- Command: 9 - "SYS_WORK_sub098_COUNT", "0"
+Command: 22 - "Ev_sub_098_020"
+Command: 6 - "t1", "-775.65", "0.01", "-203.63", "0", "32.76", "0", "0"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_98", "20"
+			- Condition: work_condition - 5 - "SYS_WORK_sub098_COUNT", "3"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_098_030"
+Command: 65 - "sub_0098"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_98", "30"
+			- Condition: work_condition - 5 - "SYS_WORK_sub098_COUNT", "6"
+	Trigger:
+		Start:
+		Condition: 76
+		Params:
+			TSUTA_WALL_QUEST
+		Activators:
+		(Triggers: 1)
+			- Command: 93 - "SYS_WORK_sub098_COUNT", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_98", "10", "30"
+	Trigger:
+		Start:
+		Condition: 57
+		Params:
+			obj_quest_gimmick_tsuta_00
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub098_001", "sub_098", "msg_Ev_sub_098_100_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_98", "1"
+	Trigger:
+		Start:
+		Condition: 57
+		Params:
+			obj_quest_gimmick_tsuta_01
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub098_001", "sub_098", "msg_Ev_sub_098_100_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_98", "1"
+	Trigger:
+		Start:
+		Condition: 57
+		Params:
+			obj_quest_gimmick_tsuta_02
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub098_001", "sub_098", "msg_Ev_sub_098_100_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_98", "1"
+	Trigger:
+		Start:
+		Condition: 57
+		Params:
+			obj_quest_gimmick_tsuta_03
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub098_001", "sub_098", "msg_Ev_sub_098_100_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_98", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub098_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub098_001", "sub_098", "msg_Ev_sub_098_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 8 - "SYS_WORK_QUEST_98", "10", "30"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub098_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub098_001", "sub_098", "msg_Ev_sub_098_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_98", "255"

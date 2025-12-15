@@ -1,0 +1,65 @@
+File: trigger_sub_0030.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub030_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_030_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_30", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub030_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_030_010"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_30", "10"
+			- Condition: have_item_whole_condition - 5 - "ITEMID_AGONOKASEKI", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_030_010"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_30", "10"
+			- Condition: have_item_whole_condition - 5 - "ITEMID_HIRENOKASEKI", "1"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_030_010
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_030_010", "TRUE"
+Command: 10 - "sub_addpoke_chigoras", "NONE", "NONE", "NONE", "MAPNAME_Lab"
+Command: 26 - "ITEMID_AGONOKASEKI", "1"
+Command: 65 - "sub_0030"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_030_010
+			2
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_030_010", "TRUE"
+Command: 10 - "sub_addpoke_amarus", "NONE", "NONE", "NONE", "MAPNAME_Lab"
+Command: 26 - "ITEMID_HIRENOKASEKI", "1"
+Command: 65 - "sub_0030"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub030_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub030_001", "sub_030", "msg_Ev_sub_030_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_30", "10"

@@ -1,0 +1,36 @@
+File: trigger_sub_0022.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub022_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_022_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_22", "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_022_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_22", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_022_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub22_0001"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub022_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub022_001", "sub_022", "msg_Ev_sub_022_255_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_22", "255"

@@ -1,0 +1,150 @@
+File: trigger_sub_0118.bin
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			PokemonCenterEvent
+			9
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_118_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_118", "1"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest118_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_118_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_118", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_118_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_118_010", "TRUE"
+Command: 13 - "True"
+Command: 61 - "2.31", "0.06", "1.11", "90.61"
+Command: 87 - "0.802", "0.753"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_118_010
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_118_010_boxfull", "TRUE"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub118_1
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_118_020"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_118", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_118_020
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_118_020", "TRUE"
+Command: 10 - "sub_addpoke_hitokage", "NONE", "NONE", "NONE", "MAPNAME_Lab"
+Command: 8 - "TEMP_FLAG_sub118", "TRUE"
+Command: 65 - "sub_0118"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub118_2
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_118_021"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_118", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_118_021
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_118_020", "TRUE"
+Command: 10 - "sub_addpoke_zenigame", "NONE", "NONE", "NONE", "MAPNAME_Lab"
+Command: 8 - "TEMP_FLAG_sub118", "TRUE"
+Command: 65 - "sub_0118"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_sub118_3
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_118_022"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_118", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_118_022
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_118_020", "TRUE"
+Command: 10 - "sub_addpoke_fushigidane", "NONE", "NONE", "NONE", "MAPNAME_Lab"
+Command: 8 - "TEMP_FLAG_sub118", "TRUE"
+Command: 65 - "sub_0118"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_researcher
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_researcher", "sub_118", "msg_Ev_sub_118_010_talk_08", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_118", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_researcher
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_researcher", "sub_118", "msg_Ev_sub_118_255_talk_01", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_118", "255"
+			- Condition: flag_condition - 1 - "TEMP_FLAG_sub118"
+	Trigger:
+		Start:
+		Condition: 3
+		Params:
+			mj_t1_i006_3_ev1
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_researcher", "sub_118", "msg_Ev_sub_118_010_talk_12", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_118", "20"

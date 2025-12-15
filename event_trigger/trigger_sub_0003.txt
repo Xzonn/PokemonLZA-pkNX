@@ -1,0 +1,102 @@
+File: trigger_sub_0003.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub03_0002
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_003_001"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_3", "1"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_t1_sub_030600_000
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_003_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_3", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_003_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 53 - "btl_sub_003"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_003_010
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 83 - "t1", "-598.85", "0.15", "-116.56", "0", " -62.72", "0"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub03_0002
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_003_020", "0"
+Command: 26 - "ITEMID_OMOIDENOYUBIWA", "1"
+Command: 65 - "sub_0003"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_3", "20"
+			- Condition: work_condition - 2 - "SYS_WORK_QUEST_1", "255"
+			- Condition: work_condition - 2 - "SYS_WORK_QUEST_2", "255"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_003_020", "1"
+Command: 26 - "ITEMID_OMOIDENOYUBIWA", "1"
+Command: 65 - "sub_0003"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_3", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_1", "255"
+			- Condition: work_condition - 2 - "SYS_WORK_QUEST_2", "255"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_003_020", "1"
+Command: 26 - "ITEMID_OMOIDENOYUBIWA", "1"
+Command: 65 - "sub_0003"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_3", "20"
+			- Condition: work_condition - 2 - "SYS_WORK_QUEST_1", "255"
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_2", "255"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_003_020", "2"
+Command: 26 - "ITEMID_OMOIDENOYUBIWA", "1"
+Command: 65 - "sub_0003"
+		Elements: 3
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_3", "20"
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_1", "255"
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_2", "255"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub03_0002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub03_0002", "sub_003", "msg_ev_sub_003_talk_06", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_3", "10"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub03_0002
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub03_0002", "sub_003", "msg_ev_sub_003_talk_23", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_3", "255"

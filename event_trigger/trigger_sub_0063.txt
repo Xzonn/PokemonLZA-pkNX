@@ -1,0 +1,42 @@
+File: trigger_sub_0063.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub063_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_063_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_63", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub063_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_063_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_63", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_063_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btl_npc_sub63_0001"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub063_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub063_001", "sub_063", "msg_Ev_sub_063_020_talk_05", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_63", "255"

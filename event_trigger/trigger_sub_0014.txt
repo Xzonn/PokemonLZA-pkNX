@@ -1,0 +1,45 @@
+File: trigger_sub_0014.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub014_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_014_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_14", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub014_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_014_010"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_14", "10"
+			- Condition: have_pokemon_whole_condition - 5 - "63", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub014_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub014_001", "sub_014", "msg_Ev_sub_014_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_14", "10"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_014_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_014_010", "TRUE"
+Command: 10 - "sub_tradepoke_riolu", "npc_sub014_001", "348226", "trade_a_nickname_02", "NONE", "MALE"
+Command: 65 - "sub_0014"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args

@@ -1,0 +1,141 @@
+File: trigger_sub_0026.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub026_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_026_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_26", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub026_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_026_005"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_26", "10"
+			- Condition: za_battlezone_activated - 2 - "a0302_b01"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub026_001", "sub_026", "msg_Ev_sub_026_001_talk_10", "1"
+		Elements: 1
+			- Condition: za_battlezone_activated - 1 - "a0302_b01"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_026_005
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_026_005", "TRUE"
+Command: 8 - "flag_zaroyale_disable", "TRUE"
+Command: 95 - No Args
+Command: 8 - "FLAG_REPORT_ENABLE", "FALSE"
+Command: 8 - "TEMP_FLAG_SERIOUS_MOOD_MODE", "TRUE"
+Command: 25 - "ITEMID_OISHIIGOMI", "1"
+Command: 61 - "-317.32", "0.03", "-285.25", "126.83"
+Command: 22 - "Ev_sub_026_006"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_subquest026_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_026_010"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_26", "20"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_026_010
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_026_010", "TRUE"
+Command: 8 - "FLAG_REPORT_ENABLE", "TRUE"
+Command: 8 - "TEMP_FLAG_SERIOUS_MOOD_MODE", "FALSE"
+Command: 8 - "TEMP_FLAG_sub026", "TRUE"
+Command: 26 - "ITEMID_OISHIIGOMI", "1"
+Command: 65 - "sub_0026"
+		Elements: 1
+			- Condition: phase_condition - 8 - "90000", "100200"
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_026_010", "TRUE"
+Command: 8 - "flag_zaroyale_disable", "FALSE"
+Command: 8 - "FLAG_REPORT_ENABLE", "TRUE"
+Command: 8 - "TEMP_FLAG_SERIOUS_MOOD_MODE", "FALSE"
+Command: 29 - "True"
+Command: 26 - "ITEMID_OISHIIGOMI", "1"
+Command: 65 - "sub_0026"
+Command: 8 - "TEMP_FLAG_sub026", "TRUE"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest026_stop_01
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "None", "sub_026", "msg_Ev_sub_026_003_talk_01", "4"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_26", "20"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest026_stop_02
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "None", "sub_026", "msg_Ev_sub_026_003_talk_01", "4"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_26", "20"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest026_stop_03
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "None", "sub_026", "msg_Ev_sub_026_003_talk_01", "4"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_26", "20"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest026_stop_04
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "None", "sub_026", "msg_Ev_sub_026_003_talk_01", "4"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_26", "20"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub026_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub026_001", "sub_026", "msg_Ev_sub_026_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_26", "20"
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t1
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "TEMP_FLAG_SERIOUS_MOOD_MODE", "TRUE"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_26", "20"

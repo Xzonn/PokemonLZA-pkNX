@@ -1,0 +1,32 @@
+File: trigger_sub_0006.bin
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub006_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_006_001"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_6", "1"
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_006_010", "TRUE"
+Command: 22 - "Ev_sub_006_010"
+Command: 65 - "sub_0006"
+		Elements: 2
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_6", "10"
+			- Condition: have_pokemon_on_hand_condition - 5 - "23", "1"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub006_001
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_sub006_001", "sub_006", "msg_Ev_sub_006_002_talk_01", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_6", "10"
+		(Triggers: 1)
+			- Command: 3 - "npc_sub006_001", "sub_006", "msg_Ev_sub_006_255_talk_01_f", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "SYS_WORK_QUEST_6", "255"
