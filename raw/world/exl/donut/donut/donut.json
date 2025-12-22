@@ -1,0 +1,1425 @@
+{
+  "Table": [
+    {
+      "Index": 0,
+      "FlavorDominant": 0,
+      "BerryBase": 0,
+      "Name": "donut_kurabo_sweet",
+      "Info": "donut_kurabo_sweet_info"
+    },
+    {
+      "Index": 1,
+      "FlavorDominant": 1,
+      "BerryBase": 0,
+      "Name": "donut_kurabo_spicy",
+      "Info": "donut_kurabo_spicy_info"
+    },
+    {
+      "Index": 2,
+      "FlavorDominant": 2,
+      "BerryBase": 0,
+      "Name": "donut_kurabo_sour",
+      "Info": "donut_kurabo_sour_info"
+    },
+    {
+      "Index": 3,
+      "FlavorDominant": 3,
+      "BerryBase": 0,
+      "Name": "donut_kurabo_bitter",
+      "Info": "donut_kurabo_bitter_info"
+    },
+    {
+      "Index": 4,
+      "FlavorDominant": 4,
+      "BerryBase": 0,
+      "Name": "donut_kurabo_fresh",
+      "Info": "donut_kurabo_fresh_info"
+    },
+    {
+      "Index": 5,
+      "FlavorDominant": 6,
+      "BerryBase": 0,
+      "Name": "donut_kurabo_mix",
+      "Info": "donut_kurabo_mix_info"
+    },
+    {
+      "Index": 6,
+      "FlavorDominant": 0,
+      "BerryBase": 1,
+      "Name": "donut_kago_sweet",
+      "Info": "donut_kago_sweet_info"
+    },
+    {
+      "Index": 7,
+      "FlavorDominant": 1,
+      "BerryBase": 1,
+      "Name": "donut_kago_spicy",
+      "Info": "donut_kago_spicy_info"
+    },
+    {
+      "Index": 8,
+      "FlavorDominant": 2,
+      "BerryBase": 1,
+      "Name": "donut_kago_sour",
+      "Info": "donut_kago_sour_info"
+    },
+    {
+      "Index": 9,
+      "FlavorDominant": 3,
+      "BerryBase": 1,
+      "Name": "donut_kago_bitter",
+      "Info": "donut_kago_bitter_info"
+    },
+    {
+      "Index": 10,
+      "FlavorDominant": 4,
+      "BerryBase": 1,
+      "Name": "donut_kago_fresh",
+      "Info": "donut_kago_fresh_info"
+    },
+    {
+      "Index": 11,
+      "FlavorDominant": 6,
+      "BerryBase": 1,
+      "Name": "donut_kago_mix",
+      "Info": "donut_kago_mix_info"
+    },
+    {
+      "Index": 12,
+      "FlavorDominant": 0,
+      "BerryBase": 2,
+      "Name": "donut_momon_sweet",
+      "Info": "donut_momon_sweet_info"
+    },
+    {
+      "Index": 13,
+      "FlavorDominant": 1,
+      "BerryBase": 2,
+      "Name": "donut_momon_spicy",
+      "Info": "donut_momon_spicy_info"
+    },
+    {
+      "Index": 14,
+      "FlavorDominant": 2,
+      "BerryBase": 2,
+      "Name": "donut_momon_sour",
+      "Info": "donut_momon_sour_info"
+    },
+    {
+      "Index": 15,
+      "FlavorDominant": 3,
+      "BerryBase": 2,
+      "Name": "donut_momon_bitter",
+      "Info": "donut_momon_bitter_info"
+    },
+    {
+      "Index": 16,
+      "FlavorDominant": 4,
+      "BerryBase": 2,
+      "Name": "donut_momon_fresh",
+      "Info": "donut_momon_fresh_info"
+    },
+    {
+      "Index": 17,
+      "FlavorDominant": 6,
+      "BerryBase": 2,
+      "Name": "donut_momon_mix",
+      "Info": "donut_momon_mix_info"
+    },
+    {
+      "Index": 18,
+      "FlavorDominant": 0,
+      "BerryBase": 3,
+      "Name": "donut_chigo_sweet",
+      "Info": "donut_chigo_sweet_info"
+    },
+    {
+      "Index": 19,
+      "FlavorDominant": 1,
+      "BerryBase": 3,
+      "Name": "donut_chigo_spicy",
+      "Info": "donut_chigo_spicy_info"
+    },
+    {
+      "Index": 20,
+      "FlavorDominant": 2,
+      "BerryBase": 3,
+      "Name": "donut_chigo_sour",
+      "Info": "donut_chigo_sour_info"
+    },
+    {
+      "Index": 21,
+      "FlavorDominant": 3,
+      "BerryBase": 3,
+      "Name": "donut_chigo_bitter",
+      "Info": "donut_chigo_bitter_info"
+    },
+    {
+      "Index": 22,
+      "FlavorDominant": 4,
+      "BerryBase": 3,
+      "Name": "donut_chigo_fresh",
+      "Info": "donut_chigo_fresh_info"
+    },
+    {
+      "Index": 23,
+      "FlavorDominant": 6,
+      "BerryBase": 3,
+      "Name": "donut_chigo_mix",
+      "Info": "donut_chigo_mix_info"
+    },
+    {
+      "Index": 24,
+      "FlavorDominant": 0,
+      "BerryBase": 4,
+      "Name": "donut_nanashi_sweet",
+      "Info": "donut_nanashi_sweet_info"
+    },
+    {
+      "Index": 25,
+      "FlavorDominant": 1,
+      "BerryBase": 4,
+      "Name": "donut_nanashi_spicy",
+      "Info": "donut_nanashi_spicy_info"
+    },
+    {
+      "Index": 26,
+      "FlavorDominant": 2,
+      "BerryBase": 4,
+      "Name": "donut_nanashi_sour",
+      "Info": "donut_nanashi_sour_info"
+    },
+    {
+      "Index": 27,
+      "FlavorDominant": 3,
+      "BerryBase": 4,
+      "Name": "donut_nanashi_bitter",
+      "Info": "donut_nanashi_bitter_info"
+    },
+    {
+      "Index": 28,
+      "FlavorDominant": 4,
+      "BerryBase": 4,
+      "Name": "donut_nanashi_fresh",
+      "Info": "donut_nanashi_fresh_info"
+    },
+    {
+      "Index": 29,
+      "FlavorDominant": 6,
+      "BerryBase": 4,
+      "Name": "donut_nanashi_mix",
+      "Info": "donut_nanashi_mix_info"
+    },
+    {
+      "Index": 30,
+      "FlavorDominant": 0,
+      "BerryBase": 5,
+      "Name": "donut_oren_sweet",
+      "Info": "donut_oren_sweet_info"
+    },
+    {
+      "Index": 31,
+      "FlavorDominant": 1,
+      "BerryBase": 5,
+      "Name": "donut_oren_spicy",
+      "Info": "donut_oren_spicy_info"
+    },
+    {
+      "Index": 32,
+      "FlavorDominant": 2,
+      "BerryBase": 5,
+      "Name": "donut_oren_sour",
+      "Info": "donut_oren_sour_info"
+    },
+    {
+      "Index": 33,
+      "FlavorDominant": 3,
+      "BerryBase": 5,
+      "Name": "donut_oren_bitter",
+      "Info": "donut_oren_bitter_info"
+    },
+    {
+      "Index": 34,
+      "FlavorDominant": 4,
+      "BerryBase": 5,
+      "Name": "donut_oren_fresh",
+      "Info": "donut_oren_fresh_info"
+    },
+    {
+      "Index": 35,
+      "FlavorDominant": 6,
+      "BerryBase": 5,
+      "Name": "donut_oren_mix",
+      "Info": "donut_oren_mix_info"
+    },
+    {
+      "Index": 36,
+      "FlavorDominant": 0,
+      "BerryBase": 6,
+      "Name": "donut_ki_sweet",
+      "Info": "donut_ki_sweet_info"
+    },
+    {
+      "Index": 37,
+      "FlavorDominant": 1,
+      "BerryBase": 6,
+      "Name": "donut_ki_spicy",
+      "Info": "donut_ki_spicy_info"
+    },
+    {
+      "Index": 38,
+      "FlavorDominant": 2,
+      "BerryBase": 6,
+      "Name": "donut_ki_sour",
+      "Info": "donut_ki_sour_info"
+    },
+    {
+      "Index": 39,
+      "FlavorDominant": 3,
+      "BerryBase": 6,
+      "Name": "donut_ki_bitter",
+      "Info": "donut_ki_bitter_info"
+    },
+    {
+      "Index": 40,
+      "FlavorDominant": 4,
+      "BerryBase": 6,
+      "Name": "donut_ki_fresh",
+      "Info": "donut_ki_fresh_info"
+    },
+    {
+      "Index": 41,
+      "FlavorDominant": 6,
+      "BerryBase": 6,
+      "Name": "donut_ki_mix",
+      "Info": "donut_ki_mix_info"
+    },
+    {
+      "Index": 42,
+      "FlavorDominant": 0,
+      "BerryBase": 7,
+      "Name": "donut_ramu_sweet",
+      "Info": "donut_ramu_sweet_info"
+    },
+    {
+      "Index": 43,
+      "FlavorDominant": 1,
+      "BerryBase": 7,
+      "Name": "donut_ramu_spicy",
+      "Info": "donut_ramu_spicy_info"
+    },
+    {
+      "Index": 44,
+      "FlavorDominant": 2,
+      "BerryBase": 7,
+      "Name": "donut_ramu_sour",
+      "Info": "donut_ramu_sour_info"
+    },
+    {
+      "Index": 45,
+      "FlavorDominant": 3,
+      "BerryBase": 7,
+      "Name": "donut_ramu_bitter",
+      "Info": "donut_ramu_bitter_info"
+    },
+    {
+      "Index": 46,
+      "FlavorDominant": 4,
+      "BerryBase": 7,
+      "Name": "donut_ramu_fresh",
+      "Info": "donut_ramu_fresh_info"
+    },
+    {
+      "Index": 47,
+      "FlavorDominant": 6,
+      "BerryBase": 7,
+      "Name": "donut_ramu_mix",
+      "Info": "donut_ramu_mix_info"
+    },
+    {
+      "Index": 48,
+      "FlavorDominant": 0,
+      "BerryBase": 8,
+      "Name": "donut_obon_sweet",
+      "Info": "donut_obon_sweet_info"
+    },
+    {
+      "Index": 49,
+      "FlavorDominant": 1,
+      "BerryBase": 8,
+      "Name": "donut_obon_spicy",
+      "Info": "donut_obon_spicy_info"
+    },
+    {
+      "Index": 50,
+      "FlavorDominant": 2,
+      "BerryBase": 8,
+      "Name": "donut_obon_sour",
+      "Info": "donut_obon_sour_info"
+    },
+    {
+      "Index": 51,
+      "FlavorDominant": 3,
+      "BerryBase": 8,
+      "Name": "donut_obon_bitter",
+      "Info": "donut_obon_bitter_info"
+    },
+    {
+      "Index": 52,
+      "FlavorDominant": 4,
+      "BerryBase": 8,
+      "Name": "donut_obon_fresh",
+      "Info": "donut_obon_fresh_info"
+    },
+    {
+      "Index": 53,
+      "FlavorDominant": 6,
+      "BerryBase": 8,
+      "Name": "donut_obon_mix",
+      "Info": "donut_obon_mix_info"
+    },
+    {
+      "Index": 54,
+      "FlavorDominant": 0,
+      "BerryBase": 9,
+      "Name": "donut_zaroku_sweet",
+      "Info": "donut_zaroku_sweet_info"
+    },
+    {
+      "Index": 55,
+      "FlavorDominant": 1,
+      "BerryBase": 9,
+      "Name": "donut_zaroku_spicy",
+      "Info": "donut_zaroku_spicy_info"
+    },
+    {
+      "Index": 56,
+      "FlavorDominant": 2,
+      "BerryBase": 9,
+      "Name": "donut_zaroku_sour",
+      "Info": "donut_zaroku_sour_info"
+    },
+    {
+      "Index": 57,
+      "FlavorDominant": 3,
+      "BerryBase": 9,
+      "Name": "donut_zaroku_bitter",
+      "Info": "donut_zaroku_bitter_info"
+    },
+    {
+      "Index": 58,
+      "FlavorDominant": 4,
+      "BerryBase": 9,
+      "Name": "donut_zaroku_fresh",
+      "Info": "donut_zaroku_fresh_info"
+    },
+    {
+      "Index": 59,
+      "FlavorDominant": 6,
+      "BerryBase": 9,
+      "Name": "donut_zaroku_mix",
+      "Info": "donut_zaroku_mix_info"
+    },
+    {
+      "Index": 60,
+      "FlavorDominant": 0,
+      "BerryBase": 10,
+      "Name": "donut_nekobu_sweet",
+      "Info": "donut_nekobu_sweet_info"
+    },
+    {
+      "Index": 61,
+      "FlavorDominant": 1,
+      "BerryBase": 10,
+      "Name": "donut_nekobu_spicy",
+      "Info": "donut_nekobu_spicy_info"
+    },
+    {
+      "Index": 62,
+      "FlavorDominant": 2,
+      "BerryBase": 10,
+      "Name": "donut_nekobu_sour",
+      "Info": "donut_nekobu_sour_info"
+    },
+    {
+      "Index": 63,
+      "FlavorDominant": 3,
+      "BerryBase": 10,
+      "Name": "donut_nekobu_bitter",
+      "Info": "donut_nekobu_bitter_info"
+    },
+    {
+      "Index": 64,
+      "FlavorDominant": 4,
+      "BerryBase": 10,
+      "Name": "donut_nekobu_fresh",
+      "Info": "donut_nekobu_fresh_info"
+    },
+    {
+      "Index": 65,
+      "FlavorDominant": 6,
+      "BerryBase": 10,
+      "Name": "donut_nekobu_mix",
+      "Info": "donut_nekobu_mix_info"
+    },
+    {
+      "Index": 66,
+      "FlavorDominant": 0,
+      "BerryBase": 11,
+      "Name": "donut_taporu_sweet",
+      "Info": "donut_taporu_sweet_info"
+    },
+    {
+      "Index": 67,
+      "FlavorDominant": 1,
+      "BerryBase": 11,
+      "Name": "donut_taporu_spicy",
+      "Info": "donut_taporu_spicy_info"
+    },
+    {
+      "Index": 68,
+      "FlavorDominant": 2,
+      "BerryBase": 11,
+      "Name": "donut_taporu_sour",
+      "Info": "donut_taporu_sour_info"
+    },
+    {
+      "Index": 69,
+      "FlavorDominant": 3,
+      "BerryBase": 11,
+      "Name": "donut_taporu_bitter",
+      "Info": "donut_taporu_bitter_info"
+    },
+    {
+      "Index": 70,
+      "FlavorDominant": 4,
+      "BerryBase": 11,
+      "Name": "donut_taporu_fresh",
+      "Info": "donut_taporu_fresh_info"
+    },
+    {
+      "Index": 71,
+      "FlavorDominant": 6,
+      "BerryBase": 11,
+      "Name": "donut_taporu_mix",
+      "Info": "donut_taporu_mix_info"
+    },
+    {
+      "Index": 72,
+      "FlavorDominant": 0,
+      "BerryBase": 12,
+      "Name": "donut_rome_sweet",
+      "Info": "donut_rome_sweet_info"
+    },
+    {
+      "Index": 73,
+      "FlavorDominant": 1,
+      "BerryBase": 12,
+      "Name": "donut_rome_spicy",
+      "Info": "donut_rome_spicy_info"
+    },
+    {
+      "Index": 74,
+      "FlavorDominant": 2,
+      "BerryBase": 12,
+      "Name": "donut_rome_sour",
+      "Info": "donut_rome_sour_info"
+    },
+    {
+      "Index": 75,
+      "FlavorDominant": 3,
+      "BerryBase": 12,
+      "Name": "donut_rome_bitter",
+      "Info": "donut_rome_bitter_info"
+    },
+    {
+      "Index": 76,
+      "FlavorDominant": 4,
+      "BerryBase": 12,
+      "Name": "donut_rome_fresh",
+      "Info": "donut_rome_fresh_info"
+    },
+    {
+      "Index": 77,
+      "FlavorDominant": 6,
+      "BerryBase": 12,
+      "Name": "donut_rome_mix",
+      "Info": "donut_rome_mix_info"
+    },
+    {
+      "Index": 78,
+      "FlavorDominant": 0,
+      "BerryBase": 13,
+      "Name": "donut_ubu_sweet",
+      "Info": "donut_ubu_sweet_info"
+    },
+    {
+      "Index": 79,
+      "FlavorDominant": 1,
+      "BerryBase": 13,
+      "Name": "donut_ubu_spicy",
+      "Info": "donut_ubu_spicy_info"
+    },
+    {
+      "Index": 80,
+      "FlavorDominant": 2,
+      "BerryBase": 13,
+      "Name": "donut_ubu_sour",
+      "Info": "donut_ubu_sour_info"
+    },
+    {
+      "Index": 81,
+      "FlavorDominant": 3,
+      "BerryBase": 13,
+      "Name": "donut_ubu_bitter",
+      "Info": "donut_ubu_bitter_info"
+    },
+    {
+      "Index": 82,
+      "FlavorDominant": 4,
+      "BerryBase": 13,
+      "Name": "donut_ubu_fresh",
+      "Info": "donut_ubu_fresh_info"
+    },
+    {
+      "Index": 83,
+      "FlavorDominant": 6,
+      "BerryBase": 13,
+      "Name": "donut_ubu_mix",
+      "Info": "donut_ubu_mix_info"
+    },
+    {
+      "Index": 84,
+      "FlavorDominant": 0,
+      "BerryBase": 14,
+      "Name": "donut_matoma_sweet",
+      "Info": "donut_matoma_sweet_info"
+    },
+    {
+      "Index": 85,
+      "FlavorDominant": 1,
+      "BerryBase": 14,
+      "Name": "donut_matoma_spicy",
+      "Info": "donut_matoma_spicy_info"
+    },
+    {
+      "Index": 86,
+      "FlavorDominant": 2,
+      "BerryBase": 14,
+      "Name": "donut_matoma_sour",
+      "Info": "donut_matoma_sour_info"
+    },
+    {
+      "Index": 87,
+      "FlavorDominant": 3,
+      "BerryBase": 14,
+      "Name": "donut_matoma_bitter",
+      "Info": "donut_matoma_bitter_info"
+    },
+    {
+      "Index": 88,
+      "FlavorDominant": 4,
+      "BerryBase": 14,
+      "Name": "donut_matoma_fresh",
+      "Info": "donut_matoma_fresh_info"
+    },
+    {
+      "Index": 89,
+      "FlavorDominant": 6,
+      "BerryBase": 14,
+      "Name": "donut_matoma_mix",
+      "Info": "donut_matoma_mix_info"
+    },
+    {
+      "Index": 90,
+      "FlavorDominant": 0,
+      "BerryBase": 15,
+      "Name": "donut_okka_sweet",
+      "Info": "donut_okka_sweet_info"
+    },
+    {
+      "Index": 91,
+      "FlavorDominant": 1,
+      "BerryBase": 15,
+      "Name": "donut_okka_spicy",
+      "Info": "donut_okka_spicy_info"
+    },
+    {
+      "Index": 92,
+      "FlavorDominant": 2,
+      "BerryBase": 15,
+      "Name": "donut_okka_sour",
+      "Info": "donut_okka_sour_info"
+    },
+    {
+      "Index": 93,
+      "FlavorDominant": 3,
+      "BerryBase": 15,
+      "Name": "donut_okka_bitter",
+      "Info": "donut_okka_bitter_info"
+    },
+    {
+      "Index": 94,
+      "FlavorDominant": 4,
+      "BerryBase": 15,
+      "Name": "donut_okka_fresh",
+      "Info": "donut_okka_fresh_info"
+    },
+    {
+      "Index": 95,
+      "FlavorDominant": 6,
+      "BerryBase": 15,
+      "Name": "donut_okka_mix",
+      "Info": "donut_okka_mix_info"
+    },
+    {
+      "Index": 96,
+      "FlavorDominant": 0,
+      "BerryBase": 16,
+      "Name": "donut_itoke_sweet",
+      "Info": "donut_itoke_sweet_info"
+    },
+    {
+      "Index": 97,
+      "FlavorDominant": 1,
+      "BerryBase": 16,
+      "Name": "donut_itoke_spicy",
+      "Info": "donut_itoke_spicy_info"
+    },
+    {
+      "Index": 98,
+      "FlavorDominant": 2,
+      "BerryBase": 16,
+      "Name": "donut_itoke_sour",
+      "Info": "donut_itoke_sour_info"
+    },
+    {
+      "Index": 99,
+      "FlavorDominant": 3,
+      "BerryBase": 16,
+      "Name": "donut_itoke_bitter",
+      "Info": "donut_itoke_bitter_info"
+    },
+    {
+      "Index": 100,
+      "FlavorDominant": 4,
+      "BerryBase": 16,
+      "Name": "donut_itoke_fresh",
+      "Info": "donut_itoke_fresh_info"
+    },
+    {
+      "Index": 101,
+      "FlavorDominant": 6,
+      "BerryBase": 16,
+      "Name": "donut_itoke_mix",
+      "Info": "donut_itoke_mix_info"
+    },
+    {
+      "Index": 102,
+      "FlavorDominant": 0,
+      "BerryBase": 17,
+      "Name": "donut_sokuno_sweet",
+      "Info": "donut_sokuno_sweet_info"
+    },
+    {
+      "Index": 103,
+      "FlavorDominant": 1,
+      "BerryBase": 17,
+      "Name": "donut_sokuno_spicy",
+      "Info": "donut_sokuno_spicy_info"
+    },
+    {
+      "Index": 104,
+      "FlavorDominant": 2,
+      "BerryBase": 17,
+      "Name": "donut_sokuno_sour",
+      "Info": "donut_sokuno_sour_info"
+    },
+    {
+      "Index": 105,
+      "FlavorDominant": 3,
+      "BerryBase": 17,
+      "Name": "donut_sokuno_bitter",
+      "Info": "donut_sokuno_bitter_info"
+    },
+    {
+      "Index": 106,
+      "FlavorDominant": 4,
+      "BerryBase": 17,
+      "Name": "donut_sokuno_fresh",
+      "Info": "donut_sokuno_fresh_info"
+    },
+    {
+      "Index": 107,
+      "FlavorDominant": 6,
+      "BerryBase": 17,
+      "Name": "donut_sokuno_mix",
+      "Info": "donut_sokuno_mix_info"
+    },
+    {
+      "Index": 108,
+      "FlavorDominant": 0,
+      "BerryBase": 18,
+      "Name": "donut_rindo_sweet",
+      "Info": "donut_rindo_sweet_info"
+    },
+    {
+      "Index": 109,
+      "FlavorDominant": 1,
+      "BerryBase": 18,
+      "Name": "donut_rindo_spicy",
+      "Info": "donut_rindo_spicy_info"
+    },
+    {
+      "Index": 110,
+      "FlavorDominant": 2,
+      "BerryBase": 18,
+      "Name": "donut_rindo_sour",
+      "Info": "donut_rindo_sour_info"
+    },
+    {
+      "Index": 111,
+      "FlavorDominant": 3,
+      "BerryBase": 18,
+      "Name": "donut_rindo_bitter",
+      "Info": "donut_rindo_bitter_info"
+    },
+    {
+      "Index": 112,
+      "FlavorDominant": 4,
+      "BerryBase": 18,
+      "Name": "donut_rindo_fresh",
+      "Info": "donut_rindo_fresh_info"
+    },
+    {
+      "Index": 113,
+      "FlavorDominant": 6,
+      "BerryBase": 18,
+      "Name": "donut_rindo_mix",
+      "Info": "donut_rindo_mix_info"
+    },
+    {
+      "Index": 114,
+      "FlavorDominant": 0,
+      "BerryBase": 19,
+      "Name": "donut_yatye_sweet",
+      "Info": "donut_yatye_sweet_info"
+    },
+    {
+      "Index": 115,
+      "FlavorDominant": 1,
+      "BerryBase": 19,
+      "Name": "donut_yatye_spicy",
+      "Info": "donut_yatye_spicy_info"
+    },
+    {
+      "Index": 116,
+      "FlavorDominant": 2,
+      "BerryBase": 19,
+      "Name": "donut_yatye_sour",
+      "Info": "donut_yatye_sour_info"
+    },
+    {
+      "Index": 117,
+      "FlavorDominant": 3,
+      "BerryBase": 19,
+      "Name": "donut_yatye_bitter",
+      "Info": "donut_yatye_bitter_info"
+    },
+    {
+      "Index": 118,
+      "FlavorDominant": 4,
+      "BerryBase": 19,
+      "Name": "donut_yatye_fresh",
+      "Info": "donut_yatye_fresh_info"
+    },
+    {
+      "Index": 119,
+      "FlavorDominant": 6,
+      "BerryBase": 19,
+      "Name": "donut_yatye_mix",
+      "Info": "donut_yatye_mix_info"
+    },
+    {
+      "Index": 120,
+      "FlavorDominant": 0,
+      "BerryBase": 20,
+      "Name": "donut_yopu_sweet",
+      "Info": "donut_yopu_sweet_info"
+    },
+    {
+      "Index": 121,
+      "FlavorDominant": 1,
+      "BerryBase": 20,
+      "Name": "donut_yopu_spicy",
+      "Info": "donut_yopu_spicy_info"
+    },
+    {
+      "Index": 122,
+      "FlavorDominant": 2,
+      "BerryBase": 20,
+      "Name": "donut_yopu_sour",
+      "Info": "donut_yopu_sour_info"
+    },
+    {
+      "Index": 123,
+      "FlavorDominant": 3,
+      "BerryBase": 20,
+      "Name": "donut_yopu_bitter",
+      "Info": "donut_yopu_bitter_info"
+    },
+    {
+      "Index": 124,
+      "FlavorDominant": 4,
+      "BerryBase": 20,
+      "Name": "donut_yopu_fresh",
+      "Info": "donut_yopu_fresh_info"
+    },
+    {
+      "Index": 125,
+      "FlavorDominant": 6,
+      "BerryBase": 20,
+      "Name": "donut_yopu_mix",
+      "Info": "donut_yopu_mix_info"
+    },
+    {
+      "Index": 126,
+      "FlavorDominant": 0,
+      "BerryBase": 21,
+      "Name": "donut_pia_sweet",
+      "Info": "donut_pia_sweet_info"
+    },
+    {
+      "Index": 127,
+      "FlavorDominant": 1,
+      "BerryBase": 21,
+      "Name": "donut_pia_spicy",
+      "Info": "donut_pia_spicy_info"
+    },
+    {
+      "Index": 128,
+      "FlavorDominant": 2,
+      "BerryBase": 21,
+      "Name": "donut_pia_sour",
+      "Info": "donut_pia_sour_info"
+    },
+    {
+      "Index": 129,
+      "FlavorDominant": 3,
+      "BerryBase": 21,
+      "Name": "donut_pia_bitter",
+      "Info": "donut_pia_bitter_info"
+    },
+    {
+      "Index": 130,
+      "FlavorDominant": 4,
+      "BerryBase": 21,
+      "Name": "donut_pia_fresh",
+      "Info": "donut_pia_fresh_info"
+    },
+    {
+      "Index": 131,
+      "FlavorDominant": 6,
+      "BerryBase": 21,
+      "Name": "donut_pia_mix",
+      "Info": "donut_pia_mix_info"
+    },
+    {
+      "Index": 132,
+      "FlavorDominant": 0,
+      "BerryBase": 22,
+      "Name": "donut_syuka_sweet",
+      "Info": "donut_syuka_sweet_info"
+    },
+    {
+      "Index": 133,
+      "FlavorDominant": 1,
+      "BerryBase": 22,
+      "Name": "donut_syuka_spicy",
+      "Info": "donut_syuka_spicy_info"
+    },
+    {
+      "Index": 134,
+      "FlavorDominant": 2,
+      "BerryBase": 22,
+      "Name": "donut_syuka_sour",
+      "Info": "donut_syuka_sour_info"
+    },
+    {
+      "Index": 135,
+      "FlavorDominant": 3,
+      "BerryBase": 22,
+      "Name": "donut_syuka_bitter",
+      "Info": "donut_syuka_bitter_info"
+    },
+    {
+      "Index": 136,
+      "FlavorDominant": 4,
+      "BerryBase": 22,
+      "Name": "donut_syuka_fresh",
+      "Info": "donut_syuka_fresh_info"
+    },
+    {
+      "Index": 137,
+      "FlavorDominant": 6,
+      "BerryBase": 22,
+      "Name": "donut_syuka_mix",
+      "Info": "donut_syuka_mix_info"
+    },
+    {
+      "Index": 138,
+      "FlavorDominant": 0,
+      "BerryBase": 23,
+      "Name": "donut_bakou_sweet",
+      "Info": "donut_bakou_sweet_info"
+    },
+    {
+      "Index": 139,
+      "FlavorDominant": 1,
+      "BerryBase": 23,
+      "Name": "donut_bakou_spicy",
+      "Info": "donut_bakou_spicy_info"
+    },
+    {
+      "Index": 140,
+      "FlavorDominant": 2,
+      "BerryBase": 23,
+      "Name": "donut_bakou_sour",
+      "Info": "donut_bakou_sour_info"
+    },
+    {
+      "Index": 141,
+      "FlavorDominant": 3,
+      "BerryBase": 23,
+      "Name": "donut_bakou_bitter",
+      "Info": "donut_bakou_bitter_info"
+    },
+    {
+      "Index": 142,
+      "FlavorDominant": 4,
+      "BerryBase": 23,
+      "Name": "donut_bakou_fresh",
+      "Info": "donut_bakou_fresh_info"
+    },
+    {
+      "Index": 143,
+      "FlavorDominant": 6,
+      "BerryBase": 23,
+      "Name": "donut_bakou_mix",
+      "Info": "donut_bakou_mix_info"
+    },
+    {
+      "Index": 144,
+      "FlavorDominant": 0,
+      "BerryBase": 24,
+      "Name": "donut_utan_sweet",
+      "Info": "donut_utan_sweet_info"
+    },
+    {
+      "Index": 145,
+      "FlavorDominant": 1,
+      "BerryBase": 24,
+      "Name": "donut_utan_spicy",
+      "Info": "donut_utan_spicy_info"
+    },
+    {
+      "Index": 146,
+      "FlavorDominant": 2,
+      "BerryBase": 24,
+      "Name": "donut_utan_sour",
+      "Info": "donut_utan_sour_info"
+    },
+    {
+      "Index": 147,
+      "FlavorDominant": 3,
+      "BerryBase": 24,
+      "Name": "donut_utan_bitter",
+      "Info": "donut_utan_bitter_info"
+    },
+    {
+      "Index": 148,
+      "FlavorDominant": 4,
+      "BerryBase": 24,
+      "Name": "donut_utan_fresh",
+      "Info": "donut_utan_fresh_info"
+    },
+    {
+      "Index": 149,
+      "FlavorDominant": 6,
+      "BerryBase": 24,
+      "Name": "donut_utan_mix",
+      "Info": "donut_utan_mix_info"
+    },
+    {
+      "Index": 150,
+      "FlavorDominant": 0,
+      "BerryBase": 25,
+      "Name": "donut_tanga_sweet",
+      "Info": "donut_tanga_sweet_info"
+    },
+    {
+      "Index": 151,
+      "FlavorDominant": 1,
+      "BerryBase": 25,
+      "Name": "donut_tanga_spicy",
+      "Info": "donut_tanga_spicy_info"
+    },
+    {
+      "Index": 152,
+      "FlavorDominant": 2,
+      "BerryBase": 25,
+      "Name": "donut_tanga_sour",
+      "Info": "donut_tanga_sour_info"
+    },
+    {
+      "Index": 153,
+      "FlavorDominant": 3,
+      "BerryBase": 25,
+      "Name": "donut_tanga_bitter",
+      "Info": "donut_tanga_bitter_info"
+    },
+    {
+      "Index": 154,
+      "FlavorDominant": 4,
+      "BerryBase": 25,
+      "Name": "donut_tanga_fresh",
+      "Info": "donut_tanga_fresh_info"
+    },
+    {
+      "Index": 155,
+      "FlavorDominant": 6,
+      "BerryBase": 25,
+      "Name": "donut_tanga_mix",
+      "Info": "donut_tanga_mix_info"
+    },
+    {
+      "Index": 156,
+      "FlavorDominant": 0,
+      "BerryBase": 26,
+      "Name": "donut_yorogi_sweet",
+      "Info": "donut_yorogi_sweet_info"
+    },
+    {
+      "Index": 157,
+      "FlavorDominant": 1,
+      "BerryBase": 26,
+      "Name": "donut_yorogi_spicy",
+      "Info": "donut_yorogi_spicy_info"
+    },
+    {
+      "Index": 158,
+      "FlavorDominant": 2,
+      "BerryBase": 26,
+      "Name": "donut_yorogi_sour",
+      "Info": "donut_yorogi_sour_info"
+    },
+    {
+      "Index": 159,
+      "FlavorDominant": 3,
+      "BerryBase": 26,
+      "Name": "donut_yorogi_bitter",
+      "Info": "donut_yorogi_bitter_info"
+    },
+    {
+      "Index": 160,
+      "FlavorDominant": 4,
+      "BerryBase": 26,
+      "Name": "donut_yorogi_fresh",
+      "Info": "donut_yorogi_fresh_info"
+    },
+    {
+      "Index": 161,
+      "FlavorDominant": 6,
+      "BerryBase": 26,
+      "Name": "donut_yorogi_mix",
+      "Info": "donut_yorogi_mix_info"
+    },
+    {
+      "Index": 162,
+      "FlavorDominant": 0,
+      "BerryBase": 27,
+      "Name": "donut_kashibu_sweet",
+      "Info": "donut_kashibu_sweet_info"
+    },
+    {
+      "Index": 163,
+      "FlavorDominant": 1,
+      "BerryBase": 27,
+      "Name": "donut_kashibu_spicy",
+      "Info": "donut_kashibu_spicy_info"
+    },
+    {
+      "Index": 164,
+      "FlavorDominant": 2,
+      "BerryBase": 27,
+      "Name": "donut_kashibu_sour",
+      "Info": "donut_kashibu_sour_info"
+    },
+    {
+      "Index": 165,
+      "FlavorDominant": 3,
+      "BerryBase": 27,
+      "Name": "donut_kashibu_bitter",
+      "Info": "donut_kashibu_bitter_info"
+    },
+    {
+      "Index": 166,
+      "FlavorDominant": 4,
+      "BerryBase": 27,
+      "Name": "donut_kashibu_fresh",
+      "Info": "donut_kashibu_fresh_info"
+    },
+    {
+      "Index": 167,
+      "FlavorDominant": 6,
+      "BerryBase": 27,
+      "Name": "donut_kashibu_mix",
+      "Info": "donut_kashibu_mix_info"
+    },
+    {
+      "Index": 168,
+      "FlavorDominant": 0,
+      "BerryBase": 28,
+      "Name": "donut_haban_sweet",
+      "Info": "donut_haban_sweet_info"
+    },
+    {
+      "Index": 169,
+      "FlavorDominant": 1,
+      "BerryBase": 28,
+      "Name": "donut_haban_spicy",
+      "Info": "donut_haban_spicy_info"
+    },
+    {
+      "Index": 170,
+      "FlavorDominant": 2,
+      "BerryBase": 28,
+      "Name": "donut_haban_sour",
+      "Info": "donut_haban_sour_info"
+    },
+    {
+      "Index": 171,
+      "FlavorDominant": 3,
+      "BerryBase": 28,
+      "Name": "donut_haban_bitter",
+      "Info": "donut_haban_bitter_info"
+    },
+    {
+      "Index": 172,
+      "FlavorDominant": 4,
+      "BerryBase": 28,
+      "Name": "donut_haban_fresh",
+      "Info": "donut_haban_fresh_info"
+    },
+    {
+      "Index": 173,
+      "FlavorDominant": 6,
+      "BerryBase": 28,
+      "Name": "donut_haban_mix",
+      "Info": "donut_haban_mix_info"
+    },
+    {
+      "Index": 174,
+      "FlavorDominant": 0,
+      "BerryBase": 29,
+      "Name": "donut_namo_sweet",
+      "Info": "donut_namo_sweet_info"
+    },
+    {
+      "Index": 175,
+      "FlavorDominant": 1,
+      "BerryBase": 29,
+      "Name": "donut_namo_spicy",
+      "Info": "donut_namo_spicy_info"
+    },
+    {
+      "Index": 176,
+      "FlavorDominant": 2,
+      "BerryBase": 29,
+      "Name": "donut_namo_sour",
+      "Info": "donut_namo_sour_info"
+    },
+    {
+      "Index": 177,
+      "FlavorDominant": 3,
+      "BerryBase": 29,
+      "Name": "donut_namo_bitter",
+      "Info": "donut_namo_bitter_info"
+    },
+    {
+      "Index": 178,
+      "FlavorDominant": 4,
+      "BerryBase": 29,
+      "Name": "donut_namo_fresh",
+      "Info": "donut_namo_fresh_info"
+    },
+    {
+      "Index": 179,
+      "FlavorDominant": 6,
+      "BerryBase": 29,
+      "Name": "donut_namo_mix",
+      "Info": "donut_namo_mix_info"
+    },
+    {
+      "Index": 180,
+      "FlavorDominant": 0,
+      "BerryBase": 30,
+      "Name": "donut_ririba_sweet",
+      "Info": "donut_ririba_sweet_info"
+    },
+    {
+      "Index": 181,
+      "FlavorDominant": 1,
+      "BerryBase": 30,
+      "Name": "donut_ririba_spicy",
+      "Info": "donut_ririba_spicy_info"
+    },
+    {
+      "Index": 182,
+      "FlavorDominant": 2,
+      "BerryBase": 30,
+      "Name": "donut_ririba_sour",
+      "Info": "donut_ririba_sour_info"
+    },
+    {
+      "Index": 183,
+      "FlavorDominant": 3,
+      "BerryBase": 30,
+      "Name": "donut_ririba_bitter",
+      "Info": "donut_ririba_bitter_info"
+    },
+    {
+      "Index": 184,
+      "FlavorDominant": 4,
+      "BerryBase": 30,
+      "Name": "donut_ririba_fresh",
+      "Info": "donut_ririba_fresh_info"
+    },
+    {
+      "Index": 185,
+      "FlavorDominant": 6,
+      "BerryBase": 30,
+      "Name": "donut_ririba_mix",
+      "Info": "donut_ririba_mix_info"
+    },
+    {
+      "Index": 186,
+      "FlavorDominant": 0,
+      "BerryBase": 31,
+      "Name": "donut_hozu_sweet",
+      "Info": "donut_hozu_sweet_info"
+    },
+    {
+      "Index": 187,
+      "FlavorDominant": 1,
+      "BerryBase": 31,
+      "Name": "donut_hozu_spicy",
+      "Info": "donut_hozu_spicy_info"
+    },
+    {
+      "Index": 188,
+      "FlavorDominant": 2,
+      "BerryBase": 31,
+      "Name": "donut_hozu_sour",
+      "Info": "donut_hozu_sour_info"
+    },
+    {
+      "Index": 189,
+      "FlavorDominant": 3,
+      "BerryBase": 31,
+      "Name": "donut_hozu_bitter",
+      "Info": "donut_hozu_bitter_info"
+    },
+    {
+      "Index": 190,
+      "FlavorDominant": 4,
+      "BerryBase": 31,
+      "Name": "donut_hozu_fresh",
+      "Info": "donut_hozu_fresh_info"
+    },
+    {
+      "Index": 191,
+      "FlavorDominant": 6,
+      "BerryBase": 31,
+      "Name": "donut_hozu_mix",
+      "Info": "donut_hozu_mix_info"
+    },
+    {
+      "Index": 192,
+      "FlavorDominant": 0,
+      "BerryBase": 32,
+      "Name": "donut_rozeru_sweet",
+      "Info": "donut_rozeru_sweet_info"
+    },
+    {
+      "Index": 193,
+      "FlavorDominant": 1,
+      "BerryBase": 32,
+      "Name": "donut_rozeru_spicy",
+      "Info": "donut_rozeru_spicy_info"
+    },
+    {
+      "Index": 194,
+      "FlavorDominant": 2,
+      "BerryBase": 32,
+      "Name": "donut_rozeru_sour",
+      "Info": "donut_rozeru_sour_info"
+    },
+    {
+      "Index": 195,
+      "FlavorDominant": 3,
+      "BerryBase": 32,
+      "Name": "donut_rozeru_bitter",
+      "Info": "donut_rozeru_bitter_info"
+    },
+    {
+      "Index": 196,
+      "FlavorDominant": 4,
+      "BerryBase": 32,
+      "Name": "donut_rozeru_fresh",
+      "Info": "donut_rozeru_fresh_info"
+    },
+    {
+      "Index": 197,
+      "FlavorDominant": 6,
+      "BerryBase": 32,
+      "Name": "donut_rozeru_mix",
+      "Info": "donut_rozeru_mix_info"
+    },
+    {
+      "Index": 198,
+      "FlavorDominant": 5,
+      "BerryBase": 33,
+      "Name": "donut_uni491",
+      "Info": "donut_uni491_info"
+    },
+    {
+      "Index": 199,
+      "FlavorDominant": 5,
+      "BerryBase": 33,
+      "Name": "donut_uni383",
+      "Info": "donut_uni383_info"
+    },
+    {
+      "Index": 200,
+      "FlavorDominant": 5,
+      "BerryBase": 33,
+      "Name": "donut_uni382",
+      "Info": "donut_uni382_info"
+    },
+    {
+      "Index": 201,
+      "FlavorDominant": 5,
+      "BerryBase": 33,
+      "Name": "donut_uni384",
+      "Info": "donut_uni384_info"
+    },
+    {
+      "Index": 202,
+      "FlavorDominant": 5,
+      "BerryBase": 33,
+      "Name": "donut_uni807",
+      "Info": "donut_uni807_info"
+    }
+  ]
+}

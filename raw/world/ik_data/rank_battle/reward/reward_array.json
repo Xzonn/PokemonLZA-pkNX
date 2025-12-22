@@ -1,0 +1,1164 @@
+{
+  "Table": [
+    {
+      "Rank": 0,
+      "LotteryWeight": 11,
+      "Money": 0,
+      "Item1": {
+        "Item": 581,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 92,
+        "Count": 5
+      },
+      "Item3": {
+        "Item": 50,
+        "Count": 3
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 0,
+      "LotteryWeight": 30,
+      "Money": 0,
+      "Item1": {
+        "Item": 795,
+        "Count": 2
+      },
+      "Item2": {
+        "Item": 92,
+        "Count": 5
+      },
+      "Item3": {
+        "Item": 50,
+        "Count": 3
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 0,
+      "LotteryWeight": 10,
+      "Money": 0,
+      "Item1": {
+        "Item": 796,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 92,
+        "Count": 5
+      },
+      "Item3": {
+        "Item": 50,
+        "Count": 3
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 0,
+      "LotteryWeight": 7,
+      "Money": 0,
+      "Item1": {
+        "Item": 492,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 92,
+        "Count": 5
+      },
+      "Item3": {
+        "Item": 50,
+        "Count": 3
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 0,
+      "LotteryWeight": 7,
+      "Money": 0,
+      "Item1": {
+        "Item": 493,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 92,
+        "Count": 5
+      },
+      "Item3": {
+        "Item": 50,
+        "Count": 3
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 0,
+      "LotteryWeight": 7,
+      "Money": 0,
+      "Item1": {
+        "Item": 494,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 92,
+        "Count": 5
+      },
+      "Item3": {
+        "Item": 50,
+        "Count": 3
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 0,
+      "LotteryWeight": 7,
+      "Money": 0,
+      "Item1": {
+        "Item": 495,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 92,
+        "Count": 5
+      },
+      "Item3": {
+        "Item": 50,
+        "Count": 3
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 0,
+      "LotteryWeight": 7,
+      "Money": 0,
+      "Item1": {
+        "Item": 496,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 92,
+        "Count": 5
+      },
+      "Item3": {
+        "Item": 50,
+        "Count": 3
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 0,
+      "LotteryWeight": 7,
+      "Money": 0,
+      "Item1": {
+        "Item": 497,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 92,
+        "Count": 5
+      },
+      "Item3": {
+        "Item": 50,
+        "Count": 3
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 0,
+      "LotteryWeight": 7,
+      "Money": 0,
+      "Item1": {
+        "Item": 498,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 92,
+        "Count": 5
+      },
+      "Item3": {
+        "Item": 50,
+        "Count": 3
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 1,
+      "LotteryWeight": 49,
+      "Money": 0,
+      "Item1": {
+        "Item": 582,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 88,
+        "Count": 3
+      },
+      "Item3": {
+        "Item": 50,
+        "Count": 1
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 1,
+      "LotteryWeight": 29,
+      "Money": 0,
+      "Item1": {
+        "Item": 795,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 88,
+        "Count": 3
+      },
+      "Item3": {
+        "Item": 50,
+        "Count": 1
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 1,
+      "LotteryWeight": 1,
+      "Money": 0,
+      "Item1": {
+        "Item": 796,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 88,
+        "Count": 3
+      },
+      "Item3": {
+        "Item": 50,
+        "Count": 1
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 1,
+      "LotteryWeight": 3,
+      "Money": 0,
+      "Item1": {
+        "Item": 492,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 88,
+        "Count": 3
+      },
+      "Item3": {
+        "Item": 50,
+        "Count": 1
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 1,
+      "LotteryWeight": 3,
+      "Money": 0,
+      "Item1": {
+        "Item": 493,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 88,
+        "Count": 3
+      },
+      "Item3": {
+        "Item": 50,
+        "Count": 1
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 1,
+      "LotteryWeight": 3,
+      "Money": 0,
+      "Item1": {
+        "Item": 494,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 88,
+        "Count": 3
+      },
+      "Item3": {
+        "Item": 50,
+        "Count": 1
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 1,
+      "LotteryWeight": 3,
+      "Money": 0,
+      "Item1": {
+        "Item": 495,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 88,
+        "Count": 3
+      },
+      "Item3": {
+        "Item": 50,
+        "Count": 1
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 1,
+      "LotteryWeight": 3,
+      "Money": 0,
+      "Item1": {
+        "Item": 496,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 88,
+        "Count": 3
+      },
+      "Item3": {
+        "Item": 50,
+        "Count": 1
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 1,
+      "LotteryWeight": 3,
+      "Money": 0,
+      "Item1": {
+        "Item": 497,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 88,
+        "Count": 3
+      },
+      "Item3": {
+        "Item": 50,
+        "Count": 1
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 1,
+      "LotteryWeight": 3,
+      "Money": 0,
+      "Item1": {
+        "Item": 498,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 88,
+        "Count": 3
+      },
+      "Item3": {
+        "Item": 50,
+        "Count": 1
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 2,
+      "LotteryWeight": 30,
+      "Money": 0,
+      "Item1": {
+        "Item": 89,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 88,
+        "Count": 1
+      },
+      "Item3": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 2,
+      "LotteryWeight": 10,
+      "Money": 0,
+      "Item1": {
+        "Item": 795,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 88,
+        "Count": 1
+      },
+      "Item3": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 2,
+      "LotteryWeight": 8,
+      "Money": 0,
+      "Item1": {
+        "Item": 45,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 88,
+        "Count": 1
+      },
+      "Item3": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 2,
+      "LotteryWeight": 8,
+      "Money": 0,
+      "Item1": {
+        "Item": 46,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 88,
+        "Count": 1
+      },
+      "Item3": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 2,
+      "LotteryWeight": 8,
+      "Money": 0,
+      "Item1": {
+        "Item": 47,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 88,
+        "Count": 1
+      },
+      "Item3": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 2,
+      "LotteryWeight": 8,
+      "Money": 0,
+      "Item1": {
+        "Item": 49,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 88,
+        "Count": 1
+      },
+      "Item3": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 2,
+      "LotteryWeight": 8,
+      "Money": 0,
+      "Item1": {
+        "Item": 52,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 88,
+        "Count": 1
+      },
+      "Item3": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 2,
+      "LotteryWeight": 8,
+      "Money": 0,
+      "Item1": {
+        "Item": 48,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 88,
+        "Count": 1
+      },
+      "Item3": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 2,
+      "LotteryWeight": 10,
+      "Money": 0,
+      "Item1": {
+        "Item": 92,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 88,
+        "Count": 1
+      },
+      "Item3": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 2,
+      "LotteryWeight": 2,
+      "Money": 0,
+      "Item1": {
+        "Item": 50,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 88,
+        "Count": 1
+      },
+      "Item3": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 3,
+      "LotteryWeight": 30,
+      "Money": 0,
+      "Item1": {
+        "Item": 571,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 86,
+        "Count": 1
+      },
+      "Item3": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 3,
+      "LotteryWeight": 10,
+      "Money": 0,
+      "Item1": {
+        "Item": 88,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 86,
+        "Count": 1
+      },
+      "Item3": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 3,
+      "LotteryWeight": 8,
+      "Money": 0,
+      "Item1": {
+        "Item": 565,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 86,
+        "Count": 1
+      },
+      "Item3": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 3,
+      "LotteryWeight": 8,
+      "Money": 0,
+      "Item1": {
+        "Item": 566,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 86,
+        "Count": 1
+      },
+      "Item3": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 3,
+      "LotteryWeight": 8,
+      "Money": 0,
+      "Item1": {
+        "Item": 567,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 86,
+        "Count": 1
+      },
+      "Item3": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 3,
+      "LotteryWeight": 8,
+      "Money": 0,
+      "Item1": {
+        "Item": 568,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 86,
+        "Count": 1
+      },
+      "Item3": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 3,
+      "LotteryWeight": 8,
+      "Money": 0,
+      "Item1": {
+        "Item": 569,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 86,
+        "Count": 1
+      },
+      "Item3": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 3,
+      "LotteryWeight": 8,
+      "Money": 0,
+      "Item1": {
+        "Item": 570,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 86,
+        "Count": 1
+      },
+      "Item3": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 3,
+      "LotteryWeight": 10,
+      "Money": 0,
+      "Item1": {
+        "Item": 2558,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 86,
+        "Count": 1
+      },
+      "Item3": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    },
+    {
+      "Rank": 3,
+      "LotteryWeight": 2,
+      "Money": 0,
+      "Item1": {
+        "Item": 1125,
+        "Count": 1
+      },
+      "Item2": {
+        "Item": 86,
+        "Count": 1
+      },
+      "Item3": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item4": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item5": {
+        "Item": 0,
+        "Count": 0
+      },
+      "Item6": {
+        "Item": 0,
+        "Count": 0
+      }
+    }
+  ]
+}

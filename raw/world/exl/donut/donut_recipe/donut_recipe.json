@@ -1,0 +1,79 @@
+{
+  "Table": [
+    {
+      "Index": 0,
+      "SweetMin": 310,
+      "SweetMax": 999,
+      "SpicyMin": 100,
+      "SpicyMax": 999,
+      "SourMin": 310,
+      "SourMax": 999,
+      "BitterMin": 40,
+      "BitterMax": 999,
+      "FreshMin": 40,
+      "FreshMax": 999,
+      "DonutName": 198,
+      "RecipeName": "sp_01"
+    },
+    {
+      "Index": 1,
+      "SweetMin": 260,
+      "SweetMax": 999,
+      "SpicyMin": 160,
+      "SpicyMax": 999,
+      "SourMin": 160,
+      "SourMax": 999,
+      "BitterMin": 20,
+      "BitterMax": 999,
+      "FreshMin": 260,
+      "FreshMax": 999,
+      "DonutName": 199,
+      "RecipeName": "sp_02"
+    },
+    {
+      "Index": 2,
+      "SweetMin": 50,
+      "SweetMax": 999,
+      "SpicyMin": 50,
+      "SpicyMax": 999,
+      "SourMin": 210,
+      "SourMax": 999,
+      "BitterMin": 180,
+      "BitterMax": 999,
+      "FreshMin": 370,
+      "FreshMax": 999,
+      "DonutName": 200,
+      "RecipeName": "sp_03"
+    },
+    {
+      "Index": 3,
+      "SweetMin": 120,
+      "SweetMax": 999,
+      "SpicyMin": 40,
+      "SpicyMax": 999,
+      "SourMin": 340,
+      "SourMax": 999,
+      "BitterMin": 40,
+      "BitterMax": 999,
+      "FreshMin": 390,
+      "FreshMax": 999,
+      "DonutName": 201,
+      "RecipeName": "sp_04"
+    },
+    {
+      "Index": 4,
+      "SweetMin": 40,
+      "SweetMax": 999,
+      "SpicyMin": 200,
+      "SpicyMax": 999,
+      "SourMin": 400,
+      "SourMax": 999,
+      "BitterMin": 280,
+      "BitterMax": 999,
+      "FreshMin": 40,
+      "FreshMax": 999,
+      "DonutName": 202,
+      "RecipeName": "sp_05"
+    }
+  ]
+}

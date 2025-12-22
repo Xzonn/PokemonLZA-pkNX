@@ -1,0 +1,986 @@
+{
+  "Table": [
+    {
+      "Table": [
+        {
+          "ProgressId": "progress_c1_00",
+          "WildMinCount": 6,
+          "WildMaxCount": 7,
+          "BattleMinCount": 0,
+          "BattleMaxCount": 0,
+          "EventMinCount": 0,
+          "EventMaxCount": 0,
+          "AreaGateMinCount": 1,
+          "AreaGateMaxCount": 2,
+          "TotalGateMinCount": 6,
+          "TotalGateMaxCount": 7,
+          "RankItems": [
+            {
+              "Rank": 0,
+              "LotteryWeight": 100,
+              "MinCount": 6,
+              "MaxCount": 7
+            },
+            {
+              "Rank": 1,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            },
+            {
+              "Rank": 2,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            },
+            {
+              "Rank": 3,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            },
+            {
+              "Rank": 4,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            }
+          ],
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 100,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100",
+                        "13150"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ProgressId": "progress_c2_00",
+          "WildMinCount": 7,
+          "WildMaxCount": 9,
+          "BattleMinCount": 0,
+          "BattleMaxCount": 0,
+          "EventMinCount": 0,
+          "EventMaxCount": 1,
+          "AreaGateMinCount": 1,
+          "AreaGateMaxCount": 2,
+          "TotalGateMinCount": 8,
+          "TotalGateMaxCount": 10,
+          "RankItems": [
+            {
+              "Rank": 0,
+              "LotteryWeight": 25,
+              "MinCount": 4,
+              "MaxCount": 6
+            },
+            {
+              "Rank": 1,
+              "LotteryWeight": 25,
+              "MinCount": 4,
+              "MaxCount": 6
+            },
+            {
+              "Rank": 2,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            },
+            {
+              "Rank": 3,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            },
+            {
+              "Rank": 4,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            }
+          ],
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 100,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "13150",
+                        "22250"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ProgressId": "progress_c3_00",
+          "WildMinCount": 7,
+          "WildMaxCount": 9,
+          "BattleMinCount": 2,
+          "BattleMaxCount": 3,
+          "EventMinCount": 0,
+          "EventMaxCount": 1,
+          "AreaGateMinCount": 2,
+          "AreaGateMaxCount": 4,
+          "TotalGateMinCount": 11,
+          "TotalGateMaxCount": 13,
+          "RankItems": [
+            {
+              "Rank": 0,
+              "LotteryWeight": 20,
+              "MinCount": 5,
+              "MaxCount": 7
+            },
+            {
+              "Rank": 1,
+              "LotteryWeight": 30,
+              "MinCount": 5,
+              "MaxCount": 7
+            },
+            {
+              "Rank": 2,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            },
+            {
+              "Rank": 3,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            },
+            {
+              "Rank": 4,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            }
+          ],
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 100,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "22250",
+                        "31350"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "time_noon_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ProgressId": "progress_c3_01",
+          "WildMinCount": 5,
+          "WildMaxCount": 7,
+          "BattleMinCount": 4,
+          "BattleMaxCount": 5,
+          "EventMinCount": 0,
+          "EventMaxCount": 1,
+          "AreaGateMinCount": 2,
+          "AreaGateMaxCount": 4,
+          "TotalGateMinCount": 11,
+          "TotalGateMaxCount": 13,
+          "RankItems": [
+            {
+              "Rank": 0,
+              "LotteryWeight": 20,
+              "MinCount": 5,
+              "MaxCount": 7
+            },
+            {
+              "Rank": 1,
+              "LotteryWeight": 30,
+              "MinCount": 5,
+              "MaxCount": 7
+            },
+            {
+              "Rank": 2,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            },
+            {
+              "Rank": 3,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            },
+            {
+              "Rank": 4,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            }
+          ],
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 100,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "22250",
+                        "31350"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "time_night_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ProgressId": "progress_c4_00",
+          "WildMinCount": 10,
+          "WildMaxCount": 12,
+          "BattleMinCount": 2,
+          "BattleMaxCount": 4,
+          "EventMinCount": 0,
+          "EventMaxCount": 1,
+          "AreaGateMinCount": 2,
+          "AreaGateMaxCount": 4,
+          "TotalGateMinCount": 14,
+          "TotalGateMaxCount": 17,
+          "RankItems": [
+            {
+              "Rank": 0,
+              "LotteryWeight": 10,
+              "MinCount": 2,
+              "MaxCount": 3
+            },
+            {
+              "Rank": 1,
+              "LotteryWeight": 30,
+              "MinCount": 6,
+              "MaxCount": 8
+            },
+            {
+              "Rank": 2,
+              "LotteryWeight": 20,
+              "MinCount": 4,
+              "MaxCount": 6
+            },
+            {
+              "Rank": 3,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            },
+            {
+              "Rank": 4,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            }
+          ],
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 100,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "31350",
+                        "42150"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "time_noon_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ProgressId": "progress_c4_01",
+          "WildMinCount": 6,
+          "WildMaxCount": 8,
+          "BattleMinCount": 6,
+          "BattleMaxCount": 8,
+          "EventMinCount": 0,
+          "EventMaxCount": 1,
+          "AreaGateMinCount": 2,
+          "AreaGateMaxCount": 4,
+          "TotalGateMinCount": 14,
+          "TotalGateMaxCount": 17,
+          "RankItems": [
+            {
+              "Rank": 0,
+              "LotteryWeight": 10,
+              "MinCount": 2,
+              "MaxCount": 3
+            },
+            {
+              "Rank": 1,
+              "LotteryWeight": 30,
+              "MinCount": 6,
+              "MaxCount": 8
+            },
+            {
+              "Rank": 2,
+              "LotteryWeight": 20,
+              "MinCount": 4,
+              "MaxCount": 6
+            },
+            {
+              "Rank": 3,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            },
+            {
+              "Rank": 4,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            }
+          ],
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 100,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "31350",
+                        "42150"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "time_night_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ProgressId": "progress_c5_00",
+          "WildMinCount": 11,
+          "WildMaxCount": 13,
+          "BattleMinCount": 3,
+          "BattleMaxCount": 5,
+          "EventMinCount": 0,
+          "EventMaxCount": 1,
+          "AreaGateMinCount": 3,
+          "AreaGateMaxCount": 5,
+          "TotalGateMinCount": 17,
+          "TotalGateMaxCount": 20,
+          "RankItems": [
+            {
+              "Rank": 0,
+              "LotteryWeight": 10,
+              "MinCount": 2,
+              "MaxCount": 3
+            },
+            {
+              "Rank": 1,
+              "LotteryWeight": 20,
+              "MinCount": 5,
+              "MaxCount": 7
+            },
+            {
+              "Rank": 2,
+              "LotteryWeight": 30,
+              "MinCount": 6,
+              "MaxCount": 9
+            },
+            {
+              "Rank": 3,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            },
+            {
+              "Rank": 4,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            }
+          ],
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 100,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "42150",
+                        "51250"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "time_noon_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ProgressId": "progress_c5_01",
+          "WildMinCount": 7,
+          "WildMaxCount": 9,
+          "BattleMinCount": 7,
+          "BattleMaxCount": 9,
+          "EventMinCount": 0,
+          "EventMaxCount": 1,
+          "AreaGateMinCount": 3,
+          "AreaGateMaxCount": 5,
+          "TotalGateMinCount": 17,
+          "TotalGateMaxCount": 20,
+          "RankItems": [
+            {
+              "Rank": 0,
+              "LotteryWeight": 10,
+              "MinCount": 2,
+              "MaxCount": 3
+            },
+            {
+              "Rank": 1,
+              "LotteryWeight": 20,
+              "MinCount": 5,
+              "MaxCount": 7
+            },
+            {
+              "Rank": 2,
+              "LotteryWeight": 30,
+              "MinCount": 6,
+              "MaxCount": 9
+            },
+            {
+              "Rank": 3,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            },
+            {
+              "Rank": 4,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            }
+          ],
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 100,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "42150",
+                        "51250"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "time_night_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ProgressId": "progress_c6_00",
+          "WildMinCount": 12,
+          "WildMaxCount": 14,
+          "BattleMinCount": 3,
+          "BattleMaxCount": 5,
+          "EventMinCount": 0,
+          "EventMaxCount": 2,
+          "AreaGateMinCount": 3,
+          "AreaGateMaxCount": 5,
+          "TotalGateMinCount": 17,
+          "TotalGateMaxCount": 20,
+          "RankItems": [
+            {
+              "Rank": 0,
+              "LotteryWeight": 10,
+              "MinCount": 1,
+              "MaxCount": 2
+            },
+            {
+              "Rank": 1,
+              "LotteryWeight": 15,
+              "MinCount": 2,
+              "MaxCount": 3
+            },
+            {
+              "Rank": 2,
+              "LotteryWeight": 20,
+              "MinCount": 6,
+              "MaxCount": 9
+            },
+            {
+              "Rank": 3,
+              "LotteryWeight": 25,
+              "MinCount": 6,
+              "MaxCount": 9
+            },
+            {
+              "Rank": 4,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            }
+          ],
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 100,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "51250",
+                        "61115"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "time_noon_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ProgressId": "progress_c6_01",
+          "WildMinCount": 7,
+          "WildMaxCount": 10,
+          "BattleMinCount": 8,
+          "BattleMaxCount": 9,
+          "EventMinCount": 0,
+          "EventMaxCount": 2,
+          "AreaGateMinCount": 3,
+          "AreaGateMaxCount": 5,
+          "TotalGateMinCount": 17,
+          "TotalGateMaxCount": 20,
+          "RankItems": [
+            {
+              "Rank": 0,
+              "LotteryWeight": 10,
+              "MinCount": 1,
+              "MaxCount": 2
+            },
+            {
+              "Rank": 1,
+              "LotteryWeight": 15,
+              "MinCount": 2,
+              "MaxCount": 3
+            },
+            {
+              "Rank": 2,
+              "LotteryWeight": 20,
+              "MinCount": 6,
+              "MaxCount": 9
+            },
+            {
+              "Rank": 3,
+              "LotteryWeight": 25,
+              "MinCount": 6,
+              "MaxCount": 9
+            },
+            {
+              "Rank": 4,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            }
+          ],
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 100,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "51250",
+                        "61115"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "time_night_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ProgressId": "progress_c7_00",
+          "WildMinCount": 12,
+          "WildMaxCount": 14,
+          "BattleMinCount": 3,
+          "BattleMaxCount": 5,
+          "EventMinCount": 0,
+          "EventMaxCount": 3,
+          "AreaGateMinCount": 3,
+          "AreaGateMaxCount": 5,
+          "TotalGateMinCount": 17,
+          "TotalGateMaxCount": 20,
+          "RankItems": [
+            {
+              "Rank": 0,
+              "LotteryWeight": 10,
+              "MinCount": 2,
+              "MaxCount": 4
+            },
+            {
+              "Rank": 1,
+              "LotteryWeight": 15,
+              "MinCount": 3,
+              "MaxCount": 4
+            },
+            {
+              "Rank": 2,
+              "LotteryWeight": 20,
+              "MinCount": 5,
+              "MaxCount": 7
+            },
+            {
+              "Rank": 3,
+              "LotteryWeight": 25,
+              "MinCount": 5,
+              "MaxCount": 7
+            },
+            {
+              "Rank": 4,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            }
+          ],
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "61115"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "time_noon_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ProgressId": "progress_c7_01",
+          "WildMinCount": 7,
+          "WildMaxCount": 10,
+          "BattleMinCount": 8,
+          "BattleMaxCount": 9,
+          "EventMinCount": 0,
+          "EventMaxCount": 3,
+          "AreaGateMinCount": 3,
+          "AreaGateMaxCount": 5,
+          "TotalGateMinCount": 17,
+          "TotalGateMaxCount": 20,
+          "RankItems": [
+            {
+              "Rank": 0,
+              "LotteryWeight": 10,
+              "MinCount": 2,
+              "MaxCount": 4
+            },
+            {
+              "Rank": 1,
+              "LotteryWeight": 15,
+              "MinCount": 3,
+              "MaxCount": 4
+            },
+            {
+              "Rank": 2,
+              "LotteryWeight": 20,
+              "MinCount": 5,
+              "MaxCount": 7
+            },
+            {
+              "Rank": 3,
+              "LotteryWeight": 25,
+              "MinCount": 5,
+              "MaxCount": 7
+            },
+            {
+              "Rank": 4,
+              "LotteryWeight": 0,
+              "MinCount": 0,
+              "MaxCount": 0
+            }
+          ],
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "61115"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "time_night_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,603 @@
+File: trigger_main_10.bin
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_t1_i001_2_sys_lucario
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_lucario", "0"
+		Elements: 3
+			- Condition: phase_condition - 5 - "100000"
+			- Condition: flag_condition - 1 - "flag_Ev_sys_lucario"
+			- Condition: add_item_whole_condition - 1 - "0"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_lucario"
+		Elements: 2
+			- Condition: phase_condition - 5 - "100000"
+			- Condition: flag_condition - 1 - "flag_Ev_sys_lucario"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_lucario
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sys_lucario", "FALSE"
+Command: 13 - "True"
+Command: 10 - "sub_addpoke_rukario", "npc_main_korrina", "912562", "NONE", "MAPNAME_LUMIOSE", "FEMALE"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t1_i001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m10_0020"
+Command: 61 - "7.31", "0.33", "4.97", "-130.09"
+		Elements: 1
+			- Condition: phase_condition - 1 - "100020"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_i001_Ev_m10_0100
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m10_0100"
+Command: 6 - "t1", "-659.45", "0.01", "-871.87", "0", "-143.97", "0"
+Command: 22 - "Ev_m10_0110"
+Command: 61 - "-659.45", "0.01", " -871.87", "-143.97"
+		Elements: 1
+			- Condition: phase_condition - 1 - "100100"
+	Trigger:
+		Start:
+		Condition: 3
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_rival_m", "main_10_01", "msg_Ev_m10_0100_talk_22", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "100100"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m10_0200
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m10_0200"
+Command: 22 - "Ev_d00_0000", "0"
+		Elements: 2
+			- Condition: phase_condition - 1 - "100200"
+			- Condition: is_disable_aoc - 2 - No Args
+		(Triggers: 1)
+			- Command: 22 - "Ev_m10_0200"
+		Elements: 1
+			- Condition: phase_condition - 1 - "100200"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_ju_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_ju_boss", "main_10_01", "msg_Ev_m10_0110_talk_15", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "100200"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_pa_boss
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_pa_boss", "main_10_01", "msg_Ev_m10_0110_talk_16", "1"
+		Elements: 1
+			- Condition: phase_condition - 1 - "100200"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_t1_i003_003
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m10_1000"
+		Elements: 1
+			- Condition: phase_condition - 1 - "101100"
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_reward_in"
+		Elements: 1
+			- Condition: phase_condition - 5 - "101000"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_reward_in
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Reward_Battle", "TRUE"
+Command: 16 - No Args
+Command: 107 - No Args
+Command: 101 - No Args
+Command: 100 - No Args
+Command: 99 - No Args
+		Elements: 1
+			- Condition: phase_condition - 5 - "101000"
+	Trigger:
+		Start:
+		Condition: 3
+		Params:
+			mj_t1_1a
+		Activators:
+		(Triggers: 1)
+			- Command: 7 - No Args
+Command: 22 - "Ev_m10_1100"
+Command: 8 - "flag_Main10_Ev_m10_9300_pos", "TRUE"
+Command: 13 - No Args
+		Elements: 1
+			- Condition: phase_condition - 1 - "101100"
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t1_i003
+			EV_CMN_TRANSITION_IN
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m10_2100", "0"
+Command: 8 - "flag_Ev_m10_2100_boxfull", "TRUE"
+Command: 6 - "t1", "-256.97", "1.35", "-235.57", "0", "-54.00", "0"
+Command: 46 - "EV_M10_2100_END"
+		Elements: 4
+			- Condition: phase_condition - 1 - "102100"
+			- Condition: flag_condition - 1 - "flag_Ev_m10_2010"
+			- Condition: work_condition - 5 - "SYS_WORK_M10_RewardBattle_Count", "15"
+			- Condition: add_item_whole_condition - 1 - "0"
+		(Triggers: 1)
+			- Command: 22 - "Ev_m10_2100", "1"
+Command: 10 - "addpoke_floette_eien", "npc_main_hotel_manager", "000001", "NONE", "MAPNAME_LUMIOSE", "MALE"
+Command: 25 - "ITEMID_HURAETTENAITO", "1"
+Command: 8 - "flag_Ev_m10_2100", "TRUE"
+Command: 8 - "flag_Ev_m10_2100_boxfull", "FALSE"
+Command: 6 - "t1", "-256.97", "1.35", "-235.57", "0", "-54.00", "0"
+Command: 46 - "EV_M10_2100_END"
+		Elements: 3
+			- Condition: phase_condition - 1 - "102100"
+			- Condition: flag_condition - 1 - "flag_Ev_m10_2010"
+			- Condition: work_condition - 5 - "SYS_WORK_M10_RewardBattle_Count", "15"
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t1_i006_3
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m10_9000"
+Command: 13 - No Args
+		Elements: 2
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 2 - "flag_Ev_m10_9000"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_i006_3_Ev_m10_9010
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m10_9010"
+Command: 13 - No Args
+		Elements: 3
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 2 - "flag_Ev_m10_9010"
+			- Condition: work_condition - 2 - "SYS_WORK_QUEST_118", "20"
+	Trigger:
+		Start:
+		Condition: 46
+		Params:
+			spn_a0403_w01_v01_201
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Main10_X_Oyabun_01", "TRUE"
+Command: 93 - "SYS_WORK_OYABUN_MOMIJI", "1"
+		Elements: 2
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 1 - "flag_Ev_m10_9010"
+	Trigger:
+		Start:
+		Condition: 46
+		Params:
+			spn_a0202_w02_v01_201
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Main10_X_Oyabun_02", "TRUE"
+Command: 93 - "SYS_WORK_OYABUN_MOMIJI", "1"
+		Elements: 2
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 1 - "flag_Ev_m10_9010"
+	Trigger:
+		Start:
+		Condition: 46
+		Params:
+			spn_a0301_w02_v01_201
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Main10_X_Oyabun_03", "TRUE"
+Command: 93 - "SYS_WORK_OYABUN_MOMIJI", "1"
+		Elements: 2
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 1 - "flag_Ev_m10_9010"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_researcher
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_m10_9100", "TRUE"
+Command: 8 - "flag_Main10_Xerneas_pos", "TRUE"
+Command: 22 - "Ev_m10_9100", "0"
+Command: 13 - No Args
+Command: 8 - "flag_Ev_m10_9100_2nd", "TRUE"
+		Elements: 9
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 1 - "flag_Ev_m10_9010"
+			- Condition: flag_condition - 1 - "flag_Main10_X_Oyabun_01"
+			- Condition: flag_condition - 1 - "flag_Main10_X_Oyabun_02"
+			- Condition: flag_condition - 1 - "flag_Main10_X_Oyabun_03"
+			- Condition: flag_condition - 2 - "flag_Ev_m10_9100"
+			- Condition: flag_condition - 2 - "flag_Main10_Xerneas_2nd_pos"
+			- Condition: flag_condition - 2 - "flag_Ev_m10_9240"
+			- Condition: work_condition - 2 - "SYS_WORK_QUEST_118", "20"
+		(Triggers: 1)
+			- Command: 22 - "Ev_m10_9100", "1"
+Command: 13 - No Args
+Command: 8 - "flag_Ev_m10_9100_2nd", "TRUE"
+		Elements: 6
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 2 - "flag_Main10_Xerneas_pos"
+			- Condition: flag_condition - 1 - "flag_Ev_m10_9010"
+			- Condition: flag_condition - 2 - "flag_Main10_Xerneas_2nd_pos"
+			- Condition: flag_condition - 2 - "flag_Ev_m10_9240"
+			- Condition: work_condition - 2 - "SYS_WORK_QUEST_118", "20"
+		(Triggers: 1)
+			- Command: 3 - "npc_main_researcher", "main_10_01", "msg_Ev_m10_9100_talk_32", "1"
+		Elements: 4
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 1 - "flag_Ev_m10_9100"
+			- Condition: flag_condition - 2 - "flag_Ev_m10_9240"
+			- Condition: work_condition - 2 - "SYS_WORK_QUEST_118", "20"
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_t1_Ev_m10_9200
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Main10_Xerneas_pos", "FALSE"
+Command: 8 - "flag_Main10_Xerneas_2nd_pos", "TRUE"
+Command: 22 - "Ev_m10_9200"
+Command: 13 - No Args
+		Elements: 2
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 1 - "flag_Ev_m10_9100"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m10_9210
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m10_9210", "0"
+Command: 53 - "btl_chapter10_01"
+		Elements: 3
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 1 - "flag_Ev_m10_9200"
+			- Condition: add_item_whole_condition - 1 - "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_m10_9210", "1"
+Command: 61 - "-836.39", "-5.60", "-600.58", "56.89"
+		Elements: 2
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 1 - "flag_Ev_m10_9200"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m10_9300
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m10_9300"
+Command: 8 - "flag_Main10_Ev_m10_9300_pos", "FALSE"
+Command: 13 - No Args
+Command: 61 - "-541.74", "0.01", "-585.32", "126.67"
+		Elements: 2
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 2 - "flag_Ev_m10_9300"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_nu_boss_m
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_nu_boss_m", "main_10_01", "msg_Ev_m10_9300_talk_09", "1"
+		Elements: 2
+			- Condition: flag_condition - 1 - "flag_Ev_m10_9300"
+			- Condition: flag_condition - 2 - "flag_Ev_m10_9400"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_nu_boss_f
+		Activators:
+		(Triggers: 1)
+			- Command: 3 - "npc_main_nu_boss_f", "main_10_01", "msg_Ev_m10_9300_talk_10", "1"
+		Elements: 2
+			- Condition: flag_condition - 1 - "flag_Ev_m10_9300"
+			- Condition: flag_condition - 2 - "flag_Ev_m10_9400"
+	Trigger:
+		Start:
+		Condition: 2
+		Params:
+			t1_i003
+			EV_CMN_TRANSITION_IN
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m10_9400"
+Command: 13 - No Args
+Command: 61 - "-0.17", "0.01", "-2.03", "0.56"
+		Elements: 4
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 1 - "flag_Ev_m10_9300"
+			- Condition: flag_condition - 2 - "flag_Ev_m10_9400"
+			- Condition: work_condition - 2 - "SYS_WORK_MAINQUEST_10_02", "40"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_secretary
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m10_9410"
+		Elements: 5
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 1 - "flag_Ev_m10_9400"
+			- Condition: flag_condition - 2 - "flag_Ev_m10_9540"
+			- Condition: flag_condition - 2 - "flag_Main10_Yveltal_pos"
+			- Condition: flag_condition - 2 - "flag_Main10_Yveltal_2nd_pos"
+		(Triggers: 1)
+			- Command: 3 - "npc_main_secretary", "main_10_01", "msg_Ev_m10_0200_talk_43", "1"
+		Elements: 1
+			- Condition: flag_condition - 2 - "flag_Ev_m10_9400"
+		(Triggers: 1)
+			- Command: 3 - "npc_main_secretary", "main_10_01", "msg_Ev_m10_9440_talk_11", "1"
+		Elements: 2
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 2 - "flag_Ev_m10_9540"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m10_9410
+			10
+		Activators:
+		(Triggers: 1)
+			- Command: 16 - No Args
+Command: 107 - No Args
+Command: 39 - "spn_boss_0071_Y"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m10_9410
+			20
+		Activators:
+		(Triggers: 1)
+			- Command: 16 - No Args
+Command: 107 - No Args
+Command: 39 - "spn_boss_0701_Y"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m10_9410
+			30
+		Activators:
+		(Triggers: 1)
+			- Command: 16 - No Args
+Command: 107 - No Args
+Command: 39 - "spn_boss_0248_Y"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m10_9430
+			10
+		Activators:
+		(Triggers: 1)
+			- Command: 16 - No Args
+Command: 107 - No Args
+Command: 39 - "spn_boss_0071_Y"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m10_9430
+			20
+		Activators:
+		(Triggers: 1)
+			- Command: 16 - No Args
+Command: 107 - No Args
+Command: 39 - "spn_boss_0701_Y"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m10_9430
+			30
+		Activators:
+		(Triggers: 1)
+			- Command: 16 - No Args
+Command: 107 - No Args
+Command: 39 - "spn_boss_0248_Y"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 4
+		Params:
+			pos_t1_Ev_m10_9500
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Main10_Yveltal_pos", "FALSE"
+Command: 8 - "flag_Main10_Yveltal_2nd_pos", "TRUE"
+Command: 22 - "Ev_m10_9500"
+Command: 13 - No Args
+		Elements: 2
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 1 - "flag_Ev_m10_9440"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_t1_Ev_m10_9510
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m10_9510", "0"
+Command: 53 - "btl_chapter10_02"
+		Elements: 3
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 2 - "flag_Ev_m10_9540"
+			- Condition: add_item_whole_condition - 1 - "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_m10_9510", "1"
+Command: 61 - "-541.71", "18.46", "-346.54", "-144.87"
+		Elements: 2
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 2 - "flag_Ev_m10_9540"
+	Trigger:
+		Start:
+		Condition: 3
+		Params:
+			mj_t1_1a
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m10_9700"
+Command: 13 - No Args
+Command: 87 - "44.868", "0.5"
+Command: 46 - "EV_CMN_VS_END"
+		Elements: 5
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 2 - "flag_Ev_m10_9700"
+			- Condition: flag_condition - 1 - "flag_Ev_m10_9240"
+			- Condition: flag_condition - 1 - "flag_Ev_m10_9540"
+			- Condition: work_condition - 2 - "SYS_WORK_DLC_PHASE", "20010"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_main_f
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m10_9710"
+		Elements: 2
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 1 - "flag_Ev_m10_9700"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m10_9710
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 23 - "btr_main_f"
+		Elements: 2
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 1 - "flag_Ev_m10_9700"
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_pokemon_zygarde
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_m10_9800", "0"
+		Elements: 3
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 1 - "flag_Ev_m10_9720"
+			- Condition: add_item_whole_condition - 1 - "1"
+		(Triggers: 1)
+			- Command: 22 - "Ev_m10_9800", "1"
+Command: 61 - "-499.02", "-1.45", "-509.02", "-4.11"
+		Elements: 2
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 1 - "flag_Ev_m10_9720"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_m10_9800
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 16 - No Args
+Command: 107 - No Args
+Command: 96 - "spn_boss_0718_01"
+		Elements: 2
+			- Condition: phase_condition - 5 - "102000"
+			- Condition: flag_condition - 1 - "flag_Ev_m10_9720"
+	Trigger:
+		Start:
+		Condition: 48
+		Params:
+			t1_wild_a0601_w01_entrance_01
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_100000_100200"
+		Elements: 1
+			- Condition: phase_condition - 8 - "100000", "100200"
+	Trigger:
+		Start:
+		Condition: 48
+		Params:
+			t1_wild_a0601_w01_entrance_02
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_100000_100200"
+		Elements: 1
+			- Condition: phase_condition - 8 - "100000", "100200"
+	Trigger:
+		Start:
+		Condition: 48
+		Params:
+			t1_wild_a0601_w01_entrance_03
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_100000_100200"
+		Elements: 1
+			- Condition: phase_condition - 8 - "100000", "100200"
+	Trigger:
+		Start:
+		Condition: 48
+		Params:
+			t1_wild_a0601_w01_entrance_04
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_stopper_100000_100200"
+		Elements: 1
+			- Condition: phase_condition - 8 - "100000", "100200"

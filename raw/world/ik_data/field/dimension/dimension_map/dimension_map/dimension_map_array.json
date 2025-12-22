@@ -1,0 +1,641 @@
+{
+  "Table": [
+    {
+      "Table": [
+        {
+          "MapId": "t4_01",
+          "MapSize": 1,
+          "TaskRandomPopItemLimit": 20,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            },
+            {
+              "ObjectName": "dim_start_point_02"
+            },
+            {
+              "ObjectName": "dim_start_point_03"
+            },
+            {
+              "ObjectName": "dim_start_point_04"
+            },
+            {
+              "ObjectName": "dim_start_point_05"
+            },
+            {
+              "ObjectName": "dim_start_point_06"
+            },
+            {
+              "ObjectName": "dim_start_point_07"
+            },
+            {
+              "ObjectName": "dim_start_point_08"
+            },
+            {
+              "ObjectName": "dim_start_point_09"
+            },
+            {
+              "ObjectName": "dim_start_point_10"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_02",
+          "MapSize": 2,
+          "TaskRandomPopItemLimit": 30,
+          "WildTypeCount": 3,
+          "BattleTypeCount": 3,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            },
+            {
+              "ObjectName": "dim_start_point_02"
+            },
+            {
+              "ObjectName": "dim_start_point_03"
+            },
+            {
+              "ObjectName": "dim_start_point_04"
+            },
+            {
+              "ObjectName": "dim_start_point_05"
+            },
+            {
+              "ObjectName": "dim_start_point_06"
+            },
+            {
+              "ObjectName": "dim_start_point_07"
+            },
+            {
+              "ObjectName": "dim_start_point_08"
+            },
+            {
+              "ObjectName": "dim_start_point_09"
+            },
+            {
+              "ObjectName": "dim_start_point_10"
+            },
+            {
+              "ObjectName": "dim_start_point_11"
+            },
+            {
+              "ObjectName": "dim_start_point_12"
+            },
+            {
+              "ObjectName": "dim_start_point_13"
+            },
+            {
+              "ObjectName": "dim_start_point_14"
+            },
+            {
+              "ObjectName": "dim_start_point_15"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_03",
+          "MapSize": 1,
+          "TaskRandomPopItemLimit": 20,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            },
+            {
+              "ObjectName": "dim_start_point_02"
+            },
+            {
+              "ObjectName": "dim_start_point_03"
+            },
+            {
+              "ObjectName": "dim_start_point_04"
+            },
+            {
+              "ObjectName": "dim_start_point_05"
+            },
+            {
+              "ObjectName": "dim_start_point_06"
+            },
+            {
+              "ObjectName": "dim_start_point_07"
+            },
+            {
+              "ObjectName": "dim_start_point_08"
+            },
+            {
+              "ObjectName": "dim_start_point_09"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_04",
+          "MapSize": 2,
+          "TaskRandomPopItemLimit": 30,
+          "WildTypeCount": 2,
+          "BattleTypeCount": 2,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            },
+            {
+              "ObjectName": "dim_start_point_02"
+            },
+            {
+              "ObjectName": "dim_start_point_03"
+            },
+            {
+              "ObjectName": "dim_start_point_04"
+            },
+            {
+              "ObjectName": "dim_start_point_05"
+            },
+            {
+              "ObjectName": "dim_start_point_06"
+            },
+            {
+              "ObjectName": "dim_start_point_07"
+            },
+            {
+              "ObjectName": "dim_start_point_08"
+            },
+            {
+              "ObjectName": "dim_start_point_09"
+            },
+            {
+              "ObjectName": "dim_start_point_10"
+            },
+            {
+              "ObjectName": "dim_start_point_11"
+            },
+            {
+              "ObjectName": "dim_start_point_12"
+            },
+            {
+              "ObjectName": "dim_start_point_13"
+            },
+            {
+              "ObjectName": "dim_start_point_14"
+            },
+            {
+              "ObjectName": "dim_start_point_15"
+            },
+            {
+              "ObjectName": "dim_start_point_16"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_05",
+          "MapSize": 1,
+          "TaskRandomPopItemLimit": 20,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            },
+            {
+              "ObjectName": "dim_start_point_02"
+            },
+            {
+              "ObjectName": "dim_start_point_03"
+            },
+            {
+              "ObjectName": "dim_start_point_04"
+            },
+            {
+              "ObjectName": "dim_start_point_05"
+            },
+            {
+              "ObjectName": "dim_start_point_06"
+            },
+            {
+              "ObjectName": "dim_start_point_07"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_06",
+          "MapSize": 2,
+          "TaskRandomPopItemLimit": 30,
+          "WildTypeCount": 2,
+          "BattleTypeCount": 2,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            },
+            {
+              "ObjectName": "dim_start_point_02"
+            },
+            {
+              "ObjectName": "dim_start_point_03"
+            },
+            {
+              "ObjectName": "dim_start_point_04"
+            },
+            {
+              "ObjectName": "dim_start_point_05"
+            },
+            {
+              "ObjectName": "dim_start_point_06"
+            },
+            {
+              "ObjectName": "dim_start_point_07"
+            },
+            {
+              "ObjectName": "dim_start_point_08"
+            },
+            {
+              "ObjectName": "dim_start_point_09"
+            },
+            {
+              "ObjectName": "dim_start_point_10"
+            },
+            {
+              "ObjectName": "dim_start_point_11"
+            },
+            {
+              "ObjectName": "dim_start_point_12"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_07",
+          "MapSize": 0,
+          "TaskRandomPopItemLimit": 20,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            },
+            {
+              "ObjectName": "dim_start_point_02"
+            }
+          ]
+        },
+        {
+          "MapId": "t5",
+          "MapSize": 2,
+          "TaskRandomPopItemLimit": 30,
+          "WildTypeCount": 3,
+          "BattleTypeCount": 3,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            },
+            {
+              "ObjectName": "dim_start_point_02"
+            },
+            {
+              "ObjectName": "dim_start_point_03"
+            },
+            {
+              "ObjectName": "dim_start_point_04"
+            },
+            {
+              "ObjectName": "dim_start_point_05"
+            },
+            {
+              "ObjectName": "dim_start_point_06"
+            },
+            {
+              "ObjectName": "dim_start_point_07"
+            },
+            {
+              "ObjectName": "dim_start_point_08"
+            },
+            {
+              "ObjectName": "dim_start_point_09"
+            },
+            {
+              "ObjectName": "dim_start_point_10"
+            }
+          ]
+        },
+        {
+          "MapId": "t5_2",
+          "MapSize": 0,
+          "TaskRandomPopItemLimit": 10,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            },
+            {
+              "ObjectName": "dim_start_point_02"
+            },
+            {
+              "ObjectName": "dim_start_point_03"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_06_sp01",
+          "MapSize": 2,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 0,
+          "BattleTypeCount": 0,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_06_sp02",
+          "MapSize": 2,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 0,
+          "BattleTypeCount": 0,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_06_sp03",
+          "MapSize": 2,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 0,
+          "BattleTypeCount": 0,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_02_sp04",
+          "MapSize": 2,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 0,
+          "BattleTypeCount": 0,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_02_sp05",
+          "MapSize": 2,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 0,
+          "BattleTypeCount": 0,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_04_sp06",
+          "MapSize": 2,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 0,
+          "BattleTypeCount": 0,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_04_sp07",
+          "MapSize": 2,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 0,
+          "BattleTypeCount": 0,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_05_sub124",
+          "MapSize": 1,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_07_sub125",
+          "MapSize": 0,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_07_sub161",
+          "MapSize": 0,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t5_sub162",
+          "MapSize": 2,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_i007a_sub163",
+          "MapSize": 0,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_i004c_sub164",
+          "MapSize": 0,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_04_sub165",
+          "MapSize": 2,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_05_sub166",
+          "MapSize": 1,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_06_sub167",
+          "MapSize": 2,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_02_sub168",
+          "MapSize": 2,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_06_sub169",
+          "MapSize": 2,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_i004b_sub170",
+          "MapSize": 0,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_06_sub181",
+          "MapSize": 2,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_sp03_sub196",
+          "MapSize": 0,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_sp02_sub198",
+          "MapSize": 0,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_03_sub200",
+          "MapSize": 1,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_01_sub202",
+          "MapSize": 1,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        },
+        {
+          "MapId": "t4_i007a_subgift",
+          "MapSize": 0,
+          "TaskRandomPopItemLimit": 0,
+          "WildTypeCount": 1,
+          "BattleTypeCount": 1,
+          "StartPointItems": [
+            {
+              "ObjectName": "dim_start_point_01"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

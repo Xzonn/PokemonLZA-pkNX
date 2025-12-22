@@ -1,0 +1,303 @@
+File: trigger_athletic_time_attack.bin
+	Trigger:
+		Start:
+		Condition: 84
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_113_100", "1"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_01"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest113_goal_01
+		Activators:
+		(Triggers: 1)
+			- Command: 109 - No Args
+Command: 22 - "Ev_sub_113_011"
+Command: 8 - "flag_Ev_sub_113_Keromatsu", "FALSE"
+Command: 13 - "True"
+Command: 61 - "-899.85", "0.16", "-271.66", " -165.61"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_01"
+	Trigger:
+		Start:
+		Condition: 71
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_athletic_time_attack_01", "FALSE"
+Command: 22 - "Ev_sub_113_110"
+Command: 22 - "Ev_sub_113_012"
+Command: 8 - "flag_Ev_sub_113_Keromatsu"
+Command: 13 - "True"
+Command: 61 - "-900", "0.16", "-272", "25"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_01"
+	Trigger:
+		Start:
+		Condition: 72
+		Params:
+			10
+		Activators:
+		(Triggers: 1)
+			- Command: 32 - "sub_113", "msg_Ev_sub_113_100_talk_10", "TRUE", "chara_001_ob_n", "3"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_01"
+	Trigger:
+		Start:
+		Condition: 72
+		Params:
+			20
+		Activators:
+		(Triggers: 1)
+			- Command: 32 - "sub_113", "msg_Ev_sub_113_100_talk_20", "TRUE", "chara_001_ob_n", "3"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_01"
+	Trigger:
+		Start:
+		Condition: 72
+		Params:
+			30
+		Activators:
+		(Triggers: 1)
+			- Command: 32 - "sub_113", "msg_Ev_sub_113_100_talk_30", "TRUE", "chara_001_ob_n", "3"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_01"
+	Trigger:
+		Start:
+		Condition: 84
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_113_100", "2"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_02"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest113_goal_02
+		Activators:
+		(Triggers: 1)
+			- Command: 109 - No Args
+Command: 22 - "Ev_sub_113_021"
+Command: 8 - "flag_Ev_sub_113_Keromatsu"
+Command: 61 - "-900.6", "1.51", "-291.37", "-30.13"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_02"
+	Trigger:
+		Start:
+		Condition: 71
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_113_110"
+Command: 22 - "Ev_sub_113_022"
+Command: 8 - "flag_Ev_sub_113_Keromatsu"
+Command: 13 - "True"
+Command: 61 - "-900.6", "1.51", "-291.37", "-148.31"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_02"
+	Trigger:
+		Start:
+		Condition: 72
+		Params:
+			10
+		Activators:
+		(Triggers: 1)
+			- Command: 32 - "sub_113", "msg_Ev_sub_113_100_talk_10", "TRUE", "chara_001_ob_n", "3"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_02"
+	Trigger:
+		Start:
+		Condition: 72
+		Params:
+			20
+		Activators:
+		(Triggers: 1)
+			- Command: 32 - "sub_113", "msg_Ev_sub_113_100_talk_20", "TRUE", "chara_001_ob_n", "3"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_02"
+	Trigger:
+		Start:
+		Condition: 72
+		Params:
+			30
+		Activators:
+		(Triggers: 1)
+			- Command: 32 - "sub_113", "msg_Ev_sub_113_100_talk_30", "TRUE", "chara_001_ob_n", "3"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_02"
+	Trigger:
+		Start:
+		Condition: 72
+		Params:
+			40
+		Activators:
+		(Triggers: 1)
+			- Command: 32 - "sub_113", "msg_Ev_sub_113_100_talk_40", "TRUE", "chara_001_ob_n", "3"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_02"
+	Trigger:
+		Start:
+		Condition: 84
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_113_100", "3"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_03"
+	Trigger:
+		Start:
+		Condition: 5
+		Params:
+			pos_subquest113_goal_03
+		Activators:
+		(Triggers: 1)
+			- Command: 109 - No Args
+Command: 22 - "Ev_sub_113_041"
+Command: 8 - "flag_Ev_sub_113_Keromatsu"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_03"
+	Trigger:
+		Start:
+		Condition: 71
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sub_113_110"
+Command: 22 - "Ev_sub_113_042"
+Command: 8 - "flag_Ev_sub_113_Keromatsu"
+Command: 13 - "True"
+Command: 61 - "-581", "0.15", "-27", "76"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_03"
+	Trigger:
+		Start:
+		Condition: 72
+		Params:
+			10
+		Activators:
+		(Triggers: 1)
+			- Command: 32 - "sub_113", "msg_Ev_sub_113_100_talk_10", "TRUE", "chara_001_ob_n", "3"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_03"
+	Trigger:
+		Start:
+		Condition: 72
+		Params:
+			20
+		Activators:
+		(Triggers: 1)
+			- Command: 32 - "sub_113", "msg_Ev_sub_113_100_talk_20", "TRUE", "chara_001_ob_n", "3"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_03"
+	Trigger:
+		Start:
+		Condition: 72
+		Params:
+			30
+		Activators:
+		(Triggers: 1)
+			- Command: 32 - "sub_113", "msg_Ev_sub_113_100_talk_30", "TRUE", "chara_001_ob_n", "3"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_03"
+	Trigger:
+		Start:
+		Condition: 72
+		Params:
+			40
+		Activators:
+		(Triggers: 1)
+			- Command: 32 - "sub_113", "msg_Ev_sub_113_100_talk_40", "TRUE", "chara_001_ob_n", "3"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_03"
+	Trigger:
+		Start:
+		Condition: 72
+		Params:
+			50
+		Activators:
+		(Triggers: 1)
+			- Command: 32 - "sub_113", "msg_Ev_sub_113_100_talk_50", "TRUE", "chara_001_ob_n", "3"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_03"
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_113_041
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_113_041", "TRUE"
+Command: 8 - "flag_Ev_sub_113_041_boxfull", "TRUE"
+Command: 9 - "SYS_WORK_QUEST_113", "255"
+Command: 10 - "sub_addpoke_keromatsu"
+Command: 123 - "sub_0113"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sub_113_041
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 8 - "flag_Ev_sub_113_041_boxfull", "TRUE"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 1
+		Params:
+			npc_sub113_001
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_athletic_give_up", "1"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 75
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Ev_sys_athletic_give_up", "0"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 10
+		Params:
+			Ev_sys_athletic_give_up
+			0
+		Activators:
+		(Triggers: 1)
+			- Command: 110 - No Args
+Command: 22 - "Ev_sub_113_012"
+Command: 8 - "flag_Ev_sub_113_Keromatsu"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_01"
+		(Triggers: 1)
+			- Command: 110 - No Args
+Command: 22 - "Ev_sub_113_022"
+Command: 8 - "flag_Ev_sub_113_Keromatsu"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_02"
+		(Triggers: 1)
+			- Command: 110 - No Args
+Command: 22 - "Ev_sub_113_042"
+Command: 8 - "flag_Ev_sub_113_Keromatsu"
+Command: 13 - "True"
+		Elements: 1
+			- Condition: flag_condition - 1 - "flag_athletic_time_attack_03"
+	Trigger:
+		Start:
+		Condition: 68
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "HellDropEventBegin"
+Command: 21 - No Args
+Command: 22 - "HellDropEventEnd"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args

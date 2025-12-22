@@ -12221,6 +12221,26 @@
       "Shiny": 0
     },
     {
+      "Species": 349,
+      "Form": 0,
+      "LevelMin": 17,
+      "LevelMax": 19,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": false,
+      "Shiny": 0
+    },
+    {
+      "Species": 349,
+      "Form": 0,
+      "LevelMin": 17,
+      "LevelMax": 19,
+      "Gender": -1,
+      "Nature": -1,
+      "IsAlpha": false,
+      "Shiny": 0
+    },
+    {
       "Species": 406,
       "Form": 0,
       "LevelMin": 10,

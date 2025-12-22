@@ -1,0 +1,232 @@
+File: trigger_last_battle_global.bin
+	Trigger:
+		Start:
+		Condition: 59
+		Params:
+			btl_1
+		Activators:
+		(Triggers: 1)
+			- Command: 9 - "SYS_WORK_TOWER_CONDITION", "20"
+Command: 22 - "LastBattleEndDemo_1"
+Command: 88 - "btl_2"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 59
+		Params:
+			btl_2
+		Activators:
+		(Triggers: 1)
+			- Command: 9 - "SYS_WORK_TOWER_CONDITION", "30"
+Command: 22 - "LastBattleEndDemo_2"
+Command: 88 - "btl_3"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 59
+		Params:
+			btl_3
+		Activators:
+		(Triggers: 1)
+			- Command: 16 - "1"
+Command: 13 - "1"
+Command: 22 - "LastBattleEndDemo_3"
+Command: 9 - "SYS_WORK_TOWER_CONDITION", "40"
+Command: 22 - "Ev_m09_3110"
+Command: 22 - "Ev_m09_3120"
+Command: 22 - "Ev_m09_3130"
+Command: 22 - "Ev_m09_3140"
+Command: 26 - "ITEMID_ISHIKORO", "1"
+Command: 25 - "ITEMID_ZIKARUDENAITO", "1"
+Command: 22 - "Ev_m09_3150"
+Command: 8 - "flag_Ev_m09_3150", "TRUE"
+Command: 22 - "Ev_m09_3160"
+Command: 22 - "Ev_m09_3170"
+Command: 8 - "FLAG_LAST_BATTLE_NIGHT", "FALSE"
+Command: 29 - "True"
+Command: 30 - "10"
+Command: 6 - "t1", "-622.15", "0.11", "-102.87", "0", "-49.37", "0"
+Command: 105 - No Args
+Command: 22 - "Ev_m09_3200"
+Command: 46 - "EV_M09_3200_END"
+Command: 91 - "main_scenario", "SYS_LOAD_M09_3200"
+Command: 6 - "t1_i001_2", "-0.933", "0.002", "5.93", "0", "32.07", "0"
+Command: 22 - "Ev_m10_0010"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 60
+		Activators:
+		(Triggers: 1)
+			- Command: 89 - No Args
+Command: 22 - "Ev_sys_tryagain_tower"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 28
+		Params:
+			Player
+		Activators:
+		(Triggers: 1)
+			- Command: 22 - "Sys_MegaEvoExecute"
+		Elements: 1
+			- Condition: force_condition - 0 - No Args
+	Trigger:
+		Start:
+		Condition: 70
+		Params:
+			last
+			start
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 31 - "btl_bousou", "msg_bousou_last_01", "TRUE", "chara_016_main_n"
+Command: 9 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_1", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_1", "0"
+	Trigger:
+		Start:
+		Condition: 70
+		Params:
+			last
+			down
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 31 - "btl_bousou", "msg_bousou_last_06", "TRUE", "chara_016_main_n"
+Command: 9 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_2", "1"
+		Elements: 1
+			- Condition: work_condition - 1 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_2", "0"
+	Trigger:
+		Start:
+		Condition: 70
+		Params:
+			last
+			bomb
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 33 - "btl_bousou", "msg_bousou_last_02_m", "TRUE", "chara_002_main_f_n_c"
+Command: 9 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6", "0"
+			- Condition: player_sex_condition - 0 - "0"
+	Trigger:
+		Start:
+		Condition: 70
+		Params:
+			last
+			bomb
+			1
+		Activators:
+		(Triggers: 1)
+			- Command: 33 - "btl_bousou", "msg_bousou_last_02_f", "TRUE", "chara_002_main_m_n_c"
+Command: 9 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6", "1"
+		Elements: 2
+			- Condition: work_condition - 1 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6", "0"
+			- Condition: player_sex_condition - 0 - "1"
+	Trigger:
+		Start:
+		Condition: 70
+		Params:
+			last
+			bomb
+			2
+		Activators:
+		(Triggers: 1)
+			- Command: 31 - "btl_bousou", "msg_bousou_last_03", "TRUE", "chara_016_main_n"
+Command: 9 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6", "2"
+		Elements: 1
+			- Condition: work_condition - 1 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6", "1"
+	Trigger:
+		Start:
+		Condition: 70
+		Params:
+			last
+			bomb
+			3
+		Activators:
+		(Triggers: 1)
+			- Command: 33 - "btl_bousou", "msg_bousou_last_04_m", "TRUE", "chara_002_main_f_n_c"
+Command: 9 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6", "3"
+		Elements: 2
+			- Condition: work_condition - 1 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6", "2"
+			- Condition: player_sex_condition - 0 - "0"
+	Trigger:
+		Start:
+		Condition: 70
+		Params:
+			last
+			bomb
+			3
+		Activators:
+		(Triggers: 1)
+			- Command: 33 - "btl_bousou", "msg_bousou_last_04_f", "TRUE", "chara_002_main_m_n_c"
+Command: 9 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6", "3"
+		Elements: 2
+			- Condition: work_condition - 1 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6", "2"
+			- Condition: player_sex_condition - 0 - "1"
+	Trigger:
+		Start:
+		Condition: 70
+		Params:
+			last
+			bomb
+			A
+		Activators:
+		(Triggers: 1)
+			- Command: 33 - "btl_bousou", "msg_bousou_last_05_m", "TRUE", "chara_002_main_f_n_c"
+Command: 9 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_7", "1"
+		Elements: 3
+			- Condition: work_condition - 1 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_7", "0"
+			- Condition: player_sex_condition - 0 - "0"
+			- Condition: work_condition - 1 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6", "3"
+	Trigger:
+		Start:
+		Condition: 70
+		Params:
+			last
+			bomb
+			A
+		Activators:
+		(Triggers: 1)
+			- Command: 33 - "btl_bousou", "msg_bousou_last_05_f", "TRUE", "chara_002_main_m_n_c"
+Command: 9 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_7", "1"
+		Elements: 3
+			- Condition: work_condition - 1 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_7", "0"
+			- Condition: player_sex_condition - 0 - "1"
+			- Condition: work_condition - 1 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6", "3"
+	Trigger:
+		Start:
+		Condition: 70
+		Params:
+			last
+			bomb
+			B
+		Activators:
+		(Triggers: 1)
+			- Command: 33 - "btl_bousou", "msg_bousou_last_07_m", "TRUE", "chara_002_main_f_n_c"
+Command: 9 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_7", "2"
+		Elements: 3
+			- Condition: work_condition - 1 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_7", "1"
+			- Condition: player_sex_condition - 0 - "0"
+			- Condition: work_condition - 1 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6", "3"
+	Trigger:
+		Start:
+		Condition: 70
+		Params:
+			last
+			bomb
+			B
+		Activators:
+		(Triggers: 1)
+			- Command: 33 - "btl_bousou", "msg_bousou_last_07_f", "TRUE", "chara_002_main_m_n_c"
+Command: 9 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_7", "2"
+		Elements: 3
+			- Condition: work_condition - 1 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_7", "1"
+			- Condition: player_sex_condition - 0 - "1"
+			- Condition: work_condition - 1 - "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6", "3"

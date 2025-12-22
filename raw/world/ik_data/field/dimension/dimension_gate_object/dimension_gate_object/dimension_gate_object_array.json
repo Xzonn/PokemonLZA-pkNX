@@ -1,0 +1,40 @@
+{
+  "Table": [
+    {
+      "Table": [
+        {
+          "GateObjectType": 0,
+          "ObjectTemplatePath": "world/ik_obj_template/field/pos/sphere_pos_interact_zone_/sphere_pos_interact_zone.trsot"
+        },
+        {
+          "GateObjectType": 1,
+          "ObjectTemplatePath": "world/ik_obj_template/field/pos/sphere_pos_interact_zone_boumega_/sphere_pos_interact_zone_boumega.trsot"
+        },
+        {
+          "GateObjectType": 2,
+          "ObjectTemplatePath": "world/ik_obj_template/field/pos/sphere_pos_interact_zone_kai_/sphere_pos_interact_zone_kai.trsot"
+        },
+        {
+          "GateObjectType": 3,
+          "ObjectTemplatePath": "world/ik_obj_template/field/pos/sphere_pos_interact_zone_gura_/sphere_pos_interact_zone_gura.trsot"
+        },
+        {
+          "GateObjectType": 4,
+          "ObjectTemplatePath": "world/ik_obj_template/field/pos/sphere_pos_interact_zone_rekk_/sphere_pos_interact_zone_rekk.trsot"
+        },
+        {
+          "GateObjectType": 5,
+          "ObjectTemplatePath": "world/ik_obj_template/field/pos/sphere_pos_interact_zone_return_/sphere_pos_interact_zone_return.trsot"
+        },
+        {
+          "GateObjectType": 6,
+          "ObjectTemplatePath": "world/ik_obj_template/field/pos/sphere_pos_interact_zone_darkrai_/sphere_pos_interact_zone_darkrai.trsot"
+        },
+        {
+          "GateObjectType": 7,
+          "ObjectTemplatePath": "world/ik_obj_template/field/pos/sphere_pos_interact_zone_zera_/sphere_pos_interact_zone_zera.trsot"
+        }
+      ]
+    }
+  ]
+}

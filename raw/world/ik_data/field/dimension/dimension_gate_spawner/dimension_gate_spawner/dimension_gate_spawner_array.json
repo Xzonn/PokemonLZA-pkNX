@@ -1,0 +1,4853 @@
+{
+  "Table": [
+    {
+      "Table": [
+        {
+          "GateSpawnerId": "veil_gate_point_7",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0101_b02"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_8",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_19",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_30",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0101_b02"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_31",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_67",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0101_b02"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_3",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_4",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_9",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0102_b02"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_11",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0102_b02"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_18",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_21",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_25",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0102_b02"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_27",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_32",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_33",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_56",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_58",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_1",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_2",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_5",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_6",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_10",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_12",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_14",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_16",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_26",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_29",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_34",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_point_63",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_39",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_7",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_24",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_29",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_30",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_35",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_36",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_37",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_9",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_10",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_11",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_14",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0202_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_17",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_20",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0201_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_31",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_32",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_38",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_55",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_64",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0202_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_1",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_2",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_3",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_4",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0201_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_15",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_16",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_19",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_23",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_26",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_28",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_33",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_34",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_point_68",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_8",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_9",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_10",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_11",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_31",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_34",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_4",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0301_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_6",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0202_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_23",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0302_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_36",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0202_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_1",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_7",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_12",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_16",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_19",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_33",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_35",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_55",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0202_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_67",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0302_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_2",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_3",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_5",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_20",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_13",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_14",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_15",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_17",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0302_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_18",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_27",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_29",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_32",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_52",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0301_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_point_69",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_1",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_11",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_22",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_23",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_29",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_30",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_33",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_3",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0401_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_4",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0401_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_5",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0401_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_24",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0402_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_10",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_15",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_18",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_19",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_20",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_21",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_31",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_32",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_52",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0401_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_68",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0402_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_2",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0401_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_7",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_8",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_9",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_12",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_13",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_14",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_16",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0402_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_17",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0402_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_28",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_58",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_point_60",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0401_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_9",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0501_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_12",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0501_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_13",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_24",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_25",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_28",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_29",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "10100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d01_0100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_4",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0501_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_6",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0501_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_16",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0502_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_27",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0501_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_31",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0501_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_8",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_14",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_20",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_26",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_33",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_57",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_61",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "30100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_15",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0502_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_67",
+          "IsDynamicCondition": true,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "za_battlezone_activated",
+                      "Op": 2,
+                      "Param": [
+                        "a0502_b01"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_1",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_3",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_7",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_17",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_18",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_19",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_21",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_36",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_38",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_39",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_51",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_point_53",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "50100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "pos_t1_Ev_d01_3100",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "pos_t1_Ev_d02_2200",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "pos_t1_Ev_d03_1300",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "pos_t1_Ev_d04_2100",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "pos_t1_Ev_d05_1200",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "boss_gate_point_0491_01",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "boss_gate_point_0382_01",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "boss_gate_point_0383_01",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "boss_gate_point_0384_01",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "boss_gate_point_0807_01",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_sub124",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_sub125",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "t1_i011_gate_sub161",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "jaune_gate_sub162",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "t1_i014_1_gate_sub163",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "t1_i012_2_gate_sub164",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_sub165",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rose_gate_sub166",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "t3_gate_sub167",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_sub168",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_sub169",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "t2_g01_gate_sub170",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "veil_gate_sub181",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_sub196",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_sub198",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_sub200",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_sub202",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "blue_gate_gifteve",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "GateSpawnerId": "rouge_gate_sub_megastone",
+          "IsDynamicCondition": false,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

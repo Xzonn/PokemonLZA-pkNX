@@ -5359,6 +5359,22 @@
     "Name": "spn_outzone_a0102_202",
     "Inner": []
   },
+  "spn_outzone_a0102_203": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-539.17, 0.30, -708.33)",
+    "Type": "pokemon_spawner_sphere_object",
+    "Name": "spn_outzone_a0102_203",
+    "Inner": []
+  },
+  "spn_outzone_a0102_204": {
+    "Scale": "(1.00, 1.00, 1.00)",
+    "Rotation": "(0.00, 0.00, 0.00)",
+    "Position": "(-553.45, 0.30, -703.88)",
+    "Type": "pokemon_spawner_sphere_object",
+    "Name": "spn_outzone_a0102_204",
+    "Inner": []
+  },
   "spn_outzone_a0102_250": {
     "Scale": "(1.00, 1.00, 1.00)",
     "Rotation": "(0.00, 0.00, 0.00)",

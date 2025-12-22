@@ -1,0 +1,22 @@
+{
+  "Table": [
+    {
+      "Table": [
+        {
+          "Version": 1,
+          "TriggerID": 62,
+          "ComparisonOperatorType": 0
+        }
+      ]
+    },
+    {
+      "Table": [
+        {
+          "Version": 1,
+          "TriggerID": 63,
+          "ComparisonOperatorType": 1
+        }
+      ]
+    }
+  ]
+}

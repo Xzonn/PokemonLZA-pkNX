@@ -1,0 +1,1614 @@
+{
+  "Table": [
+    {
+      "Text": "donut_oneword_start_01",
+      "State": 0,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "force_condition",
+                  "Op": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_start_02",
+      "State": 0,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_start_04",
+      "State": 0,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_start_05",
+      "State": 0,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_start_06",
+      "State": 0,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "force_condition",
+                  "Op": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_start_07",
+      "State": 0,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_start_08",
+      "State": 0,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_start_09",
+      "State": 0,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "30100"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_start_10",
+      "State": 0,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_start_11",
+      "State": 0,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_start_12",
+      "State": 0,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "40020"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_start_13",
+      "State": 0,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_start_14",
+      "State": 0,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_start_15",
+      "State": 0,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "60050"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_capa_01",
+      "State": 0,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "20010"
+                  ]
+                }
+              ]
+            },
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 6,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "30100"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_capa_02",
+      "State": 0,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "30100"
+                  ]
+                }
+              ]
+            },
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 6,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "40020"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_capa_03",
+      "State": 0,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "40020"
+                  ]
+                }
+              ]
+            },
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 6,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "50100"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_capa_04",
+      "State": 0,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "50100"
+                  ]
+                }
+              ]
+            },
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 6,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "51400"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_capa_05",
+      "State": 0,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "51400"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_working_01",
+      "State": 1,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_working_02",
+      "State": 1,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_working_03",
+      "State": 1,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "force_condition",
+                  "Op": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_working_04",
+      "State": 1,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_working_05",
+      "State": 1,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "force_condition",
+                  "Op": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_working_06",
+      "State": 1,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "force_condition",
+                  "Op": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_working_07",
+      "State": 1,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_working_08",
+      "State": 1,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_working_09",
+      "State": 1,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_working_10",
+      "State": 1,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "30100"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_working_11",
+      "State": 1,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_working_12",
+      "State": 1,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_working_13",
+      "State": 1,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_working_14",
+      "State": 1,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_working_15",
+      "State": 1,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_max_01",
+      "State": 2,
+      "Other": 1,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_max_02",
+      "State": 2,
+      "Other": 1,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_max_03",
+      "State": 2,
+      "Other": 1,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_max_04",
+      "State": 2,
+      "Other": 2,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_max_05",
+      "State": 2,
+      "Other": 2,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_max_06",
+      "State": 2,
+      "Other": 2,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_max_07",
+      "State": 2,
+      "Other": 3,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_max_08",
+      "State": 2,
+      "Other": 3,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_max_09",
+      "State": 2,
+      "Other": 3,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_max_10",
+      "State": 2,
+      "Other": 4,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_max_11",
+      "State": 2,
+      "Other": 4,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_max_12",
+      "State": 2,
+      "Other": 4,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_max_13",
+      "State": 2,
+      "Other": 5,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_max_14",
+      "State": 2,
+      "Other": 5,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_max_15",
+      "State": 2,
+      "Other": 5,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_max_16",
+      "State": 2,
+      "Other": 6,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_max_17",
+      "State": 2,
+      "Other": 7,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "force_condition",
+                  "Op": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_max_18",
+      "State": 2,
+      "Other": 8,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "force_condition",
+                  "Op": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_max_19",
+      "State": 2,
+      "Other": 9,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "force_condition",
+                  "Op": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_max_20",
+      "State": 2,
+      "Other": 10,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "force_condition",
+                  "Op": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_max_21",
+      "State": 2,
+      "Other": 11,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "force_condition",
+                  "Op": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_leave_01",
+      "State": 3,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_leave_02",
+      "State": 3,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_leave_03",
+      "State": 3,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_leave_04",
+      "State": 3,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_leave_05",
+      "State": 3,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_leave_06",
+      "State": 3,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_leave_07",
+      "State": 3,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_leave_08",
+      "State": 3,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_leave_09",
+      "State": 3,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_leave_10",
+      "State": 3,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_leave_11",
+      "State": 3,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_leave_12",
+      "State": 3,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "force_condition",
+                  "Op": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_leave_13",
+      "State": 3,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "force_condition",
+                  "Op": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_leave_14",
+      "State": 3,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Text": "donut_oneword_leave_15",
+      "State": 3,
+      "Other": 0,
+      "Condition": [
+        {
+          "Element": [
+            {
+              "Param": [
+                {
+                  "Condition": "work_condition",
+                  "Op": 5,
+                  "Param": [
+                    "SYS_WORK_DLC_PHASE",
+                    "10000"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

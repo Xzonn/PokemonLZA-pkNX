@@ -31228,7 +31228,7 @@
     "Location": "Vert Sector 8",
     "Cooldown": 300,
     "CooldownCondition": 2,
-    "Conditions": "Condition: phase_condition - 5 - \"21160\"",
+    "Conditions": "Condition: phase_condition - 5 - \"21160\"Condition: work_condition - 2 - \"SYS_WORK_QUEST_153\", \"10\"",
     "Spawns": [
       {
         "Id": "ect_outzone_a0102_z063_01_low",
@@ -33045,6 +33045,78 @@
         "LevelBoostFromArea": 0,
         "LevelBoostIfAlpha": 0,
         "Tags": "野生ポケ_ゾーン外",
+        "Condition": "",
+        "RepopProbabilityAfterCapture": 100,
+        "RepopProbabilityAfterDefeat": 100,
+        "ConditionTime": 0,
+        "ConditionWeather": 0,
+        "RandomWeight": 100,
+        "TotalWeight": 100,
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Name": "spn_outzone_a0102_203",
+    "Type": "pokemon_spawner_sphere_object",
+    "Scale": "1.00, 1.00, 1.00",
+    "Rotation": "0.00, 0.00, 0.00",
+    "Position": "-539.17, 0.30, -708.33",
+    "SpawnCountMin": 1,
+    "SpawnCountMax": 1,
+    "Location": "Vert Sector 4",
+    "Cooldown": 300,
+    "CooldownCondition": 2,
+    "Conditions": "Condition: work_condition - 5 - \"SYS_WORK_sub173_COUNT\", \"5\"",
+    "Spawns": [
+      {
+        "Id": "ect_subq173_349",
+        "Species": 349,
+        "Form": 0,
+        "Gender": -1,
+        "Nature": -1,
+        "AlphaProbability": 0,
+        "LevelMin": 17,
+        "LevelMax": 19,
+        "LevelBoostFromArea": 0,
+        "LevelBoostIfAlpha": 0,
+        "Tags": "異次元野生_遊泳",
+        "Condition": "",
+        "RepopProbabilityAfterCapture": 100,
+        "RepopProbabilityAfterDefeat": 100,
+        "ConditionTime": 0,
+        "ConditionWeather": 0,
+        "RandomWeight": 100,
+        "TotalWeight": 100,
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Name": "spn_outzone_a0102_204",
+    "Type": "pokemon_spawner_sphere_object",
+    "Scale": "1.00, 1.00, 1.00",
+    "Rotation": "0.00, 0.00, 0.00",
+    "Position": "-553.45, 0.30, -703.88",
+    "SpawnCountMin": 1,
+    "SpawnCountMax": 1,
+    "Location": "Vert Sector 4",
+    "Cooldown": 300,
+    "CooldownCondition": 2,
+    "Conditions": "Condition: work_condition - 5 - \"SYS_WORK_sub173_COUNT\", \"10\"",
+    "Spawns": [
+      {
+        "Id": "ect_subq173_349",
+        "Species": 349,
+        "Form": 0,
+        "Gender": -1,
+        "Nature": -1,
+        "AlphaProbability": 0,
+        "LevelMin": 17,
+        "LevelMax": 19,
+        "LevelBoostFromArea": 0,
+        "LevelBoostIfAlpha": 0,
+        "Tags": "異次元野生_遊泳",
         "Condition": "",
         "RepopProbabilityAfterCapture": 100,
         "RepopProbabilityAfterDefeat": 100,
@@ -41251,7 +41323,7 @@
     "Location": "Wild Zone 9",
     "Cooldown": 180,
     "CooldownCondition": 2,
-    "Conditions": "Condition: force_condition - 0 - No Args",
+    "Conditions": "Condition: work_condition - 2 - \"SYS_WORK_DLC_PHASE\", \"51100\"",
     "Spawns": [
       {
         "Id": "ect_a0301_w02_v01_z302",

@@ -1,0 +1,1768 @@
+{
+  "Table": [
+    {
+      "Table": [
+        {
+          "MapId": "t4_01",
+          "RankItems": [
+            {
+              "Rank": 0,
+              "WildLotteryWeight": 100,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_01_dim_wild_01",
+                "t4_01_dim_wild_02",
+                "t4_01_dim_wild_03",
+                "t4_01_dim_wild_04"
+              ]
+            },
+            {
+              "Rank": 1,
+              "WildLotteryWeight": 60,
+              "BattleLotteryWeight": 30,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_01_dim_wild_01",
+                "t4_01_dim_wild_02",
+                "t4_01_dim_wild_03",
+                "t4_01_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_01_dim_battle_01",
+                "t4_01_dim_battle_02"
+              ]
+            },
+            {
+              "Rank": 2,
+              "WildLotteryWeight": 60,
+              "BattleLotteryWeight": 30,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_01_dim_wild_01",
+                "t4_01_dim_wild_02",
+                "t4_01_dim_wild_03",
+                "t4_01_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_01_dim_battle_01",
+                "t4_01_dim_battle_02"
+              ]
+            },
+            {
+              "Rank": 3,
+              "WildLotteryWeight": 60,
+              "BattleLotteryWeight": 30,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_01_dim_wild_01",
+                "t4_01_dim_wild_02",
+                "t4_01_dim_wild_03",
+                "t4_01_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_01_dim_battle_01",
+                "t4_01_dim_battle_02"
+              ]
+            },
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 50,
+              "BattleLotteryWeight": 50,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_01_dim_wild_01",
+                "t4_01_dim_wild_02",
+                "t4_01_dim_wild_03",
+                "t4_01_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_01_dim_battle_01",
+                "t4_01_dim_battle_02"
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_02",
+          "RankItems": [
+            {
+              "Rank": 0,
+              "WildLotteryWeight": 100,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_02_dim_wild_01",
+                "t4_02_dim_wild_02",
+                "t4_02_dim_wild_03",
+                "t4_02_dim_wild_04"
+              ]
+            },
+            {
+              "Rank": 1,
+              "WildLotteryWeight": 60,
+              "BattleLotteryWeight": 30,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_02_dim_wild_01",
+                "t4_02_dim_wild_02",
+                "t4_02_dim_wild_03",
+                "t4_02_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_02_dim_battle_01",
+                "t4_02_dim_battle_02"
+              ]
+            },
+            {
+              "Rank": 2,
+              "WildLotteryWeight": 60,
+              "BattleLotteryWeight": 30,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_02_dim_wild_01",
+                "t4_02_dim_wild_02",
+                "t4_02_dim_wild_03",
+                "t4_02_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_02_dim_battle_01",
+                "t4_02_dim_battle_02"
+              ]
+            },
+            {
+              "Rank": 3,
+              "WildLotteryWeight": 60,
+              "BattleLotteryWeight": 30,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_02_dim_wild_01",
+                "t4_02_dim_wild_02",
+                "t4_02_dim_wild_03",
+                "t4_02_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_02_dim_battle_01",
+                "t4_02_dim_battle_02"
+              ]
+            },
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 50,
+              "BattleLotteryWeight": 50,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_02_dim_wild_01",
+                "t4_02_dim_wild_02",
+                "t4_02_dim_wild_03",
+                "t4_02_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_02_dim_battle_01",
+                "t4_02_dim_battle_02"
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_03",
+          "RankItems": [
+            {
+              "Rank": 0,
+              "WildLotteryWeight": 100,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_03_dim_wild_01",
+                "t4_03_dim_wild_02",
+                "t4_03_dim_wild_03",
+                "t4_03_dim_wild_04"
+              ]
+            },
+            {
+              "Rank": 1,
+              "WildLotteryWeight": 60,
+              "BattleLotteryWeight": 30,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_03_dim_wild_01",
+                "t4_03_dim_wild_02",
+                "t4_03_dim_wild_03",
+                "t4_03_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_03_dim_battle_01",
+                "t4_03_dim_battle_02"
+              ]
+            },
+            {
+              "Rank": 2,
+              "WildLotteryWeight": 60,
+              "BattleLotteryWeight": 30,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_03_dim_wild_01",
+                "t4_03_dim_wild_02",
+                "t4_03_dim_wild_03",
+                "t4_03_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_03_dim_battle_01",
+                "t4_03_dim_battle_02"
+              ]
+            },
+            {
+              "Rank": 3,
+              "WildLotteryWeight": 60,
+              "BattleLotteryWeight": 30,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_03_dim_wild_01",
+                "t4_03_dim_wild_02",
+                "t4_03_dim_wild_03",
+                "t4_03_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_03_dim_battle_01",
+                "t4_03_dim_battle_02"
+              ]
+            },
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 50,
+              "BattleLotteryWeight": 50,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_03_dim_wild_01",
+                "t4_03_dim_wild_02",
+                "t4_03_dim_wild_03",
+                "t4_03_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_03_dim_battle_01",
+                "t4_03_dim_battle_02"
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_04",
+          "RankItems": [
+            {
+              "Rank": 0,
+              "WildLotteryWeight": 100,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_04_dim_wild_01",
+                "t4_04_dim_wild_02",
+                "t4_04_dim_wild_03",
+                "t4_04_dim_wild_04"
+              ]
+            },
+            {
+              "Rank": 1,
+              "WildLotteryWeight": 60,
+              "BattleLotteryWeight": 30,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_04_dim_wild_01",
+                "t4_04_dim_wild_02",
+                "t4_04_dim_wild_03",
+                "t4_04_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_04_dim_battle_01",
+                "t4_04_dim_battle_02"
+              ]
+            },
+            {
+              "Rank": 2,
+              "WildLotteryWeight": 60,
+              "BattleLotteryWeight": 30,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_04_dim_wild_01",
+                "t4_04_dim_wild_02",
+                "t4_04_dim_wild_03",
+                "t4_04_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_04_dim_battle_01",
+                "t4_04_dim_battle_02"
+              ]
+            },
+            {
+              "Rank": 3,
+              "WildLotteryWeight": 60,
+              "BattleLotteryWeight": 30,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_04_dim_wild_01",
+                "t4_04_dim_wild_02",
+                "t4_04_dim_wild_03",
+                "t4_04_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_04_dim_battle_01",
+                "t4_04_dim_battle_02"
+              ]
+            },
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 50,
+              "BattleLotteryWeight": 50,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_04_dim_wild_01",
+                "t4_04_dim_wild_02",
+                "t4_04_dim_wild_03",
+                "t4_04_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_04_dim_battle_01",
+                "t4_04_dim_battle_02"
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_05",
+          "RankItems": [
+            {
+              "Rank": 0,
+              "WildLotteryWeight": 100,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_05_dim_wild_01",
+                "t4_05_dim_wild_02",
+                "t4_05_dim_wild_03",
+                "t4_05_dim_wild_04"
+              ]
+            },
+            {
+              "Rank": 1,
+              "WildLotteryWeight": 60,
+              "BattleLotteryWeight": 30,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_05_dim_wild_01",
+                "t4_05_dim_wild_02",
+                "t4_05_dim_wild_03",
+                "t4_05_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_05_dim_battle_01",
+                "t4_05_dim_battle_02"
+              ]
+            },
+            {
+              "Rank": 2,
+              "WildLotteryWeight": 60,
+              "BattleLotteryWeight": 30,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_05_dim_wild_01",
+                "t4_05_dim_wild_02",
+                "t4_05_dim_wild_03",
+                "t4_05_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_05_dim_battle_01",
+                "t4_05_dim_battle_02"
+              ]
+            },
+            {
+              "Rank": 3,
+              "WildLotteryWeight": 60,
+              "BattleLotteryWeight": 30,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_05_dim_wild_01",
+                "t4_05_dim_wild_02",
+                "t4_05_dim_wild_03",
+                "t4_05_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_05_dim_battle_01",
+                "t4_05_dim_battle_02"
+              ]
+            },
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 50,
+              "BattleLotteryWeight": 50,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_05_dim_wild_01",
+                "t4_05_dim_wild_02",
+                "t4_05_dim_wild_03",
+                "t4_05_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_05_dim_battle_01",
+                "t4_05_dim_battle_02"
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_06",
+          "RankItems": [
+            {
+              "Rank": 0,
+              "WildLotteryWeight": 100,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_06_dim_wild_01",
+                "t4_06_dim_wild_02",
+                "t4_06_dim_wild_03",
+                "t4_06_dim_wild_04"
+              ]
+            },
+            {
+              "Rank": 1,
+              "WildLotteryWeight": 60,
+              "BattleLotteryWeight": 30,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_06_dim_wild_01",
+                "t4_06_dim_wild_02",
+                "t4_06_dim_wild_03",
+                "t4_06_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_06_dim_battle_01",
+                "t4_06_dim_battle_02"
+              ]
+            },
+            {
+              "Rank": 2,
+              "WildLotteryWeight": 60,
+              "BattleLotteryWeight": 30,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_06_dim_wild_01",
+                "t4_06_dim_wild_02",
+                "t4_06_dim_wild_03",
+                "t4_06_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_06_dim_battle_01",
+                "t4_06_dim_battle_02"
+              ]
+            },
+            {
+              "Rank": 3,
+              "WildLotteryWeight": 60,
+              "BattleLotteryWeight": 30,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_06_dim_wild_01",
+                "t4_06_dim_wild_02",
+                "t4_06_dim_wild_03",
+                "t4_06_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_06_dim_battle_01",
+                "t4_06_dim_battle_02"
+              ]
+            },
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 50,
+              "BattleLotteryWeight": 50,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_06_dim_wild_01",
+                "t4_06_dim_wild_02",
+                "t4_06_dim_wild_03",
+                "t4_06_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t4_06_dim_battle_01",
+                "t4_06_dim_battle_02"
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_07",
+          "RankItems": [
+            {
+              "Rank": 0,
+              "WildLotteryWeight": 100,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_07_dim_wild_01",
+                "t4_07_dim_wild_02",
+                "t4_07_dim_wild_03",
+                "t4_07_dim_wild_04"
+              ],
+              "EventItems": [
+                {
+                  "EventId": "t4_07_dim_event_02",
+                  "EventKind": 1,
+                  "LotteryWeight": 100,
+                  "EstimateLevel": 110,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "never_condition",
+                              "Op": 1
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "Rank": 1,
+              "WildLotteryWeight": 100,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 150,
+              "WildSceneNames": [
+                "t4_07_dim_wild_01",
+                "t4_07_dim_wild_02",
+                "t4_07_dim_wild_03",
+                "t4_07_dim_wild_04"
+              ],
+              "EventItems": [
+                {
+                  "EventId": "t4_07_dim_event_05",
+                  "EventKind": 1,
+                  "LotteryWeight": 100,
+                  "EstimateLevel": 120,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "work_condition",
+                              "Op": 5,
+                              "Param": [
+                                "SYS_WORK_DLC_PHASE",
+                                "13150"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "Param": [
+                            {
+                              "Condition": "flag_condition",
+                              "Op": 2,
+                              "Param": [
+                                "flag_Ev_sys_izigen_mega05_win"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "EventId": "t4_07_dim_event_01",
+                  "EventKind": 1,
+                  "LotteryWeight": 100,
+                  "EstimateLevel": 130,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "work_condition",
+                              "Op": 5,
+                              "Param": [
+                                "SYS_WORK_DLC_PHASE",
+                                "22250"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "Param": [
+                            {
+                              "Condition": "flag_condition",
+                              "Op": 2,
+                              "Param": [
+                                "flag_Ev_sys_izigen_mega01_win"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "Rank": 2,
+              "WildLotteryWeight": 100,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 300,
+              "WildSceneNames": [
+                "t4_07_dim_wild_01",
+                "t4_07_dim_wild_02",
+                "t4_07_dim_wild_03",
+                "t4_07_dim_wild_04"
+              ],
+              "EventItems": [
+                {
+                  "EventId": "t4_07_dim_event_04",
+                  "EventKind": 1,
+                  "LotteryWeight": 100,
+                  "EstimateLevel": 140,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "work_condition",
+                              "Op": 5,
+                              "Param": [
+                                "SYS_WORK_DLC_PHASE",
+                                "31350"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "Param": [
+                            {
+                              "Condition": "flag_condition",
+                              "Op": 2,
+                              "Param": [
+                                "flag_Ev_sys_izigen_mega04_win"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "EventId": "t4_07_dim_event_03",
+                  "EventKind": 1,
+                  "LotteryWeight": 100,
+                  "EstimateLevel": 150,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "work_condition",
+                              "Op": 5,
+                              "Param": [
+                                "SYS_WORK_DLC_PHASE",
+                                "42150"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "Param": [
+                            {
+                              "Condition": "flag_condition",
+                              "Op": 2,
+                              "Param": [
+                                "flag_Ev_sys_izigen_mega03_win"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "Rank": 3,
+              "WildLotteryWeight": 100,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 300,
+              "WildSceneNames": [
+                "t4_07_dim_wild_01",
+                "t4_07_dim_wild_02",
+                "t4_07_dim_wild_03"
+              ],
+              "EventItems": [
+                {
+                  "EventId": "t4_07_dim_event_06",
+                  "EventKind": 1,
+                  "LotteryWeight": 100,
+                  "EstimateLevel": 170,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "work_condition",
+                              "Op": 5,
+                              "Param": [
+                                "SYS_WORK_DLC_PHASE",
+                                "51250"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "Param": [
+                            {
+                              "Condition": "flag_condition",
+                              "Op": 2,
+                              "Param": [
+                                "flag_Ev_sys_izigen_mega06_win"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 100,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t4_07_dim_wild_01",
+                "t4_07_dim_wild_02",
+                "t4_07_dim_wild_03",
+                "t4_07_dim_wild_04"
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t5",
+          "RankItems": [
+            {
+              "Rank": 0,
+              "WildLotteryWeight": 100,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t5_dim_wild_01",
+                "t5_dim_wild_02",
+                "t5_dim_wild_03",
+                "t5_dim_wild_04"
+              ]
+            },
+            {
+              "Rank": 1,
+              "WildLotteryWeight": 60,
+              "BattleLotteryWeight": 30,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t5_dim_wild_01",
+                "t5_dim_wild_02",
+                "t5_dim_wild_03",
+                "t5_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t5_dim_battle_01",
+                "t5_dim_battle_02"
+              ]
+            },
+            {
+              "Rank": 2,
+              "WildLotteryWeight": 60,
+              "BattleLotteryWeight": 30,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t5_dim_wild_01",
+                "t5_dim_wild_02",
+                "t5_dim_wild_03",
+                "t5_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t5_dim_battle_01",
+                "t5_dim_battle_02"
+              ]
+            },
+            {
+              "Rank": 3,
+              "WildLotteryWeight": 60,
+              "BattleLotteryWeight": 30,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t5_dim_wild_01",
+                "t5_dim_wild_02",
+                "t5_dim_wild_03",
+                "t5_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t5_dim_battle_01",
+                "t5_dim_battle_02"
+              ]
+            },
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 50,
+              "BattleLotteryWeight": 50,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t5_dim_wild_01",
+                "t5_dim_wild_02",
+                "t5_dim_wild_03",
+                "t5_dim_wild_04"
+              ],
+              "BattleSceneNames": [
+                "t5_dim_battle_01",
+                "t5_dim_battle_02"
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t5_2",
+          "RankItems": [
+            {
+              "Rank": 0,
+              "WildLotteryWeight": 100,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t5_2_dim_wild_01",
+                "t5_2_dim_wild_02",
+                "t5_2_dim_wild_03",
+                "t5_2_dim_wild_04"
+              ]
+            },
+            {
+              "Rank": 1,
+              "WildLotteryWeight": 100,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t5_2_dim_wild_01",
+                "t5_2_dim_wild_02",
+                "t5_2_dim_wild_03",
+                "t5_2_dim_wild_04"
+              ]
+            },
+            {
+              "Rank": 2,
+              "WildLotteryWeight": 100,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t5_2_dim_wild_01",
+                "t5_2_dim_wild_02",
+                "t5_2_dim_wild_03",
+                "t5_2_dim_wild_04"
+              ]
+            },
+            {
+              "Rank": 3,
+              "WildLotteryWeight": 100,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t5_2_dim_wild_01",
+                "t5_2_dim_wild_02",
+                "t5_2_dim_wild_03",
+                "t5_2_dim_wild_04"
+              ]
+            },
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 100,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "WildSceneNames": [
+                "t5_2_dim_wild_01",
+                "t5_2_dim_wild_02",
+                "t5_2_dim_wild_03",
+                "t5_2_dim_wild_04"
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_06_sp01",
+          "RankItems": [
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_06_sp01_dim_event_sp_01",
+                  "EventKind": 0,
+                  "LotteryWeight": 0,
+                  "EstimateLevel": 0,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "force_condition",
+                              "Op": 0
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_06_sp02",
+          "RankItems": [
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_06_sp02_dim_event_sp_01",
+                  "EventKind": 0,
+                  "LotteryWeight": 0,
+                  "EstimateLevel": 0,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "force_condition",
+                              "Op": 0
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_06_sp03",
+          "RankItems": [
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_06_sp03_dim_event_sp_01",
+                  "EventKind": 0,
+                  "LotteryWeight": 0,
+                  "EstimateLevel": 0,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "force_condition",
+                              "Op": 0
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_02_sp04",
+          "RankItems": [
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_02_sp04_dim_event_sp_01",
+                  "EventKind": 0,
+                  "LotteryWeight": 0,
+                  "EstimateLevel": 0,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "flag_condition",
+                              "Op": 1,
+                              "Param": [
+                                "flag_Ev_sys_izigen_luck_01"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "Param": [
+                            {
+                              "Condition": "flag_condition",
+                              "Op": 1,
+                              "Param": [
+                                "flag_Ev_sys_izigen_luck_02"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "Param": [
+                            {
+                              "Condition": "flag_condition",
+                              "Op": 1,
+                              "Param": [
+                                "flag_Ev_sys_izigen_luck_03"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_02_sp05",
+          "RankItems": [
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_02_sp05_dim_event_sp_01",
+                  "EventKind": 0,
+                  "LotteryWeight": 0,
+                  "EstimateLevel": 0,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "force_condition",
+                              "Op": 0
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_04_sp06",
+          "RankItems": [
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_04_sp06_dim_event_sp_01",
+                  "EventKind": 0,
+                  "LotteryWeight": 0,
+                  "EstimateLevel": 0,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "work_condition",
+                              "Op": 5,
+                              "Param": [
+                                "SYS_WORK_QUEST_198",
+                                "255"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_04_sp07",
+          "RankItems": [
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_04_sp07_dim_event_sp_01",
+                  "EventKind": 0,
+                  "LotteryWeight": 0,
+                  "EstimateLevel": 0,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "work_condition",
+                              "Op": 5,
+                              "Param": [
+                                "SYS_WORK_QUEST_198",
+                                "255"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_05_sub124",
+          "RankItems": [
+            {
+              "Rank": 1,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_05_sub124_dim_event_01",
+                  "EventKind": 3,
+                  "LotteryWeight": 10,
+                  "EstimateLevel": 100,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "force_condition",
+                              "Op": 0
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_07_sub125",
+          "RankItems": [
+            {
+              "Rank": 0,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_07_sub125_dim_event_01",
+                  "EventKind": 2,
+                  "LotteryWeight": 10,
+                  "EstimateLevel": 100,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "force_condition",
+                              "Op": 0
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_07_sub161",
+          "RankItems": [
+            {
+              "Rank": 2,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_07_sub161_dim_event_01",
+                  "EventKind": 2,
+                  "LotteryWeight": 10,
+                  "EstimateLevel": 100,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "force_condition",
+                              "Op": 0
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t5_sub162",
+          "RankItems": [
+            {
+              "Rank": 2,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t5_sub162_dim_event_01",
+                  "EventKind": 2,
+                  "LotteryWeight": 10,
+                  "EstimateLevel": 100,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "force_condition",
+                              "Op": 0
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_i007a_sub163",
+          "RankItems": [
+            {
+              "Rank": 2,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_i007a_sub163_dim_event_01",
+                  "EventKind": 2,
+                  "LotteryWeight": 10,
+                  "EstimateLevel": 100,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "force_condition",
+                              "Op": 0
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_i004c_sub164",
+          "RankItems": [
+            {
+              "Rank": 2,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_i004c_sub164_dim_event_01",
+                  "EventKind": 2,
+                  "LotteryWeight": 10,
+                  "EstimateLevel": 100,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "force_condition",
+                              "Op": 0
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_04_sub165",
+          "RankItems": [
+            {
+              "Rank": 2,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_04_sub165_dim_event_01",
+                  "EventKind": 2,
+                  "LotteryWeight": 10,
+                  "EstimateLevel": 100,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "force_condition",
+                              "Op": 0
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_05_sub166",
+          "RankItems": [
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_05_sub166_dim_event_01",
+                  "EventKind": 2,
+                  "LotteryWeight": 10,
+                  "EstimateLevel": 100,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "force_condition",
+                              "Op": 0
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_06_sub167",
+          "RankItems": [
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_06_sub167_dim_event_01",
+                  "EventKind": 2,
+                  "LotteryWeight": 10,
+                  "EstimateLevel": 100,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "force_condition",
+                              "Op": 0
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_02_sub168",
+          "RankItems": [
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_02_sub168_dim_event_01",
+                  "EventKind": 2,
+                  "LotteryWeight": 10,
+                  "EstimateLevel": 100,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "force_condition",
+                              "Op": 0
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_06_sub169",
+          "RankItems": [
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_06_sub169_dim_event_01",
+                  "EventKind": 2,
+                  "LotteryWeight": 10,
+                  "EstimateLevel": 100,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "force_condition",
+                              "Op": 0
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_i004b_sub170",
+          "RankItems": [
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_i004b_sub170_dim_event_01",
+                  "EventKind": 2,
+                  "LotteryWeight": 10,
+                  "EstimateLevel": 100,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "force_condition",
+                              "Op": 0
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_06_sub181",
+          "RankItems": [
+            {
+              "Rank": 1,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_06_sub181_dim_event_01",
+                  "EventKind": 3,
+                  "LotteryWeight": 10,
+                  "EstimateLevel": 100,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "force_condition",
+                              "Op": 0
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_sp03_sub196",
+          "RankItems": [
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_sp03_sub196_dim_event_01",
+                  "EventKind": 2,
+                  "LotteryWeight": 10,
+                  "EstimateLevel": 100,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "force_condition",
+                              "Op": 0
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_sp02_sub198",
+          "RankItems": [
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_sp02_sub198_dim_event_01",
+                  "EventKind": 3,
+                  "LotteryWeight": 10,
+                  "EstimateLevel": 100,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "force_condition",
+                              "Op": 0
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_03_sub200",
+          "RankItems": [
+            {
+              "Rank": 0,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_03_sub200_dim_event_01",
+                  "EventKind": 2,
+                  "LotteryWeight": 10,
+                  "EstimateLevel": 100,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "force_condition",
+                              "Op": 0
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_01_sub202",
+          "RankItems": [
+            {
+              "Rank": 4,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_01_sub202_dim_event_01",
+                  "EventKind": 2,
+                  "LotteryWeight": 10,
+                  "EstimateLevel": 100,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "force_condition",
+                              "Op": 0
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "MapId": "t4_i007a_subgift",
+          "RankItems": [
+            {
+              "Rank": 0,
+              "WildLotteryWeight": 0,
+              "BattleLotteryWeight": 0,
+              "EventLotteryWeight": 0,
+              "EventItems": [
+                {
+                  "EventId": "t4_i007a_subgift_dim_event_01",
+                  "EventKind": 0,
+                  "LotteryWeight": 10,
+                  "EstimateLevel": 100,
+                  "Condition": [
+                    {
+                      "Element": [
+                        {
+                          "Param": [
+                            {
+                              "Condition": "flag_condition",
+                              "Op": 2,
+                              "Param": [
+                                "flag_Ev_sys_izigen_ayashi"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

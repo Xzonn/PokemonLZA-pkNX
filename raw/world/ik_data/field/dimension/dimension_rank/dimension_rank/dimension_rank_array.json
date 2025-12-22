@@ -1,0 +1,598 @@
+{
+  "Table": [
+    {
+      "Table": [
+        {
+          "Rank": 0,
+          "ExtensionLevel": 85,
+          "EstimateLevel": 105,
+          "LimitReductionSpeed": 1,
+          "MapItems": [
+            {
+              "MapId": "t4_01",
+              "LotteryWeight": 5
+            },
+            {
+              "MapId": "t4_02",
+              "LotteryWeight": 0
+            },
+            {
+              "MapId": "t4_03",
+              "LotteryWeight": 5
+            },
+            {
+              "MapId": "t4_04",
+              "LotteryWeight": 0
+            },
+            {
+              "MapId": "t4_05",
+              "LotteryWeight": 5
+            },
+            {
+              "MapId": "t4_06",
+              "LotteryWeight": 0
+            },
+            {
+              "MapId": "t4_07",
+              "LotteryWeight": 3
+            },
+            {
+              "MapId": "t5",
+              "LotteryWeight": 0
+            },
+            {
+              "MapId": "t5_2",
+              "LotteryWeight": 0
+            }
+          ],
+          "BattlePokeTypeItems": [
+            {
+              "PokeType": 0,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 1,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 2,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 3,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 4,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 5,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 6,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 7,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 8,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 9,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 10,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 11,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 12,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 13,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 14,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 15,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 16,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 17,
+              "LotteryWeight": 0
+            }
+          ]
+        },
+        {
+          "Rank": 1,
+          "ExtensionLevel": 95,
+          "EstimateLevel": 120,
+          "LimitReductionSpeed": 1.6,
+          "MapItems": [
+            {
+              "MapId": "t4_01",
+              "LotteryWeight": 4
+            },
+            {
+              "MapId": "t4_02",
+              "LotteryWeight": 0
+            },
+            {
+              "MapId": "t4_03",
+              "LotteryWeight": 4
+            },
+            {
+              "MapId": "t4_04",
+              "LotteryWeight": 1
+            },
+            {
+              "MapId": "t4_05",
+              "LotteryWeight": 4
+            },
+            {
+              "MapId": "t4_06",
+              "LotteryWeight": 0
+            },
+            {
+              "MapId": "t4_07",
+              "LotteryWeight": 3
+            },
+            {
+              "MapId": "t5",
+              "LotteryWeight": 0
+            },
+            {
+              "MapId": "t5_2",
+              "LotteryWeight": 4
+            }
+          ],
+          "BattlePokeTypeItems": [
+            {
+              "PokeType": 0,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 1,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 2,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 3,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 4,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 5,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 6,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 7,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 8,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 9,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 10,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 11,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 12,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 13,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 14,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 15,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 16,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 17,
+              "LotteryWeight": 1
+            }
+          ]
+        },
+        {
+          "Rank": 2,
+          "ExtensionLevel": 110,
+          "EstimateLevel": 140,
+          "LimitReductionSpeed": 3.5,
+          "MapItems": [
+            {
+              "MapId": "t4_01",
+              "LotteryWeight": 5
+            },
+            {
+              "MapId": "t4_02",
+              "LotteryWeight": 0
+            },
+            {
+              "MapId": "t4_03",
+              "LotteryWeight": 5
+            },
+            {
+              "MapId": "t4_04",
+              "LotteryWeight": 1
+            },
+            {
+              "MapId": "t4_05",
+              "LotteryWeight": 5
+            },
+            {
+              "MapId": "t4_06",
+              "LotteryWeight": 1
+            },
+            {
+              "MapId": "t4_07",
+              "LotteryWeight": 5
+            },
+            {
+              "MapId": "t5",
+              "LotteryWeight": 0
+            },
+            {
+              "MapId": "t5_2",
+              "LotteryWeight": 5
+            }
+          ],
+          "BattlePokeTypeItems": [
+            {
+              "PokeType": 0,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 1,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 2,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 3,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 4,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 5,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 6,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 7,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 8,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 9,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 10,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 11,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 12,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 13,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 14,
+              "LotteryWeight": 0
+            },
+            {
+              "PokeType": 15,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 16,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 17,
+              "LotteryWeight": 1
+            }
+          ]
+        },
+        {
+          "Rank": 3,
+          "ExtensionLevel": 125,
+          "EstimateLevel": 170,
+          "LimitReductionSpeed": 7.5,
+          "MapItems": [
+            {
+              "MapId": "t4_01",
+              "LotteryWeight": 7
+            },
+            {
+              "MapId": "t4_02",
+              "LotteryWeight": 2
+            },
+            {
+              "MapId": "t4_03",
+              "LotteryWeight": 7
+            },
+            {
+              "MapId": "t4_04",
+              "LotteryWeight": 2
+            },
+            {
+              "MapId": "t4_05",
+              "LotteryWeight": 7
+            },
+            {
+              "MapId": "t4_06",
+              "LotteryWeight": 2
+            },
+            {
+              "MapId": "t4_07",
+              "LotteryWeight": 7
+            },
+            {
+              "MapId": "t5",
+              "LotteryWeight": 2
+            },
+            {
+              "MapId": "t5_2",
+              "LotteryWeight": 7
+            }
+          ],
+          "BattlePokeTypeItems": [
+            {
+              "PokeType": 0,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 1,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 2,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 3,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 4,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 5,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 6,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 7,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 8,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 9,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 10,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 11,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 12,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 13,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 14,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 15,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 16,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 17,
+              "LotteryWeight": 1
+            }
+          ]
+        },
+        {
+          "Rank": 4,
+          "ExtensionLevel": 140,
+          "EstimateLevel": 200,
+          "LimitReductionSpeed": 10,
+          "MapItems": [
+            {
+              "MapId": "t4_01",
+              "LotteryWeight": 5
+            },
+            {
+              "MapId": "t4_02",
+              "LotteryWeight": 2
+            },
+            {
+              "MapId": "t4_03",
+              "LotteryWeight": 5
+            },
+            {
+              "MapId": "t4_04",
+              "LotteryWeight": 3
+            },
+            {
+              "MapId": "t4_05",
+              "LotteryWeight": 5
+            },
+            {
+              "MapId": "t4_06",
+              "LotteryWeight": 3
+            },
+            {
+              "MapId": "t4_07",
+              "LotteryWeight": 5
+            },
+            {
+              "MapId": "t5",
+              "LotteryWeight": 2
+            },
+            {
+              "MapId": "t5_2",
+              "LotteryWeight": 5
+            }
+          ],
+          "BattlePokeTypeItems": [
+            {
+              "PokeType": 0,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 1,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 2,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 3,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 4,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 5,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 6,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 7,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 8,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 9,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 10,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 11,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 12,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 13,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 14,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 15,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 16,
+              "LotteryWeight": 1
+            },
+            {
+              "PokeType": 17,
+              "LotteryWeight": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "Table": [
+    {
+      "Table": [
+        {
+          "GimmickId": "zd01_dim_box_s_spn",
+          "RankItems": [
+            {
+              "Rank": 0,
+              "ItemTableId": "id_wazagim_item_spn_dimbox_s_r1"
+            },
+            {
+              "Rank": 1,
+              "ItemTableId": "id_wazagim_item_spn_dimbox_s_r2"
+            },
+            {
+              "Rank": 2,
+              "ItemTableId": "id_wazagim_item_spn_dimbox_s_r3"
+            },
+            {
+              "Rank": 3,
+              "ItemTableId": "id_wazagim_item_spn_dimbox_s_r4"
+            },
+            {
+              "Rank": 4,
+              "ItemTableId": "id_wazagim_item_spn_dimbox_s_r5"
+            }
+          ]
+        },
+        {
+          "GimmickId": "zd01_dim_box_l_spn",
+          "RankItems": [
+            {
+              "Rank": 0,
+              "ItemTableId": "id_wazagim_item_spn_dimbox_l_r1"
+            },
+            {
+              "Rank": 1,
+              "ItemTableId": "id_wazagim_item_spn_dimbox_l_r2"
+            },
+            {
+              "Rank": 2,
+              "ItemTableId": "id_wazagim_item_spn_dimbox_l_r3"
+            },
+            {
+              "Rank": 3,
+              "ItemTableId": "id_wazagim_item_spn_dimbox_l_r4"
+            },
+            {
+              "Rank": 4,
+              "ItemTableId": "id_wazagim_item_spn_dimbox_l_r5"
+            }
+          ]
+        },
+        {
+          "GimmickId": "zd01_dim_box_g_spn",
+          "RankItems": [
+            {
+              "Rank": 0,
+              "ItemTableId": "id_wazagim_item_spn_dimbox_g_r1"
+            },
+            {
+              "Rank": 1,
+              "ItemTableId": "id_wazagim_item_spn_dimbox_g_r2"
+            },
+            {
+              "Rank": 2,
+              "ItemTableId": "id_wazagim_item_spn_dimbox_g_r3"
+            },
+            {
+              "Rank": 3,
+              "ItemTableId": "id_wazagim_item_spn_dimbox_g_r4"
+            },
+            {
+              "Rank": 4,
+              "ItemTableId": "id_wazagim_item_spn_dimbox_g_r5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

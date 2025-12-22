@@ -1,0 +1,10 @@
+{
+  "Table": {
+    "SpecialLotteryForceWinChainCount": 5,
+    "GateObjectStreamingActivateDistance": 130,
+    "GateObjectStreamingDeactivateDistance": 150,
+    "DummyZoneAreaId": "t4_01_chapter0",
+    "DummyZoneExtensionLevel": 10,
+    "BonusLotteryRandomThresholdDistance": 30
+  }
+}

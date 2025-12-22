@@ -797,7 +797,7 @@
         new(0665,8,09,128) { Location = 000, Gender = 0, Nature = Nature.天真, FlawlessIVCount = 3 }, // 粉蝶蛹-8 (sub_addpoke_kofuurai)
         new(0448,0,50,128) { Location = 000, Gender = 0, Nature = Nature.勤奋, IVs = new(31,20,31,20,20,31), Moves = new(396,418,249,182) }, // 路卡利欧 (sub_addpoke_rukario)
         new(TradeNames,3,0214,0,12) { ID32 = 000000, OTGender = 0, Gender = 0, Nature = Nature.勇敢, IVs = new(31,31,15,31,15,15), Moves = new(033,043,203,042) }, // 赫拉克罗斯 (sub_tradepoke_heracros)
-        new(0137,0,50,128) { Location = 000, Nature = Nature.内敛 }, // 多边兽 (sub_tradepoke_poligon2)
+        new(TradeNames,4,0137,0,50) { ID32 = 000000, OTGender = 0, Nature = Nature.内敛 }, // 多边兽 (sub_tradepoke_poligon2)
         new(0999,0,05,128) { Location = 000, Nature = Nature.大胆, FlawlessIVCount = 3 }, // 索财灵 (sub_addpoke_korekure)
         new(0801,0,80,128) { Location = 000, Nature = Nature.内敛, FlawlessIVCount = 3 }, // 玛机雅娜 (sub_addpoke_magiana)
         new(0809,0,80,128) { Location = 000, Nature = Nature.固执, FlawlessIVCount = 3 }, // 美录梅塔 (sub_addpoke_merumetal)

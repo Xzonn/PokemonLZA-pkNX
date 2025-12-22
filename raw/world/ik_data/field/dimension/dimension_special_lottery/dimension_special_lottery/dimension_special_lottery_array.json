@@ -1,0 +1,167 @@
+{
+  "Table": [
+    {
+      "Table": [
+        {
+          "SpecialLotteryId": "sp_dim_rank5_01",
+          "Rank": 4,
+          "ZoneType": 0,
+          "MapId": "t4_01",
+          "LotteryTableType": 0,
+          "LotteryWeight": 20
+        },
+        {
+          "SpecialLotteryId": "sp_dim_rank5_03",
+          "Rank": 4,
+          "ZoneType": 0,
+          "MapId": "t4_03",
+          "LotteryTableType": 0,
+          "LotteryWeight": 20
+        },
+        {
+          "SpecialLotteryId": "sp_dim_rank5_05",
+          "Rank": 4,
+          "ZoneType": 0,
+          "MapId": "t4_05",
+          "LotteryTableType": 0,
+          "LotteryWeight": 20
+        },
+        {
+          "SpecialLotteryId": "sp_dim_rank5_07",
+          "Rank": 4,
+          "ZoneType": 0,
+          "MapId": "t4_07",
+          "LotteryTableType": 0,
+          "LotteryWeight": 20
+        },
+        {
+          "SpecialLotteryId": "sp_dim_rank5_09",
+          "Rank": 4,
+          "ZoneType": 0,
+          "MapId": "t5_2",
+          "LotteryTableType": 0,
+          "LotteryWeight": 20
+        },
+        {
+          "SpecialLotteryId": "sp_dim_rank5_10",
+          "Rank": 4,
+          "ZoneType": 1,
+          "MapId": "t4_01",
+          "LotteryTableType": 0,
+          "LotteryWeight": 9
+        },
+        {
+          "SpecialLotteryId": "sp_dim_rank5_11",
+          "Rank": 4,
+          "ZoneType": 1,
+          "MapId": "t4_02",
+          "LotteryTableType": 0,
+          "LotteryWeight": 9
+        },
+        {
+          "SpecialLotteryId": "sp_dim_rank5_12",
+          "Rank": 4,
+          "ZoneType": 1,
+          "MapId": "t4_03",
+          "LotteryTableType": 0,
+          "LotteryWeight": 9
+        },
+        {
+          "SpecialLotteryId": "sp_dim_rank5_13",
+          "Rank": 4,
+          "ZoneType": 1,
+          "MapId": "t4_04",
+          "LotteryTableType": 0,
+          "LotteryWeight": 9
+        },
+        {
+          "SpecialLotteryId": "sp_dim_rank5_14",
+          "Rank": 4,
+          "ZoneType": 1,
+          "MapId": "t4_05",
+          "LotteryTableType": 0,
+          "LotteryWeight": 9
+        },
+        {
+          "SpecialLotteryId": "sp_dim_rank5_15",
+          "Rank": 4,
+          "ZoneType": 1,
+          "MapId": "t4_06",
+          "LotteryTableType": 0,
+          "LotteryWeight": 9
+        },
+        {
+          "SpecialLotteryId": "sp_dim_rank5_17",
+          "Rank": 4,
+          "ZoneType": 1,
+          "MapId": "t5",
+          "LotteryTableType": 0,
+          "LotteryWeight": 9
+        },
+        {
+          "SpecialLotteryId": "sp_dim_wild_luck_first_01",
+          "Rank": 4,
+          "ZoneType": 2,
+          "MapId": "t4_06_sp01",
+          "PatternSceneName": "t4_06_sp01_dim_event_sp_01",
+          "LotteryTableType": 1,
+          "LotteryWeight": 5
+        },
+        {
+          "SpecialLotteryId": "sp_dim_wild_luck_first_02",
+          "Rank": 4,
+          "ZoneType": 2,
+          "MapId": "t4_06_sp02",
+          "PatternSceneName": "t4_06_sp02_dim_event_sp_01",
+          "LotteryTableType": 1,
+          "LotteryWeight": 5
+        },
+        {
+          "SpecialLotteryId": "sp_dim_wild_luck_first_03",
+          "Rank": 4,
+          "ZoneType": 2,
+          "MapId": "t4_06_sp03",
+          "PatternSceneName": "t4_06_sp03_dim_event_sp_01",
+          "LotteryTableType": 1,
+          "LotteryWeight": 5
+        },
+        {
+          "SpecialLotteryId": "sp_dim_wild_luck_first_04",
+          "Rank": 4,
+          "ZoneType": 2,
+          "MapId": "t4_02_sp04",
+          "PatternSceneName": "t4_02_sp04_dim_event_sp_01",
+          "LotteryTableType": 1,
+          "LotteryWeight": 5
+        },
+        {
+          "SpecialLotteryId": "sp_dim_wild_luck_first_05",
+          "Rank": 4,
+          "ZoneType": 2,
+          "MapId": "t4_02_sp05",
+          "PatternSceneName": "t4_02_sp05_dim_event_sp_01",
+          "LotteryTableType": 1,
+          "LotteryWeight": 5
+        },
+        {
+          "SpecialLotteryId": "sp_dim_wild_luck_first_06",
+          "Rank": 4,
+          "ZoneType": 2,
+          "MapId": "t4_04_sp06",
+          "PatternSceneName": "t4_04_sp06_dim_event_sp_01",
+          "LotteryTableType": 1,
+          "LotteryWeight": 5
+        },
+        {
+          "SpecialLotteryId": "sp_dim_wild_luck_first_07",
+          "Rank": 4,
+          "ZoneType": 2,
+          "MapId": "t4_04_sp07",
+          "PatternSceneName": "t4_04_sp07_dim_event_sp_01",
+          "LotteryTableType": 1,
+          "LotteryWeight": 5
+        }
+      ]
+    }
+  ]
+}

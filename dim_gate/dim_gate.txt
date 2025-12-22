@@ -1,0 +1,213 @@
+t1_dim_gate_spawner_blue
+blue_gate_point_39	-485.17902	1.4	-602.1859
+blue_gate_point_2	-372.636	-3.584951	-840.6799
+blue_gate_point_4	-301.71365	-3.3	-904.20734
+blue_gate_point_7	-470.1362	1.463218	-657.7499
+blue_gate_point_9	-268.3697	2.624118	-676.3028
+blue_gate_point_10	-210.68317	2.482962	-672.5308
+blue_gate_point_16	-123.83327	2.307554	-812.3375
+blue_gate_point_17	-399.96152	2.67614	-751.1351
+blue_gate_point_19	-476.7325	2.924906	-942.6138
+blue_gate_point_20	-350.4013	-3.6	-785.7435
+blue_gate_point_23	-255.3377	3.9271677	-793.6213
+blue_gate_point_24	-409.6567	1.4015516	-668.4014
+blue_gate_point_26	-155.4624	-0.9031852	-734.9362
+blue_gate_point_15	-174.95152	6.939034	-639.41925
+blue_gate_point_64	-252.4758	24	-619.4575
+blue_gate_point_68	-401.4292	16.4	-913.6725
+blue_gate_point_35	-445.76184	-6.7	-622.9633
+blue_gate_point_29	-434.6922	1.4	-567.411
+blue_gate_point_30	-344.0589	2.66	-584.951
+blue_gate_point_11	-268.49374	3.167412	-724.6234
+blue_gate_point_14	-216.1462	2.9	-622.0509
+blue_gate_point_31	-291.4704	2.5	-650.0143
+blue_gate_point_32	-428.24716	1.5	-781.0213
+blue_gate_point_33	-391.72818	1.3	-974.8545
+blue_gate_point_34	-51.85857	1.576511	-692.9969
+blue_gate_point_55	-429.8764	17.87253	-709.3467
+blue_gate_point_36	-466.51566	1.4968488	-587.72736
+pos_t1_Ev_d02_2200	-273.1002	29.7	-654.5708
+pos_t1_Ev_d05_1200	-60	2.75	-567.2269
+boss_gate_point_0382_01	-381.6626	-1.8	-565.1812
+blue_gate_point_37	-406.3124	1.3	-541.5421
+blue_gate_point_38	-298.97818	1.5	-756.6255
+blue_gate_point_28	-275.3739	2.5	-939.7394
+blue_gate_point_1	-109.48477	1.5	-739.2026
+blue_gate_point_3	-183.5488	4.3	-813.677
+blue_gate_sub202	-259.78558	3	-747.6445
+blue_gate_gifteve	-300.8423	-3.9533658	-835.49274
+
+t1_dim_gate_spawner_jaune
+jaune_gate_point_51	-791.2322	22.5	-188.3999
+jaune_gate_point_3	-853.64154	14.7	-367.8681
+jaune_gate_point_4	-769.0418	13.4	-367.53
+jaune_gate_point_6	-731.35724	1.3	-317.1305
+jaune_gate_point_7	-886.5127	1.3	-270.3284
+jaune_gate_point_12	-681.77734	10.5	-377.3406
+jaune_gate_point_13	-606.6466	1.4	-480.5254
+jaune_gate_point_14	-776.7085	13.43007	-449.93454
+jaune_gate_point_15	-899.6892	7.6251616	-409.5731
+jaune_gate_point_17	-938.9254	1.8	-447.3418
+jaune_gate_point_18	-976.7993	1.5	-582.0641
+jaune_gate_point_19	-872.9799	12.7	-556.3643
+jaune_gate_point_20	-798.4529	4.4	-537.838
+jaune_gate_point_21	-936.715	-4	-589.5767
+jaune_gate_point_24	-713.073	-2.8	-550.558
+jaune_gate_point_27	-662.2132	6	-299.5005
+jaune_gate_point_53	-843.6332	18.7	-219.92798
+jaune_gate_point_61	-739.3561	20.7	-204.7507
+boss_gate_point_0383_01	-910.155	8.9	-489.6989
+jaune_gate_sub162	-683.3823	1.5	-520.8376
+jaune_gate_point_9	-636.2081	1.5	-350.7244
+jaune_gate_point_25	-673.124	13	-449.89932
+jaune_gate_point_28	-631.523	5.4	-424.652
+jaune_gate_point_29	-633.84106	-2.742986	-514.29285
+jaune_gate_point_8	-734.1828	1.409446	-268.0457
+jaune_gate_point_16	-815.4087	21	-458.76733
+jaune_gate_point_26	-822.2541	7.698738	-512.6282
+jaune_gate_point_31	-787.38806	4.4	-307.3334
+jaune_gate_point_33	-738.323	13.1	-472.22116
+jaune_gate_point_57	-743.78357	23.46656	-527.582
+jaune_gate_point_1	-786.24493	1.394436	-244.9008
+jaune_gate_point_36	-788.7867	1.5	-111.47891
+jaune_gate_point_38	-883.22394	7.6	-334.5653
+jaune_gate_point_39	-934.37225	1.4	-369.9275
+jaune_gate_point_67	-849.87854	31	-486.6498
+
+t1_dim_gate_spawner_rose
+rose_gate_point_2	-62.81627	1.4	-485.8854
+rose_gate_point_3	-156.45023	1.4	-277.3896
+rose_gate_point_4	-150.1271	1.3	-429.7683
+rose_gate_point_6	-221.4366	1.3	-528.0651
+rose_gate_point_8	-401.6688	1.3618253	-501.6664
+rose_gate_point_9	-309.42816	1.5	-519.2422
+rose_gate_point_10	-369.5848	-4	-479.2267
+rose_gate_point_13	-33.5742	1.5351443	-635.0759
+rose_gate_point_16	-173.9877	-3.4	-375.0924
+rose_gate_point_18	-116.13105	1.5551955	-305.1535
+rose_gate_point_27	-105.040276	-4.453283	-382.9595
+rose_gate_point_32	-20.55205	1.3	-425.3797
+rose_gate_point_33	-360.8488	1.5	-312.4067
+rose_gate_point_67	-286.77518	29.4	-309.25653
+rose_gate_point_1	-142.50195	2.9915276	-566.5485
+rose_gate_point_5	-29.268501	1.85	-352.1422
+rose_gate_point_7	-230.80966	1.624046	-458.5756
+rose_gate_point_11	-399.1669	1.3	-409.89896
+rose_gate_point_14	-15.827321	1.4	-521.2899
+rose_gate_point_15	-98.53248	1.25	-232.9587
+rose_gate_point_17	-202.16614	1.4	-272.5033
+rose_gate_point_23	-191.4634	1.743907	-341.0496
+rose_gate_point_29	-184.27324	1.3826164	-233.0194
+rose_gate_point_31	-353.3782	1.3	-428.70877
+rose_gate_point_34	-420.85385	1.5	-443.38837
+rose_gate_point_35	-252.79126	1.637386	-192.57138
+rose_gate_point_36	-275.1579	1.446292	-554.9457
+rose_gate_point_69	-151.26991	20.632942	-208.27893
+rose_gate_point_52	-108.10812	28.2	-530.5673
+rose_gate_point_55	-183.54552	20.940042	-560.8253
+rose_gate_point_20	-220.85811	1.6	-143.17328
+rose_gate_point_12	-367.7271	1.6875181	-365.7565
+rose_gate_point_19	-193.6964	1.5	-496.3284
+rose_gate_sub166	-92.17984	1.3	-434.9103
+
+t1_dim_gate_spawner_rouge
+rouge_gate_point_1	-410.22366	3.6	-344.5716
+rouge_gate_point_3	-402.63193	1.5	-303.22147
+rouge_gate_point_5	-325.766	1.431742	-149.5421
+rouge_gate_point_7	-264.8152	1.5	-77.11163
+rouge_gate_point_8	-375.7225	3.71612	-76.13139
+rouge_gate_point_9	-466.2208	2.351475	-76.3145
+rouge_gate_point_10	-470.90952	1.5	-159.34932
+rouge_gate_point_11	-526.1209	1.5	-322.6783
+rouge_gate_point_12	-495.4557	1	-5.711267
+rouge_gate_point_14	-668.5572	1.5	-71.97059
+rouge_gate_point_15	-566.2689	1.3	-147.7465
+rouge_gate_point_17	-733.0868	1.5	-113.10653
+rouge_gate_point_18	-647.5319	2.645545	-239.08446
+rouge_gate_point_20	-462.5692	1.325366	-260.925
+rouge_gate_point_21	-487.2558	1.5	-112.6211
+rouge_gate_point_22	-562.04175	1.4	-316.3368
+rouge_gate_point_52	-412.5084	3.3	-251.8775
+rouge_gate_point_58	-428.65225	15.75578	-104.0985
+rouge_gate_point_60	-249.11966	20.233849	-120.5508
+rouge_gate_point_23	-568.9007	1.4	-378.33304
+rouge_gate_point_29	-464.0593	1.4399352	-315.4559
+rouge_gate_point_30	-514.0849	1.4	-363.4612
+rouge_gate_point_33	-443.71524	1.660458	-377.4727
+rouge_gate_point_4	-361.66486	1.4	-247.569
+rouge_gate_point_19	-591.5379	1.4	-270.6796
+rouge_gate_point_24	-686.7313	1.4	-198.25385
+rouge_gate_point_31	-474.87268	1.5	-201.65628
+rouge_gate_point_68	-553.3116	19	-214.0053
+rouge_gate_point_32	-418.9554	1.5	-149.86435
+rouge_gate_point_13	-565.9499	1.4	-41.18117
+rouge_gate_point_16	-688.0834	1.6	-110.52277
+rouge_gate_point_28	-439.2919	1.5	-54.00048
+rouge_gate_point_2	-315.81488	1.377029	-94.72036
+pos_t1_Ev_d01_3100	-441.6232	2	-340.4468
+pos_t1_Ev_d03_1300	-513.5003	2.03	-175.0453
+rouge_gate_sub124	-547.4423	1.8	-66.44561
+rouge_gate_sub125	-586.4844	1.5	-140.7003
+rouge_gate_sub168	-472.9951	20.3	-354.72748
+rouge_gate_sub196	-420.20392	1.5	-21.977137
+rouge_gate_sub198	-607.6364	19.6	-56.75896
+rouge_gate_sub200	-431.2072	3.4	-373.4648
+rouge_gate_sub_megastone	-235.8209	2.3652844	-259.1984
+t1_i012_2_gate_sub164	-743.9819	2.120775	-74.94502
+
+t1_dim_gate_spawner_veil
+veil_gate_point_1	-888.0648	1.6	-816.6285
+veil_gate_point_3	-753.50635	-2.2	-691.27
+veil_gate_point_4	-737.433	-2.244386	-729.1714
+veil_gate_point_8	-596.55994	1.589532	-711.349
+veil_gate_point_9	-588.64075	1.7	-816.2174
+veil_gate_point_10	-741.79266	1.4	-817.0345
+veil_gate_point_11	-630.83887	4.5	-765.1213
+veil_gate_point_18	-772.4003	-1.416726	-602.7726
+veil_gate_point_25	-694.64606	-3.904559	-813.9584
+veil_gate_point_26	-829.759	1.3942579	-806.2172
+veil_gate_point_56	-722.4534	18.35467	-597.0879
+veil_gate_point_58	-529.1783	15.5	-735.1041
+veil_gate_point_63	-678.9835	22.77823	-887.9773
+veil_gate_point_67	-628.2261	16.5	-600
+veil_gate_point_7	-583.0084	1.7	-557.9121
+veil_gate_point_27	-692.4584	1.3	-691.2696
+veil_gate_point_12	-642.3282	1.553464	-963.43243
+veil_gate_point_14	-910.2972	1.4	-755.3228
+veil_gate_point_16	-573.1147	-3	-885.3489
+veil_gate_point_21	-552.7077	1.4	-786.2879
+veil_gate_point_19	-632.91284	1.7989888	-557.3932
+veil_gate_point_2	-512.5456	1.57803	-951.6948
+veil_gate_point_29	-743.84174	1.4	-930.1497
+veil_gate_point_6	-802.9826	1.2983401	-742.16724
+boss_gate_point_0384_01	-654.89526	-50	-865.0087
+boss_gate_point_0491_01	-500	-50	-500
+boss_gate_point_0807_01	-782.0667	7	-866.7386
+veil_gate_point_30	-559.4656	1.5	-667.2516
+veil_gate_point_31	-683.34265	1.4	-628.4793
+veil_gate_point_32	-529.9883	1.4	-844.17377
+veil_gate_point_33	-742.8072	-2.182825	-773.4727
+veil_gate_point_34	-952.47186	1.5	-671.985
+veil_gate_sub165	-532.8754	1.4	-586.1948
+veil_gate_sub169	-676.6282	1.5	-902.0983
+veil_gate_sub181	-765.5361	1.4	-781.7752
+veil_gate_point_5	-876.7262	-1.7333988	-647.92035
+
+t1_i011_dim_gate_spawner
+t1_i011_gate_sub161	23.22839	1.4503202	-1.251296
+
+t1_i012_1_dim_gate_spawner
+pos_t1_Ev_d04_2100	31.07724	1.7	-18.44382
+
+t1_i012_2_dim_gate_spawner
+t1_i012_2_gate_sub164	15.81	1.03	4.65
+
+t1_i014_1_dim_gate_spawner
+t1_i014_1_gate_sub163	28.52437	1.4	-16.65894
+
+t2_dim_gate_spawner
+t2_g01_gate_sub170	242.7244	-4.5	10.92495
+
+t3_dim_gate_spawner
+t3_gate_sub167	-6.454932	2	9.527785
+

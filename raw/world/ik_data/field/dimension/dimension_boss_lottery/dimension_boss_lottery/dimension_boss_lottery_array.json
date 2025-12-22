@@ -1,0 +1,1619 @@
+{
+  "Table": [
+    {
+      "Table": [
+        {
+          "BossLotteryId": "id_spn_boss_0359_z_01",
+          "BattleId": "spn_boss_0359_z_01_mizu",
+          "Rank": 0,
+          "EstimateLevel": 105,
+          "ExtensionLevel": 30,
+          "IsRematch": false,
+          "DevNo": 0,
+          "FormNo": 0,
+          "GateObjectType": 1,
+          "GateSpawnerId": "pos_t1_Ev_d01_3100",
+          "StartPointObjectName": "dim_start_point_01",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "13000",
+                        "13150"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "phase_condition",
+                      "Op": 1,
+                      "Param": [
+                        "0"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "13000",
+                        "13100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_BoumegaHizumi_Enable"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0398_01",
+          "BattleId": "spn_boss_0398_01_mizu",
+          "Rank": 1,
+          "EstimateLevel": 120,
+          "ExtensionLevel": 45,
+          "IsRematch": false,
+          "DevNo": 0,
+          "FormNo": 0,
+          "GateObjectType": 1,
+          "GateSpawnerId": "pos_t1_Ev_d02_2200",
+          "StartPointObjectName": "dim_start_point_01",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "22000",
+                        "22250"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d02_2000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "phase_condition",
+                      "Op": 1,
+                      "Param": [
+                        "0"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "22100",
+                        "22200"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_BoumegaHizumi_Enable"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0952_01",
+          "BattleId": "spn_boss_0952_01_mizu",
+          "Rank": 2,
+          "EstimateLevel": 140,
+          "ExtensionLevel": 65,
+          "IsRematch": false,
+          "DevNo": 0,
+          "FormNo": 0,
+          "GateObjectType": 1,
+          "GateSpawnerId": "pos_t1_Ev_d03_1300",
+          "StartPointObjectName": "dim_start_point_01",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "31000",
+                        "31350"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d03_1000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "phase_condition",
+                      "Op": 1,
+                      "Param": [
+                        "0"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "31200",
+                        "31300"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_BoumegaHizumi_Enable"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0678_01",
+          "BattleId": "spn_boss_0678_01_mizu",
+          "Rank": 2,
+          "EstimateLevel": 150,
+          "ExtensionLevel": 75,
+          "IsRematch": false,
+          "DevNo": 0,
+          "FormNo": 0,
+          "GateObjectType": 1,
+          "GateSpawnerId": "pos_t1_Ev_d04_2100",
+          "StartPointObjectName": "dim_start_point_01",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "41000",
+                        "42150"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d04_1000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "phase_condition",
+                      "Op": 1,
+                      "Param": [
+                        "0"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "42000",
+                        "42100"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_BoumegaHizumi_Enable"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0485_01",
+          "BattleId": "spn_boss_0485_01_mizu",
+          "Rank": 3,
+          "EstimateLevel": 180,
+          "ExtensionLevel": 100,
+          "IsRematch": false,
+          "DevNo": 0,
+          "FormNo": 0,
+          "GateObjectType": 1,
+          "GateSpawnerId": "pos_t1_Ev_d05_1200",
+          "StartPointObjectName": "dim_start_point_01",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "51000",
+                        "51250"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d05_1000"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "phase_condition",
+                      "Op": 1,
+                      "Param": [
+                        "0"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "51100",
+                        "51200"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_BoumegaHizumi_Enable"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0491_01",
+          "BattleId": "spn_boss_0491_01_mizu",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 115,
+          "IsRematch": false,
+          "DevNo": 0,
+          "FormNo": 0,
+          "GateObjectType": 6,
+          "GateSpawnerId": "boss_gate_point_0491_01",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "60000",
+                        "61115"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "phase_condition",
+                      "Op": 1,
+                      "Param": [
+                        "0"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0382_01",
+          "BattleId": "spn_boss_0382_01_mizu",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 120,
+          "IsRematch": false,
+          "DevNo": 0,
+          "FormNo": 0,
+          "GateObjectType": 2,
+          "GateSpawnerId": "boss_gate_point_0382_01",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "71000",
+                        "71300"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "phase_condition",
+                      "Op": 1,
+                      "Param": [
+                        "0"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0383_01",
+          "BattleId": "spn_boss_0383_01_mizu",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 120,
+          "IsRematch": false,
+          "DevNo": 0,
+          "FormNo": 0,
+          "GateObjectType": 3,
+          "GateSpawnerId": "boss_gate_point_0383_01",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "71000",
+                        "71300"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "phase_condition",
+                      "Op": 1,
+                      "Param": [
+                        "0"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0384_01",
+          "BattleId": "spn_boss_0384_01_mizu",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 115,
+          "IsRematch": false,
+          "DevNo": 0,
+          "FormNo": 0,
+          "GateObjectType": 4,
+          "GateSpawnerId": "boss_gate_point_0384_01",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "75100",
+                        "75300"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "phase_condition",
+                      "Op": 1,
+                      "Param": [
+                        "0"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0807_01",
+          "BattleId": "spn_boss_0807_01",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 115,
+          "IsRematch": false,
+          "DevNo": 0,
+          "FormNo": 0,
+          "GateObjectType": 7,
+          "GateSpawnerId": "boss_gate_point_0807_01",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_QUEST_203",
+                        "10",
+                        "20"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "phase_condition",
+                      "Op": 1,
+                      "Param": [
+                        "0"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0359_z_01_re",
+          "BattleId": "spn_boss_0359_z_01_re",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 200,
+          "IsRematch": true,
+          "DevNo": 359,
+          "FormNo": 2,
+          "GateObjectType": 1,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d06_1120"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0398_01_re",
+          "BattleId": "spn_boss_0398_01_re",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 200,
+          "IsRematch": true,
+          "DevNo": 398,
+          "FormNo": 1,
+          "GateObjectType": 1,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d06_1120"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0952_01_re",
+          "BattleId": "spn_boss_0952_01_re",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 200,
+          "IsRematch": true,
+          "DevNo": 952,
+          "FormNo": 3,
+          "GateObjectType": 1,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d06_1120"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0678_01_re",
+          "BattleId": "spn_boss_0678_01_re",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 200,
+          "IsRematch": true,
+          "DevNo": 678,
+          "FormNo": 2,
+          "GateObjectType": 1,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d06_1120"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0485_01_re",
+          "BattleId": "spn_boss_0485_01_re",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 200,
+          "IsRematch": true,
+          "DevNo": 485,
+          "FormNo": 1,
+          "GateObjectType": 1,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d06_1120"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0359_re",
+          "BattleId": "spn_boss_0359_re",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 200,
+          "IsRematch": true,
+          "DevNo": 359,
+          "FormNo": 1,
+          "GateObjectType": 1,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d06_1120"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0080_re",
+          "BattleId": "spn_boss_0080_re",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 200,
+          "IsRematch": true,
+          "DevNo": 80,
+          "FormNo": 1,
+          "GateObjectType": 1,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d06_1120"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0323_re",
+          "BattleId": "spn_boss_0323_re",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 200,
+          "IsRematch": true,
+          "DevNo": 323,
+          "FormNo": 1,
+          "GateObjectType": 1,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d06_1120"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0071_re",
+          "BattleId": "spn_boss_0071_re",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 200,
+          "IsRematch": true,
+          "DevNo": 71,
+          "FormNo": 1,
+          "GateObjectType": 1,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d06_1120"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0015_re",
+          "BattleId": "spn_boss_0015_re",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 200,
+          "IsRematch": true,
+          "DevNo": 15,
+          "FormNo": 1,
+          "GateObjectType": 1,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d06_1120"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0701_re",
+          "BattleId": "spn_boss_0701_re",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 200,
+          "IsRematch": true,
+          "DevNo": 701,
+          "FormNo": 1,
+          "GateObjectType": 1,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d06_1120"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0354_re",
+          "BattleId": "spn_boss_0354_re",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 200,
+          "IsRematch": true,
+          "DevNo": 354,
+          "FormNo": 1,
+          "GateObjectType": 1,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d06_1120"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0181_re",
+          "BattleId": "spn_boss_0181_re",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 200,
+          "IsRematch": true,
+          "DevNo": 181,
+          "FormNo": 1,
+          "GateObjectType": 1,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d06_1120"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0689_re",
+          "BattleId": "spn_boss_0689_re",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 200,
+          "IsRematch": true,
+          "DevNo": 689,
+          "FormNo": 1,
+          "GateObjectType": 1,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d06_1120"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0303_re",
+          "BattleId": "spn_boss_0303_re",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 200,
+          "IsRematch": true,
+          "DevNo": 303,
+          "FormNo": 1,
+          "GateObjectType": 1,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d06_1120"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0478_re",
+          "BattleId": "spn_boss_0478_re",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 200,
+          "IsRematch": true,
+          "DevNo": 478,
+          "FormNo": 1,
+          "GateObjectType": 1,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d06_1120"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0334_re",
+          "BattleId": "spn_boss_0334_re",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 200,
+          "IsRematch": true,
+          "DevNo": 334,
+          "FormNo": 1,
+          "GateObjectType": 1,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d06_1120"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0003_re",
+          "BattleId": "spn_boss_0003_re",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 200,
+          "IsRematch": true,
+          "DevNo": 3,
+          "FormNo": 1,
+          "GateObjectType": 1,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d06_1120"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0149_re",
+          "BattleId": "spn_boss_0149_re",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 200,
+          "IsRematch": true,
+          "DevNo": 149,
+          "FormNo": 1,
+          "GateObjectType": 1,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d06_1120"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0248_re",
+          "BattleId": "spn_boss_0248_re",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 200,
+          "IsRematch": true,
+          "DevNo": 248,
+          "FormNo": 1,
+          "GateObjectType": 1,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d06_1120"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "BossLotteryId": "id_spn_boss_0121_re",
+          "BattleId": "spn_boss_0121_re",
+          "Rank": 4,
+          "EstimateLevel": 200,
+          "ExtensionLevel": 200,
+          "IsRematch": true,
+          "DevNo": 121,
+          "FormNo": 1,
+          "GateObjectType": 1,
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_d06_1120"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ReturnGateCondition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "never_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

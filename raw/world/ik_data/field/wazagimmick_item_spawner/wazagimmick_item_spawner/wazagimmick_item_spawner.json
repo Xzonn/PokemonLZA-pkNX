@@ -1,0 +1,1003 @@
+{
+  "Table": [
+    {
+      "Id": "test_item_spawner_01",
+      "ObjectNameList": [
+        "test_item_spawner_01"
+      ],
+      "MinCount": 1,
+      "MaxCount": 1,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_test_item_table_01",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "test_item_spawner_02",
+      "ObjectNameList": [
+        "test_item_spawner_02"
+      ],
+      "MinCount": 1,
+      "MaxCount": 1,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_test_item_table_02",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "test_item_spawner_03",
+      "ObjectNameList": [
+        "test_item_spawner_03"
+      ],
+      "MinCount": 1,
+      "MaxCount": 1,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_test_item_table_03",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "test_item_spawner_04",
+      "ObjectNameList": [
+        "test_item_spawner_04"
+      ],
+      "MinCount": 1,
+      "MaxCount": 1,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_test_item_table_04",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "test_item_spawner_05",
+      "ObjectNameList": [
+        "test_item_spawner_05"
+      ],
+      "MinCount": 1,
+      "MaxCount": 1,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_test_item_table_05",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "test_item_spawner_06",
+      "ObjectNameList": [
+        "test_item_spawner_06"
+      ],
+      "MinCount": 1,
+      "MaxCount": 1,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_test_item_table_06",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_mega_01",
+      "ObjectNameList": [
+        "wazagim_item_spn_mega_01"
+      ],
+      "MinCount": 1,
+      "MaxCount": 3,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_mega_01",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_mega_02",
+      "ObjectNameList": [
+        "wazagim_item_spn_mega_02"
+      ],
+      "MinCount": 2,
+      "MaxCount": 4,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_mega_02",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_mega_03",
+      "ObjectNameList": [
+        "wazagim_item_spn_mega_03"
+      ],
+      "MinCount": 3,
+      "MaxCount": 5,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_mega_03",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_mega_04",
+      "ObjectNameList": [
+        "wazagim_item_spn_mega_04"
+      ],
+      "MinCount": 4,
+      "MaxCount": 6,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_mega_04",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_mega_05",
+      "ObjectNameList": [
+        "wazagim_item_spn_mega_05"
+      ],
+      "MinCount": 1,
+      "MaxCount": 2,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_mega_05",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_mega_11",
+      "ObjectNameList": [
+        "wazagim_item_spn_mega_11"
+      ],
+      "MinCount": 6,
+      "MaxCount": 10,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_mega_11",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_mega_12",
+      "ObjectNameList": [
+        "wazagim_item_spn_mega_12"
+      ],
+      "MinCount": 7,
+      "MaxCount": 11,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_mega_12",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_mega_13",
+      "ObjectNameList": [
+        "wazagim_item_spn_mega_13"
+      ],
+      "MinCount": 8,
+      "MaxCount": 12,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_mega_13",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_mega_14",
+      "ObjectNameList": [
+        "wazagim_item_spn_mega_14"
+      ],
+      "MinCount": 9,
+      "MaxCount": 13,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_mega_14",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_mega_15",
+      "ObjectNameList": [
+        "wazagim_item_spn_mega_15"
+      ],
+      "MinCount": 4,
+      "MaxCount": 6,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_mega_15",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_mat_01",
+      "ObjectNameList": [
+        "wazagim_item_spn_mat_01"
+      ],
+      "MinCount": 1,
+      "MaxCount": 1,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_mat_01",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_mat_02",
+      "ObjectNameList": [
+        "wazagim_item_spn_mat_02"
+      ],
+      "MinCount": 1,
+      "MaxCount": 1,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_mat_02",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_mny_01",
+      "ObjectNameList": [
+        "wazagim_item_spn_mny_01"
+      ],
+      "MinCount": 1,
+      "MaxCount": 1,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_mny_01",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_mny_02",
+      "ObjectNameList": [
+        "wazagim_item_spn_mny_02"
+      ],
+      "MinCount": 1,
+      "MaxCount": 1,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_mny_02",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_mny_03",
+      "ObjectNameList": [
+        "wazagim_item_spn_mny_03"
+      ],
+      "MinCount": 1,
+      "MaxCount": 1,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_mny_03",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_dimbox_s_r1",
+      "ObjectNameList": [
+        "wazagim_item_spn_dimbox_s_r1"
+      ],
+      "MinCount": 2,
+      "MaxCount": 3,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_dimbox_s_r1",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_dimbox_s_r2",
+      "ObjectNameList": [
+        "wazagim_item_spn_dimbox_s_r2"
+      ],
+      "MinCount": 2,
+      "MaxCount": 3,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_dimbox_s_r2",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_dimbox_s_r3",
+      "ObjectNameList": [
+        "wazagim_item_spn_dimbox_s_r3"
+      ],
+      "MinCount": 2,
+      "MaxCount": 3,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_dimbox_s_r3",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_dimbox_s_r4",
+      "ObjectNameList": [
+        "wazagim_item_spn_dimbox_s_r4"
+      ],
+      "MinCount": 2,
+      "MaxCount": 3,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_dimbox_s_r4",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_dimbox_s_r5",
+      "ObjectNameList": [
+        "wazagim_item_spn_dimbox_s_r5"
+      ],
+      "MinCount": 2,
+      "MaxCount": 3,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_dimbox_s_r5",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_dimbox_l_r1",
+      "ObjectNameList": [
+        "wazagim_item_spn_dimbox_l_r1"
+      ],
+      "MinCount": 4,
+      "MaxCount": 5,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_dimbox_l_r1",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_dimbox_l_r2",
+      "ObjectNameList": [
+        "wazagim_item_spn_dimbox_l_r2"
+      ],
+      "MinCount": 4,
+      "MaxCount": 5,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_dimbox_l_r2",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_dimbox_l_r3",
+      "ObjectNameList": [
+        "wazagim_item_spn_dimbox_l_r3"
+      ],
+      "MinCount": 4,
+      "MaxCount": 5,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_dimbox_l_r3",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_dimbox_l_r4",
+      "ObjectNameList": [
+        "wazagim_item_spn_dimbox_l_r4"
+      ],
+      "MinCount": 4,
+      "MaxCount": 5,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_dimbox_l_r4",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_dimbox_l_r5",
+      "ObjectNameList": [
+        "wazagim_item_spn_dimbox_l_r5"
+      ],
+      "MinCount": 4,
+      "MaxCount": 5,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_dimbox_l_r5",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_dimbox_g_r1",
+      "ObjectNameList": [
+        "wazagim_item_spn_dimbox_g_r1"
+      ],
+      "MinCount": 6,
+      "MaxCount": 6,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_dimbox_g_r1",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_dimbox_g_r2",
+      "ObjectNameList": [
+        "wazagim_item_spn_dimbox_g_r2"
+      ],
+      "MinCount": 6,
+      "MaxCount": 6,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_dimbox_g_r2",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_dimbox_g_r3",
+      "ObjectNameList": [
+        "wazagim_item_spn_dimbox_g_r3"
+      ],
+      "MinCount": 6,
+      "MaxCount": 6,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_dimbox_g_r3",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_dimbox_g_r4",
+      "ObjectNameList": [
+        "wazagim_item_spn_dimbox_g_r4"
+      ],
+      "MinCount": 6,
+      "MaxCount": 6,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_dimbox_g_r4",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_dimbox_g_r5",
+      "ObjectNameList": [
+        "wazagim_item_spn_dimbox_g_r5"
+      ],
+      "MinCount": 6,
+      "MaxCount": 6,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_dimbox_g_r5",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "id_wazagim_item_spn_dimbox_l_boss",
+      "ObjectNameList": [
+        "wazagim_item_spn_dimbox_l_boss"
+      ],
+      "MinCount": 6,
+      "MaxCount": 6,
+      "ItemTableInfoList": [
+        {
+          "TableId": "wazagim_item_table_dimbox_l_boss",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "force_condition",
+                      "Op": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

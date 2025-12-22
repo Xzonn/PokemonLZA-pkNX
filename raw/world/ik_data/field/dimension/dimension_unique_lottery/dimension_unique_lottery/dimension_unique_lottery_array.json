@@ -1,0 +1,744 @@
+{
+  "Table": [
+    {
+      "Table": [
+        {
+          "UniqueLotteryId": "id_spn_sub124_01",
+          "UseLimit": false,
+          "Rank": 1,
+          "EstimateLevel": 100,
+          "MapId": "t4_05_sub124",
+          "StartPointObjectName": "dim_start_point_01",
+          "PatternSceneName": "t4_05_sub124_dim_event_01",
+          "ZoneType": 2,
+          "WildPokeType0": 0,
+          "WildPokePatternNo0": 0,
+          "WildPokeType1": 0,
+          "WildPokePatternNo1": 0,
+          "WildPokeType2": 0,
+          "WildPokePatternNo2": 0,
+          "GateSpawnerId": "rouge_gate_sub124",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_QUEST_124",
+                        "1",
+                        "254"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "UniqueLotteryId": "id_spn_sub125_01",
+          "UseLimit": false,
+          "Rank": 0,
+          "EstimateLevel": 100,
+          "MapId": "t4_07_sub125",
+          "StartPointObjectName": "dim_start_point_01",
+          "PatternSceneName": "t4_07_sub125_dim_event_01",
+          "ZoneType": 2,
+          "WildPokeType0": 0,
+          "WildPokePatternNo0": 0,
+          "WildPokeType1": 0,
+          "WildPokePatternNo1": 0,
+          "WildPokeType2": 0,
+          "WildPokePatternNo2": 0,
+          "GateSpawnerId": "rouge_gate_sub125",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 1,
+                      "Param": [
+                        "SYS_WORK_QUEST_125",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "UniqueLotteryId": "id_spn_sub161_01",
+          "UseLimit": false,
+          "Rank": 2,
+          "EstimateLevel": 100,
+          "MapId": "t4_07_sub161",
+          "StartPointObjectName": "dim_start_point_01",
+          "PatternSceneName": "t4_07_sub161_dim_event_01",
+          "ZoneType": 2,
+          "WildPokeType0": 0,
+          "WildPokePatternNo0": 0,
+          "WildPokeType1": 0,
+          "WildPokePatternNo1": 0,
+          "WildPokeType2": 0,
+          "WildPokePatternNo2": 0,
+          "GateSpawnerId": "t1_i011_gate_sub161",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_QUEST_161",
+                        "1",
+                        "254"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "UniqueLotteryId": "id_spn_sub162_01",
+          "UseLimit": false,
+          "Rank": 2,
+          "EstimateLevel": 100,
+          "MapId": "t5_sub162",
+          "StartPointObjectName": "dim_start_point_01",
+          "PatternSceneName": "t5_sub162_dim_event_01",
+          "ZoneType": 2,
+          "WildPokeType0": 0,
+          "WildPokePatternNo0": 0,
+          "WildPokeType1": 0,
+          "WildPokePatternNo1": 0,
+          "WildPokeType2": 0,
+          "WildPokePatternNo2": 0,
+          "GateSpawnerId": "jaune_gate_sub162",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_QUEST_162",
+                        "1",
+                        "254"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "UniqueLotteryId": "id_spn_sub163_01",
+          "UseLimit": false,
+          "Rank": 2,
+          "EstimateLevel": 100,
+          "MapId": "t4_i007a_sub163",
+          "StartPointObjectName": "dim_start_point_01",
+          "PatternSceneName": "t4_i007a_sub163_dim_event_01",
+          "ZoneType": 2,
+          "WildPokeType0": 0,
+          "WildPokePatternNo0": 0,
+          "WildPokeType1": 0,
+          "WildPokePatternNo1": 0,
+          "WildPokeType2": 0,
+          "WildPokePatternNo2": 0,
+          "GateSpawnerId": "t1_i014_1_gate_sub163",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_QUEST_163",
+                        "1",
+                        "254"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "UniqueLotteryId": "id_spn_sub164_01",
+          "UseLimit": false,
+          "Rank": 2,
+          "EstimateLevel": 100,
+          "MapId": "t4_i004c_sub164",
+          "StartPointObjectName": "dim_start_point_01",
+          "PatternSceneName": "t4_i004c_sub164_dim_event_01",
+          "ZoneType": 2,
+          "WildPokeType0": 0,
+          "WildPokePatternNo0": 0,
+          "WildPokeType1": 0,
+          "WildPokePatternNo1": 0,
+          "WildPokeType2": 0,
+          "WildPokePatternNo2": 0,
+          "GateSpawnerId": "t1_i012_2_gate_sub164",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_QUEST_164",
+                        "1",
+                        "254"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "UniqueLotteryId": "id_spn_sub165_01",
+          "UseLimit": false,
+          "Rank": 2,
+          "EstimateLevel": 100,
+          "MapId": "t4_04_sub165",
+          "StartPointObjectName": "dim_start_point_01",
+          "PatternSceneName": "t4_04_sub165_dim_event_01",
+          "ZoneType": 2,
+          "WildPokeType0": 0,
+          "WildPokePatternNo0": 0,
+          "WildPokeType1": 0,
+          "WildPokePatternNo1": 0,
+          "WildPokeType2": 0,
+          "WildPokePatternNo2": 0,
+          "GateSpawnerId": "veil_gate_sub165",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_QUEST_165",
+                        "1",
+                        "254"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "UniqueLotteryId": "id_spn_sub166_01",
+          "UseLimit": false,
+          "Rank": 4,
+          "EstimateLevel": 100,
+          "MapId": "t4_05_sub166",
+          "StartPointObjectName": "dim_start_point_01",
+          "PatternSceneName": "t4_05_sub166_dim_event_01",
+          "ZoneType": 2,
+          "WildPokeType0": 0,
+          "WildPokePatternNo0": 0,
+          "WildPokeType1": 0,
+          "WildPokePatternNo1": 0,
+          "WildPokeType2": 0,
+          "WildPokePatternNo2": 0,
+          "GateSpawnerId": "rose_gate_sub166",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_QUEST_166",
+                        "1",
+                        "254"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "UniqueLotteryId": "id_spn_sub167_01",
+          "UseLimit": false,
+          "Rank": 4,
+          "EstimateLevel": 100,
+          "MapId": "t4_06_sub167",
+          "StartPointObjectName": "dim_start_point_01",
+          "PatternSceneName": "t4_06_sub167_dim_event_01",
+          "ZoneType": 2,
+          "WildPokeType0": 0,
+          "WildPokePatternNo0": 0,
+          "WildPokeType1": 0,
+          "WildPokePatternNo1": 0,
+          "WildPokeType2": 0,
+          "WildPokePatternNo2": 0,
+          "GateSpawnerId": "t3_gate_sub167",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_QUEST_167",
+                        "1",
+                        "254"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "UniqueLotteryId": "id_spn_sub168_01",
+          "UseLimit": false,
+          "Rank": 4,
+          "EstimateLevel": 100,
+          "MapId": "t4_02_sub168",
+          "StartPointObjectName": "dim_start_point_01",
+          "PatternSceneName": "t4_02_sub168_dim_event_01",
+          "ZoneType": 2,
+          "WildPokeType0": 0,
+          "WildPokePatternNo0": 0,
+          "WildPokeType1": 0,
+          "WildPokePatternNo1": 0,
+          "WildPokeType2": 0,
+          "WildPokePatternNo2": 0,
+          "GateSpawnerId": "rouge_gate_sub168",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_QUEST_168",
+                        "1",
+                        "254"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "UniqueLotteryId": "id_spn_sub169_01",
+          "UseLimit": false,
+          "Rank": 4,
+          "EstimateLevel": 100,
+          "MapId": "t4_06_sub169",
+          "StartPointObjectName": "dim_start_point_01",
+          "PatternSceneName": "t4_06_sub169_dim_event_01",
+          "ZoneType": 2,
+          "WildPokeType0": 0,
+          "WildPokePatternNo0": 0,
+          "WildPokeType1": 0,
+          "WildPokePatternNo1": 0,
+          "WildPokeType2": 0,
+          "WildPokePatternNo2": 0,
+          "GateSpawnerId": "veil_gate_sub169",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_QUEST_169",
+                        "1",
+                        "254"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "UniqueLotteryId": "id_spn_sub170_01",
+          "UseLimit": false,
+          "Rank": 4,
+          "EstimateLevel": 100,
+          "MapId": "t4_i004b_sub170",
+          "StartPointObjectName": "dim_start_point_01",
+          "PatternSceneName": "t4_i004b_sub170_dim_event_01",
+          "ZoneType": 2,
+          "WildPokeType0": 0,
+          "WildPokePatternNo0": 0,
+          "WildPokeType1": 0,
+          "WildPokePatternNo1": 0,
+          "WildPokeType2": 0,
+          "WildPokePatternNo2": 0,
+          "GateSpawnerId": "t2_g01_gate_sub170",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_QUEST_170",
+                        "1",
+                        "254"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "UniqueLotteryId": "id_spn_sub181_01",
+          "UseLimit": false,
+          "Rank": 1,
+          "EstimateLevel": 100,
+          "MapId": "t4_06_sub181",
+          "StartPointObjectName": "dim_start_point_01",
+          "PatternSceneName": "t4_06_sub181_dim_event_01",
+          "ZoneType": 2,
+          "WildPokeType0": 0,
+          "WildPokePatternNo0": 0,
+          "WildPokeType1": 0,
+          "WildPokePatternNo1": 0,
+          "WildPokeType2": 0,
+          "WildPokePatternNo2": 0,
+          "GateSpawnerId": "veil_gate_sub181",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_QUEST_181",
+                        "1",
+                        "254"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "UniqueLotteryId": "id_spn_sub196_01",
+          "UseLimit": false,
+          "Rank": 4,
+          "EstimateLevel": 100,
+          "MapId": "t4_sp03_sub196",
+          "StartPointObjectName": "dim_start_point_01",
+          "PatternSceneName": "t4_sp03_sub196_dim_event_01",
+          "ZoneType": 2,
+          "WildPokeType0": 0,
+          "WildPokePatternNo0": 0,
+          "WildPokeType1": 0,
+          "WildPokePatternNo1": 0,
+          "WildPokeType2": 0,
+          "WildPokePatternNo2": 0,
+          "GateSpawnerId": "rouge_gate_sub196",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_QUEST_196",
+                        "30",
+                        "254"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "UniqueLotteryId": "id_spn_sub198_01",
+          "UseLimit": false,
+          "Rank": 4,
+          "EstimateLevel": 100,
+          "MapId": "t4_sp02_sub198",
+          "StartPointObjectName": "dim_start_point_01",
+          "PatternSceneName": "t4_sp02_sub198_dim_event_01",
+          "ZoneType": 2,
+          "WildPokeType0": 0,
+          "WildPokePatternNo0": 0,
+          "WildPokeType1": 0,
+          "WildPokePatternNo1": 0,
+          "WildPokeType2": 0,
+          "WildPokePatternNo2": 0,
+          "GateSpawnerId": "rouge_gate_sub198",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_QUEST_198",
+                        "1",
+                        "254"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "UniqueLotteryId": "id_spn_sub200_01",
+          "UseLimit": false,
+          "Rank": 0,
+          "EstimateLevel": 100,
+          "MapId": "t4_03_sub200",
+          "StartPointObjectName": "dim_start_point_01",
+          "PatternSceneName": "t4_03_sub200_dim_event_01",
+          "ZoneType": 2,
+          "WildPokeType0": 0,
+          "WildPokePatternNo0": 0,
+          "WildPokeType1": 0,
+          "WildPokePatternNo1": 0,
+          "WildPokeType2": 0,
+          "WildPokePatternNo2": 0,
+          "GateSpawnerId": "rouge_gate_sub200",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_QUEST_200",
+                        "20",
+                        "30"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "UniqueLotteryId": "id_spn_sub202_01",
+          "UseLimit": false,
+          "Rank": 4,
+          "EstimateLevel": 100,
+          "MapId": "t4_01_sub202",
+          "StartPointObjectName": "dim_start_point_01",
+          "PatternSceneName": "t4_01_sub202_dim_event_01",
+          "ZoneType": 2,
+          "WildPokeType0": 0,
+          "WildPokePatternNo0": 0,
+          "WildPokeType1": 0,
+          "WildPokePatternNo1": 0,
+          "WildPokeType2": 0,
+          "WildPokePatternNo2": 0,
+          "GateSpawnerId": "blue_gate_sub202",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 8,
+                      "Param": [
+                        "SYS_WORK_QUEST_202",
+                        "1",
+                        "20"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Ev_sub_202_001"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 2,
+                      "Param": [
+                        "flag_Ev_sub_202_020"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "UniqueLotteryId": "id_spn_subgift_01",
+          "UseLimit": false,
+          "Rank": 0,
+          "EstimateLevel": 100,
+          "MapId": "t4_i007a_subgift",
+          "StartPointObjectName": "dim_start_point_01",
+          "PatternSceneName": "t4_i007a_subgift_dim_event_01",
+          "ZoneType": 2,
+          "WildPokeType0": 0,
+          "WildPokePatternNo0": 0,
+          "WildPokeType1": 0,
+          "WildPokePatternNo1": 0,
+          "WildPokeType2": 0,
+          "WildPokePatternNo2": 0,
+          "GateSpawnerId": "blue_gate_gifteve",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_QUEST_133",
+                        "255"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 2,
+                      "Param": [
+                        "flag_Ev_sys_izigen_ayashi"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "UniqueLotteryId": "id_spn_sub_megastone_01",
+          "UseLimit": false,
+          "Rank": 0,
+          "EstimateLevel": 100,
+          "MapId": "t4_07",
+          "StartPointObjectName": "dim_start_point_01",
+          "PatternSceneName": "t4_07_dim_event_02",
+          "ZoneType": 2,
+          "WildPokeType0": 0,
+          "WildPokePatternNo0": 0,
+          "WildPokeType1": 0,
+          "WildPokePatternNo1": 0,
+          "WildPokeType2": 0,
+          "WildPokePatternNo2": 0,
+          "GateSpawnerId": "rouge_gate_sub_megastone",
+          "Condition": [
+            {
+              "Element": [
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 1,
+                      "Param": [
+                        "flag_Fushigina_Okurimono_dim_MgabuZ"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "flag_condition",
+                      "Op": 2,
+                      "Param": [
+                        "flag_Ev_sys_izigen_mega02_win"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Param": [
+                    {
+                      "Condition": "work_condition",
+                      "Op": 5,
+                      "Param": [
+                        "SYS_WORK_DLC_PHASE",
+                        "11100"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

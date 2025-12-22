@@ -1,0 +1,1039 @@
+{
+  "Table": [
+    {
+      "Start": {
+        "Condition": 59,
+        "Param": [
+          "btl_1"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_TOWER_CONDITION",
+                      "20"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "LastBattleEndDemo_1"
+                    ]
+                  },
+                  {
+                    "Command": 88,
+                    "Param": [
+                      "btl_2"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 59,
+        "Param": [
+          "btl_2"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_TOWER_CONDITION",
+                      "30"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "LastBattleEndDemo_2"
+                    ]
+                  },
+                  {
+                    "Command": 88,
+                    "Param": [
+                      "btl_3"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 59,
+        "Param": [
+          "btl_3"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 16,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 13,
+                    "Param": [
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "LastBattleEndDemo_3"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "SYS_WORK_TOWER_CONDITION",
+                      "40"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_3110"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_3120"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_3130"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_3140"
+                    ]
+                  },
+                  {
+                    "Command": 26,
+                    "Param": [
+                      "ITEMID_ISHIKORO",
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 25,
+                    "Param": [
+                      "ITEMID_ZIKARUDENAITO",
+                      "1"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_3150"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "flag_Ev_m09_3150",
+                      "TRUE"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_3160"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_3170"
+                    ]
+                  },
+                  {
+                    "Command": 8,
+                    "Param": [
+                      "FLAG_LAST_BATTLE_NIGHT",
+                      "FALSE"
+                    ]
+                  },
+                  {
+                    "Command": 29,
+                    "Param": [
+                      "True"
+                    ]
+                  },
+                  {
+                    "Command": 30,
+                    "Param": [
+                      "10"
+                    ]
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1",
+                      "-622.15",
+                      "0.11",
+                      "-102.87",
+                      "0",
+                      "-49.37",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 105
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m09_3200"
+                    ]
+                  },
+                  {
+                    "Command": 46,
+                    "Param": [
+                      "EV_M09_3200_END"
+                    ]
+                  },
+                  {
+                    "Command": 91,
+                    "Param": [
+                      "main_scenario",
+                      "SYS_LOAD_M09_3200"
+                    ]
+                  },
+                  {
+                    "Command": 6,
+                    "Param": [
+                      "t1_i001_2",
+                      "-0.933",
+                      "0.002",
+                      "5.93",
+                      "0",
+                      "32.07",
+                      "0"
+                    ]
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_m10_0010"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 60,
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 89
+                  },
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Ev_sys_tryagain_tower"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 28,
+        "Param": [
+          "Player"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "force_condition",
+                    "Op": 0
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 22,
+                    "Param": [
+                      "Sys_MegaEvoExecute"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 70,
+        "Param": [
+          "last",
+          "start",
+          "1"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_1",
+                      "0"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "btl_bousou",
+                      "msg_bousou_last_01",
+                      "TRUE",
+                      "chara_016_main_n"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_1",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 70,
+        "Param": [
+          "last",
+          "down",
+          "1"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_2",
+                      "0"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "btl_bousou",
+                      "msg_bousou_last_06",
+                      "TRUE",
+                      "chara_016_main_n"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_2",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 70,
+        "Param": [
+          "last",
+          "bomb",
+          "1"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6",
+                      "0"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "player_sex_condition",
+                    "Op": 0,
+                    "Param": [
+                      "0"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "btl_bousou",
+                      "msg_bousou_last_02_m",
+                      "TRUE",
+                      "chara_002_main_f_n_c"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 70,
+        "Param": [
+          "last",
+          "bomb",
+          "1"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6",
+                      "0"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "player_sex_condition",
+                    "Op": 0,
+                    "Param": [
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "btl_bousou",
+                      "msg_bousou_last_02_f",
+                      "TRUE",
+                      "chara_002_main_m_n_c"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 70,
+        "Param": [
+          "last",
+          "bomb",
+          "2"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 31,
+                    "Param": [
+                      "btl_bousou",
+                      "msg_bousou_last_03",
+                      "TRUE",
+                      "chara_016_main_n"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6",
+                      "2"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 70,
+        "Param": [
+          "last",
+          "bomb",
+          "3"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6",
+                      "2"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "player_sex_condition",
+                    "Op": 0,
+                    "Param": [
+                      "0"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "btl_bousou",
+                      "msg_bousou_last_04_m",
+                      "TRUE",
+                      "chara_002_main_f_n_c"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6",
+                      "3"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 70,
+        "Param": [
+          "last",
+          "bomb",
+          "3"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6",
+                      "2"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "player_sex_condition",
+                    "Op": 0,
+                    "Param": [
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "btl_bousou",
+                      "msg_bousou_last_04_f",
+                      "TRUE",
+                      "chara_002_main_m_n_c"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6",
+                      "3"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 70,
+        "Param": [
+          "last",
+          "bomb",
+          "A"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_7",
+                      "0"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "player_sex_condition",
+                    "Op": 0,
+                    "Param": [
+                      "0"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6",
+                      "3"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "btl_bousou",
+                      "msg_bousou_last_05_m",
+                      "TRUE",
+                      "chara_002_main_f_n_c"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_7",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 70,
+        "Param": [
+          "last",
+          "bomb",
+          "A"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_7",
+                      "0"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "player_sex_condition",
+                    "Op": 0,
+                    "Param": [
+                      "1"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6",
+                      "3"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "btl_bousou",
+                      "msg_bousou_last_05_f",
+                      "TRUE",
+                      "chara_002_main_m_n_c"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_7",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 70,
+        "Param": [
+          "last",
+          "bomb",
+          "B"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_7",
+                      "1"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "player_sex_condition",
+                    "Op": 0,
+                    "Param": [
+                      "0"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6",
+                      "3"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "btl_bousou",
+                      "msg_bousou_last_07_m",
+                      "TRUE",
+                      "chara_002_main_f_n_c"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_7",
+                      "2"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Start": {
+        "Condition": 70,
+        "Param": [
+          "last",
+          "bomb",
+          "B"
+        ],
+        "Activators": [
+          {
+            "Element": [
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_7",
+                      "1"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "player_sex_condition",
+                    "Op": 0,
+                    "Param": [
+                      "1"
+                    ]
+                  }
+                ]
+              },
+              {
+                "Param": [
+                  {
+                    "Condition": "work_condition",
+                    "Op": 1,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_6",
+                      "3"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Triggers": [
+              {
+                "Element": [
+                  {
+                    "Command": 33,
+                    "Param": [
+                      "btl_bousou",
+                      "msg_bousou_last_07_f",
+                      "TRUE",
+                      "chara_002_main_m_n_c"
+                    ]
+                  },
+                  {
+                    "Command": 9,
+                    "Param": [
+                      "TEMP_WORK_BOUSOU_MEGA_MESSAGE_COUNT_7",
+                      "2"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
